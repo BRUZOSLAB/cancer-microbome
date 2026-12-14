@@ -1,0 +1,564 @@
+sample_code	run_accession	disease_status	tissue_name	dna_prep	country_name	sequenced_gb	depth_class	depth_source	nonhost_pairs
+ASCE17_1909F	ERR10694261	healthy	foot	native	Germany	16.44	<25	fastp, raw reads	537720
+ASCE17_1910F	ERR10694270	healthy	foot	native	Germany	16.02	<25	fastp, raw reads	481351
+ASCE17_1911F	ERR10694269	healthy	foot	native	Germany	16.12	<25	fastp, raw reads	514885
+ASCE17_1912F	ERR10682348	healthy	foot	native	Germany	32	25-50	fastp, raw reads	1051342
+ASCE17_1913F	ERR10682352	healthy	foot	native	Germany	31.67	25-50	fastp, raw reads	998636
+ASCE17_1914F	ERR10682349	healthy	foot	native	Germany	33.17	25-50	fastp, raw reads	1040351
+ASCE17_1915F	ERR10694268	healthy	foot	native	Germany	15.02	<25	fastp, raw reads	592765
+ASCE17_1940F	ERR10694278	healthy	foot	native	Germany	18.63	<25	fastp, raw reads	676458
+ASCE17_1942F	ERR10682315	healthy	foot	native	Germany	30.94	25-50	fastp, raw reads	787324
+ASCE17_1948F	ERR10682321	healthy	foot	native	Germany	31.24	25-50	fastp, raw reads	744206
+ASCE17_1983	ERR10682338	healthy	foot	native	Germany	31.69	25-50	fastp, raw reads	4126672
+ASCE17_1984	ERR10683964	healthy	foot	native	Germany	36.33	25-50	fastp, raw reads	2032352
+ASCE17_1985	ERR10682320	healthy	foot	native	Germany	36.06	25-50	fastp, raw reads	2222481
+ASCE17_1986F	ERR10682342	healthy	foot	native	Germany	35.15	25-50	fastp, raw reads	1116646
+ASCE17_1987	ERR10682332	healthy	foot	native	Germany	35.79	25-50	fastp, raw reads	1100292
+ASCE17_1988	ERR10682328	healthy	foot	native	Germany	38.45	25-50	fastp, raw reads	1024154
+ASCE17_1989	ERR10682343	healthy	foot	native	Germany	38.36	25-50	fastp, raw reads	1408542
+ASCE17_1990	ERR10682330	healthy	foot	native	Germany	33.03	25-50	fastp, raw reads	1126336
+DNCE17_3620F	ERR10694275	healthy	foot	native	Denmark	18.35	<25	fastp, raw reads	368331
+DNCE17_3637F	ERR10694285	healthy	foot	native	Denmark	31.13	25-50	fastp, raw reads	719387
+DNCE17_3646F	ERR10682329	healthy	foot	native	Denmark	37.63	25-50	fastp, raw reads	834460
+DNCE17_3647F	ERR10682354	healthy	foot	native	Denmark	38.16	25-50	fastp, raw reads	822683
+DNCE17_3648F	ERR10682341	healthy	foot	native	Denmark	35.09	25-50	fastp, raw reads	976683
+DNCE17_3649F	ERR10682331	healthy	foot	native	Denmark	37.48	25-50	fastp, raw reads	790742
+DNCE17_3650F	ERR10682325	healthy	foot	native	Denmark	38.97	25-50	fastp, raw reads	782660
+DNCE17_3651F	ERR10682337	healthy	foot	native	Denmark	35.8	25-50	fastp, raw reads	788279
+DNCE17_3652F	ERR10683957	healthy	foot	native	Denmark	36.55	25-50	fastp, raw reads	754695
+DNCE17_3656F	ERR10682334	healthy	foot	native	Denmark	32.42	25-50	fastp, raw reads	704110
+DNCE17_3657F	ERR10682322	healthy	foot	native	Denmark	36.85	25-50	fastp, raw reads	989593
+DNCE17_3658F	ERR10682336	healthy	foot	native	Denmark	34.55	25-50	fastp, raw reads	3248722
+DNCE17_3666F	ERR10682351	healthy	foot	native	Denmark	33.94	25-50	fastp, raw reads	1054935
+DNCE19_2031F	ERR10682335	healthy	foot	native	Denmark	30.11	25-50	fastp, raw reads	710099
+DNCE19_2032F	ERR10694271	healthy	foot	native	Denmark	21.53	<25	fastp, raw reads	557134
+DNCE19_2033F	ERR10682323	healthy	foot	native	Denmark	31.4	25-50	fastp, raw reads	629915
+DNCE19_2034F	ERR10682347	healthy	foot	native	Denmark	33.02	25-50	fastp, raw reads	682344
+DNCE19_2036F	ERR10682333	healthy	foot	native	Denmark	37.56	25-50	fastp, raw reads	769063
+DNCE19_2037F	ERR10682324	healthy	foot	native	Denmark	33.2	25-50	fastp, raw reads	680547
+DNCE19_2038F	ERR10694265	healthy	foot	native	Denmark	17.45	<25	fastp, raw reads	1304865
+DNCE19_2039F	ERR10683958	healthy	foot	native	Denmark	38.36	25-50	fastp, raw reads	827080
+DNCE19_2040F	ERR10683975	healthy	foot	native	Denmark	37.94	25-50	fastp, raw reads	871192
+DNCE19_2041F	ERR10694262	healthy	foot	native	Denmark	16.7	<25	fastp, raw reads	399949
+DVCE19_2001F	ERR10683947	healthy	foot	native	Denmark	34.64	25-50	fastp, raw reads	860765
+DVCE19_2002F	ERR10694279	healthy	foot	native	Denmark	21.55	<25	fastp, raw reads	535956
+DVCE19_2003F	ERR10694264	healthy	foot	native	Denmark	17.17	<25	fastp, raw reads	627082
+DVCE19_2004F	ERR10683968	healthy	foot	native	Denmark	33.89	25-50	fastp, raw reads	839436
+DVCE19_2005F	ERR10683941	healthy	foot	native	Denmark	33.19	25-50	fastp, raw reads	808166
+DVCE19_2006F	ERR10683949	healthy	foot	native	Denmark	34.14	25-50	fastp, raw reads	924204
+DVCE19_2008F	ERR10683937	healthy	foot	native	Denmark	43.96	25-50	fastp, raw reads	1159106
+DVCE19_2009F	ERR10683944	healthy	foot	native	Denmark	43.83	25-50	fastp, raw reads	1030652
+DVCE19_2010F	ERR10683951	healthy	foot	native	Denmark	36.48	25-50	fastp, raw reads	882278
+DVCE19_2011F	ERR10683939	healthy	foot	native	Denmark	33.35	25-50	fastp, raw reads	652770
+EACE18_303F	ERR10683979	healthy	foot	native	Spain	38.87	25-50	fastp, raw reads	1031213
+EACE18_305F	ERR10683962	healthy	foot	native	Spain	36.46	25-50	fastp, raw reads	1523251
+EACE18_307F	ERR10683955	healthy	foot	native	Spain	35.26	25-50	fastp, raw reads	1373934
+EACE18_308F	ERR10683940	healthy	foot	native	Spain	37.9	25-50	fastp, raw reads	1098763
+EACE18_309F	ERR10683954	healthy	foot	native	Spain	33.05	25-50	fastp, raw reads	1330638
+EACE18_311F	ERR10683943	healthy	foot	native	Spain	35.95	25-50	fastp, raw reads	1681300
+EACE20_259H	ERR10679979	tumor	haemolymph	native	Spain	96.54	50-100	fastp, raw reads	2139226
+EBCE17_4569F	ERR10683952	healthy	foot	native	Spain	32.76	25-50	fastp, raw reads	703579
+EBCE17_4570F	ERR10683981	healthy	foot	native	Spain	37.5	25-50	fastp, raw reads	728013
+EBCE17_4571F	ERR10683971	healthy	foot	native	Spain	37.45	25-50	fastp, raw reads	21081059
+EBCE17_4572F	ERR10683980	healthy	foot	native	Spain	35.7	25-50	fastp, raw reads	807721
+EBCE17_4573F	ERR10683942	healthy	foot	native	Spain	36.46	25-50	fastp, raw reads	830105
+EBCE17_4574F	ERR10683967	healthy	foot	native	Spain	37.17	25-50	fastp, raw reads	1158576
+EBCE17_4575F	ERR10683961	healthy	foot	native	Spain	32.28	25-50	fastp, raw reads	927971
+EBCE17_4576F	ERR10683969	healthy	foot	native	Spain	37.61	25-50	fastp, raw reads	945718
+EBCE17_4577F	ERR10683946	healthy	foot	native	Spain	33.44	25-50	fastp, raw reads	42746400
+ECCE18_73F	ERR10683960	healthy	foot	native	Spain	35.6	25-50	fastp, raw reads	738799
+ECCE18_74M	ERR10683948	healthy	mantle	native	Spain	33.91	25-50	fastp, raw reads	861001
+ECCE18_75M	ERR10683945	healthy	mantle	native	Spain	37.27	25-50	fastp, raw reads	800953
+ECCE18_80M	ERR10683972	healthy	mantle	native	Spain	33.75	25-50	fastp, raw reads	756352
+ECCE18_96H-wga	ERR10694272	healthy	haemolymph	wga	Spain	20.04	<25	fastp, raw reads	455839
+ECCE18_99H-wga	ERR10694295	healthy	haemolymph	wga	Spain	21.55	<25	fastp, raw reads	1305942
+EECE18_919F	ERR10683970	healthy	foot	native	Spain	44.59	25-50	fastp, raw reads	1090442
+EECE18_920F	ERR10683931	healthy	foot	native	Spain	31.75	25-50	fastp, raw reads	1893060
+EECE18_921F	ERR10683959	healthy	foot	native	Spain	40.52	25-50	fastp, raw reads	1044102
+EECE18_922F	ERR10683976	healthy	foot	native	Spain	32.6	25-50	fastp, raw reads	1552534
+EECE18_924M	ERR10683974	healthy	mantle	native	Spain	34.28	25-50	fastp, raw reads	959060
+EECE18_925F	ERR10683977	healthy	foot	native	Spain	43.56	25-50	fastp, raw reads	1035427
+EECE18_926M	ERR10684043	healthy	mantle	native	Spain	38.56	25-50	fastp, raw reads	1077753
+EECE18_947A	ERR10681678	matched host	adductor muscle	native	Spain	121	>=100	BAM index	791078
+EECE18_947H	ERR10679986	tumor	haemolymph	native	Spain	157.2	>=100	BAM index	905960
+EECE18_949A	ERR10682108	matched host	adductor muscle	native	Spain	102.5	>=100	fastp, raw reads	2516048
+EECE18_949H-wga	ERR10679985	tumor	haemolymph	wga	Spain	101.6	>=100	BAM index	43482971
+EGCE18_971F	ERR10684030	healthy	foot	native	Spain	35.96	25-50	fastp, raw reads	1722990
+EGCE18_973F	ERR10684047	healthy	foot	native	Spain	35.81	25-50	fastp, raw reads	2267959
+EGCE18_974F	ERR10684026	healthy	foot	native	Spain	30.49	25-50	fastp, raw reads	2412006
+EGCE18_975F	ERR10684038	healthy	foot	native	Spain	34.42	25-50	fastp, raw reads	1491494
+EGCE18_976F	ERR10684053	healthy	foot	native	Spain	35.93	25-50	fastp, raw reads	960285
+EGCE18_977F	ERR10684039	healthy	foot	native	Spain	36.41	25-50	fastp, raw reads	5217583
+EGCE18_978F	ERR10684024	healthy	foot	native	Spain	36.83	25-50	fastp, raw reads	2019035
+EGCE18_979F	ERR10684048	healthy	foot	native	Spain	38.26	25-50	fastp, raw reads	1563059
+EGCE18_980F	ERR10684051	healthy	foot	native	Spain	33.87	25-50	fastp, raw reads	1916693
+EGCE18_981F	ERR10684029	healthy	foot	native	Spain	31.91	25-50	fastp, raw reads	2345375
+EGCE18_982F	ERR10684052	healthy	foot	native	Spain	37.94	25-50	fastp, raw reads	977040
+EGCE18_983F	ERR10684056	healthy	foot	native	Spain	37.89	25-50	fastp, raw reads	1417081
+EICE18_865F	ERR10684028	healthy	foot	native	Spain	32.35	25-50	fastp, raw reads	592997
+EICE18_866F	ERR10684049	healthy	foot	native	Spain	34.31	25-50	fastp, raw reads	681042
+EICE18_868F	ERR10684061	healthy	foot	native	Spain	37.04	25-50	fastp, raw reads	736829
+EICE18_869F	ERR10684040	healthy	foot	native	Spain	37.75	25-50	fastp, raw reads	2221724
+EICE18_872F	ERR10684025	healthy	foot	native	Spain	37.05	25-50	fastp, raw reads	846748
+EICE18_873M	ERR10684054	healthy	mantle	native	Spain	38.08	25-50	fastp, raw reads	954793
+EICE18_877M	ERR10683996	healthy	mantle	native	Spain	32.16	25-50	fastp, raw reads	651168
+EICE18_878M	ERR10684027	healthy	mantle	native	Spain	30.99	25-50	fastp, raw reads	707480
+EICE18_882F	ERR10684037	healthy	foot	native	Spain	33.17	25-50	fastp, raw reads	727160
+EICE18_883F	ERR10684045	healthy	foot	native	Spain	35.21	25-50	fastp, raw reads	690399
+EICE18_884F	ERR10684060	healthy	foot	native	Spain	36.99	25-50	fastp, raw reads	749830
+EICE18_887A	ERR10682291	matched host	adductor muscle	native	Spain	127.5	>=100	BAM index	882331
+EICE18_887H	ERR10681535	tumor	haemolymph	native	Spain	126	>=100	BAM index	630401
+EICE18_889F	ERR10682105	matched host	foot	native	Spain	108.1	>=100	BAM index	1308833
+EICE18_889H	ERR10681536	tumor	haemolymph	native	Spain	145	>=100	BAM index	986692
+EICE18_900H-wga	ERR10681453	tumor	haemolymph	wga	Spain	23.64	<25	fastp, raw reads	485563
+EICE18_906H-wga	ERR10680552	tumor	haemolymph	wga	Spain	15.04	<25	fastp, raw reads	302848
+EICE18_910A	ERR10682284	matched host	adductor muscle	native	Spain	160.9	>=100	BAM index	1237725
+EICE18_910H-wga	ERR10681540	tumor	haemolymph	wga	Spain	138.5	>=100	BAM index	6316182
+EICE18_972F	ERR10684063	healthy	foot	native	Spain	35.84	25-50	fastp, raw reads	825630
+ELCE18_208M	ERR10684062	healthy	mantle	native	Spain	38.39	25-50	fastp, raw reads	825157
+ELCE18_214M	ERR10684057	healthy	mantle	native	Spain	37.54	25-50	fastp, raw reads	774595
+ELCE18_215M	ERR10684064	healthy	mantle	native	Spain	35.49	25-50	fastp, raw reads	1137605
+ELCE18_228F	ERR10684050	healthy	foot	native	Spain	37.91	25-50	fastp, raw reads	847479
+ELCE18_230F	ERR10684059	healthy	foot	native	Spain	37.03	25-50	fastp, raw reads	858200
+ELCE18_233F	ERR10684046	healthy	foot	native	Spain	34.11	25-50	fastp, raw reads	723078
+ELCE18_234F	ERR10684055	healthy	foot	native	Spain	35.42	25-50	fastp, raw reads	705444
+ELCE18_238H-wga	ERR10694290	healthy	haemolymph	wga	Spain	21.04	<25	fastp, raw reads	6452387
+ELCE18_239F	ERR10684036	healthy	foot	native	Spain	30.69	25-50	fastp, raw reads	1050528
+ELCE18_240H-wga	ERR10694267	healthy	haemolymph	wga	Spain	18.79	<25	fastp, raw reads	559882
+ELCE18_241H-wga	ERR10694282	healthy	haemolymph	wga	Spain	20.55	<25	fastp, raw reads	516312
+ELCE18_242H-wga	ERR10694263	healthy	haemolymph	wga	Spain	16.96	<25	fastp, raw reads	1038377
+EMCE18_243F	ERR10684044	healthy	foot	native	Spain	33.75	25-50	fastp, raw reads	809261
+EMCE18_244F-wga	ERR10682277	matched host	foot	wga	Spain	132.6	>=100	BAM index	5077348
+EMCE18_244H	ERR10681537	tumor	haemolymph	native	Spain	117.2	>=100	BAM index	732180
+EMCE18_245F	ERR10684042	healthy	foot	native	Spain	32.49	25-50	fastp, raw reads	693191
+EMCE18_246F	ERR10684058	healthy	foot	native	Spain	36.32	25-50	fastp, raw reads	1210088
+EMCE18_248F	ERR10684041	healthy	foot	native	Spain	34.18	25-50	fastp, raw reads	694602
+EMCE18_249F	ERR10684031	healthy	foot	native	Spain	34.59	25-50	fastp, raw reads	719664
+EMCE18_259F	ERR10685252	healthy	foot	native	Spain	33.38	25-50	fastp, raw reads	872122
+EMCE18_260F	ERR10687073	healthy	foot	native	Spain	41.71	25-50	fastp, raw reads	1137256
+EMCE18_266F	ERR10694274	healthy	foot	native	Spain	16.45	<25	fastp, raw reads	1633988
+EMCE18_268F	ERR10694273	healthy	foot	native	Spain	17.1	<25	fastp, raw reads	371319
+EMCE18_276F	ERR10682268	matched host	foot	native	Spain	98.82	50-100	fastp, raw reads	1926623
+EMCE18_276H-wga	ERR10681538	tumor	haemolymph	wga	Spain	113.7	>=100	BAM index	797644
+ENCE16_BNg14	ERR10682380	healthy	none	native	Spain	193.4	>=100	BAM index	1145915
+ENCE17_302F	ERR10687070	healthy	foot	native	Spain	34.53	25-50	fastp, raw reads	886418
+ENCE17_303F	ERR10687094	healthy	foot	native	Spain	58.88	50-100	fastp, raw reads	1072324
+ENCE17_304F	ERR10687062	healthy	foot	native	Spain	35.47	25-50	fastp, raw reads	764271
+ENCE17_306F	ERR10684178	healthy	foot	native	Spain	35.11	25-50	fastp, raw reads	894403
+ENCE17_308F	ERR10694292	healthy	foot	native	Spain	22.2	<25	fastp, raw reads	492641
+ENCE17_321H-gp	ERR10681543	tumor	haemolymph	native	Spain	114.9	>=100	BAM index	761093
+ENCE17_3569F	ERR10687079	healthy	foot	native	Spain	35.61	25-50	fastp, raw reads	759978
+ENCE17_3570F	ERR10687081	healthy	foot	native	Spain	34.57	25-50	fastp, raw reads	778577
+ENCE17_3571F	ERR10687036	healthy	foot	native	Spain	31.42	25-50	fastp, raw reads	608124
+ENCE17_3574F	ERR10687076	healthy	foot	native	Spain	33.75	25-50	fastp, raw reads	700681
+ENCE17_3575F	ERR10687083	healthy	foot	native	Spain	34.75	25-50	fastp, raw reads	693399
+ENCE17_3576F	ERR10687084	healthy	foot	native	Spain	38.88	25-50	fastp, raw reads	860234
+ENCE17_3577F	ERR10687063	healthy	foot	native	Spain	30.7	25-50	fastp, raw reads	609392
+ENCE17_3578F	ERR10687074	healthy	foot	native	Spain	32.94	25-50	fastp, raw reads	664857
+ENCE17_3579F	ERR10687059	healthy	foot	native	Spain	32.74	25-50	fastp, raw reads	662052
+ENCE17_3581F	ERR10687072	healthy	foot	native	Spain	34.45	25-50	fastp, raw reads	715213
+ENCE17_4511H-wga	ERR10681464	tumor	haemolymph	wga	Spain	100.8	>=100	BAM index	648378
+ENCE17_4511M-wga	ERR10682102	matched host	mantle	wga	Spain	97.25	50-100	fastp, raw reads	48257648
+ENCE17_4528A	ERR10682266	matched host	adductor muscle	native	Spain	127.1	>=100	BAM index	698195
+ENCE17_4528H	ERR10681548	tumor	haemolymph	native	Spain	186.7	>=100	BAM index	914610
+ENCE17_4531H-wga	ERR10673701	tumor	haemolymph	wga	Spain	19	<25	fastp, raw reads	835692
+EOCE18_469F	ERR10682274	matched host	foot	native	Spain	109.8	>=100	BAM index	1848358
+EOCE18_469H	ERR10681539	tumor	haemolymph	native	Spain	132.8	>=100	BAM index	747807
+EOCE18_471A	ERR10682358	unmatched host	adductor muscle	native	Spain	91.72	50-100	fastp, raw reads	2242856
+EOCE18_483M	ERR10682346	unmatched host	mantle	native	Spain	170	>=100	BAM index	4028403
+EOCE18_484H-wga	ERR10671768	tumor	haemolymph	wga	Spain	19.86	<25	fastp, raw reads	581192
+EPCE18_456F	ERR10687080	healthy	foot	native	Spain	38.29	25-50	fastp, raw reads	2626569
+EPCE18_457F	ERR10687056	healthy	foot	native	Spain	35.2	25-50	fastp, raw reads	1541845
+EPCE18_458F	ERR10687085	healthy	foot	native	Spain	37.18	25-50	fastp, raw reads	1814864
+EPCE18_461F	ERR10687078	healthy	foot	native	Spain	36.91	25-50	fastp, raw reads	964492
+EPCE18_492F	ERR10685875	healthy	foot	native	Spain	30.28	25-50	fastp, raw reads	673999
+EPCE18_495F	ERR10694277	healthy	foot	native	Spain	18.23	<25	fastp, raw reads	531789
+EPCE18_499F	ERR10694281	healthy	foot	native	Spain	18.89	<25	fastp, raw reads	502317
+EPCE18_820F	ERR10694283	healthy	foot	native	Spain	19.95	<25	fastp, raw reads	480767
+EPCE18_822F	ERR10694257	healthy	foot	native	Spain	16.12	<25	fastp, raw reads	476239
+EPCE18_824F	ERR10694280	healthy	foot	native	Spain	18.4	<25	fastp, raw reads	1557595
+EPCE18_827H-wga	ERR10680554	tumor	haemolymph	wga	Spain	15.95	<25	fastp, raw reads	9001342
+EPCE18_828F	ERR10687077	healthy	foot	native	Spain	35.93	25-50	fastp, raw reads	1078724
+EPCE18_829F	ERR10687037	healthy	foot	native	Spain	37.37	25-50	fastp, raw reads	887197
+EPCE18_830F	ERR10687060	healthy	foot	native	Spain	30.28	25-50	fastp, raw reads	703741
+EPCE18_831F	ERR10687067	healthy	foot	native	Spain	36.94	25-50	fastp, raw reads	885651
+EPCE18_832F	ERR10687068	healthy	foot	native	Spain	37.26	25-50	fastp, raw reads	787312
+EPCE18_840H-wga	ERR10681459	tumor	haemolymph	wga	Spain	99.46	50-100	BAM index	314554
+EPCE18_848A	ERR10682278	matched host	adductor muscle	native	Spain	114.6	>=100	BAM index	781571
+EPCE18_848H	ERR10681545	tumor	haemolymph	native	Spain	134.6	>=100	BAM index	3304734
+EPCE18_849H-wga	ERR10680555	tumor	haemolymph	wga	Spain	15.95	<25	fastp, raw reads	721903
+EPCE18_851H	ERR10681534	tumor	haemolymph	native	Spain	129.2	>=100	BAM index	2103763
+EPCE18_851M	ERR10682103	matched host	mantle	native	Spain	109	>=100	BAM index	671913
+EPCE18_853H-wga	ERR10681454	tumor	haemolymph	wga	Spain	21.84	<25	fastp, raw reads	545311
+EUCE18_1003F	ERR10694276	healthy	foot	native	Spain	19.48	<25	fastp, raw reads	522189
+EUCE18_1006F	ERR10684183	healthy	foot	native	Spain	29.92	25-50	fastp, raw reads	722521
+EUCE18_1008F	ERR10694260	healthy	foot	native	Spain	19	<25	fastp, raw reads	427137
+EUCE18_1014F	ERR10694293	healthy	foot	native	Spain	19.59	<25	fastp, raw reads	501094
+EUCE18_1015H-wga	ERR10680556	tumor	haemolymph	wga	Spain	18.82	<25	fastp, raw reads	336277
+EUCE18_1018A	ERR10682288	matched host	adductor muscle	native	Spain	125.1	>=100	BAM index	727047
+EUCE18_1018H	ERR10681463	tumor	haemolymph	native	Spain	94.84	50-100	fastp, raw reads	1898587
+EUCE18_1024A	ERR10682267	matched host	adductor muscle	native	Spain	134.9	>=100	BAM index	786042
+EUCE18_1024H	ERR10681654	tumor	haemolymph	native	Spain	120.8	>=100	BAM index	446608
+EUCE18_1027H-wga	ERR10681606	tumor	haemolymph	wga	Spain	16.32	<25	fastp, raw reads	13569832
+EUCE18_1031H-wga	ERR10681607	tumor	haemolymph	wga	Spain	17.08	<25	fastp, raw reads	348790
+EUCE18_1032F	ERR10682265	matched host	foot	native	Spain	138.4	>=100	BAM index	760003
+EUCE18_1032H	ERR10681652	tumor	haemolymph	native	Spain	128.4	>=100	BAM index	1120268
+EUCE18_985F	ERR10687071	healthy	foot	native	Spain	38.92	25-50	fastp, raw reads	766920
+EUCE18_986F	ERR10687048	healthy	foot	native	Spain	37.5	25-50	fastp, raw reads	853727
+EUCE18_987F	ERR10685873	healthy	foot	native	Spain	30.34	25-50	fastp, raw reads	532380
+EUCE18_988F	ERR10687061	healthy	foot	native	Spain	35.04	25-50	fastp, raw reads	761537
+EUCE18_989F	ERR10687032	healthy	foot	native	Spain	38.01	25-50	fastp, raw reads	897024
+EUCE18_990F	ERR10687064	healthy	foot	native	Spain	33.69	25-50	fastp, raw reads	753303
+EUCE18_991F	ERR10687035	healthy	foot	native	Spain	32.32	25-50	fastp, raw reads	582233
+EUCE18_992F	ERR10687065	healthy	foot	native	Spain	37.5	25-50	fastp, raw reads	826972
+EUCE18_993F	ERR10685874	healthy	foot	native	Spain	34.75	25-50	fastp, raw reads	632523
+EUCE18_994F	ERR10682249	matched host	foot	native	Spain	99.28	50-100	BAM index	704753
+EUCE18_994H-wga	ERR10681634	tumor	haemolymph	wga	Spain	96.19	50-100	BAM index	949700
+EUCE18_999F	ERR10694343	healthy	foot	native	Spain	18.25	<25	fastp, raw reads	401760
+EYCE18_14F	ERR10687058	healthy	foot	native	Spain	37.22	25-50	fastp, raw reads	24116819
+EYCE18_15M	ERR10694330	healthy	mantle	native	Spain	21.16	<25	fastp, raw reads	493675
+EYCE18_16F	ERR10687069	healthy	foot	native	Spain	36.34	25-50	fastp, raw reads	717547
+EYCE18_17H-wga	ERR10681605	tumor	haemolymph	wga	Spain	15.48	<25	fastp, raw reads	308706
+EYCE18_18F	ERR10687147	healthy	foot	native	Spain	38	25-50	fastp, raw reads	758492
+EYCE18_20F	ERR10687137	healthy	foot	native	Spain	30.98	25-50	fastp, raw reads	689876
+EYCE18_21F	ERR10694336	healthy	foot	native	Spain	18.41	<25	fastp, raw reads	402118
+EYCE18_9F	ERR10682344	matched host	foot	native	Spain	121.9	>=100	BAM index	1037949
+EYCE18_9H	ERR10681657	tumor	haemolymph	native	Spain	143.3	>=100	BAM index	759110
+FACE17_1504F	ERR10687167	healthy	foot	native	France	30.18	25-50	fastp, raw reads	714657
+FACE17_1505F	ERR10687166	healthy	foot	native	France	31.62	25-50	fastp, raw reads	958281
+FACE17_1507F	ERR10687153	healthy	foot	native	France	34.25	25-50	fastp, raw reads	833922
+FACE17_1508F	ERR10694357	healthy	foot	native	France	19.52	<25	fastp, raw reads	492761
+FACE17_1509F	ERR10694338	healthy	foot	native	France	16.2	<25	fastp, raw reads	456506
+FACE17_1510F	ERR10694354	healthy	foot	native	France	16.45	<25	fastp, raw reads	538424
+FACE17_1511F	ERR10694353	healthy	foot	native	France	15.87	<25	fastp, raw reads	458045
+FACE17_1575	ERR10687138	healthy	foot	native	France	32.86	25-50	fastp, raw reads	681944
+FACE17_1576	ERR10687168	healthy	foot	native	France	35.06	25-50	fastp, raw reads	882922
+FACE17_1577	ERR10687176	healthy	foot	native	France	35.06	25-50	fastp, raw reads	1359337
+FACE17_1578	ERR10687173	healthy	foot	native	France	33.58	25-50	fastp, raw reads	849173
+FACE17_1602	ERR10687149	healthy	foot	native	France	36.5	25-50	fastp, raw reads	892128
+FACE17_1603	ERR10687161	healthy	foot	native	France	33.66	25-50	fastp, raw reads	715098
+FACE17_1604	ERR10687134	healthy	foot	native	France	37.15	25-50	fastp, raw reads	700765
+FACE17_1606	ERR10687152	healthy	foot	native	France	33.91	25-50	fastp, raw reads	783718
+FACE17_1625F	ERR10694335	healthy	foot	native	France	16.59	<25	fastp, raw reads	397613
+FACE17_1630F	ERR10687150	healthy	foot	native	France	31.42	25-50	fastp, raw reads	775122
+FACE17_1657F	ERR10687142	healthy	foot	native	France	31.33	25-50	fastp, raw reads	781268
+FRCE17_701H	ERR10681648	tumor	haemolymph	native	France	126.4	>=100	BAM index	2660348
+FRCE17_701M-wga	ERR10682364	matched host	mantle	wga	France	138.6	>=100	BAM index	47499040
+FRCE17_710F	ERR10687158	healthy	foot	native	France	33.7	25-50	fastp, raw reads	2790650
+FRCE17_711F	ERR10687144	healthy	foot	native	France	32.68	25-50	fastp, raw reads	1047649
+FRCE17_712F	ERR10687177	healthy	foot	native	France	34.32	25-50	fastp, raw reads	1076634
+FRCE17_713F	ERR10687172	healthy	foot	native	France	35.37	25-50	fastp, raw reads	5381942
+FRCE17_715F	ERR10687156	healthy	foot	native	France	35.49	25-50	fastp, raw reads	1433713
+FRCE17_717F	ERR10687139	healthy	foot	native	France	37.35	25-50	fastp, raw reads	2733453
+FRCE17_718F	ERR10687163	healthy	foot	native	France	35.13	25-50	fastp, raw reads	1968258
+FRCE17_719F	ERR10687160	healthy	foot	native	France	37.29	25-50	fastp, raw reads	3331342
+FRCE17_720F	ERR10687170	healthy	foot	native	France	33.73	25-50	fastp, raw reads	6205959
+FRCE17_721F	ERR10687159	healthy	foot	native	France	36.19	25-50	fastp, raw reads	2118334
+FRCE17_722F	ERR10687162	healthy	foot	native	France	35.37	25-50	fastp, raw reads	4003943
+FRCE17_723F	ERR10687181	healthy	foot	native	France	38.4	25-50	fastp, raw reads	5089327
+FRCE17_726F	ERR10694344	healthy	foot	native	France	18.46	<25	fastp, raw reads	1967896
+FRCE17_730F	ERR10694333	healthy	foot	native	France	16.82	<25	fastp, raw reads	1254164
+FRCE17_763H-wga	ERR10681637	tumor	haemolymph	wga	France	95.8	50-100	BAM index	1263039
+FRCE17_772F	ERR10687146	healthy	foot	native	France	38.59	25-50	fastp, raw reads	1388999
+FRCE17_773F	ERR10687171	healthy	foot	native	France	36.17	25-50	fastp, raw reads	3115377
+FRCE17_774F	ERR10687174	healthy	foot	native	France	36.15	25-50	fastp, raw reads	1940992
+FRCE17_775F	ERR10687178	healthy	foot	native	France	39.98	25-50	fastp, raw reads	13025898
+FRCE17_776F	ERR10687157	healthy	foot	native	France	39	25-50	fastp, raw reads	1817115
+FRCE17_778F	ERR10694370	healthy	foot	native	France	34.61	25-50	fastp, raw reads	9511727
+FRCE17_779F	ERR10694367	healthy	foot	native	France	29.04	25-50	fastp, raw reads	1161395
+FRCE17_780F	ERR10694334	healthy	foot	native	France	16.28	<25	fastp, raw reads	1384993
+FRCE17_840F-wga	ERR10682276	matched host	foot	wga	France	118.6	>=100	BAM index	17662833
+FRCE17_840H	ERR10681655	tumor	haemolymph	native	France	136.9	>=100	BAM index	1210278
+HSCE17_1532F	ERR10687155	healthy	foot	native	Netherlands	36.42	25-50	fastp, raw reads	753583
+HSCE17_3073F	ERR10694356	healthy	foot	native	Netherlands	16.54	<25	fastp, raw reads	683921
+HSCE17_3077F	ERR10694361	healthy	foot	native	Netherlands	19.34	<25	fastp, raw reads	398778
+HSCE17_3083F	ERR10694327	healthy	foot	native	Netherlands	17.02	<25	fastp, raw reads	680687
+HSCE17_3092F	ERR10687145	healthy	foot	native	Netherlands	30.88	25-50	fastp, raw reads	884347
+HSCE17_3093F	ERR10687151	healthy	foot	native	Netherlands	32.81	25-50	fastp, raw reads	1596481
+HSCE17_3094F	ERR10687154	healthy	foot	native	Netherlands	31.42	25-50	fastp, raw reads	1153608
+HSCE17_3095F	ERR10687148	healthy	foot	native	Netherlands	31.75	25-50	fastp, raw reads	1091396
+HSCE17_3096F	ERR10687175	healthy	foot	native	Netherlands	33.15	25-50	fastp, raw reads	958260
+HSCE17_3098F	ERR10694339	healthy	foot	native	Netherlands	16.1	<25	fastp, raw reads	536511
+HSCE17_3099F	ERR10694358	healthy	foot	native	Netherlands	16.48	<25	fastp, raw reads	525979
+HSCE17_3100F	ERR10687817	healthy	foot	native	Netherlands	31.42	25-50	fastp, raw reads	1058886
+HSCE17_3146	ERR10687807	healthy	foot	native	Netherlands	38.4	25-50	fastp, raw reads	1362638
+HSCE17_3147	ERR10687726	healthy	foot	native	Netherlands	38.92	25-50	fastp, raw reads	18439994
+HSCE17_3148	ERR10687777	healthy	foot	native	Netherlands	33.84	25-50	fastp, raw reads	1138007
+HSCE17_3149	ERR10687776	healthy	foot	native	Netherlands	35.01	25-50	fastp, raw reads	640078
+HSCE17_3150	ERR10687769	healthy	foot	native	Netherlands	33.92	25-50	fastp, raw reads	1106254
+HSCE17_3151	ERR10687774	healthy	foot	native	Netherlands	36.17	25-50	fastp, raw reads	1584705
+ICCE19_357F	ERR10694326	healthy	foot	native	Ireland	19.22	<25	fastp, raw reads	450723
+ICCE19_358F	ERR10687760	healthy	foot	native	Ireland	37.62	25-50	fastp, raw reads	776677
+ICCE19_359F_HC	ERR10687781	healthy	foot	native	Ireland	72	50-100	fastp, raw reads	3141011
+ICCE19_360F_HC	ERR10687764	healthy	foot	native	Ireland	69.18	50-100	fastp, raw reads	1648640
+ICCE19_361F	ERR10687746	healthy	foot	native	Ireland	35.37	25-50	fastp, raw reads	748575
+ICCE19_362F	ERR10687720	healthy	foot	native	Ireland	31.23	25-50	fastp, raw reads	593390
+ICCE19_363F_HC	ERR10687819	healthy	foot	native	Ireland	74.72	50-100	fastp, raw reads	1727428
+ICCE19_364F	ERR10687738	healthy	foot	native	Ireland	33.81	25-50	fastp, raw reads	1162732
+ICCE19_365F	ERR10687791	healthy	foot	native	Ireland	34.96	25-50	fastp, raw reads	749139
+ICCE19_366F_HC	ERR10687816	healthy	foot	native	Ireland	66.87	50-100	fastp, raw reads	1714329
+ICCE19_367F	ERR10690049	healthy	foot	native	Ireland	38.18	25-50	fastp, raw reads	745529
+ICCE19_368F_HC	ERR10687815	healthy	foot	native	Ireland	68.52	50-100	fastp, raw reads	2035559
+ICCE19_369F	ERR10687805	healthy	foot	native	Ireland	33.88	25-50	fastp, raw reads	850425
+ICCE19_388F	ERR10682275	matched host	foot	native	Ireland	117.6	>=100	BAM index	36482966
+ICCE19_388H	ERR10681644	tumor	haemolymph	native	Ireland	119.8	>=100	BAM index	3465339
+ICCE19_431F	ERR10682261	matched host	foot	native	Ireland	124	>=100	BAM index	1303441
+ICCE19_431H-wga	ERR10681650	tumor	haemolymph	wga	Ireland	121.3	>=100	BAM index	26262351
+ICCE19_469F	ERR10687786	healthy	foot	native	Ireland	31.45	25-50	fastp, raw reads	865633
+ICCE19_471F	ERR10687808	healthy	foot	native	Ireland	38.51	25-50	fastp, raw reads	810746
+IDCE19_600F	ERR10687766	healthy	foot	native	Ireland	38.35	25-50	fastp, raw reads	884668
+IDCE19_602F	ERR10687772	healthy	foot	native	Ireland	36.84	25-50	fastp, raw reads	880934
+IDCE19_605F	ERR10687789	healthy	foot	native	Ireland	37.59	25-50	fastp, raw reads	1992345
+IDCE19_607F	ERR10687736	healthy	foot	native	Ireland	35.91	25-50	fastp, raw reads	2495668
+IDCE19_609F	ERR10687814	healthy	foot	native	Ireland	33.34	25-50	fastp, raw reads	1105664
+IDCE19_610F	ERR10687783	healthy	foot	native	Ireland	31.37	25-50	fastp, raw reads	861190
+IDCE19_611F	ERR10687748	healthy	foot	native	Ireland	38.2	25-50	fastp, raw reads	964135
+IDCE19_612F	ERR10687784	healthy	foot	native	Ireland	33.83	25-50	fastp, raw reads	808814
+IDCE19_620F	ERR10687763	healthy	foot	native	Ireland	41.05	25-50	fastp, raw reads	1042893
+IDCE19_621F	ERR10687780	healthy	foot	native	Ireland	36.56	25-50	fastp, raw reads	1025585
+IDCE19_622F	ERR10687757	healthy	foot	native	Ireland	37.58	25-50	fastp, raw reads	1026446
+IDCE19_623F	ERR10687810	healthy	foot	native	Ireland	34.76	25-50	fastp, raw reads	990765
+IDCE19_624F	ERR10687770	healthy	foot	native	Ireland	34.6	25-50	fastp, raw reads	1150342
+IDCE19_636F-wga	ERR10682282	matched host	foot	wga	Ireland	105.3	>=100	BAM index	49933088
+IDCE19_636H-wga	ERR10681638	tumor	haemolymph	wga	Ireland	98.46	50-100	BAM index	2137454
+IDCE19_643F	ERR10694362	healthy	foot	native	Ireland	17.27	<25	fastp, raw reads	455784
+IDCE19_644F	ERR10694350	healthy	foot	native	Ireland	41.74	25-50	fastp, raw reads	1094779
+IDCE19_645F	ERR10694369	healthy	foot	native	Ireland	34.55	25-50	fastp, raw reads	1113811
+ITCE19_478F	ERR10687804	healthy	foot	native	Ireland	36.04	25-50	fastp, raw reads	884074
+ITCE19_479F	ERR10687713	healthy	foot	native	Ireland	37.09	25-50	fastp, raw reads	3042226
+ITCE19_481F	ERR10687732	healthy	foot	native	Ireland	37.22	25-50	fastp, raw reads	1045857
+ITCE19_483F	ERR10687779	healthy	foot	native	Ireland	35.72	25-50	fastp, raw reads	1335188
+ITCE19_484F	ERR10690050	healthy	foot	native	Ireland	37.04	25-50	fastp, raw reads	6340170
+ITCE19_485F	ERR10690035	healthy	foot	native	Ireland	38.61	25-50	fastp, raw reads	1477458
+ITCE19_486F	ERR10690070	healthy	foot	native	Ireland	33.18	25-50	fastp, raw reads	1454756
+ITCE19_488F	ERR10690061	healthy	foot	native	Ireland	37.05	25-50	fastp, raw reads	7162520
+ITCE19_489F	ERR10690034	healthy	foot	native	Ireland	38.82	25-50	fastp, raw reads	1478787
+ITCE19_490F	ERR10690062	healthy	foot	native	Ireland	34.05	25-50	fastp, raw reads	2388012
+ITCE19_491F	ERR10690032	healthy	foot	native	Ireland	35.77	25-50	fastp, raw reads	1949254
+ITCE19_492F	ERR10690071	healthy	foot	native	Ireland	37.01	25-50	fastp, raw reads	3322696
+ITCE19_520F	ERR10690040	healthy	foot	native	Ireland	38.93	25-50	fastp, raw reads	1857100
+IWCE19_209F	ERR10690031	healthy	foot	native	Ireland	38.62	25-50	fastp, raw reads	786682
+IWCE19_210F	ERR10690052	healthy	foot	native	Ireland	33.9	25-50	fastp, raw reads	671928
+IWCE19_211F	ERR10690041	healthy	foot	native	Ireland	35.65	25-50	fastp, raw reads	750125
+IWCE19_212F	ERR10690060	healthy	foot	native	Ireland	37.41	25-50	fastp, raw reads	757359
+IWCE19_214F	ERR10690047	healthy	foot	native	Ireland	37.41	25-50	fastp, raw reads	870139
+IWCE19_215F	ERR10690063	healthy	foot	native	Ireland	37.67	25-50	fastp, raw reads	1026274
+IWCE19_216F	ERR10690058	healthy	foot	native	Ireland	35.19	25-50	fastp, raw reads	1018075
+IWCE19_217F	ERR10690039	healthy	foot	native	Ireland	32.35	25-50	fastp, raw reads	743481
+IWCE19_219F	ERR10690077	healthy	foot	native	Ireland	36.46	25-50	fastp, raw reads	994674
+IWCE19_220F	ERR10690038	healthy	foot	native	Ireland	37.61	25-50	fastp, raw reads	1081285
+IWCE19_221F	ERR10690044	healthy	foot	native	Ireland	35.49	25-50	fastp, raw reads	842157
+IWCE19_223H-wga	ERR10681632	tumor	haemolymph	wga	Ireland	99.25	50-100	BAM index	10767028
+IWCE19_225F	ERR10690054	healthy	foot	native	Ireland	34.98	25-50	fastp, raw reads	805156
+IWCE19_234H-wga	ERR10681635	tumor	haemolymph	wga	Ireland	93.98	50-100	fastp, raw reads	6086786
+IWCE19_243F	ERR10690036	healthy	foot	native	Ireland	38.5	25-50	fastp, raw reads	950281
+IWCE19_244F	ERR10690043	healthy	foot	native	Ireland	39.96	25-50	fastp, raw reads	1070324
+IWCE19_245F	ERR10690068	healthy	foot	native	Ireland	40.44	25-50	fastp, raw reads	1203185
+IWCE19_246F	ERR10690045	healthy	foot	native	Ireland	35.46	25-50	fastp, raw reads	1220372
+IWCE19_247F	ERR10690065	healthy	foot	native	Ireland	34.84	25-50	fastp, raw reads	1113960
+IWCE19_301F	ERR10682259	matched host	foot	native	Ireland	91.96	50-100	fastp, raw reads	2096446
+IWCE19_301H-wga	ERR10681642	tumor	haemolymph	wga	Ireland	99.02	50-100	fastp, raw reads	48345767
+IXCE19_528F	ERR10690033	healthy	foot	native	Ireland	38.5	25-50	fastp, raw reads	3173345
+IXCE19_529F	ERR10690075	healthy	foot	native	Ireland	35.07	25-50	fastp, raw reads	1016170
+IXCE19_530F	ERR10690029	healthy	foot	native	Ireland	30.4	25-50	fastp, raw reads	931253
+IXCE19_531F	ERR10690056	healthy	foot	native	Ireland	35.27	25-50	fastp, raw reads	750031
+IXCE19_532F	ERR10690059	healthy	foot	native	Ireland	37.9	25-50	fastp, raw reads	1078879
+IXCE19_535F	ERR10690057	healthy	foot	native	Ireland	37.14	25-50	fastp, raw reads	824674
+IXCE19_536F	ERR10690074	healthy	foot	native	Ireland	36.8	25-50	fastp, raw reads	788597
+IXCE19_537F	ERR10690046	healthy	foot	native	Ireland	36.19	25-50	fastp, raw reads	889750
+IXCE19_538F	ERR10690051	healthy	foot	native	Ireland	37.03	25-50	fastp, raw reads	1287246
+IXCE19_539F	ERR10690073	healthy	foot	native	Ireland	36.57	25-50	fastp, raw reads	3842981
+IXCE19_554F	ERR10690067	healthy	foot	native	Ireland	36.21	25-50	fastp, raw reads	864323
+IXCE19_575F	ERR10682353	matched host	foot	native	Ireland	142.8	>=100	BAM index	7310700
+IXCE19_575H-wga	ERR10681675	tumor	haemolymph	wga	Ireland	134.7	>=100	BAM index	2583598
+IXCE19_586F	ERR10694359	healthy	foot	native	Ireland	18.07	<25	fastp, raw reads	402576
+IXCE19_587F	ERR10694340	healthy	foot	native	Ireland	16.63	<25	fastp, raw reads	367147
+IXCE19_588F	ERR10694341	healthy	foot	native	Ireland	17.18	<25	fastp, raw reads	734570
+IXCE19_589F	ERR10694360	healthy	foot	native	Ireland	16.38	<25	fastp, raw reads	473771
+IXCE19_590F	ERR10694349	healthy	foot	native	Ireland	40.26	25-50	fastp, raw reads	1437403
+IXCE19_591F	ERR10694346	healthy	foot	native	Ireland	38.16	25-50	fastp, raw reads	1237867
+IXCE19_593F	ERR10694345	healthy	foot	native	Ireland	31.01	25-50	fastp, raw reads	796271
+IXCE19_750F	ERR10682269	matched host	foot	native	Ireland	90.91	50-100	fastp, raw reads	2038684
+IXCE19_750H	ERR10681640	tumor	haemolymph	native	Ireland	93.18	50-100	fastp, raw reads	1857331
+IXCE19_759F	ERR10682270	matched host	foot	native	Ireland	93.58	50-100	fastp, raw reads	2755097
+IXCE19_759H	ERR10681649	tumor	haemolymph	native	Ireland	121.4	>=100	BAM index	590594
+MOCE18_1061F	ERR10692013	healthy	foot	native	Morocco	34.1	25-50	fastp, raw reads	3277781
+MOCE18_1062F	ERR10692034	healthy	foot	native	Morocco	33.11	25-50	fastp, raw reads	4674460
+MOCE18_1063F	ERR10694348	healthy	foot	native	Morocco	15.32	<25	fastp, raw reads	5524872
+MOCE18_1065F	ERR10694342	healthy	foot	native	Morocco	15.58	<25	fastp, raw reads	6410714
+MOCE18_1066F	ERR10694325	healthy	foot	native	Morocco	16.72	<25	fastp, raw reads	1029576
+MOCE18_1068F	ERR10692044	healthy	foot	native	Morocco	35.7	25-50	fastp, raw reads	6378603
+MOCE18_1069F	ERR10692071	healthy	foot	native	Morocco	42.35	25-50	fastp, raw reads	1939397
+MOCE18_1070F	ERR10692033	healthy	foot	native	Morocco	32.23	25-50	fastp, raw reads	2156249
+MOCE18_1071F	ERR10694337	healthy	foot	native	Morocco	22.76	<25	fastp, raw reads	11154350
+MOCE18_1072F	ERR10694331	healthy	foot	native	Morocco	15.88	<25	fastp, raw reads	1932356
+MOCE18_1280F	ERR10692055	healthy	foot	native	Morocco	34.4	25-50	fastp, raw reads	4167319
+MOCE18_1281	ERR10692052	healthy	foot	native	Morocco	38.53	25-50	fastp, raw reads	12412498
+MOCE18_1282	ERR10692046	healthy	foot	native	Morocco	31.04	25-50	fastp, raw reads	4499013
+MOCE18_1283	ERR10692069	healthy	foot	native	Morocco	38.14	25-50	fastp, raw reads	3157815
+MOCE18_1284	ERR10692054	healthy	foot	native	Morocco	36.01	25-50	fastp, raw reads	1689943
+MOCE18_1285	ERR10692048	healthy	foot	native	Morocco	38.14	25-50	fastp, raw reads	8446028
+MOCE18_1286	ERR10692060	healthy	foot	native	Morocco	34.33	25-50	fastp, raw reads	2041302
+MOCE18_1287	ERR10692057	healthy	foot	native	Morocco	38.6	25-50	fastp, raw reads	3737219
+NBCE19_4010F	ERR10692066	healthy	foot	native	Norway	33.77	25-50	fastp, raw reads	874509
+NBCE19_4011F	ERR10692062	healthy	foot	native	Norway	36.35	25-50	fastp, raw reads	825678
+NBCE19_4012F	ERR10692049	healthy	foot	native	Norway	38.62	25-50	fastp, raw reads	1025707
+NHCE17_1766F	ERR10692032	healthy	foot	native	Norway	31.6	25-50	fastp, raw reads	813501
+NHCE17_1801F	ERR10692070	healthy	foot	native	Norway	34.32	25-50	fastp, raw reads	3650975
+NHCE17_1802F	ERR10692064	healthy	foot	native	Norway	32.34	25-50	fastp, raw reads	1251536
+NHCE17_1803F	ERR10692042	healthy	foot	native	Norway	33.22	25-50	fastp, raw reads	23479227
+NHCE17_1804F	ERR10692045	healthy	foot	native	Norway	32.94	25-50	fastp, raw reads	1839349
+NHCE17_1805F	ERR10692067	healthy	foot	native	Norway	30.45	25-50	fastp, raw reads	1978236
+NHCE17_1806F	ERR10692043	healthy	foot	native	Norway	34.56	25-50	fastp, raw reads	9101582
+NHCE17_1822M	ERR10692041	healthy	mantle	native	Norway	31.53	25-50	fastp, raw reads	2169588
+NHCE17_1823M	ERR10692053	healthy	mantle	native	Norway	35.83	25-50	fastp, raw reads	1073746
+NHCE19_3000F	ERR10692047	healthy	foot	native	Norway	44.79	25-50	fastp, raw reads	1099311
+NHCE19_3001F	ERR10692059	healthy	foot	native	Norway	44.8	25-50	fastp, raw reads	1497684
+NHCE19_3002F	ERR10692533	healthy	foot	native	Norway	51.47	50-100	fastp, raw reads	1790125
+NHCE19_3003F	ERR10692517	healthy	foot	native	Norway	41.39	25-50	fastp, raw reads	1078386
+NHCE19_3004F	ERR10694328	healthy	foot	native	Norway	18.83	<25	fastp, raw reads	594675
+NHCE19_3005F	ERR10694329	healthy	foot	native	Norway	18.99	<25	fastp, raw reads	829428
+NHCE19_3006F	ERR10694364	healthy	foot	native	Norway	21.19	<25	fastp, raw reads	695681
+NHCE19_3007F	ERR10694392	healthy	foot	native	Norway	17.36	<25	fastp, raw reads	896399
+NHCE19_3008F	ERR10694388	healthy	foot	native	Norway	16.74	<25	fastp, raw reads	441463
+NHCE19_3010F	ERR10692063	healthy	foot	native	Norway	32.14	25-50	fastp, raw reads	1061874
+NHCE19_3013F	ERR10692050	healthy	foot	native	Norway	36.25	25-50	fastp, raw reads	1149007
+NHCE19_3014F	ERR10692040	healthy	foot	native	Norway	34.9	25-50	fastp, raw reads	931198
+PACE17_390H-wga	ERR10681636	tumor	haemolymph	wga	Portugal	42.35	25-50	fastp, raw reads	895380
+PACE17_398F	ERR10682248	matched host	foot	native	Portugal	62.23	50-100	BAM index	661782
+PACE17_398H	ERR10681646	tumor	haemolymph	native	Portugal	53	50-100	fastp, raw reads	1000887
+PACE17_421H1	ERR10681677	tumor	haemolymph	native	Portugal	143.9	>=100	BAM index	613663
+PACE17_421M-wga	ERR10682279	matched host	mantle	wga	Portugal	130.8	>=100	BAM index	1285742
+PACE17_425F	ERR10692039	healthy	foot	native	Portugal	45.17	25-50	fastp, raw reads	1184563
+PACE17_426F	ERR10692038	healthy	foot	native	Portugal	46.95	25-50	fastp, raw reads	1292470
+PACE17_427F	ERR10694395	healthy	foot	native	Portugal	20.6	<25	ENA run count	162029
+PACE17_428F	ERR10694384	healthy	foot	native	Portugal	5.586	<25	fastp, raw reads	145367
+PACE17_433H	ERR10681682	tumor	haemolymph	native	Portugal	183.9	>=100	BAM index	925121
+PACE17_433M-wga	ERR10682280	matched host	mantle	wga	Portugal	111.1	>=100	BAM index	26847855
+PACE17_456F	ERR10694382	healthy	foot	native	Portugal	5.374	<25	fastp, raw reads	132966
+PACE17_458F	ERR10694381	healthy	foot	native	Portugal	5.13	<25	fastp, raw reads	180988
+PACE17_461F	ERR10692051	healthy	foot	native	Portugal	52.14	50-100	fastp, raw reads	1067968
+PACE17_480F	ERR10692068	healthy	foot	native	Portugal	36.45	25-50	fastp, raw reads	737623
+PACE17_481F	ERR10692061	healthy	foot	native	Portugal	33.35	25-50	fastp, raw reads	838018
+PACE17_482M	ERR10692029	healthy	mantle	native	Portugal	37.42	25-50	fastp, raw reads	933485
+PACE17_486M	ERR10692525	healthy	mantle	native	Portugal	34.9	25-50	fastp, raw reads	797786
+PACE17_488F	ERR10692545	healthy	foot	native	Portugal	31.28	25-50	fastp, raw reads	664969
+PACE17_490F	ERR10692544	healthy	foot	native	Portugal	34.16	25-50	fastp, raw reads	738295
+PACE17_491F	ERR10692535	healthy	foot	native	Portugal	35.66	25-50	fastp, raw reads	766275
+PACE17_492F	ERR10692522	healthy	foot	native	Portugal	33.35	25-50	fastp, raw reads	779187
+PACE17_493F	ERR10692526	healthy	foot	native	Portugal	38.91	25-50	fastp, raw reads	898698
+PACE17_495F	ERR10692554	healthy	foot	native	Portugal	36.39	25-50	fastp, raw reads	823950
+PACE17_496F	ERR10692531	healthy	foot	native	Portugal	37.93	25-50	fastp, raw reads	858234
+PACE17_498F	ERR10692530	healthy	foot	native	Portugal	35.83	25-50	fastp, raw reads	755559
+PACE17_499F	ERR10692528	healthy	foot	native	Portugal	36.86	25-50	fastp, raw reads	799913
+PACE17_569H-wga	ERR10682101	tumor	haemolymph	wga	Portugal	38.92	25-50	fastp, raw reads	823134
+PACE17_668F	ERR10682256	matched host	foot	native	Portugal	135.8	>=100	BAM index	1216674
+PACE17_668H-wga	ERR10681674	tumor	haemolymph	wga	Portugal	118	>=100	fastp, raw reads	30400563
+PACE17_670H-wga	ERR10682283	tumor	haemolymph	wga	Portugal	141.2	>=100	BAM index	834936
+PACE17_670M-wga	ERR10682287	matched host	mantle	wga	Portugal	168.7	>=100	BAM index	26482098
+PACE17_685F	ERR10692534	healthy	foot	native	Portugal	46.58	25-50	fastp, raw reads	999058
+PACE17_686F	ERR10692538	healthy	foot	native	Portugal	42	25-50	fastp, raw reads	1178115
+PACE17_688F	ERR10694380	healthy	foot	native	Portugal	7.204	<25	fastp, raw reads	180581
+PACE17_947H-wga	ERR10681680	tumor	haemolymph	wga	Portugal	34.12	25-50	fastp, raw reads	758111
+PACE17_959H-wga	ERR10681626	tumor	haemolymph	wga	Portugal	16.95	<25	fastp, raw reads	375109
+PACE17_970A-wga	ERR10682057	matched host	adductor muscle	wga	Portugal	20.82	<25	fastp, raw reads	2341020
+PACE17_970H-wga	ERR10681641	tumor	haemolymph	wga	Portugal	46.9	25-50	fastp, raw reads	970826
+PACE17_976H-wga	ERR10682058	tumor	haemolymph	wga	Portugal	32.23	25-50	fastp, raw reads	870283
+PVCE17_1247A	ERR10682252	matched host	adductor muscle	native	Portugal	118.8	>=100	BAM index	900459
+PVCE17_1247H	ERR10681681	tumor	haemolymph	native	Portugal	184.7	>=100	BAM index	984027
+PVCE17_1258F	ERR10692553	healthy	foot	native	Portugal	35.92	25-50	fastp, raw reads	1208448
+PVCE17_1259F	ERR10692548	healthy	foot	native	Portugal	37.4	25-50	fastp, raw reads	4317271
+PVCE17_1260F	ERR10692536	healthy	foot	native	Portugal	32.65	25-50	fastp, raw reads	758055
+PVCE17_1261F	ERR10692539	healthy	foot	native	Portugal	37.95	25-50	fastp, raw reads	939409
+PVCE17_1263F	ERR10692552	healthy	foot	native	Portugal	36.72	25-50	fastp, raw reads	757057
+PVCE17_1264F	ERR10692511	healthy	foot	native	Portugal	32.61	25-50	fastp, raw reads	660616
+PVCE17_1265M	ERR10692512	healthy	mantle	native	Portugal	30.02	25-50	fastp, raw reads	840893
+PVCE17_1266F	ERR10692551	healthy	foot	native	Portugal	35.94	25-50	fastp, raw reads	772531
+PVCE17_1267F	ERR10692540	healthy	foot	native	Portugal	34.61	25-50	fastp, raw reads	734602
+PVCE17_1268F	ERR10692520	healthy	foot	native	Portugal	34.71	25-50	fastp, raw reads	771619
+PVCE17_1269F	ERR10692537	healthy	foot	native	Portugal	33.52	25-50	fastp, raw reads	784361
+PVCE17_1270F	ERR10692542	healthy	foot	native	Portugal	30.05	25-50	fastp, raw reads	646931
+PVCE17_1271F	ERR10692532	healthy	foot	native	Portugal	35.85	25-50	fastp, raw reads	780832
+PVCE17_1272F	ERR10692524	healthy	foot	native	Portugal	38.42	25-50	fastp, raw reads	824819
+PVCE17_1280F	ERR10694396	healthy	foot	native	Portugal	17.36	<25	fastp, raw reads	432974
+PVCE17_1282F	ERR10694394	healthy	foot	native	Portugal	19.14	<25	fastp, raw reads	378997
+PVCE17_1296F	ERR10692546	healthy	foot	native	Portugal	38.83	25-50	fastp, raw reads	1052912
+PVCE17_1297F	ERR10692541	healthy	foot	native	Portugal	47.36	25-50	fastp, raw reads	1344479
+PVCE17_1300F	ERR10692558	healthy	foot	native	Portugal	36.87	25-50	fastp, raw reads	896797
+PVCE17_1302F	ERR10692519	healthy	foot	native	Portugal	37.25	25-50	fastp, raw reads	1172169
+PVCE17_1304F	ERR10692562	healthy	foot	native	Portugal	66.87	50-100	fastp, raw reads	1718107
+PVCE17_1305F	ERR10694387	healthy	foot	native	Portugal	15.8	<25	fastp, raw reads	503943
+PVCE17_1306F	ERR10694400	healthy	foot	native	Portugal	15.46	<25	fastp, raw reads	332231
+PVCE17_1323F	ERR10694397	healthy	foot	native	Portugal	17.59	<25	fastp, raw reads	452458
+PVCE17_1351H-wga	ERR10682068	tumor	haemolymph	wga	Portugal	37.64	25-50	fastp, raw reads	877290
+PVCE17_1395F	ERR10682273	matched host	foot	native	Portugal	138	>=100	fastp, raw reads	2922649
+PVCE17_1395H-wga	ERR10681656	tumor	haemolymph	wga	Portugal	90.17	50-100	fastp, raw reads	2040456
+PVCE17_1402H	ERR10681679	tumor	haemolymph	native	Portugal	152.8	>=100	BAM index	973125
+PVCE17_1402M-wga	ERR10682271	matched host	mantle	wga	Portugal	100.4	>=100	BAM index	35198920
+RDCE17_CB08F	ERR10692523	healthy	foot	native	Russia	38.14	25-50	fastp, raw reads	702967
+RDCE17_CB11F	ERR10692547	healthy	foot	native	Russia	36.1	25-50	fastp, raw reads	760937
+RDCE17_CB12F	ERR10692550	healthy	foot	native	Russia	32.64	25-50	fastp, raw reads	680791
+RDCE17_CB13F	ERR10692506	healthy	foot	native	Russia	32.61	25-50	fastp, raw reads	617454
+RDCE17_CB14F	ERR10692505	healthy	foot	native	Russia	33.57	25-50	fastp, raw reads	651078
+RDCE17_CB16F	ERR10692722	healthy	foot	native	Russia	31.92	25-50	fastp, raw reads	622550
+RDCE17_CB17F	ERR10692706	healthy	foot	native	Russia	32.23	25-50	fastp, raw reads	602147
+RDCE17_CB18F	ERR10692717	healthy	foot	native	Russia	31.53	25-50	fastp, raw reads	646814
+RDCE17_CB22F	ERR10692686	healthy	foot	native	Russia	32.89	25-50	fastp, raw reads	790733
+RDCE17_CB24F	ERR10692728	healthy	foot	native	Russia	32.51	25-50	fastp, raw reads	631855
+RDCE17_CB25F	ERR10692726	healthy	foot	native	Russia	31.38	25-50	fastp, raw reads	639472
+RDCE17_CB27F	ERR10692732	healthy	foot	native	Russia	33.89	25-50	fastp, raw reads	1023242
+UDCE17_1011F	ERR10692690	healthy	foot	native	United Kingdom	31.52	25-50	fastp, raw reads	5369756
+UDCE17_1013F	ERR10692718	healthy	foot	native	United Kingdom	31.19	25-50	fastp, raw reads	1412679
+UDCE17_1014F	ERR10692698	healthy	foot	native	United Kingdom	33.81	25-50	fastp, raw reads	1228875
+UDCE17_1015F	ERR10692713	healthy	foot	native	United Kingdom	31.57	25-50	fastp, raw reads	785424
+UDCE17_1016F	ERR10692691	healthy	foot	native	United Kingdom	38.59	25-50	fastp, raw reads	981436
+UDCE17_1020F	ERR10694391	healthy	foot	native	United Kingdom	15.36	<25	fastp, raw reads	327494
+UDCE17_1022F	ERR10694401	healthy	foot	native	United Kingdom	15.88	<25	fastp, raw reads	614966
+UDCE17_1058F	ERR10692702	healthy	foot	native	United Kingdom	36.41	25-50	fastp, raw reads	1066315
+UDCE17_1059F	ERR10692694	healthy	foot	native	United Kingdom	37.42	25-50	fastp, raw reads	1157096
+UDCE17_1060F	ERR10692699	healthy	foot	native	United Kingdom	33.18	25-50	fastp, raw reads	657356
+UDCE17_1061F	ERR10692723	healthy	foot	native	United Kingdom	33.83	25-50	fastp, raw reads	819175
+UDCE17_1080F	ERR10694402	healthy	foot	native	United Kingdom	18.98	<25	fastp, raw reads	561566
+UDCE17_1081F	ERR10694403	healthy	foot	native	United Kingdom	19.35	<25	fastp, raw reads	418412
+UDCE17_1089F	ERR10694390	healthy	foot	native	United Kingdom	16.47	<25	fastp, raw reads	370040
+UDCE17_1095F	ERR10692735	healthy	foot	native	United Kingdom	36.58	25-50	fastp, raw reads	800513
+UDCE17_1096F	ERR10692715	healthy	foot	native	United Kingdom	34.52	25-50	fastp, raw reads	8631364
+UDCE17_1097F	ERR10692700	healthy	foot	native	United Kingdom	30.04	25-50	fastp, raw reads	856574
+UDCE17_1098F	ERR10692709	healthy	foot	native	United Kingdom	38.4	25-50	fastp, raw reads	4231144
+UDCE17_1100F	ERR10692710	healthy	foot	native	United Kingdom	31.2	25-50	fastp, raw reads	1026251
+UGCE17_2102F	ERR10694389	healthy	foot	native	United Kingdom	15.8	<25	fastp, raw reads	334413
+UGCE17_2106F-wga	ERR10682355	matched host	foot	wga	United Kingdom	110.6	>=100	fastp, raw reads	17178425
+UGCE17_2106H-wga	ERR10681659	tumor	haemolymph	wga	United Kingdom	117.2	>=100	BAM index	1112926
+UGCE17_2112F	ERR10694398	healthy	foot	native	United Kingdom	17.68	<25	fastp, raw reads	359767
+UGCE17_2118F	ERR10692689	healthy	foot	native	United Kingdom	31	25-50	fastp, raw reads	670742
+UGCE17_2119F	ERR10692693	healthy	foot	native	United Kingdom	36.56	25-50	fastp, raw reads	866052
+UGCE17_2120F	ERR10692708	healthy	foot	native	United Kingdom	37.15	25-50	fastp, raw reads	776247
+UGCE17_2121F	ERR10692695	healthy	foot	native	United Kingdom	38.44	25-50	fastp, raw reads	1059437
+UGCE17_2122F	ERR10692725	healthy	foot	native	United Kingdom	34.38	25-50	fastp, raw reads	748728
+UGCE17_2123F	ERR10692734	healthy	foot	native	United Kingdom	35.41	25-50	fastp, raw reads	767353
+UGCE17_2135F	ERR10692714	healthy	foot	native	United Kingdom	32.22	25-50	fastp, raw reads	787306
+UGCE17_2136F	ERR10692731	healthy	foot	native	United Kingdom	31.1	25-50	fastp, raw reads	989696
+UGCE17_2137F	ERR10694399	healthy	foot	native	United Kingdom	15.24	<25	fastp, raw reads	388904
+UGCE17_2138F	ERR10692719	healthy	foot	native	United Kingdom	31.91	25-50	fastp, raw reads	736606
+UGCE17_2139F	ERR10694393	healthy	foot	native	United Kingdom	18.93	<25	fastp, raw reads	454195
+UGCE17_2142F	ERR10692704	healthy	foot	native	United Kingdom	31.48	25-50	fastp, raw reads	824114
+UGCE17_2144F	ERR10692721	healthy	foot	native	United Kingdom	32.84	25-50	fastp, raw reads	907734
+UGCE17_2151F	ERR10692727	healthy	foot	native	United Kingdom	32.87	25-50	fastp, raw reads	978145
+UGCE17_2152F	ERR10692729	healthy	foot	native	United Kingdom	38.8	25-50	fastp, raw reads	774429
+UGCE17_2153F	ERR10692712	healthy	foot	native	United Kingdom	34.69	25-50	fastp, raw reads	682913
+UGCE17_2154F	ERR10692724	healthy	foot	native	United Kingdom	35.75	25-50	fastp, raw reads	749875
+UGCE17_2155F	ERR10692701	healthy	foot	native	United Kingdom	33.67	25-50	fastp, raw reads	733672
+UGCE17_2156F	ERR10692707	healthy	foot	native	United Kingdom	37.37	25-50	fastp, raw reads	859175
+UGCE17_2158F	ERR10694289	healthy	foot	native	United Kingdom	35.46	25-50	fastp, raw reads	846937
+UGCE17_2159F	ERR10694286	healthy	foot	native	United Kingdom	37.5	25-50	fastp, raw reads	808298
+UGCE17_2333F	ERR10683986	matched host	foot	native	United Kingdom	101.5	>=100	fastp, raw reads	2451011
+UGCE17_2333H	ERR10681676	tumor	haemolymph	native	United Kingdom	130.7	>=100	BAM index	897290
+UGCE17_2401H	ERR10681684	tumor	haemolymph	native	United Kingdom	132.6	>=100	BAM index	1000079
+UGCE17_2401M-wga	ERR10682340	matched host	mantle	wga	United Kingdom	118.5	>=100	BAM index	85308784
+ULCE20_6004F	ERR10694284	healthy	foot	native	United Kingdom	31.35	25-50	fastp, raw reads	1425986
+ULCE20_6009F	ERR10694298	healthy	foot	native	United Kingdom	34.54	25-50	fastp, raw reads	794767
+USCE20_6068F	ERR10694294	healthy	foot	native	United Kingdom	44.75	25-50	fastp, raw reads	1306154
+USCE20_6069F	ERR10694297	healthy	foot	native	United Kingdom	38.35	25-50	fastp, raw reads	864685
+USCE20_6078F	ERR10694287	healthy	foot	native	United Kingdom	32.31	25-50	fastp, raw reads	1087277
+UTCE20_6021F	ERR10694291	healthy	foot	native	United Kingdom	38.7	25-50	fastp, raw reads	1174567
+UTCE20_6043F	ERR10694374	healthy	foot	native	United Kingdom	37.36	25-50	fastp, raw reads	633650

@@ -1,0 +1,340 @@
+tissue	n_samples	rank	taxon_id	taxon_name	n_detected_rule	n_triple	share_confirmed	n_double	n_double_kraken_kaiju	n_double_kraken_blast	n_single	n_blast_no_close_hit	n_blast_no_hit
+foot	438	species	1747	Cutibacterium acnes	186	73	0.3925	113	0	113	0	0	0
+foot	438	species	29497	Vibrio splendidus	105	105	1	0	0	0	0	0	0
+foot	438	species	40214	Acinetobacter johnsonii	92	91	0.9891	1	0	1	0	0	0
+foot	438	species	432329	Deinococcus peraridilitoris	82	0	0	0	0	0	82	0	82
+foot	438	species	1892382	Endozoicomonas sp.	72	13	0.1806	59	59	0	0	59	0
+foot	438	species	1490	Paraclostridium bifermentans	71	0	0	0	0	0	71	0	71
+foot	438	species	3390038	Stenotrophomonas sp. LGBM10	69	26	0.3768	43	43	0	0	43	0
+foot	438	species	2953738	Acinetobacter sp. Z1	66	66	1	0	0	0	0	0	0
+foot	438	species	1328770	Vibrio cortegadensis	56	42	0.75	14	1	13	0	1	0
+foot	438	species	2918516	Endozoicomonas sp. SCSIO W0465	56	7	0.125	49	49	0	0	46	0
+foot	438	species	1646	Renibacterium sp. (related to R. salmoninarum)	55	26	0.4727	29	29	0	0	29	0
+foot	438	species	3027225	Stenotrophomonas sp. BIO128-Bstrain	55	55	1	0	0	0	0	0	0
+foot	438	species	3009078	Endozoicomonas sp. GU-1	54	0	0	54	54	0	0	54	0
+foot	438	species	1904463	Poseidonibacter lekithochrous	51	0	0	51	51	0	0	9	42
+foot	438	species	419475	Brucella pseudogrignonensis	49	0	0	0	0	0	49	0	49
+foot	438	species	945844	Massilia oculi	42	40	0.9524	2	2	0	0	2	0
+foot	438	species	1615674	Pseudomonas lactis	41	0	0	41	41	0	0	33	0
+foot	438	species	446374	Vibrio artabrorum	39	39	1	0	0	0	0	0	0
+foot	438	species	303	Pseudomonas putida	38	38	1	0	0	0	0	0	0
+foot	438	species	2559073	Cutibacterium modestum	35	12	0.3429	23	0	23	0	0	0
+foot	438	species	104270	Tenacibaculum ovolyticum	29	29	1	0	0	0	0	0	0
+foot	438	species	1751056	Flavobacterium ammonificans	28	28	1	0	0	0	0	0	0
+foot	438	species	1281	Staphylococcus carnosus	25	0	0	0	0	0	25	0	25
+foot	438	species	1904944	Stenotrophomonas sp. LM091	25	24	0.96	1	1	0	0	0	0
+foot	438	species	2605424	Pseudomonas sp. J380	25	25	1	0	0	0	0	0	0
+foot	438	species	2919499	Endozoicomonas sp. Mp262	25	2	0.08	21	21	0	2	22	0
+foot	438	species	693153	Vibrio atlanticus	24	24	1	0	0	0	0	0	0
+foot	438	species	2867010	Aliiroseovarius sp. M344	24	24	1	0	0	0	0	0	0
+foot	438	species	83655	Leclercia adecarboxylata	22	22	1	0	0	0	0	0	0
+foot	438	species	329	Ralstonia pickettii	17	14	0.8235	3	0	3	0	0	0
+foot	438	species	28072	Nostoc sp. PCC 7524	17	0	0	0	0	0	17	0	17
+foot	438	species	576131	Lentibacter algarum	17	7	0.4118	10	10	0	0	10	0
+foot	438	species	40324	Stenotrophomonas maltophilia	16	16	1	0	0	0	0	0	0
+foot	438	species	1524258	Aliamphritea ceti	16	16	1	0	0	0	0	0	0
+foot	438	species	2371	Xylella fastidiosa	13	0	0	0	0	0	13	0	13
+foot	438	species	339	Xanthomonas campestris	12	1	0.08333	0	0	0	11	0	11
+foot	438	species	343	Xanthomonas translucens	12	0	0	0	0	0	12	0	12
+foot	438	species	62322	Shewanella baltica	11	11	1	0	0	0	0	0	0
+foot	438	species	247523	Pseudoalteromonas aliena	11	10	0.9091	1	1	0	0	1	0
+foot	438	species	261164	Psychrobacter alimentarius	11	11	1	0	0	0	0	0	0
+foot	438	species	1389004	Sulfitobacter sp. SK011	11	11	1	0	0	0	0	0	0
+foot	438	species	2975055	Cysteiniphilum sp. QT6929	10	0	0	10	10	0	0	10	0
+foot	438	species	821	Phocaeicola vulgatus	9	0	0	9	0	9	0	0	0
+foot	438	species	41276	Brevundimonas vesicularis	9	9	1	0	0	0	0	0	0
+foot	438	species	83219	Sulfitobacter mediterraneus	9	9	1	0	0	0	0	0	0
+foot	438	species	648995	Agrobacterium pusense	9	6	0.6667	3	0	3	0	0	0
+foot	438	species	669041	Tenacibaculum dicentrarchi	9	9	1	0	0	0	0	0	0
+foot	438	species	915099	Pseudomonas canadensis	9	9	1	0	0	0	0	0	0
+foot	438	species	2772254	Psychrobacter noctis	9	3	0.3333	6	6	0	0	6	0
+foot	438	species	39491	Agathobacter rectalis	8	2	0.25	6	0	6	0	0	0
+foot	438	species	47951	Vibrio cyclitrophicus	8	2	0.25	6	6	0	0	4	0
+foot	438	species	434009	Variovorax sp. PBL-H6	8	0	0	0	0	0	8	0	8
+foot	438	species	573570	Francisella uliginis	8	8	1	0	0	0	0	0	0
+foot	438	species	756892	Acinetobacter indicus	8	0	0	0	0	0	8	0	8
+foot	438	species	1442557	Synechococcus sp. ROS8604	8	8	1	0	0	0	0	0	0
+foot	438	species	1699623	Psychrobacter sp. P11G3	8	0	0	8	8	0	0	8	0
+foot	438	species	2100116	Vibrio echinoideorum	8	8	1	0	0	0	0	0	0
+foot	438	species	2961520	Arcobacter roscoffensis	8	8	1	0	0	0	0	0	0
+foot	438	species	3406645	Psychrobacter sp. ER1	8	2	0.25	6	6	0	0	5	0
+foot	438	species	13160	Brevundimonas bullata	7	6	0.8571	1	1	0	0	1	0
+foot	438	species	200451	Pseudomonas poae	7	0	0	0	0	0	7	5	2
+foot	438	species	312539	Acidianus sulfidivorans	7	0	0	0	0	0	7	0	7
+foot	438	species	447689	Tenacibaculum soleae	7	7	1	0	0	0	0	0	0
+foot	438	species	616991	Arenibacter algicola	7	5	0.7143	2	2	0	0	2	0
+foot	438	species	2579977	Brevundimonas sp. SGAir0440	7	7	1	0	0	0	0	0	0
+foot	438	species	3064277	Candidatus Neptunichlamydia sp. REUL1	7	1	0.1429	1	0	1	5	3	0
+foot	438	species	853	Faecalibacterium prausnitzii	6	6	1	0	0	0	0	0	0
+foot	438	species	39485	Lachnospira eligens	6	0	0	0	0	0	6	6	0
+foot	438	species	1284658	Planktomarina temperata	6	6	1	0	0	0	0	0	0
+foot	438	species	1282	Staphylococcus epidermidis	5	4	0.8	1	0	1	0	0	0
+foot	438	species	34062	Faucicola osloensis	5	1	0.2	4	0	4	0	0	0
+foot	438	species	1386941	Synechococcus sp. MVIR-18-1	5	5	1	0	0	0	0	0	0
+foot	438	species	2528009	Pirellulimonas nuda	5	0	0	0	0	0	5	0	5
+foot	438	species	2980554	Maribacter halichondriae	5	1	0.2	4	4	0	0	4	0
+foot	438	species	820	Bacteroides uniformis	4	4	1	0	0	0	0	0	0
+foot	438	species	1571	Sporosarcina ureae	4	0	0	0	0	0	4	0	4
+foot	438	species	28117	Alistipes putredinis	4	4	1	0	0	0	0	0	0
+foot	438	species	47880	Pseudomonas fulva	4	4	1	0	0	0	0	0	0
+foot	438	species	53406	Pseudomonas anguilliseptica	4	4	1	0	0	0	0	0	0
+foot	438	species	119219	Cupriavidus metallidurans	4	4	1	0	0	0	0	0	0
+foot	438	species	165179	Segatella copri	4	4	1	0	0	0	0	0	0
+foot	438	species	212663	Vibrio tasmaniensis	4	4	1	0	0	0	0	0	0
+foot	438	species	418240	Blautia wexlerae	4	0	0	4	0	4	0	0	0
+foot	438	species	863372	Herbaspirillum huttiense	4	0	0	0	0	0	4	0	4
+foot	438	species	1050714	Synechococcus sp. SYN20	4	4	1	0	0	0	0	0	0
+foot	438	species	2066133	Marinomonas sp. CT5	4	4	1	0	0	0	0	0	0
+foot	438	species	2448482	Pseudomonas leptonychotis	4	2	0.5	2	2	0	0	2	0
+foot	438	species	2681309	Leclercia sp. Colony189	4	0	0	0	0	0	4	0	4
+foot	438	species	2864208	Shewanella mesophila	4	3	0.75	1	1	0	0	1	0
+foot	438	species	2903899	Streptosporangium sp. NBC_01495	4	0	0	0	0	0	4	0	4
+foot	438	species	3018315	Tenacibaculum retecalamus	4	4	1	0	0	0	0	0	0
+foot	438	species	3384451	Peribacillus sp. S4	4	0	0	0	0	0	4	0	4
+foot	438	species	287	Pseudomonas aeruginosa	3	0	0	0	0	0	3	0	3
+foot	438	species	454	Legionella israelensis	3	0	0	0	0	0	3	0	3
+foot	438	species	52443	Vibrio tapetis	3	3	1	0	0	0	0	0	0
+foot	438	species	271097	Shewanella sediminis	3	0	0	3	3	0	0	3	0
+foot	438	species	333962	Providencia heimbachae	3	0	0	0	0	0	3	3	0
+foot	438	species	417574	Neptunomonas japonica	3	2	0.6667	1	1	0	0	1	0
+foot	438	species	472183	Shewanella basaltis	3	3	1	0	0	0	0	0	0
+foot	438	species	1170699	Galbibacter sp. BG1	3	0	0	0	0	0	3	3	0
+foot	438	species	1572645	Neptunomonas phycophila	3	3	1	0	0	0	0	0	0
+foot	438	species	2006131	Tenacibaculum aestuariivivum	3	0	0	3	0	3	0	0	0
+foot	438	species	2815167	Pseudophaeobacter sp. TrK17	3	0	0	3	0	3	0	0	0
+foot	438	species	2929509	Acinetobacter sp. NyZ410	3	3	1	0	0	0	0	0	0
+foot	438	species	3036300	Anaerococcus sp. Marseille-Q7828	3	0	0	0	0	0	3	3	0
+foot	438	species	227	Pseudoalteromonas carrageenovora	2	2	1	0	0	0	0	0	0
+foot	438	species	301	Ectopseudomonas oleovorans	2	1	0.5	1	0	1	0	0	0
+foot	438	species	316	Stutzerimonas stutzeri	2	1	0.5	1	0	1	0	0	0
+foot	438	species	358	Agrobacterium tumefaciens	2	2	1	0	0	0	0	0	0
+foot	438	species	408	Methylorubrum extorquens	2	2	1	0	0	0	0	0	0
+foot	438	species	817	Bacteroides fragilis	2	2	1	0	0	0	0	0	0
+foot	438	species	1094	Chlorobium phaeovibrioides	2	1	0.5	1	1	0	0	1	0
+foot	438	species	1274	Dermacoccus nishinomiyaensis	2	2	1	0	0	0	0	0	0
+foot	438	species	1290	Staphylococcus hominis	2	0	0	2	0	2	0	0	0
+foot	438	species	28090	Acinetobacter lwoffii	2	2	1	0	0	0	0	0	0
+foot	438	species	28108	Alteromonas macleodii	2	2	1	0	0	0	0	0	0
+foot	438	species	32013	Comamonas terrigena	2	2	1	0	0	0	0	0	0
+foot	438	species	33033	Parvimonas micra	2	0	0	0	0	0	2	2	0
+foot	438	species	33034	Anaerococcus prevotii	2	0	0	0	0	0	2	0	2
+foot	438	species	36746	Pseudomonas cichorii	2	0	0	0	0	0	2	0	2
+foot	438	species	40269	Aliivibrio salmonicida	2	2	1	0	0	0	0	0	0
+foot	438	species	62763	Vibrio pectenicida	2	2	1	0	0	0	0	0	0
+foot	438	species	68217	Kitasatospora herbaricolor	2	0	0	0	0	0	2	0	2
+foot	438	species	71999	Kocuria palustris	2	2	1	0	0	0	0	0	0
+foot	438	species	74109	Photobacterium profundum	2	1	0.5	1	1	0	0	1	0
+foot	438	species	83263	Aminobacter aminovorans	2	0	0	0	0	0	2	2	0
+foot	438	species	147802	Lactobacillus iners	2	0	0	0	0	0	2	2	0
+foot	438	species	216778	Stenotrophomonas rhizophila	2	1	0.5	1	1	0	0	1	0
+foot	438	species	217203	Achromobacter spanius	2	2	1	0	0	0	0	0	0
+foot	438	species	239935	Akkermansia muciniphila	2	2	1	0	0	0	0	0	0
+foot	438	species	357276	Phocaeicola dorei	2	0	0	2	0	2	0	0	0
+foot	438	species	404011	Shewanella piezotolerans	2	0	0	2	2	0	0	2	0
+foot	438	species	406020	Thiomicrospira microaerophila	2	0	0	0	0	0	2	2	0
+foot	438	species	488447	Burkholderia contaminans	2	0	0	0	0	0	2	0	2
+foot	438	species	491948	Marinomonas rhizomae	2	2	1	0	0	0	0	0	0
+foot	438	species	553611	Photobacterium leiognathi	2	0	0	0	0	0	2	0	2
+foot	438	species	754397	Polaribacter sp. SA4-10	2	0	0	2	2	0	0	2	0
+foot	438	species	875932	Photobacterium sanguinicancri	2	2	1	0	0	0	0	0	0
+foot	438	species	877500	Halarcobacter anaerophilus	2	0	0	1	1	0	1	2	0
+foot	438	species	1234143	Endozoicomonas euniceicola	2	0	0	2	2	0	0	2	0
+foot	438	species	1385591	Burkholderia mayonis	2	0	0	2	2	0	0	0	2
+foot	438	species	1390185	Pseudoalteromonas sp. DL-6	2	2	1	0	0	0	0	0	0
+foot	438	species	1705394	Candidatus Thioglobus autotrophicus	2	0	0	2	2	0	0	2	0
+foot	438	species	1798225	Formosa sp. Hel1_31_208	2	2	1	0	0	0	0	0	0
+foot	438	species	1850250	Rhodobacter xanthinilyticus	2	0	0	0	0	0	2	0	2
+foot	438	species	1912091	Nioella sp.	2	0	0	2	1	1	0	1	0
+foot	438	species	1942464	Cellulophaga sp. HaHaR_3_176	2	0	0	2	0	2	0	0	0
+foot	438	species	2070369	Sulfitobacter sp. JL08	2	2	1	0	0	0	0	0	0
+foot	438	species	2497879	Colwellia sp. Arc7-635	2	2	1	0	0	0	0	0	0
+foot	438	species	2527995	Symmachiella dynata	2	2	1	0	0	0	0	0	0
+foot	438	species	2662033	Pseudomonas sp. NY5710	2	0	0	2	2	0	0	2	0
+foot	438	species	2714951	Leclercia sp. 29361	2	1	0.5	1	0	1	0	0	0
+foot	438	species	2785746	Vibrio sp. VB16	2	2	1	0	0	0	0	0	0
+foot	438	species	3017361	Corynebacterium sp. SCR221107	2	2	1	0	0	0	0	0	0
+foot	438	species	3027470	Acinetobacter sp. TAC-1	2	2	1	0	0	0	0	0	0
+foot	438	species	3040509	Actinoplanes oblitus	2	0	0	0	0	0	2	2	0
+foot	438	species	3074146	Pseudomonas sp. SG20056	2	0	0	2	2	0	0	2	0
+foot	438	species	3230977	Halioglobus sp. Uisw_031	2	0	0	1	0	1	1	1	0
+foot	438	species	3374109	Arcobacter sp. 15-2	2	0	0	0	0	0	2	1	0
+foot	438	species	210	Helicobacter pylori	1	1	1	0	0	0	0	0	0
+foot	438	species	254	Chryseobacterium indoltheticum	1	1	1	0	0	0	0	0	0
+foot	438	species	292	Burkholderia cepacia	1	0	0	0	0	0	1	0	1
+foot	438	species	777	Coxiella burnetii	1	0	0	0	0	0	1	0	1
+foot	438	species	818	Bacteroides thetaiotaomicron	1	1	1	0	0	0	0	0	0
+foot	438	species	1292	Staphylococcus warneri	1	1	1	0	0	0	0	0	0
+foot	438	species	1358	Lactococcus lactis	1	1	1	0	0	0	0	0	0
+foot	438	species	1406	Paenibacillus polymyxa	1	0	0	0	0	0	1	0	1
+foot	438	species	1502	Clostridium perfringens	1	0	0	0	0	0	1	0	1
+foot	438	species	1570	Halobacillus halophilus	1	0	0	0	0	0	1	0	1
+foot	438	species	1892	Streptomyces anulatus	1	0	0	0	0	0	1	0	1
+foot	438	species	2035	Curtobacterium flaccumfaciens	1	0	0	0	0	0	1	0	0
+foot	438	species	2746	Halomonas elongata	1	1	1	0	0	0	0	0	0
+foot	438	species	28197	Aliarcobacter butzleri	1	1	1	0	0	0	0	0	0
+foot	438	species	31998	Methylobacterium radiotolerans	1	1	1	0	0	0	0	0	0
+foot	438	species	33011	Cutibacterium granulosum	1	1	1	0	0	0	0	0	0
+foot	438	species	37637	Corynebacterium pseudodiphtheriticum	1	1	1	0	0	0	0	0	0
+foot	438	species	38304	Corynebacterium tuberculostearicum	1	1	1	0	0	0	0	0	0
+foot	438	species	40520	Blautia obeum	1	0	0	1	0	1	0	0	0
+foot	438	species	46506	Bacteroides stercoris	1	1	1	0	0	0	0	0	0
+foot	438	species	47671	Lautropia mirabilis	1	1	1	0	0	0	0	0	0
+foot	438	species	50719	Vibrio diabolicus	1	0	0	0	0	0	1	0	1
+foot	438	species	53946	Octadecabacter arcticus	1	0	0	1	1	0	0	1	0
+foot	438	species	56812	Shewanella frigidimarina	1	1	1	0	0	0	0	0	0
+foot	438	species	57372	Mycoplasma suis	1	0	0	0	0	0	1	0	1
+foot	438	species	68895	Cupriavidus basilensis	1	0	0	1	1	0	0	1	0
+foot	438	species	75612	Pseudomonas mandelii	1	0	0	0	0	0	1	0	1
+foot	438	species	90736	Moritella marina	1	1	1	0	0	0	0	0	0
+foot	438	species	107400	Methylobacterium fujisawaense	1	1	1	0	0	0	0	0	0
+foot	438	species	108980	Acinetobacter ursingii	1	1	1	0	0	0	0	0	0
+foot	438	species	138949	Enterovirus B	1	1	1	0	0	0	0	0	0
+foot	438	species	161879	Corynebacterium kroppenstedtii	1	1	1	0	0	0	0	0	0
+foot	438	species	170673	Vibrio kanaloae	1	1	1	0	0	0	0	0	0
+foot	438	species	195913	Loktanella salsilacus	1	1	1	0	0	0	0	0	0
+foot	438	species	221822	Phaeobacter inhibens	1	0	0	1	1	0	0	1	0
+foot	438	species	232259	Belliella baltica	1	0	0	0	0	0	1	1	0
+foot	438	species	246167	Vibrio crassostreae	1	1	1	0	0	0	0	0	0
+foot	438	species	246787	Bacteroides cellulosilyticus	1	1	1	0	0	0	0	0	0
+foot	438	species	252967	Thiospirochaeta perfilievii	1	0	0	0	0	0	1	1	0
+foot	438	species	285450	Streptomyces roseochromogenus	1	0	0	0	0	0	1	0	1
+foot	438	species	301302	Roseburia faecis	1	1	1	0	0	0	0	0	0
+foot	438	species	313603	Maribacter sp. HTCC2170	1	0	0	1	1	0	0	1	0
+foot	438	species	321662	Pseudomonas moraviensis	1	0	0	1	1	0	0	1	0
+foot	438	species	393657	Thalassospira tepidiphila	1	0	0	0	0	0	1	0	1
+foot	438	species	437900	Pseudomonas marincola	1	1	1	0	0	0	0	0	0
+foot	438	species	446372	Vibrio celticus	1	1	1	0	0	0	0	0	0
+foot	438	species	470934	Pantoea vagans	1	1	1	0	0	0	0	0	0
+foot	438	species	558537	Delftia lacustris	1	1	1	0	0	0	0	0	0
+foot	438	species	570161	Marinifilum fragile	1	0	0	0	0	0	1	1	0
+foot	438	species	653931	Sphingomonas alpina	1	0	0	0	0	0	1	1	0
+foot	438	species	1168034	Draconibacterium orientale	1	0	0	0	0	0	1	0	1
+foot	438	species	1176257	Stutzerimonas zhaodongensis	1	1	1	0	0	0	0	0	0
+foot	438	species	1218801	Kordia antarctica	1	0	0	1	1	0	0	1	0
+foot	438	species	1278232	Keratinibaculum paraultunense	1	0	0	0	0	0	1	0	1
+foot	438	species	1336795	Formosa sp. Hel3_A1_48	1	0	0	0	0	0	1	1	0
+foot	438	species	1389005	Sulfitobacter sp. SK012	1	1	1	0	0	0	0	0	0
+foot	438	species	1402135	Pseudosulfitobacter pseudonitzschiae	1	0	0	0	0	0	1	0	1
+foot	438	species	1458461	Candidatus Phaeomarinibacter ectocarpi	1	1	1	0	0	0	0	0	0
+foot	438	species	1486034	Lacinutrix venerupis	1	1	1	0	0	0	0	0	0
+foot	438	species	1545044	Paracoccus sanguinis	1	1	1	0	0	0	0	0	0
+foot	438	species	1670831	Egibacter rhizosphaerae	1	0	0	0	0	0	1	1	0
+foot	438	species	1699621	Psychrobacter sp. P11F6	1	0	0	1	1	0	0	1	0
+foot	438	species	1704499	Methylovulum psychrotolerans	1	0	0	1	0	1	0	0	0
+foot	438	species	1790137	Wenyingzhuangia fucanilytica	1	0	0	0	0	0	1	0	1
+foot	438	species	1806670	Neptuniibacter marinus	1	1	1	0	0	0	0	0	0
+foot	438	species	1970738	Gilliamella apis	1	0	0	0	0	0	1	1	0
+foot	438	species	1974213	Prosthecochloris sp. HL-130-GSB	1	0	0	1	1	0	0	1	0
+foot	438	species	2004646	Acinetobacter sp. WCHA55	1	1	1	0	0	0	0	0	0
+foot	438	species	2004710	Cloacibacterium caeni	1	1	1	0	0	0	0	0	0
+foot	438	species	2059264	Shewanella sp. Pdp11	1	1	1	0	0	0	0	0	0
+foot	438	species	2107707	Pandoravirus macleodensis	1	0	0	0	0	0	1	0	1
+foot	438	species	2173831	Altererythrobacter rubellus	1	0	0	1	1	0	0	0	0
+foot	438	species	2267833	Rhizobium oryzihabitans	1	0	0	1	0	1	0	0	0
+foot	438	species	2282170	Kordia sp. SMS9	1	0	0	1	1	0	0	1	0
+foot	438	species	2341117	Arachidicoccus soli	1	0	0	1	1	0	0	0	0
+foot	438	species	2487072	Epilithonimonas vandammei	1	1	1	0	0	0	0	0	0
+foot	438	species	2495582	Paenibacillus albus	1	0	0	0	0	0	1	0	1
+foot	438	species	2528025	Stieleria bergensis	1	1	1	0	0	0	0	0	0
+foot	438	species	2570586	Candidatus Bandiella numerosa	1	0	0	0	0	0	1	1	0
+foot	438	species	2583805	Colwellia sp. M166	1	0	0	1	1	0	0	0	0
+foot	438	species	2584094	Sphingorhabdus sp. SMR4y	1	1	1	0	0	0	0	0	0
+foot	438	species	2597518	Venatorbacter sp. C2-1	1	0	0	1	0	1	0	0	0
+foot	438	species	2678259	Pseudomonas sp. Seg1	1	1	1	0	0	0	0	0	0
+foot	438	species	2681265	Clostridium sp. 16K-1-R1	1	0	0	0	0	0	1	0	1
+foot	438	species	2686360	Cobetia sp. L2A1	1	1	1	0	0	0	0	0	0
+foot	438	species	2708350	Psychrobacter sp. WY6	1	1	1	0	0	0	0	0	0
+foot	438	species	2714924	Diaphorobacter sp. HDW4A	1	1	1	0	0	0	0	0	0
+foot	438	species	2723092	Mucilaginibacter empetricola	1	0	0	0	0	0	1	0	1
+foot	438	species	2724527	Parasphingopyxis sp. CP4	1	0	0	1	1	0	0	1	0
+foot	438	species	2731552	Pseudomonas solani	1	1	1	0	0	0	0	0	0
+foot	438	species	2739058	Pedobacter foliorum	1	0	0	0	0	0	1	0	1
+foot	438	species	2763672	Simiaoa sunii	1	0	0	1	0	1	0	0	0
+foot	438	species	2820270	Candidatus Kaistella beijingensis	1	0	0	0	0	0	1	1	0
+foot	438	species	2834768	Pseudochrobactrum algeriensis	1	0	0	0	0	0	1	1	0
+foot	438	species	2842346	Pseudomonas siliginis	1	1	1	0	0	0	0	0	0
+foot	438	species	2855434	Pseudomonas sp. AO-1	1	1	1	0	0	0	0	0	0
+foot	438	species	2861282	Massilia sp. NP310	1	0	0	1	1	0	0	1	0
+foot	438	species	2864201	Aureispira anguillae	1	0	0	0	0	0	1	0	1
+foot	438	species	2867023	Sulfitobacter sp. S223	1	1	1	0	0	0	0	0	0
+foot	438	species	2895352	Aliamphritea hakodatensis	1	1	1	0	0	0	0	0	0
+foot	438	species	2903866	Streptomyces sp. NBC_01438	1	0	0	0	0	0	1	0	1
+foot	438	species	2916397	Rhodophyticola sp. CCM32	1	0	0	1	0	1	0	0	0
+foot	438	species	2929493	Faecalibacterium sp. I3-3-89	1	1	1	0	0	0	0	0	0
+foot	438	species	2932183	Xylocopilactobacillus apis	1	0	0	0	0	0	1	0	1
+foot	438	species	2949635	Xiashengella succiniciproducens	1	0	0	0	0	0	1	1	0
+foot	438	species	2995154	Pseudoduganella sp. SL102	1	0	0	0	0	0	1	0	1
+foot	438	species	3003272	Stenotrophomonas aracearum	1	1	1	0	0	0	0	0	0
+foot	438	species	3028070	Claveliimonas bilis	1	0	0	0	0	0	1	1	0
+foot	438	species	3028710	Streptomyces sp. AM 4-1-1	1	0	0	0	0	0	1	0	1
+foot	438	species	3031997	Flavobacterium sp. YJ01	1	0	0	0	0	0	1	0	1
+foot	438	species	3034029	Vibrio syngnathi	1	1	1	0	0	0	0	0	0
+foot	438	species	3045147	Acinetobacter corruptisaponis	1	0	0	1	1	0	0	1	0
+foot	438	species	3100113	Candidatus Thalassolituus haligoni	1	0	0	1	0	1	0	0	0
+foot	438	species	3114296	Emergencia sp. JLR.KK010	1	0	0	0	0	0	1	1	0
+foot	438	species	3134896	Nostoc sp. UHCC 0302	1	0	0	0	0	0	1	0	1
+foot	438	species	3234954	Vibrio sp. NTOU-M3	1	0	0	0	0	0	1	0	1
+haemolymph	6	species	47951	Vibrio cyclitrophicus	5	0	0	5	5	0	0	2	0
+haemolymph	6	species	29497	Vibrio splendidus	3	3	1	0	0	0	0	0	0
+haemolymph	6	species	296199	Vibrio gigantis	3	0	0	3	3	0	0	0	0
+haemolymph	6	species	689	Vibrio mediterranei	2	0	0	2	2	0	0	2	0
+haemolymph	6	species	446374	Vibrio artabrorum	2	2	1	0	0	0	0	0	0
+haemolymph	6	species	339	Xanthomonas campestris	1	0	0	0	0	0	1	0	1
+haemolymph	6	species	663	Vibrio alginolyticus	1	0	0	1	1	0	0	1	0
+haemolymph	6	species	820	Bacteroides uniformis	1	1	1	0	0	0	0	0	0
+haemolymph	6	species	821	Phocaeicola vulgatus	1	0	0	1	0	1	0	0	0
+haemolymph	6	species	853	Faecalibacterium prausnitzii	1	1	1	0	0	0	0	0	0
+haemolymph	6	species	1351	Enterococcus faecalis	1	1	1	0	0	0	0	0	0
+haemolymph	6	species	1490	Paraclostridium bifermentans	1	0	0	0	0	0	1	0	1
+haemolymph	6	species	1747	Cutibacterium acnes	1	1	1	0	0	0	0	0	0
+haemolymph	6	species	39491	Agathobacter rectalis	1	0	0	1	0	1	0	0	0
+haemolymph	6	species	55601	Vibrio anguillarum	1	0	0	1	1	0	0	1	0
+haemolymph	6	species	60961	Shewanella woodyi	1	0	0	1	0	1	0	0	0
+haemolymph	6	species	96241	Bacillus spizizenii	1	1	1	0	0	0	0	0	0
+haemolymph	6	species	136468	Vibrio lentus	1	0	0	1	1	0	0	0	0
+haemolymph	6	species	333962	Providencia heimbachae	1	0	0	0	0	0	1	1	0
+haemolymph	6	species	418240	Blautia wexlerae	1	0	0	1	0	1	0	0	0
+haemolymph	6	species	576131	Lentibacter algarum	1	1	1	0	0	0	0	0	0
+haemolymph	6	species	712624	Streptococcus sp. oral taxon 064	1	1	1	0	0	0	0	0	0
+haemolymph	6	species	756892	Acinetobacter indicus	1	0	0	0	0	0	1	0	1
+haemolymph	6	species	1385658	Marine gokushovirus	1	0	0	0	0	0	1	1	0
+haemolymph	6	species	1435347	Yoonia maritima	1	0	0	0	0	0	1	1	0
+haemolymph	6	species	1486034	Lacinutrix venerupis	1	1	1	0	0	0	0	0	0
+haemolymph	6	species	1580596	Phaeobacter piscinae	1	0	0	1	1	0	0	1	0
+haemolymph	6	species	1898749	Candidatus Nitrosomarinus catalinensis	1	1	1	0	0	0	0	0	0
+haemolymph	6	species	2864208	Shewanella mesophila	1	1	1	0	0	0	0	0	0
+haemolymph	6	species	3093867	Allomuricauda sp. R78024	1	0	0	1	0	1	0	0	0
+haemolymph	6	species	3093870	Polaribacter sp. R77954	1	0	0	1	1	0	0	1	0
+mantle	17	species	41276	Brevundimonas vesicularis	14	14	1	0	0	0	0	0	0
+mantle	17	species	648995	Agrobacterium pusense	13	11	0.8462	2	0	2	0	0	0
+mantle	17	species	2579977	Brevundimonas sp. SGAir0440	12	11	0.9167	1	1	0	0	0	0
+mantle	17	species	34062	Faucicola osloensis	7	7	1	0	0	0	0	0	0
+mantle	17	species	1892382	Endozoicomonas sp.	4	0	0	4	4	0	0	4	0
+mantle	17	species	29497	Vibrio splendidus	3	3	1	0	0	0	0	0	0
+mantle	17	species	446374	Vibrio artabrorum	3	3	1	0	0	0	0	0	0
+mantle	17	species	2953738	Acinetobacter sp. Z1	3	3	1	0	0	0	0	0	0
+mantle	17	species	1747	Cutibacterium acnes	2	2	1	0	0	0	0	0	0
+mantle	17	species	756892	Acinetobacter indicus	2	0	0	0	0	0	2	0	2
+mantle	17	species	1328770	Vibrio cortegadensis	2	2	1	0	0	0	0	0	0
+mantle	17	species	1904463	Poseidonibacter lekithochrous	2	0	0	2	2	0	0	0	2
+mantle	17	species	2100116	Vibrio echinoideorum	2	2	1	0	0	0	0	0	0
+mantle	17	species	2961520	Arcobacter roscoffensis	2	2	1	0	0	0	0	0	0
+mantle	17	species	2975055	Cysteiniphilum sp. QT6929	2	0	0	2	2	0	0	2	0
+mantle	17	species	3390038	Stenotrophomonas sp. LGBM10	2	1	0.5	1	1	0	0	1	0
+mantle	17	species	303	Pseudomonas putida	1	1	1	0	0	0	0	0	0
+mantle	17	species	40214	Acinetobacter johnsonii	1	1	1	0	0	0	0	0	0
+mantle	17	species	83219	Sulfitobacter mediterraneus	1	1	1	0	0	0	0	0	0
+mantle	17	species	247523	Pseudoalteromonas aliena	1	1	1	0	0	0	0	0	0
+mantle	17	species	447689	Tenacibaculum soleae	1	1	1	0	0	0	0	0	0
+mantle	17	species	491948	Marinomonas rhizomae	1	1	1	0	0	0	0	0	0
+mantle	17	species	573570	Francisella uliginis	1	1	1	0	0	0	0	0	0
+mantle	17	species	1524258	Aliamphritea ceti	1	1	1	0	0	0	0	0	0
+mantle	17	species	1615674	Pseudomonas lactis	1	0	0	1	1	0	0	1	0
+mantle	17	species	2792979	Gardnerella swidsinskii	1	1	1	0	0	0	0	0	0
+mantle	17	species	2815167	Pseudophaeobacter sp. TrK17	1	0	0	1	0	1	0	0	0
+mantle	17	species	2918516	Endozoicomonas sp. SCSIO W0465	1	0	0	1	1	0	0	1	0
+mantle	17	species	2919499	Endozoicomonas sp. Mp262	1	0	0	1	1	0	0	1	0
+mantle	17	species	3009078	Endozoicomonas sp. GU-1	1	0	0	1	1	0	0	1	0
+unassigned	1	species	1747	Cutibacterium acnes	1	1	1	0	0	0	0	0	0
+unassigned	1	species	244734	Bradyrhizobium betae	1	1	1	0	0	0	0	0	0
+unassigned	1	species	2754694	Chryseobacterium manosquense	1	0	0	1	0	1	0	0	0

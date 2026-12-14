@@ -1,0 +1,463 @@
+sample_code	tissue	dna_prep	country_name	flowcell	nonhost_pairs	raw_read_pairs	raw_bases	depth_source	raw_gb	nonhost_share_pct
+ASCE17_1909F	foot	native	Germany	HYGV2DSXX	537720	54816474	1.644e+10	fastp, raw reads	16.44	0.9809
+ASCE17_1910F	foot	native	Germany	HYGV2DSXX	481351	53384025	1.602e+10	fastp, raw reads	16.02	0.9017
+ASCE17_1911F	foot	native	Germany	HYFYFDSXX	514885	53722137	1.612e+10	fastp, raw reads	16.12	0.9584
+ASCE17_1912F	foot	native	Germany	HYFYFDSXX	1051342	106653335	3.2e+10	fastp, raw reads	32	0.9858
+ASCE17_1913F	foot	native	Germany	HYFYFDSXX	998636	105579080	3.167e+10	fastp, raw reads	31.67	0.9459
+ASCE17_1914F	foot	native	Germany	HYFYFDSXX	1040351	110568335	3.317e+10	fastp, raw reads	33.17	0.9409
+ASCE17_1915F	foot	native	Germany	HYFYFDSXX	592765	50077561	1.502e+10	fastp, raw reads	15.02	1.184
+ASCE17_1940F	foot	native	Germany	HYFYFDSXX	676458	62091437	1.863e+10	fastp, raw reads	18.63	1.089
+ASCE17_1942F	foot	native	Germany	HYG73DSXX	787324	103147074	3.094e+10	fastp, raw reads	30.94	0.7633
+ASCE17_1948F	foot	native	Germany	HYG73DSXX	744206	104139983	3.124e+10	fastp, raw reads	31.24	0.7146
+ASCE17_1983	foot	native	Germany	HTGNLDSXY	4126672	104946856	3.169e+10	fastp, raw reads	31.69	3.932
+ASCE17_1984	foot	native	Germany	HTGNLDSXY	2032352	120283479	3.633e+10	fastp, raw reads	36.33	1.69
+ASCE17_1985	foot	native	Germany	HTGNLDSXY	2222481	119400714	3.606e+10	fastp, raw reads	36.06	1.861
+ASCE17_1986F	foot	native	Germany	HTH7TDSXY	1116646	116394672	3.515e+10	fastp, raw reads	35.15	0.9594
+ASCE17_1987	foot	native	Germany	HTGNLDSXY	1100292	118504854	3.579e+10	fastp, raw reads	35.79	0.9285
+ASCE17_1988	foot	native	Germany	HTGNLDSXY	1024154	127325369	3.845e+10	fastp, raw reads	38.45	0.8044
+ASCE17_1989	foot	native	Germany	HTGNLDSXY	1408542	127010178	3.836e+10	fastp, raw reads	38.36	1.109
+ASCE17_1990	foot	native	Germany	HTGNLDSXY	1126336	109372156	3.303e+10	fastp, raw reads	33.03	1.03
+DNCE17_3620F	foot	native	Denmark	HYG73DSXX	368331	61156799	1.835e+10	fastp, raw reads	18.35	0.6023
+DNCE17_3637F	foot	native	Denmark	HY5YMDSXX	719387	103753395	3.113e+10	fastp, raw reads	31.13	0.6934
+DNCE17_3646F	foot	native	Denmark	HTGTJDSXY	834460	124591086	3.763e+10	fastp, raw reads	37.63	0.6698
+DNCE17_3647F	foot	native	Denmark	HTGTJDSXY	822683	126364110	3.816e+10	fastp, raw reads	38.16	0.651
+DNCE17_3648F	foot	native	Denmark	HTGTJDSXY	976683	116199603	3.509e+10	fastp, raw reads	35.09	0.8405
+DNCE17_3649F	foot	native	Denmark	HTGTJDSXY	790742	124113983	3.748e+10	fastp, raw reads	37.48	0.6371
+DNCE17_3650F	foot	native	Denmark	HTGTJDSXY	782660	129033352	3.897e+10	fastp, raw reads	38.97	0.6066
+DNCE17_3651F	foot	native	Denmark	HTGTJDSXY	788279	118540355	3.58e+10	fastp, raw reads	35.8	0.665
+DNCE17_3652F	foot	native	Denmark	HTGTJDSXY	754695	121013096	3.655e+10	fastp, raw reads	36.55	0.6236
+DNCE17_3656F	foot	native	Denmark	HTGTJDSXY	704110	107348134	3.242e+10	fastp, raw reads	32.42	0.6559
+DNCE17_3657F	foot	native	Denmark	HTGTJDSXY	989593	122035290	3.685e+10	fastp, raw reads	36.85	0.8109
+DNCE17_3658F	foot	native	Denmark	HTGTJDSXY	3248722	114417554	3.455e+10	fastp, raw reads	34.55	2.839
+DNCE17_3666F	foot	native	Denmark	HTGTJDSXY	1054935	112400606	3.394e+10	fastp, raw reads	33.94	0.9385
+DNCE19_2031F	foot	native	Denmark	HTGNLDSXY	710099	99718352	3.011e+10	fastp, raw reads	30.11	0.7121
+DNCE19_2032F	foot	native	Denmark	HYGJVDSXX	557134	71768970	2.153e+10	fastp, raw reads	21.53	0.7763
+DNCE19_2033F	foot	native	Denmark	HTGNLDSXY	629915	103963207	3.14e+10	fastp, raw reads	31.4	0.6059
+DNCE19_2034F	foot	native	Denmark	HTGNLDSXY	682344	109324549	3.302e+10	fastp, raw reads	33.02	0.6241
+DNCE19_2036F	foot	native	Denmark	HT7GCDSXY	769063	124375175	3.756e+10	fastp, raw reads	37.56	0.6183
+DNCE19_2037F	foot	native	Denmark	HT7GCDSXY	680547	109944944	3.32e+10	fastp, raw reads	33.2	0.619
+DNCE19_2038F	foot	native	Denmark	HYGJVDSXX	1304865	58169732	1.745e+10	fastp, raw reads	17.45	2.243
+DNCE19_2039F	foot	native	Denmark	HT7GCDSXY	827080	127033424	3.836e+10	fastp, raw reads	38.36	0.6511
+DNCE19_2040F	foot	native	Denmark	HT7GCDSXY	871192	125645576	3.794e+10	fastp, raw reads	37.94	0.6934
+DNCE19_2041F	foot	native	Denmark	HYGJVDSXX	399949	55662759	1.67e+10	fastp, raw reads	16.7	0.7185
+DVCE19_2001F	foot	native	Denmark	HTGNLDSXY	860765	114715261	3.464e+10	fastp, raw reads	34.64	0.7503
+DVCE19_2002F	foot	native	Denmark	HYGJVDSXX	535956	71849478	2.155e+10	fastp, raw reads	21.55	0.7459
+DVCE19_2003F	foot	native	Denmark	HYGJVDSXX	627082	57237072	1.717e+10	fastp, raw reads	17.17	1.096
+DVCE19_2004F	foot	native	Denmark	HTGNLDSXY	839436	112216236	3.389e+10	fastp, raw reads	33.89	0.7481
+DVCE19_2005F	foot	native	Denmark	HTGNLDSXY	808166	109890185	3.319e+10	fastp, raw reads	33.19	0.7354
+DVCE19_2006F	foot	native	Denmark	HTGNLDSXY	924204	113050538	3.414e+10	fastp, raw reads	34.14	0.8175
+DVCE19_2008F	foot	native	Denmark	HYGJVDSXX	1159106	146524973	4.396e+10	fastp, raw reads	43.96	0.7911
+DVCE19_2009F	foot	native	Denmark	HYGJVDSXX	1030652	146114957	4.383e+10	fastp, raw reads	43.83	0.7054
+DVCE19_2010F	foot	native	Denmark	HYGJVDSXX	882278	121596350	3.648e+10	fastp, raw reads	36.48	0.7256
+DVCE19_2011F	foot	native	Denmark	HTGNLDSXY	652770	110424660	3.335e+10	fastp, raw reads	33.35	0.5911
+EACE18_303F	foot	native	Spain	HTGTJDSXY	1031213	128713215	3.887e+10	fastp, raw reads	38.87	0.8012
+EACE18_305F	foot	native	Spain	HTGTJDSXY	1523251	120713300	3.646e+10	fastp, raw reads	36.46	1.262
+EACE18_307F	foot	native	Spain	HTGTJDSXY	1373934	116742189	3.526e+10	fastp, raw reads	35.26	1.177
+EACE18_308F	foot	native	Spain	HTGTJDSXY	1098763	125502223	3.79e+10	fastp, raw reads	37.9	0.8755
+EACE18_309F	foot	native	Spain	HTGTJDSXY	1330638	109443382	3.305e+10	fastp, raw reads	33.05	1.216
+EACE18_311F	foot	native	Spain	HNTVHDSXY	1681300	119031114	3.595e+10	fastp, raw reads	35.95	1.412
+EBCE17_4569F	foot	native	Spain	HT7GCDSXY	703579	108488499	3.276e+10	fastp, raw reads	32.76	0.6485
+EBCE17_4570F	foot	native	Spain	HT7GCDSXY	728013	124174724	3.75e+10	fastp, raw reads	37.5	0.5863
+EBCE17_4571F	foot	native	Spain	HNN7CDSXY	21081059	124017705	3.745e+10	fastp, raw reads	37.45	17
+EBCE17_4572F	foot	native	Spain	HNN7CDSXY	807721	118205334	3.57e+10	fastp, raw reads	35.7	0.6833
+EBCE17_4573F	foot	native	Spain	HNN7CDSXY	830105	120715634	3.646e+10	fastp, raw reads	36.46	0.6877
+EBCE17_4574F	foot	native	Spain	HT7GCDSXY	1158576	123080692	3.717e+10	fastp, raw reads	37.17	0.9413
+EBCE17_4575F	foot	native	Spain	HT7GCDSXY	927971	106898522	3.228e+10	fastp, raw reads	32.28	0.8681
+EBCE17_4576F	foot	native	Spain	HT7GCDSXY	945718	124529538	3.761e+10	fastp, raw reads	37.61	0.7594
+EBCE17_4577F	foot	native	Spain	HT7GCDSXY	42746400	110726683	3.344e+10	fastp, raw reads	33.44	38.61
+ECCE18_73F	foot	native	Spain	HT7GCDSXY	738799	117896001	3.56e+10	fastp, raw reads	35.6	0.6267
+EECE18_919F	foot	native	Spain	HVT3CDSXX	1090442	148647607	4.459e+10	fastp, raw reads	44.59	0.7336
+EECE18_920F	foot	native	Spain	HVT3CDSXX	1893060	105829436	3.175e+10	fastp, raw reads	31.75	1.789
+EECE18_921F	foot	native	Spain	HVT3CDSXX	1044102	135078582	4.052e+10	fastp, raw reads	40.52	0.773
+EECE18_922F	foot	native	Spain	HVT3CDSXX	1552534	108660863	3.26e+10	fastp, raw reads	32.6	1.429
+EECE18_925F	foot	native	Spain	HVT3CDSXX	1035427	145192121	4.356e+10	fastp, raw reads	43.56	0.7131
+EGCE18_971F	foot	native	Spain	HTGTJDSXY	1722990	119069001	3.596e+10	fastp, raw reads	35.96	1.447
+EGCE18_973F	foot	native	Spain	HTGTJDSXY	2267959	118582006	3.581e+10	fastp, raw reads	35.81	1.913
+EGCE18_974F	foot	native	Spain	HTGTJDSXY	2412006	100964033	3.049e+10	fastp, raw reads	30.49	2.389
+EGCE18_975F	foot	native	Spain	HTGTJDSXY	1491494	113965326	3.442e+10	fastp, raw reads	34.42	1.309
+EGCE18_976F	foot	native	Spain	HTGTJDSXY	960285	118968205	3.593e+10	fastp, raw reads	35.93	0.8072
+EGCE18_977F	foot	native	Spain	HTGTJDSXY	5217583	120550433	3.641e+10	fastp, raw reads	36.41	4.328
+EGCE18_978F	foot	native	Spain	HTGTJDSXY	2019035	121949894	3.683e+10	fastp, raw reads	36.83	1.656
+EGCE18_979F	foot	native	Spain	HTGTJDSXY	1563059	126693200	3.826e+10	fastp, raw reads	38.26	1.234
+EGCE18_980F	foot	native	Spain	HTGTJDSXY	1916693	112146065	3.387e+10	fastp, raw reads	33.87	1.709
+EGCE18_981F	foot	native	Spain	HTGTJDSXY	2345375	105654425	3.191e+10	fastp, raw reads	31.91	2.22
+EGCE18_982F	foot	native	Spain	HNTVHDSXY	977040	125613853	3.794e+10	fastp, raw reads	37.94	0.7778
+EGCE18_983F	foot	native	Spain	HNTVHDSXY	1417081	125449761	3.789e+10	fastp, raw reads	37.89	1.13
+EICE18_865F	foot	native	Spain	HTGTJDSXY	592997	107121922	3.235e+10	fastp, raw reads	32.35	0.5536
+EICE18_866F	foot	native	Spain	HTGTJDSXY	681042	113613810	3.431e+10	fastp, raw reads	34.31	0.5994
+EICE18_868F	foot	native	Spain	HTGTJDSXY	736829	122642210	3.704e+10	fastp, raw reads	37.04	0.6008
+EICE18_869F	foot	native	Spain	HTGTJDSXY	2221724	125008019	3.775e+10	fastp, raw reads	37.75	1.777
+EICE18_872F	foot	native	Spain	HTGTJDSXY	846748	122686336	3.705e+10	fastp, raw reads	37.05	0.6902
+EICE18_882F	foot	native	Spain	HTGNLDSXY	727160	109836023	3.317e+10	fastp, raw reads	33.17	0.662
+EICE18_883F	foot	native	Spain	HTGNLDSXY	690399	116590504	3.521e+10	fastp, raw reads	35.21	0.5922
+EICE18_884F	foot	native	Spain	HTGNLDSXY	749830	122499186	3.699e+10	fastp, raw reads	36.99	0.6121
+EICE18_972F	foot	native	Spain	HTH7TDSXY	825630	118686474	3.584e+10	fastp, raw reads	35.84	0.6956
+ELCE18_228F	foot	native	Spain	HTGTJDSXY	847479	125545889	3.791e+10	fastp, raw reads	37.91	0.675
+ELCE18_230F	foot	native	Spain	HTGTJDSXY	858200	122631901	3.703e+10	fastp, raw reads	37.03	0.6998
+ELCE18_233F	foot	native	Spain	HTGTJDSXY	723078	112955249	3.411e+10	fastp, raw reads	34.11	0.6401
+ELCE18_234F	foot	native	Spain	HTGTJDSXY	705444	117298450	3.542e+10	fastp, raw reads	35.42	0.6014
+ELCE18_239F	foot	native	Spain	HTGTJDSXY	1050528	101623175	3.069e+10	fastp, raw reads	30.69	1.034
+EMCE18_243F	foot	native	Spain	HNN7CDSXY	809261	111763377	3.375e+10	fastp, raw reads	33.75	0.7241
+EMCE18_245F	foot	native	Spain	HNN7CDSXY	693191	107587559	3.249e+10	fastp, raw reads	32.49	0.6443
+EMCE18_246F	foot	native	Spain	HNN7CDSXY	1210088	120254885	3.632e+10	fastp, raw reads	36.32	1.006
+EMCE18_248F	foot	native	Spain	HT7GCDSXY	694602	113180561	3.418e+10	fastp, raw reads	34.18	0.6137
+EMCE18_249F	foot	native	Spain	HT7GCDSXY	719664	114523564	3.459e+10	fastp, raw reads	34.59	0.6284
+EMCE18_259F	foot	native	Spain	HVNFLDSXX	872122	111265815	3.338e+10	fastp, raw reads	33.38	0.7838
+EMCE18_260F	foot	native	Spain	HVTF7DSXX	1137256	139020969	4.171e+10	fastp, raw reads	41.71	0.818
+EMCE18_266F	foot	native	Spain	HYHCLDSXX	1633988	54841571	1.645e+10	fastp, raw reads	16.45	2.979
+EMCE18_268F	foot	native	Spain	HYG73DSXX	371319	56991569	1.71e+10	fastp, raw reads	17.1	0.6515
+ENCE17_302F	foot	native	Spain	HVTCJDSXX	886418	115105968	3.453e+10	fastp, raw reads	34.53	0.7701
+ENCE17_303F	foot	native	Spain	HVT3CDSXX	1072324	196260828	5.888e+10	fastp, raw reads	58.88	0.5464
+ENCE17_304F	foot	native	Spain	HVT3CDSXX	764271	118240951	3.547e+10	fastp, raw reads	35.47	0.6464
+ENCE17_306F	foot	native	Spain	HVTCJDSXX	894403	117043892	3.511e+10	fastp, raw reads	35.11	0.7642
+ENCE17_308F	foot	native	Spain	HVTF7DSXX	492641	74008982	2.22e+10	fastp, raw reads	22.2	0.6657
+ENCE17_3569F	foot	native	Spain	HTGTJDSXY	759978	117922059	3.561e+10	fastp, raw reads	35.61	0.6445
+ENCE17_3570F	foot	native	Spain	HTGTJDSXY	778577	114477040	3.457e+10	fastp, raw reads	34.57	0.6801
+ENCE17_3571F	foot	native	Spain	HTGTJDSXY	608124	104053064	3.142e+10	fastp, raw reads	31.42	0.5844
+ENCE17_3574F	foot	native	Spain	HTGTJDSXY	700681	111746837	3.375e+10	fastp, raw reads	33.75	0.627
+ENCE17_3575F	foot	native	Spain	HTGTJDSXY	693399	115057687	3.475e+10	fastp, raw reads	34.75	0.6027
+ENCE17_3576F	foot	native	Spain	HTGTJDSXY	860234	128733469	3.888e+10	fastp, raw reads	38.88	0.6682
+ENCE17_3577F	foot	native	Spain	HTGTJDSXY	609392	101642405	3.07e+10	fastp, raw reads	30.7	0.5995
+ENCE17_3578F	foot	native	Spain	HTGTJDSXY	664857	109056893	3.294e+10	fastp, raw reads	32.94	0.6096
+ENCE17_3579F	foot	native	Spain	HTGTJDSXY	662052	108425108	3.274e+10	fastp, raw reads	32.74	0.6106
+ENCE17_3581F	foot	native	Spain	HTGTJDSXY	715213	114060422	3.445e+10	fastp, raw reads	34.45	0.627
+EPCE18_456F	foot	native	Spain	HTGTJDSXY	2626569	126778114	3.829e+10	fastp, raw reads	38.29	2.072
+EPCE18_457F	foot	native	Spain	HTGTJDSXY	1541845	116565016	3.52e+10	fastp, raw reads	35.2	1.323
+EPCE18_458F	foot	native	Spain	HTGTJDSXY	1814864	123104512	3.718e+10	fastp, raw reads	37.18	1.474
+EPCE18_461F	foot	native	Spain	HTGTJDSXY	964492	122213631	3.691e+10	fastp, raw reads	36.91	0.7892
+EPCE18_492F	foot	native	Spain	HTGTJDSXY	673999	100271107	3.028e+10	fastp, raw reads	30.28	0.6722
+EPCE18_495F	foot	native	Spain	HVTF7DSXX	531789	60757260	1.823e+10	fastp, raw reads	18.23	0.8753
+EPCE18_499F	foot	native	Spain	HVTF7DSXX	502317	62969374	1.889e+10	fastp, raw reads	18.89	0.7977
+EPCE18_820F	foot	native	Spain	HVTF7DSXX	480767	66493893	1.995e+10	fastp, raw reads	19.95	0.723
+EPCE18_822F	foot	native	Spain	HVTF7DSXX	476239	53733783	1.612e+10	fastp, raw reads	16.12	0.8863
+EPCE18_824F	foot	native	Spain	HVNFLDSXX	1557595	61322123	1.84e+10	fastp, raw reads	18.4	2.54
+EPCE18_828F	foot	native	Spain	HTGTJDSXY	1078724	118964134	3.593e+10	fastp, raw reads	35.93	0.9068
+EPCE18_829F	foot	native	Spain	HTGTJDSXY	887197	123736799	3.737e+10	fastp, raw reads	37.37	0.717
+EPCE18_830F	foot	native	Spain	HTGTJDSXY	703741	100252789	3.028e+10	fastp, raw reads	30.28	0.702
+EPCE18_831F	foot	native	Spain	HTGTJDSXY	885651	122333418	3.694e+10	fastp, raw reads	36.94	0.724
+EPCE18_832F	foot	native	Spain	HTGTJDSXY	787312	123376238	3.726e+10	fastp, raw reads	37.26	0.6381
+EUCE18_1003F	foot	native	Spain	HVTF7DSXX	522189	64940877	1.948e+10	fastp, raw reads	19.48	0.8041
+EUCE18_1006F	foot	native	Spain	HVNFLDSXX	722521	99740225	2.992e+10	fastp, raw reads	29.92	0.7244
+EUCE18_1008F	foot	native	Spain	HVTF7DSXX	427137	63334156	1.9e+10	fastp, raw reads	19	0.6744
+EUCE18_1014F	foot	native	Spain	HVTF7DSXX	501094	65289693	1.959e+10	fastp, raw reads	19.59	0.7675
+EUCE18_985F	foot	native	Spain	HTGTJDSXY	766920	128865374	3.892e+10	fastp, raw reads	38.92	0.5951
+EUCE18_986F	foot	native	Spain	HTGTJDSXY	853727	124156383	3.75e+10	fastp, raw reads	37.5	0.6876
+EUCE18_987F	foot	native	Spain	HTGTJDSXY	532380	100478038	3.034e+10	fastp, raw reads	30.34	0.5298
+EUCE18_988F	foot	native	Spain	HTGTJDSXY	761537	116012349	3.504e+10	fastp, raw reads	35.04	0.6564
+EUCE18_989F	foot	native	Spain	HTGTJDSXY	897024	125854454	3.801e+10	fastp, raw reads	38.01	0.7127
+EUCE18_990F	foot	native	Spain	HTGTJDSXY	753303	111572521	3.369e+10	fastp, raw reads	33.69	0.6752
+EUCE18_991F	foot	native	Spain	HTGTJDSXY	582233	107016636	3.232e+10	fastp, raw reads	32.32	0.5441
+EUCE18_992F	foot	native	Spain	HTGTJDSXY	826972	124163871	3.75e+10	fastp, raw reads	37.5	0.666
+EUCE18_993F	foot	native	Spain	HTGTJDSXY	632523	115067051	3.475e+10	fastp, raw reads	34.75	0.5497
+EUCE18_999F	foot	native	Spain	HWLHHDSXX	401760	60832409	1.825e+10	fastp, raw reads	18.25	0.6604
+EYCE18_14F	foot	native	Spain	HT7GCDSXY	24116819	123235143	3.722e+10	fastp, raw reads	37.22	19.57
+EYCE18_16F	foot	native	Spain	HYG73DSXX	717547	121138397	3.634e+10	fastp, raw reads	36.34	0.5923
+EYCE18_18F	foot	native	Spain	HYG73DSXX	758492	126657746	3.8e+10	fastp, raw reads	38	0.5989
+EYCE18_20F	foot	native	Spain	HYHCLDSXX	689876	103257699	3.098e+10	fastp, raw reads	30.98	0.6681
+EYCE18_21F	foot	native	Spain	HYG73DSXX	402118	61359690	1.841e+10	fastp, raw reads	18.41	0.6553
+FACE17_1504F	foot	native	France	HVNFLDSXX	714657	100594339	3.018e+10	fastp, raw reads	30.18	0.7104
+FACE17_1505F	foot	native	France	HVNFLDSXX	958281	105404869	3.162e+10	fastp, raw reads	31.62	0.9091
+FACE17_1507F	foot	native	France	HVNFLDSXX	833922	114159329	3.425e+10	fastp, raw reads	34.25	0.7305
+FACE17_1508F	foot	native	France	HVNFLDSXX	492761	65073659	1.952e+10	fastp, raw reads	19.52	0.7572
+FACE17_1509F	foot	native	France	HVNFLDSXX	456506	53987718	1.62e+10	fastp, raw reads	16.2	0.8456
+FACE17_1510F	foot	native	France	HVTF7DSXX	538424	54849119	1.645e+10	fastp, raw reads	16.45	0.9816
+FACE17_1511F	foot	native	France	HVNFLDSXX	458045	52908708	1.587e+10	fastp, raw reads	15.87	0.8657
+FACE17_1575	foot	native	France	HTGNLDSXY	681944	108793739	3.286e+10	fastp, raw reads	32.86	0.6268
+FACE17_1576	foot	native	France	HTGNLDSXY	882922	116096456	3.506e+10	fastp, raw reads	35.06	0.7605
+FACE17_1577	foot	native	France	HTGNLDSXY	1359337	116089189	3.506e+10	fastp, raw reads	35.06	1.171
+FACE17_1578	foot	native	France	HT7GCDSXY	849173	111189651	3.358e+10	fastp, raw reads	33.58	0.7637
+FACE17_1602	foot	native	France	HT7GCDSXY	892128	120871803	3.65e+10	fastp, raw reads	36.5	0.7381
+FACE17_1603	foot	native	France	HT7GCDSXY	715098	111443448	3.366e+10	fastp, raw reads	33.66	0.6417
+FACE17_1604	foot	native	France	HTGNLDSXY	700765	123007897	3.715e+10	fastp, raw reads	37.15	0.5697
+FACE17_1606	foot	native	France	HTGNLDSXY	783718	112300088	3.391e+10	fastp, raw reads	33.91	0.6979
+FACE17_1625F	foot	native	France	HVNFLDSXX	397613	55289347	1.659e+10	fastp, raw reads	16.59	0.7191
+FACE17_1630F	foot	native	France	HVNFLDSXX	775122	104741920	3.142e+10	fastp, raw reads	31.42	0.74
+FACE17_1657F	foot	native	France	HVNFLDSXX	781268	104426077	3.133e+10	fastp, raw reads	31.33	0.7482
+FRCE17_710F	foot	native	France	HT7GCDSXY	2790650	111592776	3.37e+10	fastp, raw reads	33.7	2.501
+FRCE17_711F	foot	native	France	HT7GCDSXY	1047649	108227509	3.268e+10	fastp, raw reads	32.68	0.968
+FRCE17_712F	foot	native	France	HT7GCDSXY	1076634	113649306	3.432e+10	fastp, raw reads	34.32	0.9473
+FRCE17_713F	foot	native	France	HT7GCDSXY	5381942	117131299	3.537e+10	fastp, raw reads	35.37	4.595
+FRCE17_715F	foot	native	France	HT7GCDSXY	1433713	117512509	3.549e+10	fastp, raw reads	35.49	1.22
+FRCE17_717F	foot	native	France	HT7GCDSXY	2733453	123686880	3.735e+10	fastp, raw reads	37.35	2.21
+FRCE17_718F	foot	native	France	HT7GCDSXY	1968258	116324265	3.513e+10	fastp, raw reads	35.13	1.692
+FRCE17_719F	foot	native	France	HT7GCDSXY	3331342	123473066	3.729e+10	fastp, raw reads	37.29	2.698
+FRCE17_720F	foot	native	France	HT7GCDSXY	6205959	111678367	3.373e+10	fastp, raw reads	33.73	5.557
+FRCE17_721F	foot	native	France	HT7GCDSXY	2118334	119843855	3.619e+10	fastp, raw reads	36.19	1.768
+FRCE17_722F	foot	native	France	HT7GCDSXY	4003943	117123756	3.537e+10	fastp, raw reads	35.37	3.419
+FRCE17_723F	foot	native	France	HT7GCDSXY	5089327	127142448	3.84e+10	fastp, raw reads	38.4	4.003
+FRCE17_726F	foot	native	France	HVNFLDSXX	1967896	61543857	1.846e+10	fastp, raw reads	18.46	3.198
+FRCE17_730F	foot	native	France	HVNFLDSXX	1254164	56075766	1.682e+10	fastp, raw reads	16.82	2.237
+FRCE17_772F	foot	native	France	HYGV2DSXX	1388999	128624314	3.859e+10	fastp, raw reads	38.59	1.08
+FRCE17_773F	foot	native	France	HYGV2DSXX	3115377	120569797	3.617e+10	fastp, raw reads	36.17	2.584
+FRCE17_774F	foot	native	France	HYGV2DSXX	1940992	120486504	3.615e+10	fastp, raw reads	36.15	1.611
+FRCE17_775F	foot	native	France	HYGV2DSXX	13025898	133276222	3.998e+10	fastp, raw reads	39.98	9.774
+FRCE17_776F	foot	native	France	HY5YMDSXX	1817115	129992464	3.9e+10	fastp, raw reads	39	1.398
+FRCE17_778F	foot	native	France	HY5YMDSXX	9511727	115381714	3.461e+10	fastp, raw reads	34.61	8.244
+FRCE17_779F	foot	native	France	HY5YMDSXX	1161395	96814385	2.904e+10	fastp, raw reads	29.04	1.2
+FRCE17_780F	foot	native	France	HVNFLDSXX	1384993	54275489	1.628e+10	fastp, raw reads	16.28	2.552
+HSCE17_1532F	foot	native	Netherlands	HNN7CDSXY	753583	120583661	3.642e+10	fastp, raw reads	36.42	0.6249
+HSCE17_3073F	foot	native	Netherlands	HVNFLDSXX	683921	55140705	1.654e+10	fastp, raw reads	16.54	1.24
+HSCE17_3077F	foot	native	Netherlands	HYG73DSXX	398778	64459141	1.934e+10	fastp, raw reads	19.34	0.6187
+HSCE17_3083F	foot	native	Netherlands	HYG73DSXX	680687	56718387	1.702e+10	fastp, raw reads	17.02	1.2
+HSCE17_3092F	foot	native	Netherlands	HY5YMDSXX	884347	102922630	3.088e+10	fastp, raw reads	30.88	0.8592
+HSCE17_3093F	foot	native	Netherlands	HY5YMDSXX	1596481	109369158	3.281e+10	fastp, raw reads	32.81	1.46
+HSCE17_3094F	foot	native	Netherlands	HY5YMDSXX	1153608	104749321	3.142e+10	fastp, raw reads	31.42	1.101
+HSCE17_3095F	foot	native	Netherlands	HY5YMDSXX	1091396	105831778	3.175e+10	fastp, raw reads	31.75	1.031
+HSCE17_3096F	foot	native	Netherlands	HY5YMDSXX	958260	110511097	3.315e+10	fastp, raw reads	33.15	0.8671
+HSCE17_3098F	foot	native	Netherlands	HY5YMDSXX	536511	53671336	1.61e+10	fastp, raw reads	16.1	0.9996
+HSCE17_3099F	foot	native	Netherlands	HY5YMDSXX	525979	54946706	1.648e+10	fastp, raw reads	16.48	0.9573
+HSCE17_3100F	foot	native	Netherlands	HTGNLDSXY	1058886	104053343	3.142e+10	fastp, raw reads	31.42	1.018
+HSCE17_3146	foot	native	Netherlands	HTGNLDSXY	1362638	127159540	3.84e+10	fastp, raw reads	38.4	1.072
+HSCE17_3147	foot	native	Netherlands	HTGNLDSXY	18439994	128864192	3.892e+10	fastp, raw reads	38.92	14.31
+HSCE17_3148	foot	native	Netherlands	HTGNLDSXY	1138007	112051849	3.384e+10	fastp, raw reads	33.84	1.016
+HSCE17_3149	foot	native	Netherlands	HTGNLDSXY	640078	115941169	3.501e+10	fastp, raw reads	35.01	0.5521
+HSCE17_3150	foot	native	Netherlands	HTGNLDSXY	1106254	112320384	3.392e+10	fastp, raw reads	33.92	0.9849
+HSCE17_3151	foot	native	Netherlands	HTGNLDSXY	1584705	119757476	3.617e+10	fastp, raw reads	36.17	1.323
+ICCE19_357F	foot	native	Ireland	HY5YMDSXX	450723	64061005	1.922e+10	fastp, raw reads	19.22	0.7036
+ICCE19_358F	foot	native	Ireland	HTGVKDSXY	776677	124566556	3.762e+10	fastp, raw reads	37.62	0.6235
+ICCE19_359F_HC	foot	native	Ireland	HTGVKDSXY	3141011	239276473	7.2e+10	fastp, raw reads	72	1.313
+ICCE19_360F_HC	foot	native	Ireland	HT7GCDSXY	1648640	229818886	6.918e+10	fastp, raw reads	69.18	0.7174
+ICCE19_361F	foot	native	Ireland	HTGVKDSXY	748575	117135379	3.537e+10	fastp, raw reads	35.37	0.6391
+ICCE19_362F	foot	native	Ireland	HTGVKDSXY	593390	103412473	3.123e+10	fastp, raw reads	31.23	0.5738
+ICCE19_363F_HC	foot	native	Ireland	HTGVKDSXY	1727428	248262911	7.472e+10	fastp, raw reads	74.72	0.6958
+ICCE19_364F	foot	native	Ireland	HTGVKDSXY	1162732	111951306	3.381e+10	fastp, raw reads	33.81	1.039
+ICCE19_365F	foot	native	Ireland	HTGVKDSXY	749139	115749257	3.496e+10	fastp, raw reads	34.96	0.6472
+ICCE19_366F_HC	foot	native	Ireland	HTGVKDSXY	1714329	222181148	6.687e+10	fastp, raw reads	66.87	0.7716
+ICCE19_367F	foot	native	Ireland	HTGVKDSXY	745529	126409606	3.818e+10	fastp, raw reads	38.18	0.5898
+ICCE19_368F_HC	foot	native	Ireland	HTGVKDSXY	2035559	227678371	6.852e+10	fastp, raw reads	68.52	0.8941
+ICCE19_369F	foot	native	Ireland	HTGVKDSXY	850425	112183258	3.388e+10	fastp, raw reads	33.88	0.7581
+ICCE19_469F	foot	native	Ireland	HT3HHDSXY	865633	104142485	3.145e+10	fastp, raw reads	31.45	0.8312
+ICCE19_471F	foot	native	Ireland	HT7YVDSXY	810746	127526653	3.851e+10	fastp, raw reads	38.51	0.6357
+IDCE19_600F	foot	native	Ireland	HTGVKDSXY	884668	126982355	3.835e+10	fastp, raw reads	38.35	0.6967
+IDCE19_602F	foot	native	Ireland	HTGVKDSXY	880934	121972610	3.684e+10	fastp, raw reads	36.84	0.7222
+IDCE19_605F	foot	native	Ireland	HTGVKDSXY	1992345	124459847	3.759e+10	fastp, raw reads	37.59	1.601
+IDCE19_607F	foot	native	Ireland	HTGVKDSXY	2495668	118895534	3.591e+10	fastp, raw reads	35.91	2.099
+IDCE19_609F	foot	native	Ireland	HTGVKDSXY	1105664	110387437	3.334e+10	fastp, raw reads	33.34	1.002
+IDCE19_610F	foot	native	Ireland	HT7GCDSXY	861190	103889315	3.137e+10	fastp, raw reads	31.37	0.8289
+IDCE19_611F	foot	native	Ireland	HTGVKDSXY	964135	126477056	3.82e+10	fastp, raw reads	38.2	0.7623
+IDCE19_612F	foot	native	Ireland	HTGVKDSXY	808814	112031572	3.383e+10	fastp, raw reads	33.83	0.722
+IDCE19_620F	foot	native	Ireland	HYGV2DSXX	1042893	136840026	4.105e+10	fastp, raw reads	41.05	0.7621
+IDCE19_621F	foot	native	Ireland	HYGV2DSXX	1025585	121862027	3.656e+10	fastp, raw reads	36.56	0.8416
+IDCE19_622F	foot	native	Ireland	HYGV2DSXX	1026446	125282796	3.758e+10	fastp, raw reads	37.58	0.8193
+IDCE19_623F	foot	native	Ireland	HYGV2DSXX	990765	115850004	3.476e+10	fastp, raw reads	34.76	0.8552
+IDCE19_624F	foot	native	Ireland	HYGV2DSXX	1150342	115349274	3.46e+10	fastp, raw reads	34.6	0.9973
+IDCE19_643F	foot	native	Ireland	HY5YMDSXX	455784	57550365	1.727e+10	fastp, raw reads	17.27	0.792
+IDCE19_644F	foot	native	Ireland	HY5YMDSXX	1094779	139128020	4.174e+10	fastp, raw reads	41.74	0.7869
+IDCE19_645F	foot	native	Ireland	HY5YMDSXX	1113811	115152368	3.455e+10	fastp, raw reads	34.55	0.9672
+ITCE19_478F	foot	native	Ireland	HTGVKDSXY	884074	119336229	3.604e+10	fastp, raw reads	36.04	0.7408
+ITCE19_479F	foot	native	Ireland	HTGVKDSXY	3042226	122798720	3.709e+10	fastp, raw reads	37.09	2.477
+ITCE19_481F	foot	native	Ireland	HTGVKDSXY	1045857	123244760	3.722e+10	fastp, raw reads	37.22	0.8486
+ITCE19_483F	foot	native	Ireland	HTGVKDSXY	1335188	118275166	3.572e+10	fastp, raw reads	35.72	1.129
+ITCE19_484F	foot	native	Ireland	HTGVKDSXY	6340170	122652776	3.704e+10	fastp, raw reads	37.04	5.169
+ITCE19_485F	foot	native	Ireland	HTGVKDSXY	1477458	127831507	3.861e+10	fastp, raw reads	38.61	1.156
+ITCE19_486F	foot	native	Ireland	HTGVKDSXY	1454756	109856992	3.318e+10	fastp, raw reads	33.18	1.324
+ITCE19_488F	foot	native	Ireland	HTGVKDSXY	7162520	122686328	3.705e+10	fastp, raw reads	37.05	5.838
+ITCE19_489F	foot	native	Ireland	HTGVKDSXY	1478787	128527259	3.882e+10	fastp, raw reads	38.82	1.151
+ITCE19_490F	foot	native	Ireland	HTGVKDSXY	2388012	112758054	3.405e+10	fastp, raw reads	34.05	2.118
+ITCE19_491F	foot	native	Ireland	HTGVKDSXY	1949254	118443697	3.577e+10	fastp, raw reads	35.77	1.646
+ITCE19_492F	foot	native	Ireland	HTGVKDSXY	3322696	122533840	3.701e+10	fastp, raw reads	37.01	2.712
+ITCE19_520F	foot	native	Ireland	HT7YVDSXY	1857100	128896216	3.893e+10	fastp, raw reads	38.93	1.441
+IWCE19_209F	foot	native	Ireland	HTGVKDSXY	786682	127877218	3.862e+10	fastp, raw reads	38.62	0.6152
+IWCE19_210F	foot	native	Ireland	HTGVKDSXY	671928	112265401	3.39e+10	fastp, raw reads	33.9	0.5985
+IWCE19_211F	foot	native	Ireland	HTGVKDSXY	750125	118033693	3.565e+10	fastp, raw reads	35.65	0.6355
+IWCE19_212F	foot	native	Ireland	HTGVKDSXY	757359	123871572	3.741e+10	fastp, raw reads	37.41	0.6114
+IWCE19_214F	foot	native	Ireland	HTGVKDSXY	870139	123867071	3.741e+10	fastp, raw reads	37.41	0.7025
+IWCE19_215F	foot	native	Ireland	HT7GCDSXY	1026274	124740400	3.767e+10	fastp, raw reads	37.67	0.8227
+IWCE19_216F	foot	native	Ireland	HTGVKDSXY	1018075	116518097	3.519e+10	fastp, raw reads	35.19	0.8737
+IWCE19_217F	foot	native	Ireland	HT7GCDSXY	743481	107133410	3.235e+10	fastp, raw reads	32.35	0.694
+IWCE19_219F	foot	native	Ireland	HTGVKDSXY	994674	120731235	3.646e+10	fastp, raw reads	36.46	0.8239
+IWCE19_220F	foot	native	Ireland	HTGVKDSXY	1081285	124529357	3.761e+10	fastp, raw reads	37.61	0.8683
+IWCE19_221F	foot	native	Ireland	HTGVKDSXY	842157	117527280	3.549e+10	fastp, raw reads	35.49	0.7166
+IWCE19_225F	foot	native	Ireland	HT7GCDSXY	805156	115827260	3.498e+10	fastp, raw reads	34.98	0.6951
+IWCE19_243F	foot	native	Ireland	HYGV2DSXX	950281	128317981	3.85e+10	fastp, raw reads	38.5	0.7406
+IWCE19_244F	foot	native	Ireland	HYGV2DSXX	1070324	133209894	3.996e+10	fastp, raw reads	39.96	0.8035
+IWCE19_245F	foot	native	Ireland	HYGV2DSXX	1203185	134797577	4.044e+10	fastp, raw reads	40.44	0.8926
+IWCE19_246F	foot	native	Ireland	HYGV2DSXX	1220372	118205911	3.546e+10	fastp, raw reads	35.46	1.032
+IWCE19_247F	foot	native	Ireland	HYGV2DSXX	1113960	116147448	3.484e+10	fastp, raw reads	34.84	0.9591
+IXCE19_528F	foot	native	Ireland	HTGVKDSXY	3173345	127483465	3.85e+10	fastp, raw reads	38.5	2.489
+IXCE19_529F	foot	native	Ireland	HTGVKDSXY	1016170	116140202	3.507e+10	fastp, raw reads	35.07	0.875
+IXCE19_530F	foot	native	Ireland	HTGVKDSXY	931253	100675087	3.04e+10	fastp, raw reads	30.4	0.925
+IXCE19_531F	foot	native	Ireland	HTGVKDSXY	750031	116782050	3.527e+10	fastp, raw reads	35.27	0.6422
+IXCE19_532F	foot	native	Ireland	HTGVKDSXY	1078879	125512378	3.79e+10	fastp, raw reads	37.9	0.8596
+IXCE19_535F	foot	native	Ireland	HTGVKDSXY	824674	122986129	3.714e+10	fastp, raw reads	37.14	0.6705
+IXCE19_536F	foot	native	Ireland	HTGVKDSXY	788597	121838088	3.68e+10	fastp, raw reads	36.8	0.6472
+IXCE19_537F	foot	native	Ireland	HTGVKDSXY	889750	119840140	3.619e+10	fastp, raw reads	36.19	0.7424
+IXCE19_538F	foot	native	Ireland	HTGVKDSXY	1287246	122608786	3.703e+10	fastp, raw reads	37.03	1.05
+IXCE19_539F	foot	native	Ireland	HTGVKDSXY	3842981	121093368	3.657e+10	fastp, raw reads	36.57	3.174
+IXCE19_554F	foot	native	Ireland	HT7YVDSXY	864323	119888950	3.621e+10	fastp, raw reads	36.21	0.7209
+IXCE19_586F	foot	native	Ireland	HYGV2DSXX	402576	60239870	1.807e+10	fastp, raw reads	18.07	0.6683
+IXCE19_587F	foot	native	Ireland	HY5YMDSXX	367147	55418894	1.663e+10	fastp, raw reads	16.63	0.6625
+IXCE19_588F	foot	native	Ireland	HY5YMDSXX	734570	57264424	1.718e+10	fastp, raw reads	17.18	1.283
+IXCE19_589F	foot	native	Ireland	HY5YMDSXX	473771	54605107	1.638e+10	fastp, raw reads	16.38	0.8676
+IXCE19_590F	foot	native	Ireland	HY5YMDSXX	1437403	134189931	4.026e+10	fastp, raw reads	40.26	1.071
+IXCE19_591F	foot	native	Ireland	HY5YMDSXX	1237867	127184985	3.816e+10	fastp, raw reads	38.16	0.9733
+IXCE19_593F	foot	native	Ireland	HY5YMDSXX	796271	103379775	3.101e+10	fastp, raw reads	31.01	0.7702
+MOCE18_1061F	foot	native	Morocco	HVTCJDSXX	3277781	113664126	3.41e+10	fastp, raw reads	34.1	2.884
+MOCE18_1062F	foot	native	Morocco	HVT3CDSXX	4674460	110352273	3.311e+10	fastp, raw reads	33.11	4.236
+MOCE18_1063F	foot	native	Morocco	HVT3NDSXX	5524872	51074314	1.532e+10	fastp, raw reads	15.32	10.82
+MOCE18_1065F	foot	native	Morocco	HVNFLDSXX	6410714	51929873	1.558e+10	fastp, raw reads	15.58	12.34
+MOCE18_1066F	foot	native	Morocco	HVNFLDSXX	1029576	55726432	1.672e+10	fastp, raw reads	16.72	1.848
+MOCE18_1068F	foot	native	Morocco	HVT3CDSXX	6378603	119010374	3.57e+10	fastp, raw reads	35.7	5.36
+MOCE18_1069F	foot	native	Morocco	HVTCJDSXX	1939397	141181743	4.235e+10	fastp, raw reads	42.35	1.374
+MOCE18_1070F	foot	native	Morocco	HVT3CDSXX	2156249	107444696	3.223e+10	fastp, raw reads	32.23	2.007
+MOCE18_1071F	foot	native	Morocco	HVT3NDSXX	11154350	75869691	2.276e+10	fastp, raw reads	22.76	14.7
+MOCE18_1072F	foot	native	Morocco	HVT3NDSXX	1932356	52929725	1.588e+10	fastp, raw reads	15.88	3.651
+MOCE18_1280F	foot	native	Morocco	HTH7TDSXY	4167319	113921190	3.44e+10	fastp, raw reads	34.4	3.658
+MOCE18_1281	foot	native	Morocco	HTGNLDSXY	12412498	127580691	3.853e+10	fastp, raw reads	38.53	9.729
+MOCE18_1282	foot	native	Morocco	HT7GCDSXY	4499013	102783968	3.104e+10	fastp, raw reads	31.04	4.377
+MOCE18_1283	foot	native	Morocco	HTGNLDSXY	3157815	126275148	3.814e+10	fastp, raw reads	38.14	2.501
+MOCE18_1284	foot	native	Morocco	HTGNLDSXY	1689943	119230281	3.601e+10	fastp, raw reads	36.01	1.417
+MOCE18_1285	foot	native	Morocco	HTGNLDSXY	8446028	126297451	3.814e+10	fastp, raw reads	38.14	6.687
+MOCE18_1286	foot	native	Morocco	HTGNLDSXY	2041302	113683648	3.433e+10	fastp, raw reads	34.33	1.796
+MOCE18_1287	foot	native	Morocco	HT7GCDSXY	3737219	127830138	3.86e+10	fastp, raw reads	38.6	2.924
+NBCE19_4010F	foot	native	Norway	HYGJVDSXX	874509	112565073	3.377e+10	fastp, raw reads	33.77	0.7769
+NBCE19_4011F	foot	native	Norway	HYGJVDSXX	825678	121160640	3.635e+10	fastp, raw reads	36.35	0.6815
+NBCE19_4012F	foot	native	Norway	HYGJVDSXX	1025707	128733116	3.862e+10	fastp, raw reads	38.62	0.7968
+NHCE17_1766F	foot	native	Norway	HYG73DSXX	813501	105344241	3.16e+10	fastp, raw reads	31.6	0.7722
+NHCE17_1801F	foot	native	Norway	HTGTJDSXY	3650975	113648853	3.432e+10	fastp, raw reads	34.32	3.213
+NHCE17_1802F	foot	native	Norway	HTGTJDSXY	1251536	107091545	3.234e+10	fastp, raw reads	32.34	1.169
+NHCE17_1803F	foot	native	Norway	HTGTJDSXY	23479227	110014225	3.322e+10	fastp, raw reads	33.22	21.34
+NHCE17_1804F	foot	native	Norway	HTGTJDSXY	1839349	109068649	3.294e+10	fastp, raw reads	32.94	1.686
+NHCE17_1805F	foot	native	Norway	HNTVHDSXY	1978236	100823748	3.045e+10	fastp, raw reads	30.45	1.962
+NHCE17_1806F	foot	native	Norway	HTGTJDSXY	9101582	114421903	3.456e+10	fastp, raw reads	34.56	7.954
+NHCE19_3000F	foot	native	Norway	HYGJVDSXX	1099311	149309132	4.479e+10	fastp, raw reads	44.79	0.7363
+NHCE19_3001F	foot	native	Norway	HYGJVDSXX	1497684	149320168	4.48e+10	fastp, raw reads	44.8	1.003
+NHCE19_3002F	foot	native	Norway	HYGJVDSXX	1790125	171553572	5.147e+10	fastp, raw reads	51.47	1.043
+NHCE19_3003F	foot	native	Norway	HYGJVDSXX	1078386	137968223	4.139e+10	fastp, raw reads	41.39	0.7816
+NHCE19_3004F	foot	native	Norway	HYGJVDSXX	594675	62780659	1.883e+10	fastp, raw reads	18.83	0.9472
+NHCE19_3005F	foot	native	Norway	HYGJVDSXX	829428	63284192	1.899e+10	fastp, raw reads	18.99	1.311
+NHCE19_3006F	foot	native	Norway	HYGJVDSXX	695681	70647945	2.119e+10	fastp, raw reads	21.19	0.9847
+NHCE19_3007F	foot	native	Norway	HYGJVDSXX	896399	57872605	1.736e+10	fastp, raw reads	17.36	1.549
+NHCE19_3008F	foot	native	Norway	HYGJVDSXX	441463	55814053	1.674e+10	fastp, raw reads	16.74	0.791
+NHCE19_3010F	foot	native	Norway	HTGNLDSXY	1061874	106425797	3.214e+10	fastp, raw reads	32.14	0.9978
+NHCE19_3013F	foot	native	Norway	HTGNLDSXY	1149007	120019415	3.625e+10	fastp, raw reads	36.25	0.9574
+NHCE19_3014F	foot	native	Norway	HTGNLDSXY	931198	115557743	3.49e+10	fastp, raw reads	34.9	0.8058
+PACE17_425F	foot	native	Portugal	HVT3CDSXX	1184563	150577666	4.517e+10	fastp, raw reads	45.17	0.7867
+PACE17_426F	foot	native	Portugal	HVT3CDSXX	1292470	156503952	4.695e+10	fastp, raw reads	46.95	0.8258
+PACE17_427F	foot	native	Portugal	HVTCJDSXX	162029	68671721	2.06e+10	ENA run count	20.6	0.2359
+PACE17_428F	foot	native	Portugal	HJHGFDSXX	145367	18621444	5.586e+09	fastp, raw reads	5.586	0.7806
+PACE17_456F	foot	native	Portugal	HJHGFDSXX	132966	17913165	5.374e+09	fastp, raw reads	5.374	0.7423
+PACE17_458F	foot	native	Portugal	HJGN5DSXX	180988	17101382	5.13e+09	fastp, raw reads	5.13	1.058
+PACE17_461F	foot	native	Portugal	HVT3CDSXX	1067968	173816205	5.214e+10	fastp, raw reads	52.14	0.6144
+PACE17_480F	foot	native	Portugal	HNVKFDSXY	737623	120694683	3.645e+10	fastp, raw reads	36.45	0.6111
+PACE17_481F	foot	native	Portugal	HTGTJDSXY	838018	110428658	3.335e+10	fastp, raw reads	33.35	0.7589
+PACE17_488F	foot	native	Portugal	HTGTJDSXY	664969	103574778	3.128e+10	fastp, raw reads	31.28	0.642
+PACE17_490F	foot	native	Portugal	HTGTJDSXY	738295	113118625	3.416e+10	fastp, raw reads	34.16	0.6527
+PACE17_491F	foot	native	Portugal	HTGTJDSXY	766275	118073290	3.566e+10	fastp, raw reads	35.66	0.649
+PACE17_492F	foot	native	Portugal	HTGTJDSXY	779187	110413958	3.335e+10	fastp, raw reads	33.35	0.7057
+PACE17_493F	foot	native	Portugal	HTGTJDSXY	898698	128852230	3.891e+10	fastp, raw reads	38.91	0.6975
+PACE17_495F	foot	native	Portugal	HTGTJDSXY	823950	120499063	3.639e+10	fastp, raw reads	36.39	0.6838
+PACE17_496F	foot	native	Portugal	HTGTJDSXY	858234	125592025	3.793e+10	fastp, raw reads	37.93	0.6834
+PACE17_498F	foot	native	Portugal	HTGTJDSXY	755559	118640439	3.583e+10	fastp, raw reads	35.83	0.6368
+PACE17_499F	foot	native	Portugal	HTGTJDSXY	799913	122065887	3.686e+10	fastp, raw reads	36.86	0.6553
+PACE17_685F	foot	native	Portugal	HVT3CDSXX	999058	155274434	4.658e+10	fastp, raw reads	46.58	0.6434
+PACE17_686F	foot	native	Portugal	HVTCJDSXX	1178115	139992219	4.2e+10	fastp, raw reads	42	0.8416
+PACE17_688F	foot	native	Portugal	HJGN5DSXX	180581	24014542	7.204e+09	fastp, raw reads	7.204	0.752
+PVCE17_1258F	foot	native	Portugal	HTGTJDSXY	1208448	118942153	3.592e+10	fastp, raw reads	35.92	1.016
+PVCE17_1259F	foot	native	Portugal	HTGTJDSXY	4317271	123854371	3.74e+10	fastp, raw reads	37.4	3.486
+PVCE17_1260F	foot	native	Portugal	HT7GCDSXY	758055	108127255	3.265e+10	fastp, raw reads	32.65	0.7011
+PVCE17_1261F	foot	native	Portugal	HT7GCDSXY	939409	125649941	3.795e+10	fastp, raw reads	37.95	0.7476
+PVCE17_1263F	foot	native	Portugal	HT7GCDSXY	757057	121597567	3.672e+10	fastp, raw reads	36.72	0.6226
+PVCE17_1264F	foot	native	Portugal	HT7GCDSXY	660616	107992255	3.261e+10	fastp, raw reads	32.61	0.6117
+PVCE17_1266F	foot	native	Portugal	HT7GCDSXY	772531	118998265	3.594e+10	fastp, raw reads	35.94	0.6492
+PVCE17_1267F	foot	native	Portugal	HT7GCDSXY	734602	114590762	3.461e+10	fastp, raw reads	34.61	0.6411
+PVCE17_1268F	foot	native	Portugal	HT7GCDSXY	771619	114941078	3.471e+10	fastp, raw reads	34.71	0.6713
+PVCE17_1269F	foot	native	Portugal	HT7GCDSXY	784361	110998771	3.352e+10	fastp, raw reads	33.52	0.7066
+PVCE17_1270F	foot	native	Portugal	HT7GCDSXY	646931	99499157	3.005e+10	fastp, raw reads	30.05	0.6502
+PVCE17_1271F	foot	native	Portugal	HT7GCDSXY	780832	118696330	3.585e+10	fastp, raw reads	35.85	0.6578
+PVCE17_1272F	foot	native	Portugal	HT7GCDSXY	824819	127207070	3.842e+10	fastp, raw reads	38.42	0.6484
+PVCE17_1280F	foot	native	Portugal	HYGJVDSXX	432974	57881355	1.736e+10	fastp, raw reads	17.36	0.748
+PVCE17_1282F	foot	native	Portugal	HYGJVDSXX	378997	63814641	1.914e+10	fastp, raw reads	19.14	0.5939
+PVCE17_1296F	foot	native	Portugal	HVTCJDSXX	1052912	129426820	3.883e+10	fastp, raw reads	38.83	0.8135
+PVCE17_1297F	foot	native	Portugal	HVTCJDSXX	1344479	157877005	4.736e+10	fastp, raw reads	47.36	0.8516
+PVCE17_1300F	foot	native	Portugal	HVTCJDSXX	896797	122886076	3.687e+10	fastp, raw reads	36.87	0.7298
+PVCE17_1302F	foot	native	Portugal	HVT3CDSXX	1172169	124169133	3.725e+10	fastp, raw reads	37.25	0.944
+PVCE17_1304F	foot	native	Portugal	HVT3CDSXX	1718107	222886927	6.687e+10	fastp, raw reads	66.87	0.7708
+PVCE17_1305F	foot	native	Portugal	HVNFLDSXX	503943	52682753	1.58e+10	fastp, raw reads	15.8	0.9566
+PVCE17_1306F	foot	native	Portugal	HVNFLDSXX	332231	51547062	1.546e+10	fastp, raw reads	15.46	0.6445
+PVCE17_1323F	foot	native	Portugal	HYGV2DSXX	452458	58631732	1.759e+10	fastp, raw reads	17.59	0.7717
+RDCE17_CB08F	foot	native	Russia	HYT3WDSXY	702967	126292536	3.814e+10	fastp, raw reads	38.14	0.5566
+RDCE17_CB11F	foot	native	Russia	HYT3WDSXY	760937	119521864	3.61e+10	fastp, raw reads	36.1	0.6367
+RDCE17_CB12F	foot	native	Russia	HYT3WDSXY	680791	108091535	3.264e+10	fastp, raw reads	32.64	0.6298
+RDCE17_CB13F	foot	native	Russia	HYT3WDSXY	617454	107968105	3.261e+10	fastp, raw reads	32.61	0.5719
+RDCE17_CB14F	foot	native	Russia	HYT3WDSXY	651078	111164320	3.357e+10	fastp, raw reads	33.57	0.5857
+RDCE17_CB16F	foot	native	Russia	HYT3WDSXY	622550	105699925	3.192e+10	fastp, raw reads	31.92	0.589
+RDCE17_CB17F	foot	native	Russia	HYT3WDSXY	602147	106721052	3.223e+10	fastp, raw reads	32.23	0.5642
+RDCE17_CB18F	foot	native	Russia	HYT3WDSXY	646814	104400661	3.153e+10	fastp, raw reads	31.53	0.6195
+RDCE17_CB22F	foot	native	Russia	HYT3WDSXY	790733	108899932	3.289e+10	fastp, raw reads	32.89	0.7261
+RDCE17_CB24F	foot	native	Russia	HYT3WDSXY	631855	107653230	3.251e+10	fastp, raw reads	32.51	0.5869
+RDCE17_CB25F	foot	native	Russia	HYT3WDSXY	639472	103896491	3.138e+10	fastp, raw reads	31.38	0.6155
+RDCE17_CB27F	foot	native	Russia	HYT3WDSXY	1023242	112217156	3.389e+10	fastp, raw reads	33.89	0.9118
+UDCE17_1011F	foot	native	United Kingdom	HY5YMDSXX	5369756	105052544	3.152e+10	fastp, raw reads	31.52	5.111
+UDCE17_1013F	foot	native	United Kingdom	HY5YMDSXX	1412679	103960099	3.119e+10	fastp, raw reads	31.19	1.359
+UDCE17_1014F	foot	native	United Kingdom	HY5YMDSXX	1228875	112709674	3.381e+10	fastp, raw reads	33.81	1.09
+UDCE17_1015F	foot	native	United Kingdom	HY5YMDSXX	785424	105224441	3.157e+10	fastp, raw reads	31.57	0.7464
+UDCE17_1016F	foot	native	United Kingdom	HY5YMDSXX	981436	128634687	3.859e+10	fastp, raw reads	38.59	0.763
+UDCE17_1020F	foot	native	United Kingdom	HY5YMDSXX	327494	51187745	1.536e+10	fastp, raw reads	15.36	0.6398
+UDCE17_1022F	foot	native	United Kingdom	HVNFLDSXX	614966	52931807	1.588e+10	fastp, raw reads	15.88	1.162
+UDCE17_1058F	foot	native	United Kingdom	HNVKFDSXY	1066315	120571187	3.641e+10	fastp, raw reads	36.41	0.8844
+UDCE17_1059F	foot	native	United Kingdom	HTGTJDSXY	1157096	123906533	3.742e+10	fastp, raw reads	37.42	0.9338
+UDCE17_1060F	foot	native	United Kingdom	HTGTJDSXY	657356	109861414	3.318e+10	fastp, raw reads	33.18	0.5984
+UDCE17_1061F	foot	native	United Kingdom	HTGTJDSXY	819175	112020528	3.383e+10	fastp, raw reads	33.83	0.7313
+UDCE17_1080F	foot	native	United Kingdom	HYG73DSXX	561566	63269179	1.898e+10	fastp, raw reads	18.98	0.8876
+UDCE17_1081F	foot	native	United Kingdom	HYG73DSXX	418412	64485470	1.935e+10	fastp, raw reads	19.35	0.6488
+UDCE17_1089F	foot	native	United Kingdom	HYG73DSXX	370040	54911562	1.647e+10	fastp, raw reads	16.47	0.6739
+UDCE17_1095F	foot	native	United Kingdom	HTGTJDSXY	800513	121136294	3.658e+10	fastp, raw reads	36.58	0.6608
+UDCE17_1096F	foot	native	United Kingdom	HTGTJDSXY	8631364	114298015	3.452e+10	fastp, raw reads	34.52	7.552
+UDCE17_1097F	foot	native	United Kingdom	HTGTJDSXY	856574	99469818	3.004e+10	fastp, raw reads	30.04	0.8611
+UDCE17_1098F	foot	native	United Kingdom	HNVKFDSXY	4231144	127159185	3.84e+10	fastp, raw reads	38.4	3.327
+UDCE17_1100F	foot	native	United Kingdom	HTGTJDSXY	1026251	103303227	3.12e+10	fastp, raw reads	31.2	0.9934
+UGCE17_2102F	foot	native	United Kingdom	HYG73DSXX	334413	52675344	1.58e+10	fastp, raw reads	15.8	0.6349
+UGCE17_2112F	foot	native	United Kingdom	HYG73DSXX	359767	58923046	1.768e+10	fastp, raw reads	17.68	0.6106
+UGCE17_2118F	foot	native	United Kingdom	HT7GCDSXY	670742	102647102	3.1e+10	fastp, raw reads	31	0.6534
+UGCE17_2119F	foot	native	United Kingdom	HNN7CDSXY	866052	121073004	3.656e+10	fastp, raw reads	36.56	0.7153
+UGCE17_2120F	foot	native	United Kingdom	HNN7CDSXY	776247	123019004	3.715e+10	fastp, raw reads	37.15	0.631
+UGCE17_2121F	foot	native	United Kingdom	HT7GCDSXY	1059437	127285657	3.844e+10	fastp, raw reads	38.44	0.8323
+UGCE17_2122F	foot	native	United Kingdom	HNN7CDSXY	748728	113830524	3.438e+10	fastp, raw reads	34.38	0.6578
+UGCE17_2123F	foot	native	United Kingdom	HNN7CDSXY	767353	117266231	3.541e+10	fastp, raw reads	35.41	0.6544
+UGCE17_2135F	foot	native	United Kingdom	HY5YMDSXX	787306	107413745	3.222e+10	fastp, raw reads	32.22	0.733
+UGCE17_2136F	foot	native	United Kingdom	HY5YMDSXX	989696	103664375	3.11e+10	fastp, raw reads	31.1	0.9547
+UGCE17_2137F	foot	native	United Kingdom	HVNFLDSXX	388904	50786949	1.524e+10	fastp, raw reads	15.24	0.7658
+UGCE17_2138F	foot	native	United Kingdom	HY5YMDSXX	736606	106377214	3.191e+10	fastp, raw reads	31.91	0.6924
+UGCE17_2139F	foot	native	United Kingdom	HVNFLDSXX	454195	63091831	1.893e+10	fastp, raw reads	18.93	0.7199
+UGCE17_2142F	foot	native	United Kingdom	HVNFLDSXX	824114	104949228	3.148e+10	fastp, raw reads	31.48	0.7853
+UGCE17_2144F	foot	native	United Kingdom	HVNFLDSXX	907734	109481473	3.284e+10	fastp, raw reads	32.84	0.8291
+UGCE17_2151F	foot	native	United Kingdom	HNTVHDSXY	978145	108831218	3.287e+10	fastp, raw reads	32.87	0.8988
+UGCE17_2152F	foot	native	United Kingdom	HT7GCDSXY	774429	128486612	3.88e+10	fastp, raw reads	38.8	0.6027
+UGCE17_2153F	foot	native	United Kingdom	HT7GCDSXY	682913	114871943	3.469e+10	fastp, raw reads	34.69	0.5945
+UGCE17_2154F	foot	native	United Kingdom	HT7GCDSXY	749875	118385522	3.575e+10	fastp, raw reads	35.75	0.6334
+UGCE17_2155F	foot	native	United Kingdom	HT7GCDSXY	733672	111489119	3.367e+10	fastp, raw reads	33.67	0.6581
+UGCE17_2156F	foot	native	United Kingdom	HNTVHDSXY	859175	123734914	3.737e+10	fastp, raw reads	37.37	0.6944
+UGCE17_2158F	foot	native	United Kingdom	HNTVHDSXY	846937	117413968	3.546e+10	fastp, raw reads	35.46	0.7213
+UGCE17_2159F	foot	native	United Kingdom	HT7GCDSXY	808298	124172708	3.75e+10	fastp, raw reads	37.5	0.6509
+ULCE20_6004F	foot	native	United Kingdom	HT3HHDSXY	1425986	103811204	3.135e+10	fastp, raw reads	31.35	1.374
+ULCE20_6009F	foot	native	United Kingdom	HTC5KDSXY	794767	114379067	3.454e+10	fastp, raw reads	34.54	0.6949
+USCE20_6068F	foot	native	United Kingdom	HTHYTDSXY	1306154	148171123	4.475e+10	fastp, raw reads	44.75	0.8815
+USCE20_6069F	foot	native	United Kingdom	HT7YVDSXY	864685	126975841	3.835e+10	fastp, raw reads	38.35	0.681
+USCE20_6078F	foot	native	United Kingdom	HT3HHDSXY	1087277	106970637	3.231e+10	fastp, raw reads	32.31	1.016
+UTCE20_6021F	foot	native	United Kingdom	HTC5KDSXY	1174567	128152376	3.87e+10	fastp, raw reads	38.7	0.9165
+UTCE20_6043F	foot	native	United Kingdom	HTC5KDSXY	633650	123718906	3.736e+10	fastp, raw reads	37.36	0.5122
+ECCE18_96H-wga	haemolymph	wga	Spain	HY5YMDSXX	455839	66785259	2.004e+10	fastp, raw reads	20.04	0.6825
+ECCE18_99H-wga	haemolymph	wga	Spain	HY5YMDSXX	1305942	71820189	2.155e+10	fastp, raw reads	21.55	1.818
+ELCE18_238H-wga	haemolymph	wga	Spain	HY5YMDSXX	6452387	70144481	2.104e+10	fastp, raw reads	21.04	9.199
+ELCE18_240H-wga	haemolymph	wga	Spain	HY5YMDSXX	559882	62646000	1.879e+10	fastp, raw reads	18.79	0.8937
+ELCE18_241H-wga	haemolymph	wga	Spain	HY5YMDSXX	516312	68485114	2.055e+10	fastp, raw reads	20.55	0.7539
+ELCE18_242H-wga	haemolymph	wga	Spain	HYFWNDSXX	1038377	56539080	1.696e+10	fastp, raw reads	16.96	1.837
+ECCE18_74M	mantle	native	Spain	HTH7TDSXY	861001	112291650	3.391e+10	fastp, raw reads	33.91	0.7668
+ECCE18_75M	mantle	native	Spain	HNN5MDSXY	800953	123424590	3.727e+10	fastp, raw reads	37.27	0.6489
+ECCE18_80M	mantle	native	Spain	HNN5MDSXY	756352	111769427	3.375e+10	fastp, raw reads	33.75	0.6767
+EECE18_924M	mantle	native	Spain	HNTVHDSXY	959060	113494484	3.428e+10	fastp, raw reads	34.28	0.845
+EECE18_926M	mantle	native	Spain	HNTVHDSXY	1077753	127680473	3.856e+10	fastp, raw reads	38.56	0.8441
+EICE18_873M	mantle	native	Spain	HNTVHDSXY	954793	126079460	3.808e+10	fastp, raw reads	38.08	0.7573
+EICE18_877M	mantle	native	Spain	HNTVHDSXY	651168	106477753	3.216e+10	fastp, raw reads	32.16	0.6116
+EICE18_878M	mantle	native	Spain	HTH7TDSXY	707480	102608685	3.099e+10	fastp, raw reads	30.99	0.6895
+ELCE18_208M	mantle	native	Spain	HNTVHDSXY	825157	127102850	3.839e+10	fastp, raw reads	38.39	0.6492
+ELCE18_214M	mantle	native	Spain	HTH7TDSXY	774595	124314333	3.754e+10	fastp, raw reads	37.54	0.6231
+ELCE18_215M	mantle	native	Spain	HNTVHDSXY	1137605	117525965	3.549e+10	fastp, raw reads	35.49	0.968
+EYCE18_15M	mantle	native	Spain	HYGJVDSXX	493675	70527685	2.116e+10	fastp, raw reads	21.16	0.7
+NHCE17_1822M	mantle	native	Norway	HNTVHDSXY	2169588	104416275	3.153e+10	fastp, raw reads	31.53	2.078
+NHCE17_1823M	mantle	native	Norway	HNTVHDSXY	1073746	118645186	3.583e+10	fastp, raw reads	35.83	0.905
+PACE17_482M	mantle	native	Portugal	HNN5MDSXY	933485	123905590	3.742e+10	fastp, raw reads	37.42	0.7534
+PACE17_486M	mantle	native	Portugal	HNN5MDSXY	797786	115563082	3.49e+10	fastp, raw reads	34.9	0.6903
+PVCE17_1265M	mantle	native	Portugal	HNTVHDSXY	840893	99417299	3.002e+10	fastp, raw reads	30.02	0.8458
+ENCE16_BNg14	unassigned	native	Spain	HMT73CCXX	1145915	640303601	1.934e+11	BAM index (estimate)	193.4	0.179

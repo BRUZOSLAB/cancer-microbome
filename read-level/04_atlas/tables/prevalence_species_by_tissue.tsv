@@ -1,0 +1,461 @@
+taxon_id	taxon_name	foot	mantle	haemolymph	unassigned
+2853455	Brevundimonas sp. EYE_349	0.0228	0.8824	0.0000	1.0000
+1871086	Brevundimonas sp.	0.0228	0.8824	0.0000	1.0000
+345167	Brevundimonas sp. SH203	0.0228	0.7647	0.0000	1.0000
+1747	Cutibacterium acnes	0.4247	0.1176	0.1667	1.0000
+2754694	Chryseobacterium manosquense	0.0000	0.0000	0.0000	1.0000
+244734	Bradyrhizobium betae	0.0000	0.0000	0.0000	1.0000
+1230476	Bradyrhizobium sp. DFCI-1	0.0000	0.0000	0.0000	1.0000
+29497	Vibrio splendidus	0.2397	0.1765	0.5000	0.0000
+47951	Vibrio cyclitrophicus	0.0183	0.0000	0.8333	0.0000
+41276	Brevundimonas vesicularis	0.0205	0.8235	0.0000	0.0000
+2955925	Galvornvirus isengard	0.0000	0.0000	0.8333	0.0000
+648995	Agrobacterium pusense	0.0205	0.7647	0.0000	0.0000
+2579977	Brevundimonas sp. SGAir0440	0.0160	0.7059	0.0000	0.0000
+446374	Vibrio artabrorum	0.0890	0.1765	0.3333	0.0000
+296199	Vibrio gigantis	0.0000	0.0000	0.5000	0.0000
+1333660	Endozoicomonas atrinae	0.1826	0.2941	0.0000	0.0000
+305900	Endozoicomonas elysicola	0.1712	0.2941	0.0000	0.0000
+34062	Faucicola osloensis	0.0114	0.4118	0.0000	0.0000
+2918516	Endozoicomonas sp. SCSIO W0465	0.1758	0.2353	0.0000	0.0000
+1892382	Endozoicomonas sp.	0.1644	0.2353	0.0000	0.0000
+407226	Rubritalea squalenifaciens	0.0091	0.0000	0.3333	0.0000
+2100726	Polaribacter aquimarinus	0.0000	0.0000	0.3333	0.0000
+689	Vibrio mediterranei	0.0000	0.0000	0.3333	0.0000
+1280847	Shimia haliotis	0.0000	0.0000	0.3333	0.0000
+1510457	Litoreibacter ponti	0.0000	0.0000	0.3333	0.0000
+1490	Paraclostridium bifermentans	0.1621	0.0000	0.1667	0.0000
+2953738	Acinetobacter sp. Z1	0.1507	0.1765	0.0000	0.0000
+756892	Acinetobacter indicus	0.0183	0.1176	0.1667	0.0000
+2663795	Brevundimonas sp. SPF441	0.0068	0.2941	0.0000	0.0000
+3390038	Stenotrophomonas sp. LGBM10	0.1575	0.1176	0.0000	0.0000
+40214	Acinetobacter johnsonii	0.2100	0.0588	0.0000	0.0000
+1328770	Vibrio cortegadensis	0.1279	0.1176	0.0000	0.0000
+1904463	Poseidonibacter lekithochrous	0.1256	0.1176	0.0000	0.0000
+1698521	Endozoicomonas ascidiicola	0.1142	0.1176	0.0000	0.0000
+1348245	Kordia jejudonensis	0.0000	0.0588	0.1667	0.0000
+221066	Kordia algicida	0.0000	0.0588	0.1667	0.0000
+2338368	Alcanivorax profundi	0.0525	0.0000	0.1667	0.0000
+576131	Lentibacter algarum	0.0388	0.0000	0.1667	0.0000
+2828742	Endozoicomonas sp. SESOKO1	0.0776	0.1176	0.0000	0.0000
+339	Xanthomonas campestris	0.0274	0.0000	0.1667	0.0000
+821	Phocaeicola vulgatus	0.0228	0.0000	0.1667	0.0000
+432329	Deinococcus peraridilitoris	0.1872	0.0000	0.0000	0.0000
+39491	Agathobacter rectalis	0.0183	0.0000	0.1667	0.0000
+3009078	Endozoicomonas sp. GU-1	0.1256	0.0588	0.0000	0.0000
+2759037	Kordia aestuariivivens	0.0160	0.0000	0.1667	0.0000
+853	Faecalibacterium prausnitzii	0.0137	0.0000	0.1667	0.0000
+820	Bacteroides uniformis	0.0091	0.0000	0.1667	0.0000
+2864208	Shewanella mesophila	0.0091	0.0000	0.1667	0.0000
+1658618	Rubritalea profundi	0.0091	0.0000	0.1667	0.0000
+418240	Blautia wexlerae	0.0091	0.0000	0.1667	0.0000
+333962	Providencia heimbachae	0.0068	0.0000	0.1667	0.0000
+2771430	Allosphingosinicella flava	0.0046	0.0000	0.1667	0.0000
+1486034	Lacinutrix venerupis	0.0023	0.0000	0.1667	0.0000
+2761955	Halocynthiibacter styelae	0.0023	0.0000	0.1667	0.0000
+2996015	Sulfitobacter gelatinilyticus	0.0000	0.0000	0.1667	0.0000
+663	Vibrio alginolyticus	0.0000	0.0000	0.1667	0.0000
+2977725	Synechococcus sp. AH-603-L18	0.0000	0.0000	0.1667	0.0000
+2808900	Polaribacter batillariae	0.0000	0.0000	0.1667	0.0000
+1351	Enterococcus faecalis	0.0000	0.0000	0.1667	0.0000
+1385658	Marine gokushovirus	0.0000	0.0000	0.1667	0.0000
+1435347	Yoonia maritima	0.0000	0.0000	0.1667	0.0000
+1580596	Phaeobacter piscinae	0.0000	0.0000	0.1667	0.0000
+1822257	Sulfitobacter sp. HI0082	0.0000	0.0000	0.1667	0.0000
+1898749	Candidatus Nitrosomarinus catalinensis	0.0000	0.0000	0.1667	0.0000
+2126672	Roseovarius sp. EL26	0.0000	0.0000	0.1667	0.0000
+2715756	Cochlodiniinecator piscidefendens	0.0000	0.0000	0.1667	0.0000
+712624	Streptococcus sp. oral taxon 064	0.0000	0.0000	0.1667	0.0000
+483016	Lutimonas saemankumensis	0.0000	0.0000	0.1667	0.0000
+60961	Shewanella woodyi	0.0000	0.0000	0.1667	0.0000
+136468	Vibrio lentus	0.0000	0.0000	0.1667	0.0000
+55601	Vibrio anguillarum	0.0000	0.0000	0.1667	0.0000
+96241	Bacillus spizizenii	0.0000	0.0000	0.1667	0.0000
+74348	Sulfitobacter brevis	0.0000	0.0000	0.1667	0.0000
+3093870	Polaribacter sp. R77954	0.0000	0.0000	0.1667	0.0000
+3093867	Allomuricauda sp. R78024	0.0000	0.0000	0.1667	0.0000
+1701104	Endozoicomonas acroporae	0.1073	0.0588	0.0000	0.0000
+1615674	Pseudomonas lactis	0.0936	0.0588	0.0000	0.0000
+517724	Kistimonas asteriae	0.0913	0.0588	0.0000	0.0000
+23	Shewanella colwelliana	0.0297	0.1176	0.0000	0.0000
+303	Pseudomonas putida	0.0868	0.0588	0.0000	0.0000
+2975055	Cysteiniphilum sp. QT6929	0.0228	0.1176	0.0000	0.0000
+2100116	Vibrio echinoideorum	0.0183	0.1176	0.0000	0.0000
+2961520	Arcobacter roscoffensis	0.0183	0.1176	0.0000	0.0000
+172043	Brevundimonas nasdae	0.0114	0.1176	0.0000	0.0000
+1646	Renibacterium sp. (related to R. salmoninarum)	0.1279	0.0000	0.0000	0.0000
+3027225	Stenotrophomonas sp. BIO128-Bstrain	0.1256	0.0000	0.0000	0.0000
+2828741	Endozoicomonas sp. ONNA2	0.0616	0.0588	0.0000	0.0000
+1045558	Neptunomonas qingdaonensis	0.0023	0.1176	0.0000	0.0000
+2919499	Endozoicomonas sp. Mp262	0.0571	0.0588	0.0000	0.0000
+419475	Brucella pseudogrignonensis	0.1119	0.0000	0.0000	0.0000
+1524258	Aliamphritea ceti	0.0388	0.0588	0.0000	0.0000
+945844	Massilia oculi	0.0959	0.0000	0.0000	0.0000
+247523	Pseudoalteromonas aliena	0.0251	0.0588	0.0000	0.0000
+2559073	Cutibacterium modestum	0.0799	0.0000	0.0000	0.0000
+1387275	Chryseobacterium profundimaris	0.0799	0.0000	0.0000	0.0000
+83219	Sulfitobacter mediterraneus	0.0205	0.0588	0.0000	0.0000
+573570	Francisella uliginis	0.0183	0.0588	0.0000	0.0000
+447689	Tenacibaculum soleae	0.0160	0.0588	0.0000	0.0000
+74315	Brevundimonas intermedia	0.0114	0.0588	0.0000	0.0000
+417574	Neptunomonas japonica	0.0114	0.0588	0.0000	0.0000
+104270	Tenacibaculum ovolyticum	0.0662	0.0000	0.0000	0.0000
+2815167	Pseudophaeobacter sp. TrK17	0.0068	0.0588	0.0000	0.0000
+1751056	Flavobacterium ammonificans	0.0639	0.0000	0.0000	0.0000
+491948	Marinomonas rhizomae	0.0046	0.0588	0.0000	0.0000
+1350776	Brevundimonas sp. G8	0.0046	0.0588	0.0000	0.0000
+2864201	Aureispira anguillae	0.0046	0.0588	0.0000	0.0000
+293	Brevundimonas diminuta	0.0046	0.0588	0.0000	0.0000
+1313421	Aureispira sp. CCB-QB1	0.0023	0.0588	0.0000	0.0000
+1510460	Ascidiaceihabitans donghaensis	0.0023	0.0588	0.0000	0.0000
+1806667	Marinomonas gallaica	0.0023	0.0588	0.0000	0.0000
+2792979	Gardnerella swidsinskii	0.0000	0.0588	0.0000	0.0000
+2610891	Cysteiniphilum sp. JM-1	0.0000	0.0588	0.0000	0.0000
+1281	Staphylococcus carnosus	0.0571	0.0000	0.0000	0.0000
+1904944	Stenotrophomonas sp. LM091	0.0571	0.0000	0.0000	0.0000
+1925666	Lutibacter sp.	0.0571	0.0000	0.0000	0.0000
+2605424	Pseudomonas sp. J380	0.0571	0.0000	0.0000	0.0000
+693153	Vibrio atlanticus	0.0548	0.0000	0.0000	0.0000
+2867010	Aliiroseovarius sp. M344	0.0548	0.0000	0.0000	0.0000
+40324	Stenotrophomonas maltophilia	0.0525	0.0000	0.0000	0.0000
+83655	Leclercia adecarboxylata	0.0502	0.0000	0.0000	0.0000
+1888913	Cognaticolwellia mytili	0.0479	0.0000	0.0000	0.0000
+1868284	Endozoicomonas sp. (ex Bugula neritina AB1)	0.0411	0.0000	0.0000	0.0000
+329	Ralstonia pickettii	0.0388	0.0000	0.0000	0.0000
+28072	Nostoc sp. PCC 7524	0.0388	0.0000	0.0000	0.0000
+1137799	Endozoicomonas numazuensis	0.0320	0.0000	0.0000	0.0000
+1027273	Endozoicomonas montiporae	0.0320	0.0000	0.0000	0.0000
+2371	Xylella fastidiosa	0.0297	0.0000	0.0000	0.0000
+343	Xanthomonas translucens	0.0274	0.0000	0.0000	0.0000
+2656746	Stenotrophomonas nematodicola	0.0274	0.0000	0.0000	0.0000
+1872629	Arcobacter sp.	0.0251	0.0000	0.0000	0.0000
+1389004	Sulfitobacter sp. SK011	0.0251	0.0000	0.0000	0.0000
+62322	Shewanella baltica	0.0251	0.0000	0.0000	0.0000
+261164	Psychrobacter alimentarius	0.0251	0.0000	0.0000	0.0000
+1352	Enterococcus faecium	0.0228	0.0000	0.0000	0.0000
+3034016	Candidatus Haliotispira prima	0.0228	0.0000	0.0000	0.0000
+1234144	Endozoicomonas gorgoniicola	0.0228	0.0000	0.0000	0.0000
+2772254	Psychrobacter noctis	0.0205	0.0000	0.0000	0.0000
+1247513	Leucothrix pacifica	0.0205	0.0000	0.0000	0.0000
+915099	Pseudomonas canadensis	0.0205	0.0000	0.0000	0.0000
+669041	Tenacibaculum dicentrarchi	0.0205	0.0000	0.0000	0.0000
+1699623	Psychrobacter sp. P11G3	0.0183	0.0000	0.0000	0.0000
+1480694	Spirochaeta lutea	0.0183	0.0000	0.0000	0.0000
+434009	Variovorax sp. PBL-H6	0.0183	0.0000	0.0000	0.0000
+1442557	Synechococcus sp. ROS8604	0.0183	0.0000	0.0000	0.0000
+3406645	Psychrobacter sp. ER1	0.0183	0.0000	0.0000	0.0000
+188908	Oleispira antarctica	0.0183	0.0000	0.0000	0.0000
+3064277	Candidatus Neptunichlamydia sp. REUL1	0.0160	0.0000	0.0000	0.0000
+312539	Acidianus sulfidivorans	0.0160	0.0000	0.0000	0.0000
+200451	Pseudomonas poae	0.0160	0.0000	0.0000	0.0000
+754397	Polaribacter sp. SA4-10	0.0160	0.0000	0.0000	0.0000
+271091	Psychrilyobacter atlanticus	0.0160	0.0000	0.0000	0.0000
+13160	Brevundimonas bullata	0.0160	0.0000	0.0000	0.0000
+1965332	Kordia sp.	0.0160	0.0000	0.0000	0.0000
+616991	Arenibacter algicola	0.0160	0.0000	0.0000	0.0000
+39485	Lachnospira eligens	0.0137	0.0000	0.0000	0.0000
+1284658	Planktomarina temperata	0.0137	0.0000	0.0000	0.0000
+1618207	Psychromicrobium lacuslunae	0.0137	0.0000	0.0000	0.0000
+328415	Tateyamaria pelophila	0.0114	0.0000	0.0000	0.0000
+1282	Staphylococcus epidermidis	0.0114	0.0000	0.0000	0.0000
+1307761	Salinispira pacifica	0.0114	0.0000	0.0000	0.0000
+1386941	Synechococcus sp. MVIR-18-1	0.0114	0.0000	0.0000	0.0000
+1234143	Endozoicomonas euniceicola	0.0114	0.0000	0.0000	0.0000
+2528009	Pirellulimonas nuda	0.0114	0.0000	0.0000	0.0000
+2980554	Maribacter halichondriae	0.0114	0.0000	0.0000	0.0000
+271097	Shewanella sediminis	0.0091	0.0000	0.0000	0.0000
+2681309	Leclercia sp. Colony189	0.0091	0.0000	0.0000	0.0000
+2654282	Methylocystis sp. MJC1	0.0091	0.0000	0.0000	0.0000
+1050714	Synechococcus sp. SYN20	0.0091	0.0000	0.0000	0.0000
+316	Stutzerimonas stutzeri	0.0091	0.0000	0.0000	0.0000
+3384451	Peribacillus sp. S4	0.0091	0.0000	0.0000	0.0000
+28117	Alistipes putredinis	0.0091	0.0000	0.0000	0.0000
+3018315	Tenacibaculum retecalamus	0.0091	0.0000	0.0000	0.0000
+863372	Herbaspirillum huttiense	0.0091	0.0000	0.0000	0.0000
+2956182	Maltschvirus maltsch	0.0091	0.0000	0.0000	0.0000
+2903899	Streptosporangium sp. NBC_01495	0.0091	0.0000	0.0000	0.0000
+53406	Pseudomonas anguilliseptica	0.0091	0.0000	0.0000	0.0000
+155892	Caulobacter vibrioides	0.0091	0.0000	0.0000	0.0000
+212663	Vibrio tasmaniensis	0.0091	0.0000	0.0000	0.0000
+1571	Sporosarcina ureae	0.0091	0.0000	0.0000	0.0000
+329993	Cognaticolwellia aestuarii	0.0091	0.0000	0.0000	0.0000
+2448482	Pseudomonas leptonychotis	0.0091	0.0000	0.0000	0.0000
+46355	Spirochaeta africana	0.0091	0.0000	0.0000	0.0000
+2066133	Marinomonas sp. CT5	0.0091	0.0000	0.0000	0.0000
+47880	Pseudomonas fulva	0.0091	0.0000	0.0000	0.0000
+165179	Segatella copri	0.0091	0.0000	0.0000	0.0000
+119219	Cupriavidus metallidurans	0.0091	0.0000	0.0000	0.0000
+1238	Piscirickettsia salmonis	0.0068	0.0000	0.0000	0.0000
+3040943	Methylomonas sp. UP202	0.0068	0.0000	0.0000	0.0000
+2929509	Acinetobacter sp. NyZ410	0.0068	0.0000	0.0000	0.0000
+454	Legionella israelensis	0.0068	0.0000	0.0000	0.0000
+1572645	Neptunomonas phycophila	0.0068	0.0000	0.0000	0.0000
+1645614	Psychromicrobium silvestre	0.0068	0.0000	0.0000	0.0000
+2126332	Candidatus Kentrum sp. SD	0.0068	0.0000	0.0000	0.0000
+472183	Shewanella basaltis	0.0068	0.0000	0.0000	0.0000
+1170699	Galbibacter sp. BG1	0.0068	0.0000	0.0000	0.0000
+2006131	Tenacibaculum aestuariivivum	0.0068	0.0000	0.0000	0.0000
+287	Pseudomonas aeruginosa	0.0068	0.0000	0.0000	0.0000
+2781979	Pontibacterium sinense	0.0068	0.0000	0.0000	0.0000
+52443	Vibrio tapetis	0.0068	0.0000	0.0000	0.0000
+3036300	Anaerococcus sp. Marseille-Q7828	0.0068	0.0000	0.0000	0.0000
+2851016	Marinobacterium weihaiense	0.0068	0.0000	0.0000	0.0000
+2785746	Vibrio sp. VB16	0.0046	0.0000	0.0000	0.0000
+3027470	Acinetobacter sp. TAC-1	0.0046	0.0000	0.0000	0.0000
+83263	Aminobacter aminovorans	0.0046	0.0000	0.0000	0.0000
+3040509	Actinoplanes oblitus	0.0046	0.0000	0.0000	0.0000
+3074146	Pseudomonas sp. SG20056	0.0046	0.0000	0.0000	0.0000
+71999	Kocuria palustris	0.0046	0.0000	0.0000	0.0000
+74109	Photobacterium profundum	0.0046	0.0000	0.0000	0.0000
+1274	Dermacoccus nishinomiyaensis	0.0046	0.0000	0.0000	0.0000
+1094	Chlorobium phaeovibrioides	0.0046	0.0000	0.0000	0.0000
+817	Bacteroides fragilis	0.0046	0.0000	0.0000	0.0000
+2860311	Mycolicibacterium cyprinidarum	0.0046	0.0000	0.0000	0.0000
+731	Histophilus somni	0.0046	0.0000	0.0000	0.0000
+62763	Vibrio pectenicida	0.0046	0.0000	0.0000	0.0000
+1290	Staphylococcus hominis	0.0046	0.0000	0.0000	0.0000
+319939	Metapseudomonas otitidis	0.0046	0.0000	0.0000	0.0000
+313603	Maribacter sp. HTCC2170	0.0046	0.0000	0.0000	0.0000
+349221	Micavibrio aeruginosavorus	0.0046	0.0000	0.0000	0.0000
+357276	Phocaeicola dorei	0.0046	0.0000	0.0000	0.0000
+2662033	Pseudomonas sp. NY5710	0.0046	0.0000	0.0000	0.0000
+2665583	Salmonella sp. S090_02723	0.0046	0.0000	0.0000	0.0000
+2714951	Leclercia sp. 29361	0.0046	0.0000	0.0000	0.0000
+2608253	Nonlabens sp. Ci31	0.0046	0.0000	0.0000	0.0000
+217203	Achromobacter spanius	0.0046	0.0000	0.0000	0.0000
+239935	Akkermansia muciniphila	0.0046	0.0000	0.0000	0.0000
+147802	Lactobacillus iners	0.0046	0.0000	0.0000	0.0000
+216778	Stenotrophomonas rhizophila	0.0046	0.0000	0.0000	0.0000
+64972	Oceanobacter kriegii	0.0046	0.0000	0.0000	0.0000
+68217	Kitasatospora herbaricolor	0.0046	0.0000	0.0000	0.0000
+406020	Thiomicrospira microaerophila	0.0046	0.0000	0.0000	0.0000
+2072845	Endozoicomonas sp. OPT23	0.0046	0.0000	0.0000	0.0000
+420403	Shimia litoralis	0.0046	0.0000	0.0000	0.0000
+467093	Ilumatobacter nonamiensis	0.0046	0.0000	0.0000	0.0000
+2518983	Glycocaulis profundi	0.0046	0.0000	0.0000	0.0000
+2518981	Alteromonas sp. ZYF713	0.0046	0.0000	0.0000	0.0000
+2527995	Symmachiella dynata	0.0046	0.0000	0.0000	0.0000
+2570586	Candidatus Bandiella numerosa	0.0046	0.0000	0.0000	0.0000
+2555643	Psychromonas algarum	0.0046	0.0000	0.0000	0.0000
+2555642	Psychromonas algicola	0.0046	0.0000	0.0000	0.0000
+36746	Pseudomonas cichorii	0.0046	0.0000	0.0000	0.0000
+361055	Rubritalea marina	0.0046	0.0000	0.0000	0.0000
+2497879	Colwellia sp. Arc7-635	0.0046	0.0000	0.0000	0.0000
+404011	Shewanella piezotolerans	0.0046	0.0000	0.0000	0.0000
+504483	Spirochaeta cellobiosiphila	0.0046	0.0000	0.0000	0.0000
+553611	Photobacterium leiognathi	0.0046	0.0000	0.0000	0.0000
+488447	Burkholderia contaminans	0.0046	0.0000	0.0000	0.0000
+2591009	Denitrobaculum tricleocarpae	0.0046	0.0000	0.0000	0.0000
+930805	Halioglobus japonicus	0.0046	0.0000	0.0000	0.0000
+40269	Aliivibrio salmonicida	0.0046	0.0000	0.0000	0.0000
+2497749	Candidatus Methylobacter oryzae	0.0046	0.0000	0.0000	0.0000
+2282700	Shewanella litoralis	0.0046	0.0000	0.0000	0.0000
+1973111	Rubripirellula sp.	0.0046	0.0000	0.0000	0.0000
+2058306	Tenacibaculum sp. Bg11-29	0.0046	0.0000	0.0000	0.0000
+875932	Photobacterium sanguinicancri	0.0046	0.0000	0.0000	0.0000
+877500	Halarcobacter anaerophilus	0.0046	0.0000	0.0000	0.0000
+2070369	Sulfitobacter sp. JL08	0.0046	0.0000	0.0000	0.0000
+1937191	Mycoplasma todarodis	0.0046	0.0000	0.0000	0.0000
+1912091	Nioella sp.	0.0046	0.0000	0.0000	0.0000
+1942464	Cellulophaga sp. HaHaR_3_176	0.0046	0.0000	0.0000	0.0000
+1850250	Rhodobacter xanthinilyticus	0.0046	0.0000	0.0000	0.0000
+33033	Parvimonas micra	0.0046	0.0000	0.0000	0.0000
+1390185	Pseudoalteromonas sp. DL-6	0.0046	0.0000	0.0000	0.0000
+1385591	Burkholderia mayonis	0.0046	0.0000	0.0000	0.0000
+32013	Comamonas terrigena	0.0046	0.0000	0.0000	0.0000
+1798225	Formosa sp. Hel1_31_208	0.0046	0.0000	0.0000	0.0000
+33034	Anaerococcus prevotii	0.0046	0.0000	0.0000	0.0000
+1855875	Spiribacter roseus	0.0046	0.0000	0.0000	0.0000
+28108	Alteromonas macleodii	0.0046	0.0000	0.0000	0.0000
+28198	Aliarcobacter cryaerophilus	0.0046	0.0000	0.0000	0.0000
+28090	Acinetobacter lwoffii	0.0046	0.0000	0.0000	0.0000
+1705394	Candidatus Thioglobus autotrophicus	0.0046	0.0000	0.0000	0.0000
+3017361	Corynebacterium sp. SCR221107	0.0046	0.0000	0.0000	0.0000
+3230977	Halioglobus sp. Uisw_031	0.0046	0.0000	0.0000	0.0000
+3374109	Arcobacter sp. 15-2	0.0046	0.0000	0.0000	0.0000
+636	Edwardsiella tarda	0.0046	0.0000	0.0000	0.0000
+358	Agrobacterium tumefaciens	0.0046	0.0000	0.0000	0.0000
+408	Methylorubrum extorquens	0.0046	0.0000	0.0000	0.0000
+301	Ectopseudomonas oleovorans	0.0046	0.0000	0.0000	0.0000
+227	Pseudoalteromonas carrageenovora	0.0046	0.0000	0.0000	0.0000
+210	Helicobacter pylori	0.0023	0.0000	0.0000	0.0000
+254	Chryseobacterium indoltheticum	0.0023	0.0000	0.0000	0.0000
+292	Burkholderia cepacia	0.0023	0.0000	0.0000	0.0000
+2995154	Pseudoduganella sp. SL102	0.0023	0.0000	0.0000	0.0000
+3003272	Stenotrophomonas aracearum	0.0023	0.0000	0.0000	0.0000
+3100113	Candidatus Thalassolituus haligoni	0.0023	0.0000	0.0000	0.0000
+3114296	Emergencia sp. JLR.KK010	0.0023	0.0000	0.0000	0.0000
+3134896	Nostoc sp. UHCC 0302	0.0023	0.0000	0.0000	0.0000
+3234954	Vibrio sp. NTOU-M3	0.0023	0.0000	0.0000	0.0000
+3428502	Enterovirus betacoxsackie	0.0023	0.0000	0.0000	0.0000
+1670831	Egibacter rhizosphaerae	0.0023	0.0000	0.0000	0.0000
+1679460	Marinibacterium profundimaris	0.0023	0.0000	0.0000	0.0000
+1699621	Psychrobacter sp. P11F6	0.0023	0.0000	0.0000	0.0000
+1704499	Methylovulum psychrotolerans	0.0023	0.0000	0.0000	0.0000
+1750599	Mongoliibacter ruber	0.0023	0.0000	0.0000	0.0000
+2746	Halomonas elongata	0.0023	0.0000	0.0000	0.0000
+28197	Aliarcobacter butzleri	0.0023	0.0000	0.0000	0.0000
+1458461	Candidatus Phaeomarinibacter ectocarpi	0.0023	0.0000	0.0000	0.0000
+1520813	Paracoccus sp. SM22M-07	0.0023	0.0000	0.0000	0.0000
+1528099	Lawsonella clevelandensis	0.0023	0.0000	0.0000	0.0000
+1545044	Paracoccus sanguinis	0.0023	0.0000	0.0000	0.0000
+1567107	Paenibacillus wulumuqiensis	0.0023	0.0000	0.0000	0.0000
+1633495	Endozoicomonas arenosclerae	0.0023	0.0000	0.0000	0.0000
+1642303	Nonomuraea zeae	0.0023	0.0000	0.0000	0.0000
+1651774	Candidatus Neptunichlamydia vexilliferae	0.0023	0.0000	0.0000	0.0000
+28199	Arcobacter nitrofigilis	0.0023	0.0000	0.0000	0.0000
+31998	Methylobacterium radiotolerans	0.0023	0.0000	0.0000	0.0000
+32056	Dulcicalothrix desertica	0.0023	0.0000	0.0000	0.0000
+33011	Cutibacterium granulosum	0.0023	0.0000	0.0000	0.0000
+1790137	Wenyingzhuangia fucanilytica	0.0023	0.0000	0.0000	0.0000
+1802984	Candidatus Fokinia solitaria	0.0023	0.0000	0.0000	0.0000
+1806668	Marinomonas atlantica	0.0023	0.0000	0.0000	0.0000
+1806670	Neptuniibacter marinus	0.0023	0.0000	0.0000	0.0000
+1265734	Novipirellula maiorica	0.0023	0.0000	0.0000	0.0000
+1278232	Keratinibaculum paraultunense	0.0023	0.0000	0.0000	0.0000
+1336795	Formosa sp. Hel3_A1_48	0.0023	0.0000	0.0000	0.0000
+1368430	Rhizobium rosettiformans	0.0023	0.0000	0.0000	0.0000
+1389005	Sulfitobacter sp. SK012	0.0023	0.0000	0.0000	0.0000
+1400865	Synechococcus sp. BIOS-U3-1	0.0023	0.0000	0.0000	0.0000
+1402135	Pseudosulfitobacter pseudonitzschiae	0.0023	0.0000	0.0000	0.0000
+1855912	Luteitalea pratensis	0.0023	0.0000	0.0000	0.0000
+1891921	Piscirickettsia litoralis	0.0023	0.0000	0.0000	0.0000
+1907941	Alkanindiges hydrocarboniclasticus	0.0023	0.0000	0.0000	0.0000
+1926625	Vicingus serpentipes	0.0023	0.0000	0.0000	0.0000
+1937190	Mycoplasma marinum	0.0023	0.0000	0.0000	0.0000
+1960125	Parendozoicomonas haliclonae	0.0023	0.0000	0.0000	0.0000
+1970738	Gilliamella apis	0.0023	0.0000	0.0000	0.0000
+1036182	Paractinoplanes atraurantiacus	0.0023	0.0000	0.0000	0.0000
+1123043	Telmatocola sphagniphila	0.0023	0.0000	0.0000	0.0000
+1168034	Draconibacterium orientale	0.0023	0.0000	0.0000	0.0000
+1176257	Stutzerimonas zhaodongensis	0.0023	0.0000	0.0000	0.0000
+1218801	Kordia antarctica	0.0023	0.0000	0.0000	0.0000
+1241337	Pedobacter nutrimenti	0.0023	0.0000	0.0000	0.0000
+40520	Blautia obeum	0.0023	0.0000	0.0000	0.0000
+43657	Pseudoalteromonas luteoviolacea	0.0023	0.0000	0.0000	0.0000
+45248	Leucothrix mucor	0.0023	0.0000	0.0000	0.0000
+46506	Bacteroides stercoris	0.0023	0.0000	0.0000	0.0000
+634765	Cocleimonas flava	0.0023	0.0000	0.0000	0.0000
+653931	Sphingomonas alpina	0.0023	0.0000	0.0000	0.0000
+1974213	Prosthecochloris sp. HL-130-GSB	0.0023	0.0000	0.0000	0.0000
+2004646	Acinetobacter sp. WCHA55	0.0023	0.0000	0.0000	0.0000
+2004710	Cloacibacterium caeni	0.0023	0.0000	0.0000	0.0000
+2033133	Methyloligella sp.	0.0023	0.0000	0.0000	0.0000
+2044511	Arcobacter sp. F2176	0.0023	0.0000	0.0000	0.0000
+2059264	Shewanella sp. Pdp11	0.0023	0.0000	0.0000	0.0000
+2107707	Pandoravirus macleodensis	0.0023	0.0000	0.0000	0.0000
+2163644	Candidatus Deianiraea vastatrix	0.0023	0.0000	0.0000	0.0000
+2173831	Altererythrobacter rubellus	0.0023	0.0000	0.0000	0.0000
+2219058	Facilibium subflavum	0.0023	0.0000	0.0000	0.0000
+2219059	Cysteiniphilum halobium	0.0023	0.0000	0.0000	0.0000
+2219161	Putridiphycobacter roseus	0.0023	0.0000	0.0000	0.0000
+2267833	Rhizobium oryzihabitans	0.0023	0.0000	0.0000	0.0000
+2282170	Kordia sp. SMS9	0.0023	0.0000	0.0000	0.0000
+2283626	Paracoccus sp. JM45	0.0023	0.0000	0.0000	0.0000
+2341117	Arachidicoccus soli	0.0023	0.0000	0.0000	0.0000
+2487072	Epilithonimonas vandammei	0.0023	0.0000	0.0000	0.0000
+2494550	Roseovarius faecimaris	0.0023	0.0000	0.0000	0.0000
+2495580	Sphingomonas sp. TF3	0.0023	0.0000	0.0000	0.0000
+2495582	Paenibacillus albus	0.0023	0.0000	0.0000	0.0000
+558537	Delftia lacustris	0.0023	0.0000	0.0000	0.0000
+569599	Umboniibacter marinipuniceus	0.0023	0.0000	0.0000	0.0000
+570161	Marinifilum fragile	0.0023	0.0000	0.0000	0.0000
+33074	Zymobacter palmae	0.0023	0.0000	0.0000	0.0000
+37637	Corynebacterium pseudodiphtheriticum	0.0023	0.0000	0.0000	0.0000
+38304	Corynebacterium tuberculostearicum	0.0023	0.0000	0.0000	0.0000
+373040	Massilia aurea	0.0023	0.0000	0.0000	0.0000
+392333	Geoalkalibacter ferrihydriticus	0.0023	0.0000	0.0000	0.0000
+393657	Thalassospira tepidiphila	0.0023	0.0000	0.0000	0.0000
+437900	Pseudomonas marincola	0.0023	0.0000	0.0000	0.0000
+442954	Knoellia aerolata	0.0023	0.0000	0.0000	0.0000
+446372	Vibrio celticus	0.0023	0.0000	0.0000	0.0000
+470934	Pantoea vagans	0.0023	0.0000	0.0000	0.0000
+2511204	Schauerella aestuarii	0.0023	0.0000	0.0000	0.0000
+2528025	Stieleria bergensis	0.0023	0.0000	0.0000	0.0000
+2530203	Kordia sp. TARA_039_SRF	0.0023	0.0000	0.0000	0.0000
+2583805	Colwellia sp. M166	0.0023	0.0000	0.0000	0.0000
+2584094	Sphingorhabdus sp. SMR4y	0.0023	0.0000	0.0000	0.0000
+2597518	Venatorbacter sp. C2-1	0.0023	0.0000	0.0000	0.0000
+252967	Thiospirochaeta perfilievii	0.0023	0.0000	0.0000	0.0000
+270636	Spirulina major	0.0023	0.0000	0.0000	0.0000
+271099	Shewanella atlantica	0.0023	0.0000	0.0000	0.0000
+285450	Streptomyces roseochromogenus	0.0023	0.0000	0.0000	0.0000
+301302	Roseburia faecis	0.0023	0.0000	0.0000	0.0000
+321662	Pseudomonas moraviensis	0.0023	0.0000	0.0000	0.0000
+2678259	Pseudomonas sp. Seg1	0.0023	0.0000	0.0000	0.0000
+2681265	Clostridium sp. 16K-1-R1	0.0023	0.0000	0.0000	0.0000
+2686360	Cobetia sp. L2A1	0.0023	0.0000	0.0000	0.0000
+2708350	Psychrobacter sp. WY6	0.0023	0.0000	0.0000	0.0000
+2714924	Diaphorobacter sp. HDW4A	0.0023	0.0000	0.0000	0.0000
+1292	Staphylococcus warneri	0.0023	0.0000	0.0000	0.0000
+56812	Shewanella frigidimarina	0.0023	0.0000	0.0000	0.0000
+57372	Mycoplasma suis	0.0023	0.0000	0.0000	0.0000
+67573	Psychromonas antarctica	0.0023	0.0000	0.0000	0.0000
+221822	Phaeobacter inhibens	0.0023	0.0000	0.0000	0.0000
+232259	Belliella baltica	0.0023	0.0000	0.0000	0.0000
+246167	Vibrio crassostreae	0.0023	0.0000	0.0000	0.0000
+246787	Bacteroides cellulosilyticus	0.0023	0.0000	0.0000	0.0000
+1358	Lactococcus lactis	0.0023	0.0000	0.0000	0.0000
+1406	Paenibacillus polymyxa	0.0023	0.0000	0.0000	0.0000
+1502	Clostridium perfringens	0.0023	0.0000	0.0000	0.0000
+1570	Halobacillus halophilus	0.0023	0.0000	0.0000	0.0000
+1892	Streptomyces anulatus	0.0023	0.0000	0.0000	0.0000
+2035	Curtobacterium flaccumfaciens	0.0023	0.0000	0.0000	0.0000
+2720084	Gaetbulibacter sp. S0825	0.0023	0.0000	0.0000	0.0000
+2723092	Mucilaginibacter empetricola	0.0023	0.0000	0.0000	0.0000
+2724527	Parasphingopyxis sp. CP4	0.0023	0.0000	0.0000	0.0000
+2731552	Pseudomonas solani	0.0023	0.0000	0.0000	0.0000
+2739058	Pedobacter foliorum	0.0023	0.0000	0.0000	0.0000
+2748318	Oceaniferula marina	0.0023	0.0000	0.0000	0.0000
+161879	Corynebacterium kroppenstedtii	0.0023	0.0000	0.0000	0.0000
+170673	Vibrio kanaloae	0.0023	0.0000	0.0000	0.0000
+177400	Anaerophaga thermohalophila	0.0023	0.0000	0.0000	0.0000
+195913	Loktanella salsilacus	0.0023	0.0000	0.0000	0.0000
+47671	Lautropia mirabilis	0.0023	0.0000	0.0000	0.0000
+50719	Vibrio diabolicus	0.0023	0.0000	0.0000	0.0000
+53946	Octadecabacter arcticus	0.0023	0.0000	0.0000	0.0000
+2760936	Shewanella sp. SR44-3	0.0023	0.0000	0.0000	0.0000
+2763672	Simiaoa sunii	0.0023	0.0000	0.0000	0.0000
+2781243	Tenacibaculum finnmarkense	0.0023	0.0000	0.0000	0.0000
+2815212	Leifsonia sp. TF02-11	0.0023	0.0000	0.0000	0.0000
+2815913	Shewanella sp. c952	0.0023	0.0000	0.0000	0.0000
+2820270	Candidatus Kaistella beijingensis	0.0023	0.0000	0.0000	0.0000
+2834768	Pseudochrobactrum algeriensis	0.0023	0.0000	0.0000	0.0000
+2842346	Pseudomonas siliginis	0.0023	0.0000	0.0000	0.0000
+2855434	Pseudomonas sp. AO-1	0.0023	0.0000	0.0000	0.0000
+2861282	Massilia sp. NP310	0.0023	0.0000	0.0000	0.0000
+2861285	Brevundimonas sp. PAMC22021	0.0023	0.0000	0.0000	0.0000
+2867023	Sulfitobacter sp. S223	0.0023	0.0000	0.0000	0.0000
+2872754	Endozoicomonas sp. 4G	0.0023	0.0000	0.0000	0.0000
+2895352	Aliamphritea hakodatensis	0.0023	0.0000	0.0000	0.0000
+2903866	Streptomyces sp. NBC_01438	0.0023	0.0000	0.0000	0.0000
+2916397	Rhodophyticola sp. CCM32	0.0023	0.0000	0.0000	0.0000
+2917758	Psychrobium sp. MM17-31	0.0023	0.0000	0.0000	0.0000
+2926414	Aliiroseovarius sp. F20344	0.0023	0.0000	0.0000	0.0000
+2929493	Faecalibacterium sp. I3-3-89	0.0023	0.0000	0.0000	0.0000
+75612	Pseudomonas mandelii	0.0023	0.0000	0.0000	0.0000
+80852	Aliivibrio wodanis	0.0023	0.0000	0.0000	0.0000
+80866	Delftia acidovorans	0.0023	0.0000	0.0000	0.0000
+83555	Chlamydia abortus	0.0023	0.0000	0.0000	0.0000
+83561	Simkania negevensis	0.0023	0.0000	0.0000	0.0000
+90736	Moritella marina	0.0023	0.0000	0.0000	0.0000
+107327	Pseudoalteromonas ulvae	0.0023	0.0000	0.0000	0.0000
+107400	Methylobacterium fujisawaense	0.0023	0.0000	0.0000	0.0000
+108980	Acinetobacter ursingii	0.0023	0.0000	0.0000	0.0000
+138949	Enterovirus B	0.0023	0.0000	0.0000	0.0000
+3028070	Claveliimonas bilis	0.0023	0.0000	0.0000	0.0000
+3028710	Streptomyces sp. AM 4-1-1	0.0023	0.0000	0.0000	0.0000
+3031997	Flavobacterium sp. YJ01	0.0023	0.0000	0.0000	0.0000
+3034029	Vibrio syngnathi	0.0023	0.0000	0.0000	0.0000
+3045147	Acinetobacter corruptisaponis	0.0023	0.0000	0.0000	0.0000
+68895	Cupriavidus basilensis	0.0023	0.0000	0.0000	0.0000
+650	Aeromonas jandaei	0.0023	0.0000	0.0000	0.0000
+777	Coxiella burnetii	0.0023	0.0000	0.0000	0.0000
+818	Bacteroides thetaiotaomicron	0.0023	0.0000	0.0000	0.0000
+948	Anaplasma phagocytophilum	0.0023	0.0000	0.0000	0.0000
+986	Flavobacterium johnsoniae	0.0023	0.0000	0.0000	0.0000
+2932183	Xylocopilactobacillus apis	0.0023	0.0000	0.0000	0.0000
+2935861	Gordonia sp. PP30	0.0023	0.0000	0.0000	0.0000
+2942213	Parendozoicomonas callyspongiae	0.0023	0.0000	0.0000	0.0000
+2949635	Xiashengella succiniciproducens	0.0023	0.0000	0.0000	0.0000
+3432138	Raphidovirus japonicum	0.0023	0.0000	0.0000	0.0000

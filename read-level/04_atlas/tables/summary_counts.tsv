@@ -1,0 +1,9 @@
+tissue	rank	common	core	rare	detected_total
+foot	genus	26	4	290	320
+mantle	genus	21	7	19	47
+haemolymph	genus	16	8	38	62
+unassigned	genus	0	0	4	4
+foot	species	19	0	407	426
+mantle	species	22	6	27	55
+haemolymph	species	6	4	41	51
+unassigned	species	0	0	7	7

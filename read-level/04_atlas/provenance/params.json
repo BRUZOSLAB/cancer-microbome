@@ -1,0 +1,96 @@
+{
+  "min_reads": 10,
+  "genus_min_ra": 0.01,
+  "species_min_ra": 0.01,
+  "min_samples": 2,
+  "core": 0.5,
+  "common": 0.1,
+  "heatmap_per_tissue": 10,
+  "card_top": 25,
+  "confirmed_tiers": "triple",
+  "kaiju_detections": "include",
+  "out": "/scratch/ahakimzadeh/Alicia_nature_data/atlas",
+  "kaiju_pending": false,
+  "built_utc": "20261017T204935Z",
+  "input": "/scratch/ahakimzadeh/Alicia_nature_data/results",
+  "kraken2_reports_verified_against_node_md5": 462,
+  "classifier": "Kraken2 2.17.1 standard-16 (20250402), confidence 0.05, clade counts (not Bracken); Homo (9606/9605) excluded",
+  "reads": "read-level merge: Kraken2 call, else Kaiju call (verification_v3/units/kaiju_extra_counts.tsv)",
+  "script_sha256": "e6c406424dac5621e05c0608d7d41462a7890554429f9e4c8415237cc81bffff",
+  "python": "3.12.13",
+  "detection": "Kraken2 v3 rule AND confirmation tier in --confirmed-tiers, OR a Kaiju detection under the same rule (no confirmation needed), OR the merged Kraken2+Kaiju counts pass the rule for a taxon that is not a Kraken2 detection",
+  "confirmation_table": "/scratch/ahakimzadeh/Alicia_nature_data/verification_v3/confirmation/confirmation_long.tsv",
+  "confirmation_md5": "9ba525076d1fa7f8018d16ed475a9af0",
+  "confirmation_params": {
+    "root": "/mnt/slurm-406/ahakimzadeh/Alicia_nature_data",
+    "jobs": 8,
+    "min_agree": 5,
+    "min_frac": 0.5,
+    "genus_close_pident": 90.0,
+    "species_pident": 97.0,
+    "min_qcov": 0.8,
+    "taxonomy": "/mnt/slurm-406/ahakimzadeh/Alicia_nature_data/verification_v3/taxonomy/taxdump_20260928",
+    "taxonomy_md5": [
+      "a6c245ae9eddc17d35fe588ee3c27edb  nodes.dmp",
+      "41a8ac6110283fc0d46d65960bff88ce  names.dmp",
+      "937818d911a7f73cdd94e0e9e80726ef  merged.dmp",
+      "da894eff7bb319929ceb3d7dde7f0c6b  delnodes.dmp"
+    ],
+    "samples": 563,
+    "units": 7656,
+    "blast_queries": 129653,
+    "blast_chunks": 52,
+    "tiers": {
+      "genus:triple": 3687,
+      "species:triple": 1637,
+      "genus:double": 411,
+      "genus:single": 521,
+      "species:single": 503,
+      "species:double": 897
+    },
+    "outputs_md5": {
+      "confirmation_long.tsv": "9ba525076d1fa7f8018d16ed475a9af0",
+      "blast_reads.tsv.gz": "796dc1f811cd46002a5044a43a7fd2c6",
+      "summary.tsv": "a85a6850120c29112f4759e8aac3c1f1"
+    },
+    "script_md5": "2f8186ca372895aa08c2ff4969b77fcb"
+  },
+  "kaiju_units": "/scratch/ahakimzadeh/Alicia_nature_data/verification_v3/units/kaiju_units.tsv",
+  "kaiju_units_md5": "117f105d2630721fa2e89a646d56dc04",
+  "kaiju_units_params": {
+    "rule": {
+      "min_reads": 10,
+      "min_rel_abundance": 0.01,
+      "denominator": "Kaiju genus-rank clade reads within Bacteria, Archaea and Viruses",
+      "kept_domains": [
+        "10239",
+        "2",
+        "2157"
+      ],
+      "merged_family": "2808963"
+    },
+    "taxonomy": "/mnt/slurm-406/ahakimzadeh/Alicia_nature_data/verification_v3/taxonomy/taxdump_20260928",
+    "samples": 563,
+    "units": {
+      "genus": 4268,
+      "species": 2241
+    },
+    "kaiju_only_units": {
+      "genus": 2242,
+      "species": 1840
+    },
+    "reads_unresolved": 1809,
+    "reads_eukaryote": 7955866
+  },
+  "kaiju_extra_params": {
+    "rule": "read keeps Kraken2's call; a pair Kraken2 left unclassified takes Kaiju's call",
+    "samples": 563,
+    "kaiju_extra_reads": 202528723,
+    "outputs_md5": {
+      "kaiju_extra_counts.tsv": "3878e7d235f17537528d36f9b8b05519",
+      "kaiju_extra_samples.tsv": "a4481a05b5871cb5d3921b613d08333e"
+    }
+  },
+  "kaiju_confirmation_table": "/scratch/ahakimzadeh/Alicia_nature_data/verification_v3/confirmation_kaiju/confirmation_long.tsv",
+  "kaiju_confirmation_md5": "6dc004b8290bdcc623354965e9453c52"
+}
