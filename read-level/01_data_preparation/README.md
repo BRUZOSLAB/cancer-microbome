@@ -39,13 +39,13 @@ Applies the provider corrections of 2026-10-13: 28 healthy samples set to foot (
 
 The refined results (`results_v2`: re-trim, second host screen, Kraken 2 confidence 0.05, see
 [`../02_refinement/`](../02_refinement/)) were merged into `results/`, and the run-1 read files they
-replaced were deleted (3,344 files, 6.2 TB; they can be rebuilt from the raw reads).
+replaced were deleted (3,344 files, 6.8 TB; they can be rebuilt from the raw reads).
 
 | file | what it checks |
 |---|---|
-| `check.sbatch`, `compare.py` | Cohort tables rebuilt from the merged folder are identical to `results/09_tables` |
-| `md5check.sbatch` | All 19,155 node checksums verify at their new paths |
-| `hr.sbatch` | The human-removal tables rebuild identically from the merged folder |
+| `check.sbatch`, `compare.py` | Cohort tables rebuilt from the merged folder match `results/09_tables`: values identical; the four wide tables differ only in column order and `aggregate_report.txt` only in the order of two tied lines |
+| `md5check.sbatch` | The 19,155 node checksums verify at their new paths, except `confidence_choice/{markers,summary}.tsv` (recomputed after the node checksum was taken) and three self-referencing `MD5SUMS.part` lines |
+| `hr.sbatch` | The human-removal tables rebuild from the merged folder: two identical, the third differs only in 11 log10 values at about 1e-15 |
 | `delete.sbatch` | Deletes the superseded run-1 reads after listing every path and size (destructive; record only) |
 
 ### `move_results_to_share_20261205/`

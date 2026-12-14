@@ -50,6 +50,14 @@
 set -euo pipefail
 # Paths: from read-level/config/paths.env (source it before running; sbatch
 # passes the environment on). The defaults are the original locations.
+# slurm-406 sees /mnt/slurm-406/<user> as /scratch/<user>; _here picks the visible one,
+# so paths sourced on the login node still work inside jobs on slurm-406.
+_here() { local p="$1" q="$1"; [ -e "$p" ] || case "$p" in
+  /mnt/slurm-406/*) q="/scratch/${p#/mnt/slurm-406/}" ;; /scratch/*) q="/mnt/slurm-406/${p#/scratch/}" ;; esac
+  [ -e "$q" ] && p="$q"; printf '%s' "$p"; }
+for _v in COCKLE_ROOT WORK_ROOT READ_LEVEL_DIR RESULTS_DIR ATLAS_DIR ANALYSIS_DIR CAMI_DIR KRAKEN2_DB; do
+  if [ -n "${!_v:-}" ]; then export "$_v=$(_here "${!_v}")"; fi
+done
 SCRATCH_DIR="${SCRATCH_DIR:-/scratch/ahakimzadeh}"
 CONDA_BASE="${CONDA_BASE:-$HOME/miniforge3}"
 CONDA_ENV="${CONDA_ENV:-cancer}"

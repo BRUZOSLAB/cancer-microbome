@@ -39,7 +39,7 @@ set -euo pipefail
 
 NREADS=400000
 JOBS=12
-DATA_DEFAULT="$(cd "$(dirname "$0")/../.." && pwd)"
+DATA_DEFAULT="${COCKLE_ROOT:-$(cd "$(dirname "$0")/../.." && pwd)}"
 DATA="${DATA:-$DATA_DEFAULT}"
 
 while [[ $# -gt 0 ]]; do

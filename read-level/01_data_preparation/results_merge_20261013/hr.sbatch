@@ -3,9 +3,10 @@
 # hr.sbatch
 # Purpose: Rebuild the human-removal tables with the repointed
 #          01_build_tables.py and compare them with the archived tables.
-# Inputs:  A copy of
-#          05_early_qc_and_reports/human_removal_vs_contaminants/01_build_tables.py
-#          in $SCRATCH_DIR/merge_check/hr.
+# Inputs:  $SCRATCH_DIR/merge_check/hr/01_build_tables_check.py: a copy of
+#          human_removal_vs_contaminants/01_build_tables.py
+#          (05_early_qc_and_reports) with its output set to the local tables/
+#          folder.
 # Outputs: same/DIFF per table on stdout.
 # Run:     source read-level/config/paths.env && sbatch read-level/01_data_preparation/results_merge_20261013/hr.sbatch
 #          #SBATCH --chdir/--output below are the original locations;
@@ -21,7 +22,15 @@
 set -euo pipefail
 # Paths: from read-level/config/paths.env (source it before running; sbatch
 # passes the environment on). The defaults are the original locations.
-COCKLE_ROOT="${COCKLE_ROOT:-/scratch/ahakimzadeh/Alicia_nature_data}"
+# slurm-406 sees /mnt/slurm-406/<user> as /scratch/<user>; _here picks the visible one,
+# so paths sourced on the login node still work inside jobs on slurm-406.
+_here() { local p="$1" q="$1"; [ -e "$p" ] || case "$p" in
+  /mnt/slurm-406/*) q="/scratch/${p#/mnt/slurm-406/}" ;; /scratch/*) q="/mnt/slurm-406/${p#/scratch/}" ;; esac
+  [ -e "$q" ] && p="$q"; printf '%s' "$p"; }
+for _v in COCKLE_ROOT WORK_ROOT READ_LEVEL_DIR RESULTS_DIR ATLAS_DIR ANALYSIS_DIR CAMI_DIR KRAKEN2_DB; do
+  if [ -n "${!_v:-}" ]; then export "$_v=$(_here "${!_v}")"; fi
+done
+COCKLE_ROOT="$(_here "${COCKLE_ROOT:-/scratch/ahakimzadeh/Alicia_nature_data}")"
 SCRATCH_DIR="${SCRATCH_DIR:-/scratch/ahakimzadeh}"
 CONDA_BASE="${CONDA_BASE:-$HOME/miniforge3}"
 CONDA_ENV="${CONDA_ENV:-cancer}"
