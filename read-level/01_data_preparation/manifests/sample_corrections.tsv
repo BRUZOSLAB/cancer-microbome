@@ -1,0 +1,34 @@
+# sample_corrections.tsv — metadata the ENA workbook and the sample codes do not carry.
+# Source: the sample provider, received 2026-10-13. Applied by
+# cockle-microbiome/bin/build_ena_metadata.py and bin/aggregate_counts.py; empty field = no change.
+# ena_sample_code: the code in the ENA workbook and on ENA; sample_code: the code this project uses.
+ena_sample_code	sample_code	tissue_code	country_code	location_code	sampling_year	note
+ASCE17_1983	ASCE17_1983	F				foot (tissue letter absent from the code); run ERR10682338
+ASCE17_1984	ASCE17_1984	F				foot (tissue letter absent from the code); run ERR10683964
+ASCE17_1985	ASCE17_1985	F				foot (tissue letter absent from the code); run ERR10682320
+ASCE17_1987	ASCE17_1987	F				foot (tissue letter absent from the code); run ERR10682332
+ASCE17_1988	ASCE17_1988	F				foot (tissue letter absent from the code); run ERR10682328
+ASCE17_1989	ASCE17_1989	F				foot (tissue letter absent from the code); run ERR10682343
+ASCE17_1990	ASCE17_1990	F				foot (tissue letter absent from the code); run ERR10682330
+FACE17_1575	FACE17_1575	F				foot (tissue letter absent from the code); run ERR10687138
+FACE17_1576	FACE17_1576	F				foot (tissue letter absent from the code); run ERR10687168
+FACE17_1577	FACE17_1577	F				foot (tissue letter absent from the code); run ERR10687176
+FACE17_1578	FACE17_1578	F				foot (tissue letter absent from the code); run ERR10687173
+FACE17_1602	FACE17_1602	F				foot (tissue letter absent from the code); run ERR10687149
+FACE17_1603	FACE17_1603	F				foot (tissue letter absent from the code); run ERR10687161
+FACE17_1604	FACE17_1604	F				foot (tissue letter absent from the code); run ERR10687134
+FACE17_1606	FACE17_1606	F				foot (tissue letter absent from the code); run ERR10687152
+HSCE17_3146	HSCE17_3146	F				foot (tissue letter absent from the code); run ERR10687807
+HSCE17_3147	HSCE17_3147	F				foot (tissue letter absent from the code); run ERR10687726
+HSCE17_3148	HSCE17_3148	F				foot (tissue letter absent from the code); run ERR10687777
+HSCE17_3149	HSCE17_3149	F				foot (tissue letter absent from the code); run ERR10687776
+HSCE17_3150	HSCE17_3150	F				foot (tissue letter absent from the code); run ERR10687769
+HSCE17_3151	HSCE17_3151	F				foot (tissue letter absent from the code); run ERR10687774
+MOCE18_1281	MOCE18_1281	F				foot (tissue letter absent from the code); run ERR10692052
+MOCE18_1282	MOCE18_1282	F				foot (tissue letter absent from the code); run ERR10692046
+MOCE18_1283	MOCE18_1283	F				foot (tissue letter absent from the code); run ERR10692069
+MOCE18_1284	MOCE18_1284	F				foot (tissue letter absent from the code); run ERR10692054
+MOCE18_1285	MOCE18_1285	F				foot (tissue letter absent from the code); run ERR10692048
+MOCE18_1286	MOCE18_1286	F				foot (tissue letter absent from the code); run ERR10692060
+MOCE18_1287	MOCE18_1287	F				foot (tissue letter absent from the code); run ERR10692057
+BNg14	ENCE16_BNg14		E	EN	2016	renamed; Noia (Spain), 2016; tissue unknown (provider to check notebooks); run ERR10682380
