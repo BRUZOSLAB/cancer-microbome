@@ -1,0 +1,44 @@
+# Sequence data and alignments
+*.fastq
+*.fq
+*.fastq.gz
+*.fq.gz
+*.fa.gz
+*.fna.gz
+*.bam
+*.bai
+*.cram
+*.crai
+*.sam
+*.paf
+*.gz
+*.bz2
+*.tar
+*.zip
+
+# Run outputs
+logs/
+work/
+db/
+tmp/
+units/
+.previous/
+*.log
+*.out
+*.err
+*.done
+slurm-*.out
+.nextflow*
+*.k2d
+*.fmi
+
+# Python and editors
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+
+# Local overrides
+read-level/config/paths.local.env
