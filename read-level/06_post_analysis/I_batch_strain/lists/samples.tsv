@@ -1,0 +1,55 @@
+sample_code	group	lane	country_name	location_name	sampling_year	tissue_name	disease_status	dna_prep	Brevundimonas_reads	Agrobacterium_reads
+ASCE17_1986F	batch	HTH7TDSXY:4	Germany	Sylt	2017	foot	healthy	native	3904	4609
+EACE18_311F	batch	HNTVHDSXY:2	Spain	Combarro	2018	foot	healthy	native	23946	6040
+ECCE18_74M	batch	HTH7TDSXY:4	Spain	Carril	2018	mantle	healthy	native	3153	4436
+ECCE18_75M	batch	HNN5MDSXY:1	Spain	Carril	2018	mantle	healthy	native	9736	7214
+ECCE18_80M	batch	HNN5MDSXY:1	Spain	Carril	2018	mantle	healthy	native	11951	8868
+EECE18_924M	batch	HNTVHDSXY:2	Spain	Espasante	2018	mantle	healthy	native	21342	6326
+EECE18_926M	batch	HNTVHDSXY:2	Spain	Espasante	2018	mantle	healthy	native	24531	6549
+EGCE18_982F	batch	HNTVHDSXY:2	Spain	Grove	2018	foot	healthy	native	60781	15240
+EGCE18_983F	batch	HNTVHDSXY:2	Spain	Grove	2018	foot	healthy	native	21520	6063
+EICE18_873M	batch	HNTVHDSXY:2	Spain	Camarinas	2018	mantle	healthy	native	22765	5342
+EICE18_877M	batch	HNTVHDSXY:2	Spain	Camarinas	2018	mantle	healthy	native	6050	2606
+EICE18_878M	batch	HTH7TDSXY:4	Spain	Camarinas	2018	mantle	healthy	native	4428	6476
+EICE18_972F	batch	HTH7TDSXY:4	Spain	Camarinas	2018	foot	healthy	native	4228	6292
+ELCE18_208M	batch	HNTVHDSXY:2	Spain	Placeres	2018	mantle	healthy	native	27210	7400
+ELCE18_214M	batch	HTH7TDSXY:4	Spain	Placeres	2018	mantle	healthy	native	4967	5220
+ELCE18_215M	batch	HNTVHDSXY:2	Spain	Placeres	2018	mantle	healthy	native	21325	6455
+ENCE16_BNg14	batch	HMT73CCXX:1	Spain	Noia	2016	none	healthy	native	6796	0
+MOCE18_1280F	batch	HTH7TDSXY:4	Morocco	Oualidia	2018	foot	healthy	native	5102	6788
+NHCE17_1805F	batch	HNTVHDSXY:2	Norway	Hjeltefjorden	2017	foot	healthy	native	22955	6481
+NHCE17_1822M	batch	HNTVHDSXY:2	Norway	Hjeltefjorden	2017	mantle	healthy	native	13797	8103
+NHCE17_1823M	batch	HNTVHDSXY:2	Norway	Hjeltefjorden	2017	mantle	healthy	native	20343	6082
+PACE17_482M	batch	HNN5MDSXY:1	Portugal	Ria Formosa (Algarve)	2017	mantle	healthy	native	13754	9579
+PACE17_486M	batch	HNN5MDSXY:1	Portugal	Ria Formosa (Algarve)	2017	mantle	healthy	native	6789	5474
+PVCE17_1265M	batch	HNTVHDSXY:2	Portugal	Aveiro	2017	mantle	healthy	native	23476	5509
+UGCE17_2151F	batch	HNTVHDSXY:2	United Kingdom	Wales	2017	foot	healthy	native	30070	8632
+UGCE17_2156F	batch	HNTVHDSXY:2	United Kingdom	Wales	2017	foot	healthy	native	32067	7756
+UGCE17_2158F	batch	HNTVHDSXY:2	United Kingdom	Wales	2017	foot	healthy	native	33418	9404
+ASCE17_1987	nonbatch_top	HTGNLDSXY:1	Germany	Sylt	2017	foot	healthy	native	260	16
+EECE18_947A	nonbatch_top	HM2LKDSXX:4	Spain	Espasante	2018	adductor muscle	matched host	native	386	100
+EGCE18_978F	nonbatch_top	HTGTJDSXY:3	Spain	Grove	2018	foot	healthy	native	172	202
+EICE18_889F	nonbatch_top	HM2GJDSXX:1	Spain	Camarinas	2018	foot	matched host	native	311	218
+ENCE17_4511M-wga	nonbatch_top	HLYM5DSXX:4	Spain	Noia	2017	mantle	matched host	wga	281	683
+EOCE18_483M	nonbatch_top	HFW57DSXX:2	Spain	Barallobre	2018	mantle	unmatched host	native	52	153
+EPCE18_822F	nonbatch_top	HVTF7DSXX:2	Spain	Rio Anllons	2018	foot	healthy	native	15	158
+EUCE18_1003F	nonbatch_top	HVTF7DSXX:1	Spain	Muros	2018	foot	healthy	native	41	186
+EUCE18_985F	nonbatch_top	HTGTJDSXY:2	Spain	Muros	2018	foot	healthy	native	150	97
+EUCE18_988F	nonbatch_top	HTGTJDSXY:2	Spain	Muros	2018	foot	healthy	native	285	218
+EUCE18_990F	nonbatch_top	HTGTJDSXY:2	Spain	Muros	2018	foot	healthy	native	366	205
+EUCE18_994F	nonbatch_top	HT5YVDSXX:1	Spain	Muros	2018	foot	matched host	native	119	214
+FACE17_1603	nonbatch_top	HT7GCDSXY:2	France	Arcachon	2017	foot	healthy	native	283	21
+FACE17_1606	nonbatch_top	HTGNLDSXY:1	France	Arcachon	2017	foot	healthy	native	286	12
+ICCE19_431H-wga	nonbatch_top	HNL2MDSXX:2	Ireland	Cork	2019	haemolymph	tumor	wga	272	0
+MOCE18_1063F	nonbatch_top	HVT3NDSXX:3	Morocco	Oualidia	2018	foot	healthy	native	277	56
+MOCE18_1065F	nonbatch_top	HVNFLDSXX:2	Morocco	Oualidia	2018	foot	healthy	native	635	124
+MOCE18_1281	nonbatch_top	HTGNLDSXY:1	Morocco	Oualidia	2018	foot	healthy	native	540	42
+PVCE17_1272F	nonbatch_top	HT7GCDSXY:1	Portugal	Aveiro	2017	foot	healthy	native	348	40
+UDCE17_1095F	nonbatch_top	HTGTJDSXY:4	United Kingdom	Plymouth	2017	foot	healthy	native	282	0
+UGCE17_2106F-wga	nonbatch_top	HLYM5DSXX:4	United Kingdom	Wales	2017	foot	matched host	wga	0	148
+UGCE17_2333F	nonbatch_top	HM2KJDSXX:1	United Kingdom	Wales	2017	foot	matched host	native	503	97
+UTCE20_6043F	nonbatch_top	HTC5KDSXY:1	United Kingdom	Trag Mor	2020	foot	healthy	native	0	405
+RDCE17_CB22F	nonbatch_zero	HYT3WDSXY:2	Russia	Dalnye Zelentsy	2017	foot	healthy	native	0	0
+USCE20_6068F	nonbatch_zero	HTHYTDSXY:1	United Kingdom	Strollamus	2020	foot	healthy	native	0	0
+PACE17_686F	nonbatch_zero	HVTCJDSXX:2	Portugal	Ria Formosa (Algarve)	2017	foot	healthy	native	0	0
+EUCE18_989F	nonbatch_zero	HTGTJDSXY:2	Spain	Muros	2018	foot	healthy	native	0	0

@@ -1,0 +1,26 @@
+sample_code	country_name	location_name	sampling_year	cuti	staph	picked_for
+USCE20_6069F	United Kingdom	Strollamus	2020	9874	339	both
+PVCE17_1258F	Portugal	Aveiro	2017	1053	22	cuti
+HSCE17_1532F	Netherlands	Slikken van Viane	2017	945	122	cuti
+IXCE19_539F	Ireland	Wexford	2019	769	0	cuti
+ICCE19_359F_HC	Ireland	Cork	2019	749	142	both
+PACE17_425F	Portugal	Ria Formosa (Algarve)	2017	516	0	cuti
+IDCE19_607F	Ireland	Dublin	2019	484	149	both
+IXCE19_528F	Ireland	Wexford	2019	408	53	cuti
+ULCE20_6004F	United Kingdom	Loc Gair	2020	400	170	both
+UDCE17_1100F	United Kingdom	Plymouth	2017	366	0	cuti
+NHCE17_1804F	Norway	Hjeltefjorden	2017	358	56	cuti
+IWCE19_214F	Ireland	Westport	2019	311	53	cuti
+IXCE19_554F	Ireland	Wexford	2019	309	90	cuti
+ICCE19_471F	Ireland	Cork	2019	297	172	both
+ENCE17_3575F	Spain	Noia	2017	281	40	cuti
+UGCE17_2118F	United Kingdom	Wales	2017	139	1080	staph
+DNCE17_3650F	Denmark	Nykobing Mors	2017	28	771	staph
+FACE17_1577	France	Arcachon	2017	81	278	staph
+ITCE19_489F	Ireland	Inc Beach	2019	238	254	staph
+IWCE19_246F	Ireland	Westport	2019	151	215	staph
+NHCE19_3014F	Norway	Hjeltefjorden	2019	100	162	staph
+UTCE20_6021F	United Kingdom	Trag Mor	2020	47	153	staph
+ICCE19_469F	Ireland	Cork	2019	274	152	staph
+IWCE19_209F	Ireland	Westport	2019	50	140	staph
+FACE17_1576	France	Arcachon	2017	69	140	staph

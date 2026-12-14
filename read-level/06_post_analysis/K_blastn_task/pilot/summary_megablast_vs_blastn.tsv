@@ -1,0 +1,7 @@
+genus	detections	detections_with_blast_reads	confirmed_megablast	confirmed_blastn	reads	hit_megablast	hit_blastn	agree_megablast	agree_blastn
+Clostridium	70	5	0	0	95	16	75	0	0
+Colwellia	55	5	2	0	100	44	90	18	20
+Deinococcus	83	5	0	0	100	0	65	0	0
+Paraclostridium	71	5	0	0	100	1	3	0	0
+Spirochaeta	98	5	0	0	100	9	68	0	0
+Treponema	96	5	0	0	100	7	67	0	0

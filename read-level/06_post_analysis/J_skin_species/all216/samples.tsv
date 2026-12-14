@@ -1,0 +1,225 @@
+sample_code	country_name	location_name	sampling_year	flowcell	cuti_detected	staph_detected	cuti_kraken_reads	staph_kraken_reads
+ASCE17_1909F	Germany	Sylt	2017	HYGV2DSXX	True	False	102.0	
+ASCE17_1910F	Germany	Sylt	2017	HYGV2DSXX	True	False	58.0	
+ASCE17_1911F	Germany	Sylt	2017	HYFYFDSXX	True	True	47.0	12.0
+ASCE17_1912F	Germany	Sylt	2017	HYFYFDSXX	True	False	25.0	
+ASCE17_1913F	Germany	Sylt	2017	HYFYFDSXX	True	True	55.0	12.0
+ASCE17_1914F	Germany	Sylt	2017	HYFYFDSXX	True	True	75.0	22.0
+ASCE17_1915F	Germany	Sylt	2017	HYFYFDSXX	True	False	159.0	
+ASCE17_1940F	Germany	Sylt	2017	HYFYFDSXX	True	True	91.0	22.0
+ASCE17_1984	Germany	Sylt	2017	HTGNLDSXY	True	False	17.0	
+ASCE17_1985	Germany	Sylt	2017	HTGNLDSXY	True	True	115.0	14.0
+ASCE17_1987	Germany	Sylt	2017	HTGNLDSXY	True	False	59.0	
+ASCE17_1988	Germany	Sylt	2017	HTGNLDSXY	True	False	88.0	
+ASCE17_1989	Germany	Sylt	2017	HTGNLDSXY	True	False	42.0	
+DNCE17_3620F	Denmark	Nykobing Mors	2017	HYG73DSXX	True	False	14.0	
+DNCE17_3637F	Denmark	Nykobing Mors	2017	HY5YMDSXX	True	False	42.0	
+DNCE17_3646F	Denmark	Nykobing Mors	2017	HTGTJDSXY	True	False	14.0	
+DNCE19_2031F	Denmark	Nykobing Mors	2019	HTGNLDSXY	True	False	32.0	
+DNCE19_2032F	Denmark	Nykobing Mors	2019	HYGJVDSXX	True	False	18.0	
+DNCE19_2033F	Denmark	Nykobing Mors	2019	HTGNLDSXY	True	False	16.0	
+DNCE19_2034F	Denmark	Nykobing Mors	2019	HTGNLDSXY	True	True	37.0	21.0
+DNCE19_2036F	Denmark	Nykobing Mors	2019	HT7GCDSXY	True	True	62.0	15.0
+DNCE19_2037F	Denmark	Nykobing Mors	2019	HT7GCDSXY	True	True	72.0	11.0
+DNCE19_2038F	Denmark	Nykobing Mors	2019	HYGJVDSXX	True	False	20.0	
+DNCE19_2039F	Denmark	Nykobing Mors	2019	HT7GCDSXY	True	False	105.0	
+DNCE19_2040F	Denmark	Nykobing Mors	2019	HT7GCDSXY	True	False	25.0	
+DNCE19_2041F	Denmark	Nykobing Mors	2019	HYGJVDSXX	True	False	12.0	
+DVCE19_2002F	Denmark	Veno Limfjorden	2019	HYGJVDSXX	True	False	26.0	
+DVCE19_2004F	Denmark	Veno Limfjorden	2019	HTGNLDSXY	True	True	38.0	50.0
+DVCE19_2008F	Denmark	Veno Limfjorden	2019	HYGJVDSXX	True	False	74.0	
+DVCE19_2009F	Denmark	Veno Limfjorden	2019	HYGJVDSXX	True	True	43.0	11.0
+DVCE19_2010F	Denmark	Veno Limfjorden	2019	HYGJVDSXX	True	False	23.0	
+DVCE19_2011F	Denmark	Veno Limfjorden	2019	HTGNLDSXY	True	False	15.0	
+EBCE17_4571F	Spain	Pais Vasco	2017	HNN7CDSXY	True	False	20.0	
+EBCE17_4574F	Spain	Pais Vasco	2017	HT7GCDSXY	False	True		72.0
+EBCE17_4575F	Spain	Pais Vasco	2017	HT7GCDSXY	True	True	80.0	16.0
+EBCE17_4576F	Spain	Pais Vasco	2017	HT7GCDSXY	True	True	54.0	23.0
+ECCE18_73F	Spain	Carril	2018	HT7GCDSXY	True	False	20.0	
+EECE18_920F	Spain	Espasante	2018	HVT3CDSXX	True	False	53.0	
+EECE18_925F	Spain	Espasante	2018	HVT3CDSXX	True	False	40.0	
+EICE18_865F	Spain	Camarinas	2018	HTGTJDSXY	True	False	146.0	
+EICE18_866F	Spain	Camarinas	2018	HTGTJDSXY	True	False	24.0	
+EICE18_883F	Spain	Camarinas	2018	HTGNLDSXY	True	False	49.0	
+EICE18_884F	Spain	Camarinas	2018	HTGNLDSXY	True	False	19.0	
+EICE18_972F	Spain	Camarinas	2018	HTH7TDSXY	True	False	361.0	
+ELCE18_234F	Spain	Placeres	2018	HTGTJDSXY	False	True		12.0
+EMCE18_243F	Spain	Moana	2018	HNN7CDSXY	True	True	18.0	28.0
+EMCE18_245F	Spain	Moana	2018	HNN7CDSXY	False	True		12.0
+EMCE18_246F	Spain	Moana	2018	HNN7CDSXY	True	False	10.0	
+EMCE18_248F	Spain	Moana	2018	HT7GCDSXY	True	False	20.0	
+EMCE18_266F	Spain	Moana	2018	HYHCLDSXX	True	False	73.0	
+EMCE18_268F	Spain	Moana	2018	HYG73DSXX	True	False	13.0	
+ENCE17_302F	Spain	Noia	2017	HVTCJDSXX	True	True	10.0	11.0
+ENCE17_304F	Spain	Noia	2017	HVT3CDSXX	True	False	15.0	
+ENCE17_306F	Spain	Noia	2017	HVTCJDSXX	True	False	13.0	
+ENCE17_308F	Spain	Noia	2017	HVTF7DSXX	True	False	22.0	
+ENCE17_3570F	Spain	Noia	2017	HTGTJDSXY	True	False	10.0	
+ENCE17_3571F	Spain	Noia	2017	HTGTJDSXY	True	False	13.0	
+ENCE17_3574F	Spain	Noia	2017	HTGTJDSXY	True	False	10.0	
+ENCE17_3575F	Spain	Noia	2017	HTGTJDSXY	True	True	204.0	14.0
+ENCE17_3577F	Spain	Noia	2017	HTGTJDSXY	True	False	20.0	
+ENCE17_3578F	Spain	Noia	2017	HTGTJDSXY	True	False	166.0	
+ENCE17_3581F	Spain	Noia	2017	HTGTJDSXY	True	False	18.0	
+EPCE18_499F	Spain	Rio Anllons	2018	HVTF7DSXX	True	False	14.0	
+EPCE18_831F	Spain	Rio Anllons	2018	HTGTJDSXY	True	False	98.0	
+EUCE18_1014F	Spain	Muros	2018	HVTF7DSXX	True	False	21.0	
+EUCE18_987F	Spain	Muros	2018	HTGTJDSXY	True	False	25.0	
+EUCE18_993F	Spain	Muros	2018	HTGTJDSXY	True	False	214.0	
+EYCE18_18F	Spain	Baiona	2018	HYG73DSXX	True	False	21.0	
+EYCE18_20F	Spain	Baiona	2018	HYHCLDSXX	True	True	29.0	31.0
+EYCE18_21F	Spain	Baiona	2018	HYG73DSXX	True	False	10.0	
+FACE17_1575	France	Arcachon	2017	HTGNLDSXY	True	True	29.0	15.0
+FACE17_1576	France	Arcachon	2017	HTGNLDSXY	True	True	51.0	37.0
+FACE17_1577	France	Arcachon	2017	HTGNLDSXY	True	True	54.0	38.0
+FACE17_1625F	France	Arcachon	2017	HVNFLDSXX	True	False	15.0	
+FACE17_1630F	France	Arcachon	2017	HVNFLDSXX	True	False	19.0	
+FACE17_1657F	France	Arcachon	2017	HVNFLDSXX	True	False	17.0	
+FRCE17_715F	France	Roscoff	2017	HT7GCDSXY	True	False	32.0	
+FRCE17_717F	France	Roscoff	2017	HT7GCDSXY	True	False	94.0	
+FRCE17_723F	France	Roscoff	2017	HT7GCDSXY	True	False	38.0	
+FRCE17_773F	France	Roscoff	2017	HYGV2DSXX	True	False	71.0	
+FRCE17_778F	France	Roscoff	2017	HY5YMDSXX	True	False	30.0	
+FRCE17_779F	France	Roscoff	2017	HY5YMDSXX	True	False	36.0	
+HSCE17_1532F	Netherlands	Slikken van Viane	2017	HNN7CDSXY	True	True	872.0	37.0
+HSCE17_3077F	Netherlands	Slikken van Viane	2017	HYG73DSXX	False	True		11.0
+HSCE17_3083F	Netherlands	Slikken van Viane	2017	HYG73DSXX	True	False	16.0	
+HSCE17_3092F	Netherlands	Slikken van Viane	2017	HY5YMDSXX	True	False	10.0	
+HSCE17_3093F	Netherlands	Slikken van Viane	2017	HY5YMDSXX	True	False	17.0	
+HSCE17_3095F	Netherlands	Slikken van Viane	2017	HY5YMDSXX	True	False	25.0	
+HSCE17_3096F	Netherlands	Slikken van Viane	2017	HY5YMDSXX	True	True	16.0	10.0
+HSCE17_3146	Netherlands	Slikken van Viane	2017	HTGNLDSXY	True	True	33.0	36.0
+HSCE17_3147	Netherlands	Slikken van Viane	2017	HTGNLDSXY	True	False	28.0	
+HSCE17_3148	Netherlands	Slikken van Viane	2017	HTGNLDSXY	True	False	36.0	
+HSCE17_3149	Netherlands	Slikken van Viane	2017	HTGNLDSXY	True	True	133.0	11.0
+HSCE17_3150	Netherlands	Slikken van Viane	2017	HTGNLDSXY	False	True		31.0
+ICCE19_357F	Ireland	Cork	2019	HY5YMDSXX	True	False	23.0	
+ICCE19_358F	Ireland	Cork	2019	HTGVKDSXY	True	True	48.0	43.0
+ICCE19_360F_HC	Ireland	Cork	2019	HT7GCDSXY	True	True	54.0	11.0
+ICCE19_361F	Ireland	Cork	2019	HTGVKDSXY	True	True	88.0	10.0
+ICCE19_362F	Ireland	Cork	2019	HTGVKDSXY	True	False	23.0	
+ICCE19_364F	Ireland	Cork	2019	HTGVKDSXY	True	False	11.0	
+ICCE19_365F	Ireland	Cork	2019	HTGVKDSXY	True	False	28.0	
+ICCE19_366F_HC	Ireland	Cork	2019	HTGVKDSXY	True	False	67.0	
+ICCE19_367F	Ireland	Cork	2019	HTGVKDSXY	True	False	45.0	
+ICCE19_368F_HC	Ireland	Cork	2019	HTGVKDSXY	True	True	79.0	15.0
+ICCE19_369F	Ireland	Cork	2019	HTGVKDSXY	True	True	154.0	21.0
+ICCE19_469F	Ireland	Cork	2019	HT3HHDSXY	True	False	144.0	
+ICCE19_471F	Ireland	Cork	2019	HT7YVDSXY	True	True	244.0	77.0
+IDCE19_602F	Ireland	Dublin	2019	HTGVKDSXY	True	False	32.0	
+IDCE19_610F	Ireland	Dublin	2019	HT7GCDSXY	True	False	56.0	
+IDCE19_611F	Ireland	Dublin	2019	HTGVKDSXY	True	False	23.0	
+IDCE19_612F	Ireland	Dublin	2019	HTGVKDSXY	True	False	39.0	
+IDCE19_620F	Ireland	Dublin	2019	HYGV2DSXX	True	False	49.0	
+IDCE19_621F	Ireland	Dublin	2019	HYGV2DSXX	True	True	113.0	63.0
+IDCE19_622F	Ireland	Dublin	2019	HYGV2DSXX	True	False	45.0	
+IDCE19_623F	Ireland	Dublin	2019	HYGV2DSXX	True	False	126.0	
+IDCE19_624F	Ireland	Dublin	2019	HYGV2DSXX	True	False	66.0	
+IDCE19_643F	Ireland	Dublin	2019	HY5YMDSXX	False	True		21.0
+IDCE19_644F	Ireland	Dublin	2019	HY5YMDSXX	True	False	53.0	
+IDCE19_645F	Ireland	Dublin	2019	HY5YMDSXX	True	False	41.0	
+ITCE19_478F	Ireland	Inc Beach	2019	HTGVKDSXY	True	False	37.0	
+ITCE19_486F	Ireland	Inc Beach	2019	HTGVKDSXY	True	True	89.0	62.0
+ITCE19_489F	Ireland	Inc Beach	2019	HTGVKDSXY	True	True	105.0	18.0
+IWCE19_209F	Ireland	Westport	2019	HTGVKDSXY	True	True	40.0	66.0
+IWCE19_211F	Ireland	Westport	2019	HTGVKDSXY	True	False	128.0	
+IWCE19_212F	Ireland	Westport	2019	HTGVKDSXY	True	False	14.0	
+IWCE19_214F	Ireland	Westport	2019	HTGVKDSXY	True	False	267.0	
+IWCE19_217F	Ireland	Westport	2019	HT7GCDSXY	True	False	92.0	
+IWCE19_220F	Ireland	Westport	2019	HTGVKDSXY	True	True	58.0	22.0
+IWCE19_221F	Ireland	Westport	2019	HTGVKDSXY	True	True	91.0	17.0
+IWCE19_225F	Ireland	Westport	2019	HT7GCDSXY	True	True	101.0	13.0
+IWCE19_243F	Ireland	Westport	2019	HYGV2DSXX	True	False	56.0	
+IWCE19_244F	Ireland	Westport	2019	HYGV2DSXX	True	False	29.0	
+IWCE19_245F	Ireland	Westport	2019	HYGV2DSXX	True	True	47.0	10.0
+IWCE19_246F	Ireland	Westport	2019	HYGV2DSXX	True	True	67.0	31.0
+IWCE19_247F	Ireland	Westport	2019	HYGV2DSXX	True	False	40.0	
+IXCE19_528F	Ireland	Wexford	2019	HTGVKDSXY	True	True	379.0	23.0
+IXCE19_531F	Ireland	Wexford	2019	HTGVKDSXY	True	True	14.0	38.0
+IXCE19_536F	Ireland	Wexford	2019	HTGVKDSXY	True	False	12.0	
+IXCE19_537F	Ireland	Wexford	2019	HTGVKDSXY	False	True		13.0
+IXCE19_539F	Ireland	Wexford	2019	HTGVKDSXY	True	False	10.0	
+IXCE19_554F	Ireland	Wexford	2019	HT7YVDSXY	True	True	216.0	16.0
+IXCE19_586F	Ireland	Wexford	2019	HYGV2DSXX	True	True	35.0	13.0
+IXCE19_587F	Ireland	Wexford	2019	HY5YMDSXX	True	False	36.0	
+IXCE19_588F	Ireland	Wexford	2019	HY5YMDSXX	True	False	53.0	
+IXCE19_589F	Ireland	Wexford	2019	HY5YMDSXX	True	True	78.0	18.0
+IXCE19_590F	Ireland	Wexford	2019	HY5YMDSXX	True	True	83.0	10.0
+IXCE19_591F	Ireland	Wexford	2019	HY5YMDSXX	True	True	74.0	10.0
+IXCE19_593F	Ireland	Wexford	2019	HY5YMDSXX	True	True	52.0	50.0
+MOCE18_1061F	Morocco	Oualidia	2018	HVTCJDSXX	True	False	64.0	
+MOCE18_1062F	Morocco	Oualidia	2018	HVT3CDSXX	True	False	28.0	
+MOCE18_1066F	Morocco	Oualidia	2018	HVNFLDSXX	True	False	10.0	
+MOCE18_1069F	Morocco	Oualidia	2018	HVTCJDSXX	True	True	21.0	13.0
+MOCE18_1071F	Morocco	Oualidia	2018	HVT3NDSXX	True	False	10.0	
+MOCE18_1280F	Morocco	Oualidia	2018	HTH7TDSXY	True	False	104.0	
+MOCE18_1282	Morocco	Oualidia	2018	HT7GCDSXY	True	True	56.0	12.0
+MOCE18_1284	Morocco	Oualidia	2018	HTGNLDSXY	True	True	38.0	59.0
+MOCE18_1287	Morocco	Oualidia	2018	HT7GCDSXY	True	True	23.0	10.0
+NBCE19_4010F	Norway	Bodo	2019	HYGJVDSXX	True	False	24.0	
+NBCE19_4011F	Norway	Bodo	2019	HYGJVDSXX	True	True	116.0	16.0
+NHCE17_1804F	Norway	Hjeltefjorden	2017	HTGTJDSXY	True	False	321.0	
+NHCE19_3000F	Norway	Hjeltefjorden	2019	HYGJVDSXX	True	False	28.0	
+NHCE19_3001F	Norway	Hjeltefjorden	2019	HYGJVDSXX	True	False	38.0	
+NHCE19_3002F	Norway	Hjeltefjorden	2019	HYGJVDSXX	True	False	52.0	
+NHCE19_3004F	Norway	Hjeltefjorden	2019	HYGJVDSXX	True	True	18.0	11.0
+NHCE19_3005F	Norway	Hjeltefjorden	2019	HYGJVDSXX	True	False	26.0	
+NHCE19_3006F	Norway	Hjeltefjorden	2019	HYGJVDSXX	True	False	10.0	
+NHCE19_3007F	Norway	Hjeltefjorden	2019	HYGJVDSXX	True	False	20.0	
+NHCE19_3008F	Norway	Hjeltefjorden	2019	HYGJVDSXX	True	True	23.0	31.0
+NHCE19_3010F	Norway	Hjeltefjorden	2019	HTGNLDSXY	True	True	60.0	19.0
+NHCE19_3013F	Norway	Hjeltefjorden	2019	HTGNLDSXY	True	True	40.0	34.0
+NHCE19_3014F	Norway	Hjeltefjorden	2019	HTGNLDSXY	True	True	44.0	16.0
+PACE17_425F	Portugal	Ria Formosa (Algarve)	2017	HVT3CDSXX	True	False	410.0	
+PACE17_426F	Portugal	Ria Formosa (Algarve)	2017	HVT3CDSXX	True	False	28.0	
+PACE17_427F	Portugal	Ria Formosa (Algarve)	2017	HVTCJDSXX	True	False	27.0	
+PACE17_461F	Portugal	Ria Formosa (Algarve)	2017	HVT3CDSXX	True	False	41.0	
+PACE17_480F	Portugal	Ria Formosa (Algarve)	2017	HNVKFDSXY	True	False	87.0	
+PACE17_491F	Portugal	Ria Formosa (Algarve)	2017	HTGTJDSXY	True	False	22.0	
+PACE17_492F	Portugal	Ria Formosa (Algarve)	2017	HTGTJDSXY	True	False	115.0	
+PACE17_493F	Portugal	Ria Formosa (Algarve)	2017	HTGTJDSXY	True	False	23.0	
+PACE17_495F	Portugal	Ria Formosa (Algarve)	2017	HTGTJDSXY	True	False	42.0	
+PACE17_496F	Portugal	Ria Formosa (Algarve)	2017	HTGTJDSXY	True	True	78.0	11.0
+PACE17_498F	Portugal	Ria Formosa (Algarve)	2017	HTGTJDSXY	True	True	15.0	28.0
+PACE17_499F	Portugal	Ria Formosa (Algarve)	2017	HTGTJDSXY	True	False	10.0	
+PACE17_685F	Portugal	Ria Formosa (Algarve)	2017	HVT3CDSXX	True	False	10.0	
+PACE17_686F	Portugal	Ria Formosa (Algarve)	2017	HVTCJDSXX	True	True	30.0	25.0
+PVCE17_1258F	Portugal	Aveiro	2017	HTGTJDSXY	True	False	1002.0	
+PVCE17_1259F	Portugal	Aveiro	2017	HTGTJDSXY	True	False	70.0	
+PVCE17_1264F	Portugal	Aveiro	2017	HT7GCDSXY	True	True	24.0	21.0
+PVCE17_1267F	Portugal	Aveiro	2017	HT7GCDSXY	True	False	61.0	
+PVCE17_1280F	Portugal	Aveiro	2017	HYGJVDSXX	True	False	13.0	
+PVCE17_1282F	Portugal	Aveiro	2017	HYGJVDSXX	True	False	10.0	
+PVCE17_1296F	Portugal	Aveiro	2017	HVTCJDSXX	True	False	27.0	
+PVCE17_1297F	Portugal	Aveiro	2017	HVTCJDSXX	True	False	51.0	
+PVCE17_1323F	Portugal	Aveiro	2017	HYGV2DSXX	True	False	17.0	
+RDCE17_CB08F	Russia	Dalnye Zelentsy	2017	HYT3WDSXY	True	False	36.0	
+RDCE17_CB11F	Russia	Dalnye Zelentsy	2017	HYT3WDSXY	True	True	43.0	30.0
+RDCE17_CB12F	Russia	Dalnye Zelentsy	2017	HYT3WDSXY	True	False	34.0	
+RDCE17_CB13F	Russia	Dalnye Zelentsy	2017	HYT3WDSXY	True	False	31.0	
+RDCE17_CB14F	Russia	Dalnye Zelentsy	2017	HYT3WDSXY	True	False	31.0	
+RDCE17_CB16F	Russia	Dalnye Zelentsy	2017	HYT3WDSXY	True	False	25.0	
+RDCE17_CB17F	Russia	Dalnye Zelentsy	2017	HYT3WDSXY	True	True	25.0	70.0
+RDCE17_CB18F	Russia	Dalnye Zelentsy	2017	HYT3WDSXY	True	False	25.0	
+RDCE17_CB24F	Russia	Dalnye Zelentsy	2017	HYT3WDSXY	True	False	57.0	
+RDCE17_CB25F	Russia	Dalnye Zelentsy	2017	HYT3WDSXY	True	True	61.0	11.0
+UDCE17_1011F	United Kingdom	Plymouth	2017	HY5YMDSXX	True	False	43.0	
+UDCE17_1061F	United Kingdom	Plymouth	2017	HTGTJDSXY	True	False	62.0	
+UDCE17_1089F	United Kingdom	Plymouth	2017	HYG73DSXX	True	False	17.0	
+UDCE17_1100F	United Kingdom	Plymouth	2017	HTGTJDSXY	True	False	343.0	
+UGCE17_2102F	United Kingdom	Wales	2017	HYG73DSXX	False	True		10.0
+UGCE17_2118F	United Kingdom	Wales	2017	HT7GCDSXY	True	True	128.0	935.0
+UGCE17_2119F	United Kingdom	Wales	2017	HNN7CDSXY	True	False	14.0	
+UGCE17_2122F	United Kingdom	Wales	2017	HNN7CDSXY	True	False	15.0	
+UGCE17_2135F	United Kingdom	Wales	2017	HY5YMDSXX	True	False	12.0	
+UGCE17_2138F	United Kingdom	Wales	2017	HY5YMDSXX	True	True	50.0	35.0
+UGCE17_2144F	United Kingdom	Wales	2017	HVNFLDSXX	True	True	10.0	27.0
+UGCE17_2152F	United Kingdom	Wales	2017	HT7GCDSXY	True	True	22.0	16.0
+UGCE17_2153F	United Kingdom	Wales	2017	HT7GCDSXY	True	False	24.0	
+UGCE17_2159F	United Kingdom	Wales	2017	HT7GCDSXY	True	False	19.0	
+ULCE20_6004F	United Kingdom	Loc Gair	2020	HT3HHDSXY	True	True	356.0	77.0
+ULCE20_6009F	United Kingdom	Loc Gair	2020	HTC5KDSXY	True	False	112.0	
+USCE20_6068F	United Kingdom	Strollamus	2020	HTHYTDSXY	True	False	91.0	
+USCE20_6069F	United Kingdom	Strollamus	2020	HT7YVDSXY	True	True	9588.0	259.0
+UTCE20_6021F	United Kingdom	Trag Mor	2020	HTC5KDSXY	True	True	14.0	13.0
+UTCE20_6043F	United Kingdom	Trag Mor	2020	HTC5KDSXY	True	False	174.0	

@@ -1,0 +1,426 @@
+sample_code	genome	reads	median_identity	frac_ge_0.99	genus	species	genus0	share_of_genus	country_name	location_name	sampling_year	cuti	staph	picked_for
+USCE20_6069F	GB_GCA_020544305.1	2	0.9653805496828753	0.0	Staphylococcus	Staphylococcus taiwanensis	Staphylococcus	0.003952569169960474	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	GB_GCA_022647765.1	1	0.9090909090909091	0.0	Acidipropionibacterium	Acidipropionibacterium sp022647765	Acidipropionibacterium	0.2	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	GB_GCA_040062795.1	2	0.9602272727272727	0.5	Staphylococcus	Staphylococcus aureus_A	Staphylococcus	0.003952569169960474	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_000227295.1	63	0.9337748344370861	0.12698412698412698	Cutibacterium	Cutibacterium avidum	Cutibacterium	0.00339092523817213	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_000423445.1	4	0.9301948051948052	0.0	Acidipropionibacterium	Acidipropionibacterium thoenii	Acidipropionibacterium	0.8	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_000426605.1	3	0.9139072847682119	0.0	Propionibacterium	Propionibacterium acidifaciens	Propionibacterium	0.6	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_000940845.1	1	0.9735099337748344	0.0	Propionibacterium	Propionibacterium freudenreichii	Propionibacterium	0.2	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_001027105.1	50	1.0	0.96	Staphylococcus	Staphylococcus aureus	Staphylococcus	0.09881422924901186	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_001642025.1	225	1.0	0.6977777777777778	Cutibacterium	Cutibacterium namnetense	Cutibacterium	0.012110447279186178	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_002901705.1	4	0.9966887417218543	1.0	Staphylococcus	Staphylococcus lugdunensis	Staphylococcus	0.007905138339920948	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_002901825.1	2	0.9933774834437086	1.0	Mammaliicoccus	Mammaliicoccus sciuri	Mammaliicoccus	0.3333333333333333	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_002901845.1	13	0.9933774834437086	0.5384615384615384	Staphylococcus	Staphylococcus hominis	Staphylococcus	0.025691699604743084	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_002902285.1	2	0.9966887417218543	1.0	Staphylococcus	Staphylococcus simulans	Staphylococcus	0.003952569169960474	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_002902365.1	3	0.9735099337748344	0.3333333333333333	Staphylococcus	Staphylococcus cohnii	Staphylococcus	0.005928853754940711	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_002902525.1	4	0.925275482093664	0.0	Mammaliicoccus	Mammaliicoccus stepanovicii	Mammaliicoccus	0.6666666666666666	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_002902565.1	1	0.9072847682119205	0.0	Staphylococcus	Staphylococcus petrasii	Staphylococcus	0.001976284584980237	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_002902575.1	2	0.990066225165563	0.5	Staphylococcus	Staphylococcus croceilyticus	Staphylococcus	0.003952569169960474	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_003030305.1	17875	1.0	0.7438881118881119	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.9621077560686797	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_003491325.1	4	0.9768211920529801	0.25	Staphylococcus	Staphylococcus warneri_A	Staphylococcus	0.007905138339920948	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_003697915.1	1	0.9271523178807947	0.0	Staphylococcus	Staphylococcus pseudoxylosus	Staphylococcus	0.001976284584980237	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_006094395.1	2	1.0	1.0	Staphylococcus	Staphylococcus haemolyticus	Staphylococcus	0.003952569169960474	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_006742205.1	230	1.0	0.782608695652174	Staphylococcus	Staphylococcus epidermidis	Staphylococcus	0.45454545454545453	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_008326345.1	238	0.9933774834437086	0.5168067226890757	Cutibacterium	Cutibacterium modestum	Cutibacterium	0.01281016201087249	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_009696315.1	97	0.9315068493150684	0.010309278350515464	Cutibacterium	Cutibacterium porci	Cutibacterium	0.005220948382582485	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_015594545.1	1	0.9602649006622517	0.0	Staphylococcus	Staphylococcus durrellii	Staphylococcus	0.001976284584980237	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_022346615.1	2	0.9312717770034844	0.0	Staphylococcus	Staphylococcus sp022346615	Staphylococcus	0.003952569169960474	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_026659735.1	1	0.9285714285714286	0.0	Staphylococcus	Staphylococcus sp943908435	Staphylococcus	0.001976284584980237	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_028021195.1	2	0.9834437086092715	0.0	Cutibacterium	Cutibacterium equinum	Cutibacterium	0.00010764842025943269	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_030525615.1	15	0.9252336448598131	0.0	Cutibacterium	Cutibacterium sp030525615	Cutibacterium	0.0008073631519457452	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_038789205.1	2	1.0	1.0	Staphylococcus	Staphylococcus hsinchuensis	Staphylococcus	0.003952569169960474	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_040739495.1	168	0.9933774834437086	0.6369047619047619	Staphylococcus	Staphylococcus capitis	Staphylococcus	0.33201581027667987	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_900097965.1	1	0.9470198675496688	0.0	Staphylococcus	Staphylococcus caeli	Staphylococcus	0.001976284584980237	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_900186975.1	64	0.9801324503311258	0.203125	Cutibacterium	Cutibacterium granulosum	Cutibacterium	0.003444749448301846	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_900458815.1	9	0.9529411764705882	0.2222222222222222	Staphylococcus	Staphylococcus saccharolyticus	Staphylococcus	0.017786561264822136	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_900636385.1	6	1.0	0.8333333333333334	Staphylococcus	Staphylococcus warneri	Staphylococcus	0.011857707509881422	United Kingdom	Strollamus	2020	9874	339	both
+USCE20_6069F	RS_GCF_963539965.1	1	0.9772727272727273	0.0	Propionibacterium	Propionibacterium sp963539965	Propionibacterium	0.2	United Kingdom	Strollamus	2020	9874	339	both
+PVCE17_1258F	GB_GCA_040062795.1	7	0.9491525423728814	0.0	Staphylococcus	Staphylococcus aureus_A	Staphylococcus	0.20588235294117646	Portugal	Aveiro	2017	1053	22	cuti
+PVCE17_1258F	RS_GCF_000227295.1	2	1.0	1.0	Cutibacterium	Cutibacterium avidum	Cutibacterium	0.0010621348911311736	Portugal	Aveiro	2017	1053	22	cuti
+PVCE17_1258F	RS_GCF_001642025.1	34	0.9867549668874173	0.4411764705882353	Cutibacterium	Cutibacterium namnetense	Cutibacterium	0.018056293149229952	Portugal	Aveiro	2017	1053	22	cuti
+PVCE17_1258F	RS_GCF_003030305.1	1801	0.9867549668874173	0.36590782898389784	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.9564524694636218	Portugal	Aveiro	2017	1053	22	cuti
+PVCE17_1258F	RS_GCF_003491325.1	2	0.9834437086092715	0.5	Staphylococcus	Staphylococcus warneri_A	Staphylococcus	0.058823529411764705	Portugal	Aveiro	2017	1053	22	cuti
+PVCE17_1258F	RS_GCF_006742205.1	13	0.9933774834437086	0.5384615384615384	Staphylococcus	Staphylococcus epidermidis	Staphylococcus	0.38235294117647056	Portugal	Aveiro	2017	1053	22	cuti
+PVCE17_1258F	RS_GCF_008326345.1	28	1.0	0.7142857142857143	Cutibacterium	Cutibacterium modestum	Cutibacterium	0.01486988847583643	Portugal	Aveiro	2017	1053	22	cuti
+PVCE17_1258F	RS_GCF_009696315.1	10	0.9434352026247038	0.0	Cutibacterium	Cutibacterium porci	Cutibacterium	0.0053106744556558685	Portugal	Aveiro	2017	1053	22	cuti
+PVCE17_1258F	RS_GCF_030525615.1	2	0.9933774834437086	0.5	Cutibacterium	Cutibacterium sp030525615	Cutibacterium	0.0010621348911311736	Portugal	Aveiro	2017	1053	22	cuti
+PVCE17_1258F	RS_GCF_040739495.1	8	1.0	0.75	Staphylococcus	Staphylococcus capitis	Staphylococcus	0.23529411764705882	Portugal	Aveiro	2017	1053	22	cuti
+PVCE17_1258F	RS_GCF_900097965.1	2	0.9111067503924647	0.0	Staphylococcus	Staphylococcus caeli	Staphylococcus	0.058823529411764705	Portugal	Aveiro	2017	1053	22	cuti
+PVCE17_1258F	RS_GCF_900186975.1	4	0.9668874172185431	0.0	Cutibacterium	Cutibacterium granulosum	Cutibacterium	0.002124269782262347	Portugal	Aveiro	2017	1053	22	cuti
+PVCE17_1258F	RS_GCF_900289195.1	1	0.9363636363636364	0.0	Propionibacterium	Propionibacterium ruminifibrarum	Propionibacterium	1.0	Portugal	Aveiro	2017	1053	22	cuti
+PVCE17_1258F	RS_GCF_900605005.1	2	0.9328154979265952	0.0	Cutibacterium	Cutibacterium timonense	Cutibacterium	0.0010621348911311736	Portugal	Aveiro	2017	1053	22	cuti
+PVCE17_1258F	RS_GCF_900636385.1	2	1.0	1.0	Staphylococcus	Staphylococcus warneri	Staphylococcus	0.058823529411764705	Portugal	Aveiro	2017	1053	22	cuti
+HSCE17_1532F	GB_GCA_020544305.1	2	0.9334543254688445	0.0	Staphylococcus	Staphylococcus taiwanensis	Staphylococcus	0.0273972602739726	Netherlands	Slikken van Viane	2017	945	122	cuti
+HSCE17_1532F	GB_GCA_040062795.1	12	0.946299049421093	0.0	Staphylococcus	Staphylococcus aureus_A	Staphylococcus	0.1643835616438356	Netherlands	Slikken van Viane	2017	945	122	cuti
+HSCE17_1532F	RS_GCF_000227295.1	2	0.9433157481198788	0.0	Cutibacterium	Cutibacterium avidum	Cutibacterium	0.001182033096926714	Netherlands	Slikken van Viane	2017	945	122	cuti
+HSCE17_1532F	RS_GCF_000423445.1	2	0.9649251900907531	0.0	Acidipropionibacterium	Acidipropionibacterium thoenii	Acidipropionibacterium	1.0	Netherlands	Slikken van Viane	2017	945	122	cuti
+HSCE17_1532F	RS_GCF_001027105.1	4	1.0	1.0	Staphylococcus	Staphylococcus aureus	Staphylococcus	0.0547945205479452	Netherlands	Slikken van Viane	2017	945	122	cuti
+HSCE17_1532F	RS_GCF_001500315.1	2	0.9933774834437086	0.5	Staphylococcus	Staphylococcus auricularis	Staphylococcus	0.0273972602739726	Netherlands	Slikken van Viane	2017	945	122	cuti
+HSCE17_1532F	RS_GCF_001642025.1	8	0.9891699447293731	0.5	Cutibacterium	Cutibacterium namnetense	Cutibacterium	0.004728132387706856	Netherlands	Slikken van Viane	2017	945	122	cuti
+HSCE17_1532F	RS_GCF_002902525.1	2	0.9194070080862533	0.0	Mammaliicoccus	Mammaliicoccus stepanovicii	Mammaliicoccus	1.0	Netherlands	Slikken van Viane	2017	945	122	cuti
+HSCE17_1532F	RS_GCF_003030305.1	1633	1.0	0.7979179424372321	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.9651300236406619	Netherlands	Slikken van Viane	2017	945	122	cuti
+HSCE17_1532F	RS_GCF_003666605.1	1	0.9080459770114943	0.0	Propionibacterium	Propionibacterium australiense	Propionibacterium	0.5	Netherlands	Slikken van Viane	2017	945	122	cuti
+HSCE17_1532F	RS_GCF_003697915.1	1	0.9403973509933775	0.0	Staphylococcus	Staphylococcus pseudoxylosus	Staphylococcus	0.0136986301369863	Netherlands	Slikken van Viane	2017	945	122	cuti
+HSCE17_1532F	RS_GCF_006742205.1	32	1.0	0.875	Staphylococcus	Staphylococcus epidermidis	Staphylococcus	0.4383561643835616	Netherlands	Slikken van Viane	2017	945	122	cuti
+HSCE17_1532F	RS_GCF_008326345.1	12	1.0	0.6666666666666666	Cutibacterium	Cutibacterium modestum	Cutibacterium	0.0070921985815602835	Netherlands	Slikken van Viane	2017	945	122	cuti
+HSCE17_1532F	RS_GCF_009696315.1	6	0.9438023241284519	0.0	Cutibacterium	Cutibacterium porci	Cutibacterium	0.0035460992907801418	Netherlands	Slikken van Viane	2017	945	122	cuti
+HSCE17_1532F	RS_GCF_014635045.1	5	0.9735099337748344	0.2	Staphylococcus	Staphylococcus nepalensis	Staphylococcus	0.0684931506849315	Netherlands	Slikken van Viane	2017	945	122	cuti
+HSCE17_1532F	RS_GCF_030525615.1	2	0.9139072847682119	0.0	Cutibacterium	Cutibacterium sp030525615	Cutibacterium	0.001182033096926714	Netherlands	Slikken van Viane	2017	945	122	cuti
+HSCE17_1532F	RS_GCF_040739495.1	8	0.990066225165563	0.5	Staphylococcus	Staphylococcus capitis	Staphylococcus	0.1095890410958904	Netherlands	Slikken van Viane	2017	945	122	cuti
+HSCE17_1532F	RS_GCF_900111365.1	1	0.9647058823529412	0.0	Propionibacterium	Propionibacterium cyclohexanicum	Propionibacterium	0.5	Netherlands	Slikken van Viane	2017	945	122	cuti
+HSCE17_1532F	RS_GCF_900186975.1	29	0.9867549668874173	0.4827586206896552	Cutibacterium	Cutibacterium granulosum	Cutibacterium	0.017139479905437353	Netherlands	Slikken van Viane	2017	945	122	cuti
+HSCE17_1532F	RS_GCF_900458815.1	4	0.9834437086092715	0.5	Staphylococcus	Staphylococcus saccharolyticus	Staphylococcus	0.0547945205479452	Netherlands	Slikken van Viane	2017	945	122	cuti
+HSCE17_1532F	RS_GCF_900636385.1	3	1.0	0.6666666666666666	Staphylococcus	Staphylococcus warneri	Staphylococcus	0.0410958904109589	Netherlands	Slikken van Viane	2017	945	122	cuti
+IXCE19_539F	GB_GCA_020544305.1	1	0.9042553191489362	0.0	Staphylococcus	Staphylococcus taiwanensis	Staphylococcus	0.058823529411764705	Ireland	Wexford	2019	769	0	cuti
+IXCE19_539F	GB_GCA_040062795.1	10	0.9484893146647015	0.0	Staphylococcus	Staphylococcus aureus_A	Staphylococcus	0.5882352941176471	Ireland	Wexford	2019	769	0	cuti
+IXCE19_539F	RS_GCF_002902525.1	3	0.9166666666666666	0.0	Mammaliicoccus	Mammaliicoccus stepanovicii	Mammaliicoccus	1.0	Ireland	Wexford	2019	769	0	cuti
+IXCE19_539F	RS_GCF_003030305.1	16	0.990066225165563	0.5	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.27586206896551724	Ireland	Wexford	2019	769	0	cuti
+IXCE19_539F	RS_GCF_006742205.1	2	0.9801324503311258	0.0	Staphylococcus	Staphylococcus epidermidis	Staphylococcus	0.11764705882352941	Ireland	Wexford	2019	769	0	cuti
+IXCE19_539F	RS_GCF_008326345.1	2	1.0	1.0	Cutibacterium	Cutibacterium modestum	Cutibacterium	0.034482758620689655	Ireland	Wexford	2019	769	0	cuti
+IXCE19_539F	RS_GCF_009696315.1	40	0.9279279279279279	0.0	Cutibacterium	Cutibacterium porci	Cutibacterium	0.6896551724137931	Ireland	Wexford	2019	769	0	cuti
+IXCE19_539F	RS_GCF_040739495.1	4	1.0	0.75	Staphylococcus	Staphylococcus capitis	Staphylococcus	0.23529411764705882	Ireland	Wexford	2019	769	0	cuti
+ICCE19_359F_HC	GB_GCA_020544305.1	5	0.9299999999999999	0.0	Staphylococcus	Staphylococcus taiwanensis	Staphylococcus	0.060240963855421686	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	GB_GCA_022647765.1	15	0.9382716049382716	0.13333333333333333	Acidipropionibacterium	Acidipropionibacterium sp022647765	Acidipropionibacterium	0.5555555555555556	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	GB_GCA_040062795.1	20	0.9464114832535886	0.05	Staphylococcus	Staphylococcus aureus_A	Staphylococcus	0.24096385542168675	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_000227295.1	3	0.9035087719298246	0.0	Cutibacterium	Cutibacterium avidum	Cutibacterium	0.0024410089503661514	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_000423445.1	8	0.9562732468475007	0.0	Acidipropionibacterium	Acidipropionibacterium thoenii	Acidipropionibacterium	0.2962962962962963	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_000940845.1	2	0.9635294117647059	0.0	Propionibacterium	Propionibacterium freudenreichii	Propionibacterium	0.08695652173913043	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_001441165.1	4	0.927710843373494	0.0	Acidipropionibacterium	Acidipropionibacterium acidipropionici	Acidipropionibacterium	0.14814814814814814	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_001642025.1	11	0.98	0.45454545454545453	Cutibacterium	Cutibacterium namnetense	Cutibacterium	0.008950366151342554	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_002901845.1	12	0.9866666666666667	0.16666666666666666	Staphylococcus	Staphylococcus hominis	Staphylococcus	0.14457831325301204	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_002902525.1	5	0.9236641221374046	0.0	Mammaliicoccus	Mammaliicoccus stepanovicii	Mammaliicoccus	0.5555555555555556	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_003030305.1	770	0.9933774834437086	0.6727272727272727	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.6265256305939788	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_003491325.1	1	0.9	0.0	Staphylococcus	Staphylococcus warneri_A	Staphylococcus	0.012048192771084338	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_003666605.1	1	0.9107142857142857	0.0	Propionibacterium	Propionibacterium australiense	Propionibacterium	0.043478260869565216	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_003697915.1	1	0.9343065693430657	0.0	Staphylococcus	Staphylococcus pseudoxylosus	Staphylococcus	0.012048192771084338	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_006742205.1	20	0.993355408388521	0.65	Staphylococcus	Staphylococcus epidermidis	Staphylococcus	0.24096385542168675	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_008326345.1	254	1.0	0.9094488188976378	Cutibacterium	Cutibacterium modestum	Cutibacterium	0.20667209113100082	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_009696315.1	175	0.9370629370629371	0.04	Cutibacterium	Cutibacterium porci	Cutibacterium	0.14239218877135884	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_020883535.1	1	0.9026548672566371	0.0	Staphylococcus	Staphylococcus ratti	Staphylococcus	0.012048192771084338	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_022346615.1	1	0.9444444444444444	0.0	Staphylococcus	Staphylococcus sp022346615	Staphylococcus	0.012048192771084338	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_022815905.2	2	0.990066225165563	0.5	Staphylococcus	Staphylococcus sp022815905	Staphylococcus	0.024096385542168676	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_025561425.1	4	0.9431818181818182	0.0	Mammaliicoccus	Mammaliicoccus sciuri_A	Mammaliicoccus	0.4444444444444444	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_028021195.1	9	0.9204545454545454	0.0	Cutibacterium	Cutibacterium equinum	Cutibacterium	0.007323026851098454	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_029024965.1	2	0.9833333333333334	0.0	Staphylococcus	Staphylococcus equorum	Staphylococcus	0.024096385542168676	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_030525615.1	1	0.98	0.0	Cutibacterium	Cutibacterium sp030525615	Cutibacterium	0.0008136696501220504	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_038789205.1	4	0.9933333333333333	1.0	Staphylococcus	Staphylococcus hsinchuensis	Staphylococcus	0.04819277108433735	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_040739495.1	6	0.9866666666666667	0.3333333333333333	Staphylococcus	Staphylococcus capitis	Staphylococcus	0.07228915662650602	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_900111365.1	20	0.9186046511627907	0.0	Propionibacterium	Propionibacterium cyclohexanicum	Propionibacterium	0.8695652173913043	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_900183575.1	4	0.9441375623663578	0.0	Staphylococcus	Staphylococcus cornubiensis	Staphylococcus	0.04819277108433735	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_900186975.1	6	0.9933333333333334	0.5	Cutibacterium	Cutibacterium granulosum	Cutibacterium	0.004882017900732303	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_900458815.1	2	1.0	1.0	Staphylococcus	Staphylococcus saccharolyticus	Staphylococcus	0.024096385542168676	Ireland	Cork	2019	749	142	both
+ICCE19_359F_HC	RS_GCF_900636385.1	2	1.0	1.0	Staphylococcus	Staphylococcus warneri	Staphylococcus	0.024096385542168676	Ireland	Cork	2019	749	142	both
+PACE17_425F	GB_GCA_020544305.1	1	0.9024390243902439	0.0	Staphylococcus	Staphylococcus taiwanensis	Staphylococcus	0.05	Portugal	Ria Formosa (Algarve)	2017	516	0	cuti
+PACE17_425F	GB_GCA_040062795.1	1	0.9469026548672567	0.0	Staphylococcus	Staphylococcus aureus_A	Staphylococcus	0.05	Portugal	Ria Formosa (Algarve)	2017	516	0	cuti
+PACE17_425F	RS_GCF_000010125.1	2	1.0	1.0	Staphylococcus	Staphylococcus saprophyticus	Staphylococcus	0.1	Portugal	Ria Formosa (Algarve)	2017	516	0	cuti
+PACE17_425F	RS_GCF_000227295.1	1	0.9122807017543859	0.0	Cutibacterium	Cutibacterium avidum	Cutibacterium	0.0012391573729863693	Portugal	Ria Formosa (Algarve)	2017	516	0	cuti
+PACE17_425F	RS_GCF_001642025.1	10	0.9666666666666667	0.3	Cutibacterium	Cutibacterium namnetense	Cutibacterium	0.012391573729863693	Portugal	Ria Formosa (Algarve)	2017	516	0	cuti
+PACE17_425F	RS_GCF_002901845.1	4	0.9866666666666667	0.25	Staphylococcus	Staphylococcus hominis	Staphylococcus	0.2	Portugal	Ria Formosa (Algarve)	2017	516	0	cuti
+PACE17_425F	RS_GCF_003030305.1	756	1.0	0.7301587301587301	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.9368029739776952	Portugal	Ria Formosa (Algarve)	2017	516	0	cuti
+PACE17_425F	RS_GCF_006742205.1	10	1.0	0.7	Staphylococcus	Staphylococcus epidermidis	Staphylococcus	0.5	Portugal	Ria Formosa (Algarve)	2017	516	0	cuti
+PACE17_425F	RS_GCF_008326345.1	20	1.0	0.65	Cutibacterium	Cutibacterium modestum	Cutibacterium	0.024783147459727387	Portugal	Ria Formosa (Algarve)	2017	516	0	cuti
+PACE17_425F	RS_GCF_009696315.1	11	0.9279279279279279	0.0	Cutibacterium	Cutibacterium porci	Cutibacterium	0.013630731102850062	Portugal	Ria Formosa (Algarve)	2017	516	0	cuti
+PACE17_425F	RS_GCF_017583065.1	2	1.0	1.0	Staphylococcus	Staphylococcus shinii	Staphylococcus	0.1	Portugal	Ria Formosa (Algarve)	2017	516	0	cuti
+PACE17_425F	RS_GCF_028021195.1	1	0.9223300970873787	0.0	Cutibacterium	Cutibacterium equinum	Cutibacterium	0.0012391573729863693	Portugal	Ria Formosa (Algarve)	2017	516	0	cuti
+PACE17_425F	RS_GCF_900186975.1	8	0.9833333333333334	0.125	Cutibacterium	Cutibacterium granulosum	Cutibacterium	0.009913258983890954	Portugal	Ria Formosa (Algarve)	2017	516	0	cuti
+IDCE19_607F	GB_GCA_020544305.1	2	0.9569852941176471	0.0	Staphylococcus	Staphylococcus taiwanensis	Staphylococcus	0.0030864197530864196	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	GB_GCA_040062795.1	71	0.9536423841059603	0.04225352112676056	Staphylococcus	Staphylococcus aureus_A	Staphylococcus	0.1095679012345679	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_000010125.1	4	0.945054945054945	0.0	Staphylococcus	Staphylococcus saprophyticus	Staphylococcus	0.006172839506172839	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_000940845.1	1	0.9375	0.0	Propionibacterium	Propionibacterium freudenreichii	Propionibacterium	0.3333333333333333	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_001431205.1	4	0.9154910950449656	0.0	Staphylococcus	Staphylococcus sp001431205	Staphylococcus	0.006172839506172839	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_001441165.1	1	0.921875	0.0	Acidipropionibacterium	Acidipropionibacterium acidipropionici	Acidipropionibacterium	1.0	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_001642025.1	2	0.9701986754966887	0.0	Cutibacterium	Cutibacterium namnetense	Cutibacterium	0.0003716090672612412	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_002901705.1	1	0.9294117647058824	0.0	Staphylococcus	Staphylococcus lugdunensis	Staphylococcus	0.0015432098765432098	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_002902235.1	5	0.9126984126984127	0.0	Staphylococcus	Staphylococcus ureilyticus	Staphylococcus	0.007716049382716049	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_002902345.1	2	0.9933774834437086	0.5	Staphylococcus	Staphylococcus arlettae	Staphylococcus	0.0030864197530864196	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_002902525.1	19	0.9207920792079208	0.0	Mammaliicoccus	Mammaliicoccus stepanovicii	Mammaliicoccus	0.9047619047619048	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_003012915.1	1	0.9518072289156626	0.0	Staphylococcus	Staphylococcus felis	Staphylococcus	0.0015432098765432098	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_003030305.1	114	0.9933774834437086	0.5263157894736842	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.021181716833890748	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_003043455.1	1	0.9126984126984127	0.0	Staphylococcus	Staphylococcus simulans_A	Staphylococcus	0.0015432098765432098	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_003491325.1	5	0.9344262295081968	0.2	Staphylococcus	Staphylococcus warneri_A	Staphylococcus	0.007716049382716049	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_003666605.1	2	0.9	0.0	Propionibacterium	Propionibacterium australiense	Propionibacterium	0.6666666666666666	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_003970575.1	2	0.9404761904761905	0.0	Mammaliicoccus	Mammaliicoccus fleurettii	Mammaliicoccus	0.09523809523809523	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_006742205.1	19	0.9801324503311258	0.42105263157894735	Staphylococcus	Staphylococcus epidermidis	Staphylococcus	0.029320987654320986	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_008326345.1	304	1.0	0.9605263157894737	Cutibacterium	Cutibacterium modestum	Cutibacterium	0.056484578223708656	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_009696315.1	4960	0.9492753623188406	0.07137096774193548	Cutibacterium	Cutibacterium porci	Cutibacterium	0.9215904868078781	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_010365305.1	2	0.9435483870967742	0.0	Staphylococcus	Staphylococcus sp010365305	Staphylococcus	0.0030864197530864196	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_025558585.1	35	0.9655172413793104	0.0	Staphylococcus	Staphylococcus sp025558585	Staphylococcus	0.05401234567901234	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_029024625.1	1	0.94	0.0	Staphylococcus	Staphylococcus chromogenes	Staphylococcus	0.0015432098765432098	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_900097965.1	2	1.0	1.0	Staphylococcus	Staphylococcus caeli	Staphylococcus	0.0030864197530864196	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_900183575.1	472	0.9557522123893806	0.0	Staphylococcus	Staphylococcus cornubiensis	Staphylococcus	0.7283950617283951	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_900186975.1	2	0.9777070063694268	0.5	Cutibacterium	Cutibacterium granulosum	Cutibacterium	0.0003716090672612412	Ireland	Dublin	2019	484	149	both
+IDCE19_607F	RS_GCF_900636385.1	21	0.9801324503311258	0.42857142857142855	Staphylococcus	Staphylococcus warneri	Staphylococcus	0.032407407407407406	Ireland	Dublin	2019	484	149	both
+IXCE19_528F	GB_GCA_020544305.1	2	0.9378048780487804	0.0	Staphylococcus	Staphylococcus taiwanensis	Staphylococcus	0.041666666666666664	Ireland	Wexford	2019	408	53	cuti
+IXCE19_528F	GB_GCA_040062795.1	1	0.9404761904761905	0.0	Staphylococcus	Staphylococcus aureus_A	Staphylococcus	0.020833333333333332	Ireland	Wexford	2019	408	53	cuti
+IXCE19_528F	RS_GCF_001027105.1	2	1.0	1.0	Staphylococcus	Staphylococcus aureus	Staphylococcus	0.041666666666666664	Ireland	Wexford	2019	408	53	cuti
+IXCE19_528F	RS_GCF_003030305.1	225	0.9933774834437086	0.5288888888888889	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.30160857908847183	Ireland	Wexford	2019	408	53	cuti
+IXCE19_528F	RS_GCF_006742205.1	4	0.9834437086092715	0.25	Staphylococcus	Staphylococcus epidermidis	Staphylococcus	0.08333333333333333	Ireland	Wexford	2019	408	53	cuti
+IXCE19_528F	RS_GCF_008326345.1	513	1.0	0.9259259259259259	Cutibacterium	Cutibacterium modestum	Cutibacterium	0.6876675603217158	Ireland	Wexford	2019	408	53	cuti
+IXCE19_528F	RS_GCF_009696315.1	2	0.9200978980708321	0.0	Cutibacterium	Cutibacterium porci	Cutibacterium	0.002680965147453083	Ireland	Wexford	2019	408	53	cuti
+IXCE19_528F	RS_GCF_029024945.1	2	0.9967105263157895	1.0	Staphylococcus	Staphylococcus succinus	Staphylococcus	0.041666666666666664	Ireland	Wexford	2019	408	53	cuti
+IXCE19_528F	RS_GCF_040739495.1	6	0.9966887417218543	0.8333333333333334	Staphylococcus	Staphylococcus capitis	Staphylococcus	0.125	Ireland	Wexford	2019	408	53	cuti
+IXCE19_528F	RS_GCF_900097965.1	2	0.9107142857142857	0.0	Staphylococcus	Staphylococcus caeli	Staphylococcus	0.041666666666666664	Ireland	Wexford	2019	408	53	cuti
+IXCE19_528F	RS_GCF_900186975.1	6	0.9834437086092715	0.0	Cutibacterium	Cutibacterium granulosum	Cutibacterium	0.00804289544235925	Ireland	Wexford	2019	408	53	cuti
+IXCE19_528F	RS_GCF_900636385.1	29	1.0	0.6551724137931034	Staphylococcus	Staphylococcus warneri	Staphylococcus	0.6041666666666666	Ireland	Wexford	2019	408	53	cuti
+ULCE20_6004F	GB_GCA_020544305.1	2	0.9700946643717728	0.0	Staphylococcus	Staphylococcus taiwanensis	Staphylococcus	0.013793103448275862	United Kingdom	Loc Gair	2020	400	170	both
+ULCE20_6004F	GB_GCA_040062795.1	4	0.9933774834437086	0.75	Staphylococcus	Staphylococcus aureus_A	Staphylococcus	0.027586206896551724	United Kingdom	Loc Gair	2020	400	170	both
+ULCE20_6004F	RS_GCF_000227295.1	5	0.9933774834437086	0.6	Cutibacterium	Cutibacterium avidum	Cutibacterium	0.006570302233902759	United Kingdom	Loc Gair	2020	400	170	both
+ULCE20_6004F	RS_GCF_001027105.1	2	1.0	1.0	Staphylococcus	Staphylococcus aureus	Staphylococcus	0.013793103448275862	United Kingdom	Loc Gair	2020	400	170	both
+ULCE20_6004F	RS_GCF_001642025.1	10	1.0	1.0	Cutibacterium	Cutibacterium namnetense	Cutibacterium	0.013140604467805518	United Kingdom	Loc Gair	2020	400	170	both
+ULCE20_6004F	RS_GCF_002732165.1	8	0.9834437086092715	0.375	Staphylococcus	Staphylococcus xylosus	Staphylococcus	0.05517241379310345	United Kingdom	Loc Gair	2020	400	170	both
+ULCE20_6004F	RS_GCF_002901845.1	10	0.9867549668874173	0.4	Staphylococcus	Staphylococcus hominis	Staphylococcus	0.06896551724137931	United Kingdom	Loc Gair	2020	400	170	both
+ULCE20_6004F	RS_GCF_002902235.1	2	1.0	1.0	Staphylococcus	Staphylococcus ureilyticus	Staphylococcus	0.013793103448275862	United Kingdom	Loc Gair	2020	400	170	both
+ULCE20_6004F	RS_GCF_002902365.1	2	0.9966887417218543	1.0	Staphylococcus	Staphylococcus cohnii	Staphylococcus	0.013793103448275862	United Kingdom	Loc Gair	2020	400	170	both
+ULCE20_6004F	RS_GCF_002902725.1	2	0.9801324503311258	0.5	Staphylococcus	Staphylococcus caprae	Staphylococcus	0.013793103448275862	United Kingdom	Loc Gair	2020	400	170	both
+ULCE20_6004F	RS_GCF_003030305.1	677	1.0	0.8183161004431314	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.8896189224704336	United Kingdom	Loc Gair	2020	400	170	both
+ULCE20_6004F	RS_GCF_003491325.1	4	0.9867549668874172	0.5	Staphylococcus	Staphylococcus warneri_A	Staphylococcus	0.027586206896551724	United Kingdom	Loc Gair	2020	400	170	both
+ULCE20_6004F	RS_GCF_003970495.1	6	0.9867549668874172	0.5	Staphylococcus	Staphylococcus pasteuri	Staphylococcus	0.041379310344827586	United Kingdom	Loc Gair	2020	400	170	both
+ULCE20_6004F	RS_GCF_006742205.1	67	0.9933774834437086	0.7014925373134329	Staphylococcus	Staphylococcus epidermidis	Staphylococcus	0.46206896551724136	United Kingdom	Loc Gair	2020	400	170	both
+ULCE20_6004F	RS_GCF_008326345.1	4	0.9536423841059603	0.0	Cutibacterium	Cutibacterium modestum	Cutibacterium	0.005256241787122208	United Kingdom	Loc Gair	2020	400	170	both
+ULCE20_6004F	RS_GCF_009696315.1	63	0.9517241379310345	0.047619047619047616	Cutibacterium	Cutibacterium porci	Cutibacterium	0.08278580814717477	United Kingdom	Loc Gair	2020	400	170	both
+ULCE20_6004F	RS_GCF_010365305.1	2	0.9323863636363636	0.0	Staphylococcus	Staphylococcus sp010365305	Staphylococcus	0.013793103448275862	United Kingdom	Loc Gair	2020	400	170	both
+ULCE20_6004F	RS_GCF_026659735.1	2	0.9668874172185431	0.0	Staphylococcus	Staphylococcus sp943908435	Staphylococcus	0.013793103448275862	United Kingdom	Loc Gair	2020	400	170	both
+ULCE20_6004F	RS_GCF_029024965.1	2	1.0	1.0	Staphylococcus	Staphylococcus equorum	Staphylococcus	0.013793103448275862	United Kingdom	Loc Gair	2020	400	170	both
+ULCE20_6004F	RS_GCF_038789205.1	2	0.9565932333198179	0.0	Staphylococcus	Staphylococcus hsinchuensis	Staphylococcus	0.013793103448275862	United Kingdom	Loc Gair	2020	400	170	both
+ULCE20_6004F	RS_GCF_040739495.1	18	1.0	0.9444444444444444	Staphylococcus	Staphylococcus capitis	Staphylococcus	0.12413793103448276	United Kingdom	Loc Gair	2020	400	170	both
+ULCE20_6004F	RS_GCF_900183575.1	2	0.9306987056567594	0.0	Staphylococcus	Staphylococcus cornubiensis	Staphylococcus	0.013793103448275862	United Kingdom	Loc Gair	2020	400	170	both
+ULCE20_6004F	RS_GCF_900186975.1	2	0.984375	0.0	Cutibacterium	Cutibacterium granulosum	Cutibacterium	0.002628120893561104	United Kingdom	Loc Gair	2020	400	170	both
+ULCE20_6004F	RS_GCF_900636385.1	8	1.0	0.75	Staphylococcus	Staphylococcus warneri	Staphylococcus	0.05517241379310345	United Kingdom	Loc Gair	2020	400	170	both
+UDCE17_1100F	GB_GCA_040062795.1	14	0.9471941443011502	0.14285714285714285	Staphylococcus	Staphylococcus aureus_A	Staphylococcus	0.18181818181818182	United Kingdom	Plymouth	2017	366	0	cuti
+UDCE17_1100F	RS_GCF_000227295.1	2	0.9701986754966887	0.5	Cutibacterium	Cutibacterium avidum	Cutibacterium	0.0017467248908296944	United Kingdom	Plymouth	2017	366	0	cuti
+UDCE17_1100F	RS_GCF_000423445.1	1	0.9204545454545454	0.0	Acidipropionibacterium	Acidipropionibacterium thoenii	Acidipropionibacterium	1.0	United Kingdom	Plymouth	2017	366	0	cuti
+UDCE17_1100F	RS_GCF_000940845.1	1	0.925	0.0	Propionibacterium	Propionibacterium freudenreichii	Propionibacterium	0.5	United Kingdom	Plymouth	2017	366	0	cuti
+UDCE17_1100F	RS_GCF_001642025.1	1	0.9735099337748344	0.0	Cutibacterium	Cutibacterium namnetense	Cutibacterium	0.0008733624454148472	United Kingdom	Plymouth	2017	366	0	cuti
+UDCE17_1100F	RS_GCF_002902525.1	3	0.91	0.0	Mammaliicoccus	Mammaliicoccus stepanovicii	Mammaliicoccus	1.0	United Kingdom	Plymouth	2017	366	0	cuti
+UDCE17_1100F	RS_GCF_003030305.1	608	0.9867549668874173	0.4194078947368421	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.5310043668122271	United Kingdom	Plymouth	2017	366	0	cuti
+UDCE17_1100F	RS_GCF_003666605.1	1	0.9	0.0	Propionibacterium	Propionibacterium australiense	Propionibacterium	0.5	United Kingdom	Plymouth	2017	366	0	cuti
+UDCE17_1100F	RS_GCF_006742205.1	12	1.0	0.6666666666666666	Staphylococcus	Staphylococcus epidermidis	Staphylococcus	0.15584415584415584	United Kingdom	Plymouth	2017	366	0	cuti
+UDCE17_1100F	RS_GCF_008326345.1	26	0.9933774834437086	0.5384615384615384	Cutibacterium	Cutibacterium modestum	Cutibacterium	0.022707423580786028	United Kingdom	Plymouth	2017	366	0	cuti
+UDCE17_1100F	RS_GCF_009696315.1	504	0.9487172606268784	0.08134920634920635	Cutibacterium	Cutibacterium porci	Cutibacterium	0.440174672489083	United Kingdom	Plymouth	2017	366	0	cuti
+UDCE17_1100F	RS_GCF_022815905.2	1	0.9337748344370861	0.0	Staphylococcus	Staphylococcus sp022815905	Staphylococcus	0.012987012987012988	United Kingdom	Plymouth	2017	366	0	cuti
+UDCE17_1100F	RS_GCF_025558585.1	5	0.9658119658119658	0.0	Staphylococcus	Staphylococcus sp025558585	Staphylococcus	0.06493506493506493	United Kingdom	Plymouth	2017	366	0	cuti
+UDCE17_1100F	RS_GCF_028021195.1	2	0.9329465395772897	0.0	Cutibacterium	Cutibacterium equinum	Cutibacterium	0.0017467248908296944	United Kingdom	Plymouth	2017	366	0	cuti
+UDCE17_1100F	RS_GCF_900097965.1	4	0.9058572349339349	0.0	Staphylococcus	Staphylococcus caeli	Staphylococcus	0.05194805194805195	United Kingdom	Plymouth	2017	366	0	cuti
+UDCE17_1100F	RS_GCF_900183575.1	39	0.9444444444444444	0.0	Staphylococcus	Staphylococcus cornubiensis	Staphylococcus	0.5064935064935064	United Kingdom	Plymouth	2017	366	0	cuti
+UDCE17_1100F	RS_GCF_900186975.1	1	0.924812030075188	0.0	Cutibacterium	Cutibacterium granulosum	Cutibacterium	0.0008733624454148472	United Kingdom	Plymouth	2017	366	0	cuti
+UDCE17_1100F	RS_GCF_900605005.1	1	0.9655172413793104	0.0	Cutibacterium	Cutibacterium timonense	Cutibacterium	0.0008733624454148472	United Kingdom	Plymouth	2017	366	0	cuti
+UDCE17_1100F	RS_GCF_900636385.1	2	1.0	1.0	Staphylococcus	Staphylococcus warneri	Staphylococcus	0.025974025974025976	United Kingdom	Plymouth	2017	366	0	cuti
+NHCE17_1804F	GB_GCA_040062795.1	3	0.9735099337748344	0.0	Staphylococcus	Staphylococcus aureus_A	Staphylococcus	0.15	Norway	Hjeltefjorden	2017	358	56	cuti
+NHCE17_1804F	RS_GCF_000227295.1	3	0.9933774834437086	0.6666666666666666	Cutibacterium	Cutibacterium avidum	Cutibacterium	0.004580152671755725	Norway	Hjeltefjorden	2017	358	56	cuti
+NHCE17_1804F	RS_GCF_001642025.1	11	0.9933774834437086	0.6363636363636364	Cutibacterium	Cutibacterium namnetense	Cutibacterium	0.016793893129770993	Norway	Hjeltefjorden	2017	358	56	cuti
+NHCE17_1804F	RS_GCF_002902235.1	2	0.9966887417218543	1.0	Staphylococcus	Staphylococcus ureilyticus	Staphylococcus	0.1	Norway	Hjeltefjorden	2017	358	56	cuti
+NHCE17_1804F	RS_GCF_002902525.1	1	0.9178082191780822	0.0	Mammaliicoccus	Mammaliicoccus stepanovicii	Mammaliicoccus	1.0	Norway	Hjeltefjorden	2017	358	56	cuti
+NHCE17_1804F	RS_GCF_003030305.1	567	0.9867549668874173	0.3950617283950617	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.8656488549618321	Norway	Hjeltefjorden	2017	358	56	cuti
+NHCE17_1804F	RS_GCF_008326345.1	8	0.990066225165563	0.5	Cutibacterium	Cutibacterium modestum	Cutibacterium	0.012213740458015267	Norway	Hjeltefjorden	2017	358	56	cuti
+NHCE17_1804F	RS_GCF_009696315.1	64	0.937155388471178	0.0625	Cutibacterium	Cutibacterium porci	Cutibacterium	0.09770992366412214	Norway	Hjeltefjorden	2017	358	56	cuti
+NHCE17_1804F	RS_GCF_025561445.1	1	0.9204545454545454	0.0	Staphylococcus	Staphylococcus simulans_B	Staphylococcus	0.05	Norway	Hjeltefjorden	2017	358	56	cuti
+NHCE17_1804F	RS_GCF_040739495.1	2	0.9735099337748344	0.0	Staphylococcus	Staphylococcus capitis	Staphylococcus	0.1	Norway	Hjeltefjorden	2017	358	56	cuti
+NHCE17_1804F	RS_GCF_900183575.1	10	0.948440065681445	0.0	Staphylococcus	Staphylococcus cornubiensis	Staphylococcus	0.5	Norway	Hjeltefjorden	2017	358	56	cuti
+NHCE17_1804F	RS_GCF_900186975.1	2	0.9735099337748344	0.0	Cutibacterium	Cutibacterium granulosum	Cutibacterium	0.0030534351145038168	Norway	Hjeltefjorden	2017	358	56	cuti
+NHCE17_1804F	RS_GCF_900636385.1	2	0.9416160779985283	0.0	Staphylococcus	Staphylococcus warneri	Staphylococcus	0.1	Norway	Hjeltefjorden	2017	358	56	cuti
+IWCE19_214F	GB_GCA_020544305.1	3	0.946236559139785	0.0	Staphylococcus	Staphylococcus taiwanensis	Staphylococcus	0.13043478260869565	Ireland	Westport	2019	311	53	cuti
+IWCE19_214F	GB_GCA_040062795.1	2	0.9373201151263192	0.0	Staphylococcus	Staphylococcus aureus_A	Staphylococcus	0.08695652173913043	Ireland	Westport	2019	311	53	cuti
+IWCE19_214F	RS_GCF_000940845.1	1	0.9072847682119205	0.0	Propionibacterium	Propionibacterium freudenreichii	Propionibacterium	1.0	Ireland	Westport	2019	311	53	cuti
+IWCE19_214F	RS_GCF_003030305.1	127	0.9933774834437086	0.6062992125984252	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.19659442724458204	Ireland	Westport	2019	311	53	cuti
+IWCE19_214F	RS_GCF_003718735.1	1	0.9696969696969697	0.0	Staphylococcus	Staphylococcus debuckii	Staphylococcus	0.043478260869565216	Ireland	Westport	2019	311	53	cuti
+IWCE19_214F	RS_GCF_006742205.1	11	0.9801324503311258	0.2727272727272727	Staphylococcus	Staphylococcus epidermidis	Staphylococcus	0.4782608695652174	Ireland	Westport	2019	311	53	cuti
+IWCE19_214F	RS_GCF_008326345.1	383	1.0	0.9556135770234987	Cutibacterium	Cutibacterium modestum	Cutibacterium	0.5928792569659442	Ireland	Westport	2019	311	53	cuti
+IWCE19_214F	RS_GCF_009696315.1	136	0.946299049421093	0.014705882352941176	Cutibacterium	Cutibacterium porci	Cutibacterium	0.21052631578947367	Ireland	Westport	2019	311	53	cuti
+IWCE19_214F	RS_GCF_900183575.1	2	0.9039735099337749	0.0	Staphylococcus	Staphylococcus cornubiensis	Staphylococcus	0.08695652173913043	Ireland	Westport	2019	311	53	cuti
+IWCE19_214F	RS_GCF_900636385.1	4	1.0	0.75	Staphylococcus	Staphylococcus warneri	Staphylococcus	0.17391304347826086	Ireland	Westport	2019	311	53	cuti
+IXCE19_554F	GB_GCA_040062795.1	1	0.984251968503937	0.0	Staphylococcus	Staphylococcus aureus_A	Staphylococcus	0.02631578947368421	Ireland	Wexford	2019	309	90	cuti
+IXCE19_554F	RS_GCF_000227295.1	5	0.9339622641509434	0.0	Cutibacterium	Cutibacterium avidum	Cutibacterium	0.011337868480725623	Ireland	Wexford	2019	309	90	cuti
+IXCE19_554F	RS_GCF_000423445.1	1	0.9867549668874173	0.0	Acidipropionibacterium	Acidipropionibacterium thoenii	Acidipropionibacterium	1.0	Ireland	Wexford	2019	309	90	cuti
+IXCE19_554F	RS_GCF_001027105.1	2	1.0	1.0	Staphylococcus	Staphylococcus aureus	Staphylococcus	0.05263157894736842	Ireland	Wexford	2019	309	90	cuti
+IXCE19_554F	RS_GCF_001642025.1	14	1.0	0.9285714285714286	Cutibacterium	Cutibacterium namnetense	Cutibacterium	0.031746031746031744	Ireland	Wexford	2019	309	90	cuti
+IXCE19_554F	RS_GCF_002901845.1	10	0.9966887417218543	0.6	Staphylococcus	Staphylococcus hominis	Staphylococcus	0.2631578947368421	Ireland	Wexford	2019	309	90	cuti
+IXCE19_554F	RS_GCF_002902525.1	5	0.9279279279279279	0.0	Mammaliicoccus	Mammaliicoccus stepanovicii	Mammaliicoccus	1.0	Ireland	Wexford	2019	309	90	cuti
+IXCE19_554F	RS_GCF_003030305.1	401	1.0	0.8154613466334164	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.909297052154195	Ireland	Wexford	2019	309	90	cuti
+IXCE19_554F	RS_GCF_006742205.1	12	1.0	0.8333333333333334	Staphylococcus	Staphylococcus epidermidis	Staphylococcus	0.3157894736842105	Ireland	Wexford	2019	309	90	cuti
+IXCE19_554F	RS_GCF_008326345.1	2	0.9748502049826553	0.0	Cutibacterium	Cutibacterium modestum	Cutibacterium	0.0045351473922902496	Ireland	Wexford	2019	309	90	cuti
+IXCE19_554F	RS_GCF_009696315.1	11	0.9315068493150684	0.0	Cutibacterium	Cutibacterium porci	Cutibacterium	0.024943310657596373	Ireland	Wexford	2019	309	90	cuti
+IXCE19_554F	RS_GCF_010365305.1	1	0.912	0.0	Staphylococcus	Staphylococcus sp010365305	Staphylococcus	0.02631578947368421	Ireland	Wexford	2019	309	90	cuti
+IXCE19_554F	RS_GCF_040739495.1	4	0.990066225165563	0.5	Staphylococcus	Staphylococcus capitis	Staphylococcus	0.10526315789473684	Ireland	Wexford	2019	309	90	cuti
+IXCE19_554F	RS_GCF_900097965.1	1	0.9310344827586207	0.0	Staphylococcus	Staphylococcus caeli	Staphylococcus	0.02631578947368421	Ireland	Wexford	2019	309	90	cuti
+IXCE19_554F	RS_GCF_900183575.1	1	0.9148936170212766	0.0	Staphylococcus	Staphylococcus cornubiensis	Staphylococcus	0.02631578947368421	Ireland	Wexford	2019	309	90	cuti
+IXCE19_554F	RS_GCF_900186975.1	5	0.9933774834437086	0.6	Cutibacterium	Cutibacterium granulosum	Cutibacterium	0.011337868480725623	Ireland	Wexford	2019	309	90	cuti
+IXCE19_554F	RS_GCF_900605005.1	3	0.9867549668874173	0.3333333333333333	Cutibacterium	Cutibacterium timonense	Cutibacterium	0.006802721088435374	Ireland	Wexford	2019	309	90	cuti
+IXCE19_554F	RS_GCF_900636385.1	6	0.9966887417218543	0.6666666666666666	Staphylococcus	Staphylococcus warneri	Staphylococcus	0.15789473684210525	Ireland	Wexford	2019	309	90	cuti
+ICCE19_471F	GB_GCA_020544305.1	2	0.927766393442623	0.0	Staphylococcus	Staphylococcus taiwanensis	Staphylococcus	0.02	Ireland	Cork	2019	297	172	both
+ICCE19_471F	GB_GCA_040062795.1	2	0.990066225165563	0.5	Staphylococcus	Staphylococcus aureus_A	Staphylococcus	0.02	Ireland	Cork	2019	297	172	both
+ICCE19_471F	RS_GCF_000227295.1	2	0.9966887417218543	1.0	Cutibacterium	Cutibacterium avidum	Cutibacterium	0.004140786749482402	Ireland	Cork	2019	297	172	both
+ICCE19_471F	RS_GCF_001027105.1	4	0.990066225165563	0.5	Staphylococcus	Staphylococcus aureus	Staphylococcus	0.04	Ireland	Cork	2019	297	172	both
+ICCE19_471F	RS_GCF_001224225.1	1	0.9271523178807947	0.0	Staphylococcus	Staphylococcus borealis	Staphylococcus	0.01	Ireland	Cork	2019	297	172	both
+ICCE19_471F	RS_GCF_001642025.1	2	1.0	1.0	Cutibacterium	Cutibacterium namnetense	Cutibacterium	0.004140786749482402	Ireland	Cork	2019	297	172	both
+ICCE19_471F	RS_GCF_002901825.1	16	0.990066225165563	0.5	Mammaliicoccus	Mammaliicoccus sciuri	Mammaliicoccus	1.0	Ireland	Cork	2019	297	172	both
+ICCE19_471F	RS_GCF_002901845.1	59	1.0	0.7457627118644068	Staphylococcus	Staphylococcus hominis	Staphylococcus	0.59	Ireland	Cork	2019	297	172	both
+ICCE19_471F	RS_GCF_002902235.1	2	0.9867549668874173	0.0	Staphylococcus	Staphylococcus ureilyticus	Staphylococcus	0.02	Ireland	Cork	2019	297	172	both
+ICCE19_471F	RS_GCF_002902625.1	2	0.9603738236319275	0.0	Staphylococcus	Staphylococcus devriesei	Staphylococcus	0.02	Ireland	Cork	2019	297	172	both
+ICCE19_471F	RS_GCF_003030305.1	460	1.0	0.7652173913043478	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.9523809523809523	Ireland	Cork	2019	297	172	both
+ICCE19_471F	RS_GCF_006742205.1	10	0.9966887417218543	0.9	Staphylococcus	Staphylococcus epidermidis	Staphylococcus	0.1	Ireland	Cork	2019	297	172	both
+ICCE19_471F	RS_GCF_008326345.1	7	0.9867549668874173	0.42857142857142855	Cutibacterium	Cutibacterium modestum	Cutibacterium	0.014492753623188406	Ireland	Cork	2019	297	172	both
+ICCE19_471F	RS_GCF_009696315.1	8	0.9542791645440651	0.125	Cutibacterium	Cutibacterium porci	Cutibacterium	0.016563146997929608	Ireland	Cork	2019	297	172	both
+ICCE19_471F	RS_GCF_016238465.1	1	0.9922480620155039	1.0	Staphylococcus	Staphylococcus caledonicus	Staphylococcus	0.01	Ireland	Cork	2019	297	172	both
+ICCE19_471F	RS_GCF_028021195.1	2	0.9156728172817281	0.0	Cutibacterium	Cutibacterium equinum	Cutibacterium	0.004140786749482402	Ireland	Cork	2019	297	172	both
+ICCE19_471F	RS_GCF_040739495.1	13	1.0	0.7692307692307693	Staphylococcus	Staphylococcus capitis	Staphylococcus	0.13	Ireland	Cork	2019	297	172	both
+ICCE19_471F	RS_GCF_900097965.1	2	0.9595624385447394	0.0	Staphylococcus	Staphylococcus caeli	Staphylococcus	0.02	Ireland	Cork	2019	297	172	both
+ICCE19_471F	RS_GCF_900111365.1	2	0.9209020902090208	0.0	Propionibacterium	Propionibacterium cyclohexanicum	Propionibacterium	1.0	Ireland	Cork	2019	297	172	both
+ICCE19_471F	RS_GCF_900186975.1	2	0.9801324503311258	0.0	Cutibacterium	Cutibacterium granulosum	Cutibacterium	0.004140786749482402	Ireland	Cork	2019	297	172	both
+ICCE19_471F	RS_GCF_900636385.1	2	1.0	1.0	Staphylococcus	Staphylococcus warneri	Staphylococcus	0.02	Ireland	Cork	2019	297	172	both
+ENCE17_3575F	GB_GCA_020544305.1	2	0.9369775339602926	0.0	Staphylococcus	Staphylococcus taiwanensis	Staphylococcus	0.2222222222222222	Spain	Noia	2017	281	40	cuti
+ENCE17_3575F	RS_GCF_001642025.1	6	0.9966887417218543	0.6666666666666666	Cutibacterium	Cutibacterium namnetense	Cutibacterium	0.014319809069212411	Spain	Noia	2017	281	40	cuti
+ENCE17_3575F	RS_GCF_002901845.1	2	0.9966887417218543	1.0	Staphylococcus	Staphylococcus hominis	Staphylococcus	0.2222222222222222	Spain	Noia	2017	281	40	cuti
+ENCE17_3575F	RS_GCF_002902525.1	2	0.9068797941779028	0.0	Mammaliicoccus	Mammaliicoccus stepanovicii	Mammaliicoccus	1.0	Spain	Noia	2017	281	40	cuti
+ENCE17_3575F	RS_GCF_003030305.1	378	0.9933774834437086	0.5873015873015873	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.9021479713603818	Spain	Noia	2017	281	40	cuti
+ENCE17_3575F	RS_GCF_006742205.1	4	0.9933774834437086	0.75	Staphylococcus	Staphylococcus epidermidis	Staphylococcus	0.4444444444444444	Spain	Noia	2017	281	40	cuti
+ENCE17_3575F	RS_GCF_008326345.1	10	1.0	0.8	Cutibacterium	Cutibacterium modestum	Cutibacterium	0.02386634844868735	Spain	Noia	2017	281	40	cuti
+ENCE17_3575F	RS_GCF_009696315.1	22	0.9458959115561119	0.0	Cutibacterium	Cutibacterium porci	Cutibacterium	0.05250596658711217	Spain	Noia	2017	281	40	cuti
+ENCE17_3575F	RS_GCF_900097965.1	1	0.9108910891089109	0.0	Staphylococcus	Staphylococcus caeli	Staphylococcus	0.1111111111111111	Spain	Noia	2017	281	40	cuti
+ENCE17_3575F	RS_GCF_900186975.1	3	0.9933774834437086	0.6666666666666666	Cutibacterium	Cutibacterium granulosum	Cutibacterium	0.007159904534606206	Spain	Noia	2017	281	40	cuti
+UGCE17_2118F	GB_GCA_020544305.1	3	0.9278350515463918	0.0	Staphylococcus	Staphylococcus taiwanensis	Staphylococcus	0.0021321961620469083	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	GB_GCA_040062795.1	10	0.990066225165563	0.5	Staphylococcus	Staphylococcus aureus_A	Staphylococcus	0.007107320540156361	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_000010125.1	5	0.9933774834437086	1.0	Staphylococcus	Staphylococcus saprophyticus	Staphylococcus	0.0035536602700781805	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_000227295.1	2	0.9928571428571429	1.0	Cutibacterium	Cutibacterium avidum	Cutibacterium	0.0071174377224199285	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_000298075.1	11	0.9801324503311258	0.18181818181818182	Staphylococcus	Staphylococcus massiliensis	Staphylococcus	0.007818052594171997	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_001224225.1	2	0.9470198675496688	0.0	Staphylococcus	Staphylococcus borealis	Staphylococcus	0.0014214641080312722	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_001642025.1	4	0.9933774834437086	1.0	Cutibacterium	Cutibacterium namnetense	Cutibacterium	0.014234875444839857	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_002901845.1	2	0.9801324503311258	0.0	Staphylococcus	Staphylococcus hominis	Staphylococcus	0.0014214641080312722	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_002902365.1	2	0.9551127214170693	0.0	Staphylococcus	Staphylococcus cohnii	Staphylococcus	0.0014214641080312722	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_002902385.1	2	0.928222623586862	0.0	Staphylococcus	Staphylococcus intermedius	Staphylococcus	0.0014214641080312722	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_002902525.1	1	0.9316239316239316	0.0	Mammaliicoccus	Mammaliicoccus stepanovicii	Mammaliicoccus	0.2	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_002902625.1	2	0.9504330106979113	0.0	Staphylococcus	Staphylococcus devriesei	Staphylococcus	0.0014214641080312722	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_002902685.1	4	0.9828879729541982	0.25	Staphylococcus	Staphylococcus pettenkoferi	Staphylococcus	0.0028429282160625444	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_002902725.1	1	0.9867549668874173	0.0	Staphylococcus	Staphylococcus caprae	Staphylococcus	0.0007107320540156361	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_002902755.1	2	0.951479384746849	0.0	Mammaliicoccus	Mammaliicoccus lentus	Mammaliicoccus	0.4	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_003030305.1	89	0.9867549668874173	0.47191011235955055	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.3167259786476868	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_003491325.1	119	0.9735099337748344	0.18487394957983194	Staphylococcus	Staphylococcus warneri_A	Staphylococcus	0.0845771144278607	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_003970495.1	13	0.9496402877697842	0.0	Staphylococcus	Staphylococcus pasteuri	Staphylococcus	0.00923951670220327	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_003970575.1	2	0.9660653117150034	0.0	Mammaliicoccus	Mammaliicoccus fleurettii	Mammaliicoccus	0.4	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_006094395.1	8	0.9887640449438202	0.375	Staphylococcus	Staphylococcus haemolyticus	Staphylococcus	0.005685856432125089	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_006742205.1	45	0.9867549668874173	0.3111111111111111	Staphylococcus	Staphylococcus epidermidis	Staphylococcus	0.031982942430703626	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_008326345.1	149	1.0	0.8859060402684564	Cutibacterium	Cutibacterium modestum	Cutibacterium	0.5302491103202847	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_009696315.1	35	0.9403973509933775	0.05714285714285714	Cutibacterium	Cutibacterium porci	Cutibacterium	0.12455516014234876	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_016238445.1	2	0.9933774834437086	1.0	Staphylococcus	Staphylococcus canis	Staphylococcus	0.0014214641080312722	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_016238465.1	6	0.9660825974981604	0.0	Staphylococcus	Staphylococcus caledonicus	Staphylococcus	0.0042643923240938165	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_017583065.1	2	0.9694250170204866	0.0	Staphylococcus	Staphylococcus shinii	Staphylococcus	0.0014214641080312722	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_022815905.2	7	0.9801324503311258	0.2857142857142857	Staphylococcus	Staphylococcus sp022815905	Staphylococcus	0.004975124378109453	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_025558585.1	1	0.9649122807017544	0.0	Staphylococcus	Staphylococcus sp025558585	Staphylococcus	0.0007107320540156361	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_026659735.1	2	0.9635761589403974	0.0	Staphylococcus	Staphylococcus sp943908435	Staphylococcus	0.0014214641080312722	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_038789205.1	15	0.9933774834437086	0.6	Staphylococcus	Staphylococcus hsinchuensis	Staphylococcus	0.010660980810234541	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_040739495.1	4	0.9682741835059716	0.0	Staphylococcus	Staphylococcus capitis	Staphylococcus	0.0028429282160625444	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_900097965.1	2	0.9	0.0	Staphylococcus	Staphylococcus caeli	Staphylococcus	0.0014214641080312722	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_900183575.1	2	0.935032894736842	0.0	Staphylococcus	Staphylococcus cornubiensis	Staphylococcus	0.0014214641080312722	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_900186975.1	2	1.0	1.0	Cutibacterium	Cutibacterium granulosum	Cutibacterium	0.0071174377224199285	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_900636325.1	1	0.9305555555555556	0.0	Staphylococcus	Staphylococcus delphini	Staphylococcus	0.0007107320540156361	United Kingdom	Wales	2017	139	1080	staph
+UGCE17_2118F	RS_GCF_900636385.1	1134	0.9933774834437086	0.5564373897707231	Staphylococcus	Staphylococcus warneri	Staphylococcus	0.8059701492537313	United Kingdom	Wales	2017	139	1080	staph
+DNCE17_3650F	GB_GCA_040062795.1	6	0.9342925659472422	0.0	Staphylococcus	Staphylococcus aureus_A	Staphylococcus	0.09230769230769231	Denmark	Nykobing Mors	2017	28	771	staph
+DNCE17_3650F	RS_GCF_000236925.1	2	1.0	1.0	Staphylococcus	Staphylococcus argenteus	Staphylococcus	0.03076923076923077	Denmark	Nykobing Mors	2017	28	771	staph
+DNCE17_3650F	RS_GCF_001642025.1	3	0.9536423841059603	0.3333333333333333	Cutibacterium	Cutibacterium namnetense	Cutibacterium	0.019736842105263157	Denmark	Nykobing Mors	2017	28	771	staph
+DNCE17_3650F	RS_GCF_002901845.1	17	0.9933774834437086	0.5882352941176471	Staphylococcus	Staphylococcus hominis	Staphylococcus	0.26153846153846155	Denmark	Nykobing Mors	2017	28	771	staph
+DNCE17_3650F	RS_GCF_002902525.1	1	0.9006622516556292	0.0	Mammaliicoccus	Mammaliicoccus stepanovicii	Mammaliicoccus	1.0	Denmark	Nykobing Mors	2017	28	771	staph
+DNCE17_3650F	RS_GCF_003030305.1	47	0.9933774834437086	0.5957446808510638	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.3092105263157895	Denmark	Nykobing Mors	2017	28	771	staph
+DNCE17_3650F	RS_GCF_003970495.1	2	0.9933774834437086	1.0	Staphylococcus	Staphylococcus pasteuri	Staphylococcus	0.03076923076923077	Denmark	Nykobing Mors	2017	28	771	staph
+DNCE17_3650F	RS_GCF_006742205.1	29	0.9735099337748344	0.2413793103448276	Staphylococcus	Staphylococcus epidermidis	Staphylococcus	0.4461538461538462	Denmark	Nykobing Mors	2017	28	771	staph
+DNCE17_3650F	RS_GCF_009696315.1	101	0.9536423841059603	0.04950495049504951	Cutibacterium	Cutibacterium porci	Cutibacterium	0.6644736842105263	Denmark	Nykobing Mors	2017	28	771	staph
+DNCE17_3650F	RS_GCF_028021195.1	1	0.9682539682539683	0.0	Cutibacterium	Cutibacterium equinum	Cutibacterium	0.006578947368421052	Denmark	Nykobing Mors	2017	28	771	staph
+DNCE17_3650F	RS_GCF_040739495.1	4	0.990066225165563	0.5	Staphylococcus	Staphylococcus capitis	Staphylococcus	0.06153846153846154	Denmark	Nykobing Mors	2017	28	771	staph
+DNCE17_3650F	RS_GCF_900183575.1	5	0.9716981132075472	0.2	Staphylococcus	Staphylococcus cornubiensis	Staphylococcus	0.07692307692307693	Denmark	Nykobing Mors	2017	28	771	staph
+FACE17_1577	GB_GCA_020544305.1	1	0.9036144578313253	0.0	Staphylococcus	Staphylococcus taiwanensis	Staphylococcus	0.047619047619047616	France	Arcachon	2017	81	278	staph
+FACE17_1577	GB_GCA_040062795.1	5	0.9473684210526316	0.0	Staphylococcus	Staphylococcus aureus_A	Staphylococcus	0.23809523809523808	France	Arcachon	2017	81	278	staph
+FACE17_1577	RS_GCF_001500315.1	2	0.9966887417218543	1.0	Staphylococcus	Staphylococcus auricularis	Staphylococcus	0.09523809523809523	France	Arcachon	2017	81	278	staph
+FACE17_1577	RS_GCF_001642025.1	4	0.9966887417218543	1.0	Cutibacterium	Cutibacterium namnetense	Cutibacterium	0.024096385542168676	France	Arcachon	2017	81	278	staph
+FACE17_1577	RS_GCF_002901845.1	4	0.9966887417218543	1.0	Staphylococcus	Staphylococcus hominis	Staphylococcus	0.19047619047619047	France	Arcachon	2017	81	278	staph
+FACE17_1577	RS_GCF_002902525.1	1	0.9154929577464789	0.0	Mammaliicoccus	Mammaliicoccus stepanovicii	Mammaliicoccus	1.0	France	Arcachon	2017	81	278	staph
+FACE17_1577	RS_GCF_003030305.1	25	0.9933774834437086	0.52	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.15060240963855423	France	Arcachon	2017	81	278	staph
+FACE17_1577	RS_GCF_006742205.1	6	0.9867549668874173	0.3333333333333333	Staphylococcus	Staphylococcus epidermidis	Staphylococcus	0.2857142857142857	France	Arcachon	2017	81	278	staph
+FACE17_1577	RS_GCF_008326345.1	77	1.0	0.9090909090909091	Cutibacterium	Cutibacterium modestum	Cutibacterium	0.463855421686747	France	Arcachon	2017	81	278	staph
+FACE17_1577	RS_GCF_009696315.1	60	0.9279279279279279	0.016666666666666666	Cutibacterium	Cutibacterium porci	Cutibacterium	0.3614457831325301	France	Arcachon	2017	81	278	staph
+FACE17_1577	RS_GCF_900097965.1	1	0.9175257731958762	0.0	Staphylococcus	Staphylococcus caeli	Staphylococcus	0.047619047619047616	France	Arcachon	2017	81	278	staph
+FACE17_1577	RS_GCF_900111365.1	1	0.9210526315789473	0.0	Propionibacterium	Propionibacterium cyclohexanicum	Propionibacterium	0.5	France	Arcachon	2017	81	278	staph
+FACE17_1577	RS_GCF_900636385.1	2	0.9966887417218543	1.0	Staphylococcus	Staphylococcus warneri	Staphylococcus	0.09523809523809523	France	Arcachon	2017	81	278	staph
+FACE17_1577	RS_GCF_963539965.1	1	0.9156626506024097	0.0	Propionibacterium	Propionibacterium sp963539965	Propionibacterium	0.5	France	Arcachon	2017	81	278	staph
+ITCE19_489F	GB_GCA_020544305.1	3	0.9375	0.0	Staphylococcus	Staphylococcus taiwanensis	Staphylococcus	0.13043478260869565	Ireland	Inc Beach	2019	238	254	staph
+ITCE19_489F	GB_GCA_040062795.1	10	0.9456913499344692	0.0	Staphylococcus	Staphylococcus aureus_A	Staphylococcus	0.43478260869565216	Ireland	Inc Beach	2019	238	254	staph
+ITCE19_489F	RS_GCF_002902525.1	5	0.9191176470588235	0.0	Mammaliicoccus	Mammaliicoccus stepanovicii	Mammaliicoccus	1.0	Ireland	Inc Beach	2019	238	254	staph
+ITCE19_489F	RS_GCF_003030305.1	76	0.9867549668874173	0.4473684210526316	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.2835820895522388	Ireland	Inc Beach	2019	238	254	staph
+ITCE19_489F	RS_GCF_006742205.1	6	0.983509062391077	0.3333333333333333	Staphylococcus	Staphylococcus epidermidis	Staphylococcus	0.2608695652173913	Ireland	Inc Beach	2019	238	254	staph
+ITCE19_489F	RS_GCF_008326345.1	130	1.0	0.9230769230769231	Cutibacterium	Cutibacterium modestum	Cutibacterium	0.48507462686567165	Ireland	Inc Beach	2019	238	254	staph
+ITCE19_489F	RS_GCF_009696315.1	58	0.9337748344370861	0.0	Cutibacterium	Cutibacterium porci	Cutibacterium	0.21641791044776118	Ireland	Inc Beach	2019	238	254	staph
+ITCE19_489F	RS_GCF_900186975.1	4	0.9867549668874173	0.25	Cutibacterium	Cutibacterium granulosum	Cutibacterium	0.014925373134328358	Ireland	Inc Beach	2019	238	254	staph
+ITCE19_489F	RS_GCF_900636385.1	4	0.9867549668874172	0.5	Staphylococcus	Staphylococcus warneri	Staphylococcus	0.17391304347826086	Ireland	Inc Beach	2019	238	254	staph
+IWCE19_246F	GB_GCA_040062795.1	5	0.944954128440367	0.0	Staphylococcus	Staphylococcus aureus_A	Staphylococcus	0.4166666666666667	Ireland	Westport	2019	151	215	staph
+IWCE19_246F	RS_GCF_001642025.1	2	0.9966666666666666	1.0	Cutibacterium	Cutibacterium namnetense	Cutibacterium	0.012048192771084338	Ireland	Westport	2019	151	215	staph
+IWCE19_246F	RS_GCF_002901845.1	2	0.9966666666666666	1.0	Staphylococcus	Staphylococcus hominis	Staphylococcus	0.16666666666666666	Ireland	Westport	2019	151	215	staph
+IWCE19_246F	RS_GCF_002902525.1	2	0.928650705565245	0.0	Mammaliicoccus	Mammaliicoccus stepanovicii	Mammaliicoccus	1.0	Ireland	Westport	2019	151	215	staph
+IWCE19_246F	RS_GCF_003030305.1	131	1.0	0.8702290076335878	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.7891566265060241	Ireland	Westport	2019	151	215	staph
+IWCE19_246F	RS_GCF_006742205.1	2	0.98	0.0	Staphylococcus	Staphylococcus epidermidis	Staphylococcus	0.16666666666666666	Ireland	Westport	2019	151	215	staph
+IWCE19_246F	RS_GCF_009696315.1	29	0.9279279279279279	0.0	Cutibacterium	Cutibacterium porci	Cutibacterium	0.1746987951807229	Ireland	Westport	2019	151	215	staph
+IWCE19_246F	RS_GCF_017583065.1	1	0.9266666666666666	0.0	Staphylococcus	Staphylococcus shinii	Staphylococcus	0.08333333333333333	Ireland	Westport	2019	151	215	staph
+IWCE19_246F	RS_GCF_900186975.1	2	0.99	0.5	Cutibacterium	Cutibacterium granulosum	Cutibacterium	0.012048192771084338	Ireland	Westport	2019	151	215	staph
+IWCE19_246F	RS_GCF_900458815.1	2	0.9966666666666666	1.0	Staphylococcus	Staphylococcus saccharolyticus	Staphylococcus	0.16666666666666666	Ireland	Westport	2019	151	215	staph
+IWCE19_246F	RS_GCF_900605005.1	2	0.9319727891156462	0.0	Cutibacterium	Cutibacterium timonense	Cutibacterium	0.012048192771084338	Ireland	Westport	2019	151	215	staph
+NHCE19_3014F	GB_GCA_020544305.1	2	0.9387971698113208	0.0	Staphylococcus	Staphylococcus taiwanensis	Staphylococcus	0.0425531914893617	Norway	Hjeltefjorden	2019	100	162	staph
+NHCE19_3014F	GB_GCA_040062795.1	6	0.9609170824423854	0.0	Staphylococcus	Staphylococcus aureus_A	Staphylococcus	0.1276595744680851	Norway	Hjeltefjorden	2019	100	162	staph
+NHCE19_3014F	RS_GCF_000423445.1	1	0.9338842975206612	0.0	Acidipropionibacterium	Acidipropionibacterium thoenii	Acidipropionibacterium	0.5	Norway	Hjeltefjorden	2019	100	162	staph
+NHCE19_3014F	RS_GCF_000940845.1	1	0.9390243902439024	0.0	Propionibacterium	Propionibacterium freudenreichii	Propionibacterium	0.5	Norway	Hjeltefjorden	2019	100	162	staph
+NHCE19_3014F	RS_GCF_001441165.1	1	0.9006622516556292	0.0	Acidipropionibacterium	Acidipropionibacterium acidipropionici	Acidipropionibacterium	0.5	Norway	Hjeltefjorden	2019	100	162	staph
+NHCE19_3014F	RS_GCF_001618885.1	3	0.9166666666666666	0.0	Staphylococcus	Staphylococcus condimenti	Staphylococcus	0.06382978723404255	Norway	Hjeltefjorden	2019	100	162	staph
+NHCE19_3014F	RS_GCF_002902525.1	1	0.9327731092436975	0.0	Mammaliicoccus	Mammaliicoccus stepanovicii	Mammaliicoccus	1.0	Norway	Hjeltefjorden	2019	100	162	staph
+NHCE19_3014F	RS_GCF_003030305.1	53	1.0	0.7169811320754716	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.42063492063492064	Norway	Hjeltefjorden	2019	100	162	staph
+NHCE19_3014F	RS_GCF_003491325.1	2	0.9437086092715232	0.0	Staphylococcus	Staphylococcus warneri_A	Staphylococcus	0.0425531914893617	Norway	Hjeltefjorden	2019	100	162	staph
+NHCE19_3014F	RS_GCF_003718735.1	1	0.9583333333333334	0.0	Staphylococcus	Staphylococcus debuckii	Staphylococcus	0.02127659574468085	Norway	Hjeltefjorden	2019	100	162	staph
+NHCE19_3014F	RS_GCF_006094395.1	2	0.9867549668874172	0.5	Staphylococcus	Staphylococcus haemolyticus	Staphylococcus	0.0425531914893617	Norway	Hjeltefjorden	2019	100	162	staph
+NHCE19_3014F	RS_GCF_006742205.1	10	0.9933774834437086	0.7	Staphylococcus	Staphylococcus epidermidis	Staphylococcus	0.2127659574468085	Norway	Hjeltefjorden	2019	100	162	staph
+NHCE19_3014F	RS_GCF_008326345.1	34	1.0	0.9705882352941176	Cutibacterium	Cutibacterium modestum	Cutibacterium	0.2698412698412698	Norway	Hjeltefjorden	2019	100	162	staph
+NHCE19_3014F	RS_GCF_009696315.1	36	0.9569842738205365	0.08333333333333333	Cutibacterium	Cutibacterium porci	Cutibacterium	0.2857142857142857	Norway	Hjeltefjorden	2019	100	162	staph
+NHCE19_3014F	RS_GCF_025558585.1	4	0.9067193675889328	0.0	Staphylococcus	Staphylococcus sp025558585	Staphylococcus	0.0851063829787234	Norway	Hjeltefjorden	2019	100	162	staph
+NHCE19_3014F	RS_GCF_029024945.1	1	0.9156626506024097	0.0	Staphylococcus	Staphylococcus succinus	Staphylococcus	0.02127659574468085	Norway	Hjeltefjorden	2019	100	162	staph
+NHCE19_3014F	RS_GCF_029024965.1	2	0.9966887417218543	1.0	Staphylococcus	Staphylococcus equorum	Staphylococcus	0.0425531914893617	Norway	Hjeltefjorden	2019	100	162	staph
+NHCE19_3014F	RS_GCF_038789205.1	2	0.9370860927152318	0.0	Staphylococcus	Staphylococcus hsinchuensis	Staphylococcus	0.0425531914893617	Norway	Hjeltefjorden	2019	100	162	staph
+NHCE19_3014F	RS_GCF_900111365.1	1	0.9403973509933775	0.0	Propionibacterium	Propionibacterium cyclohexanicum	Propionibacterium	0.5	Norway	Hjeltefjorden	2019	100	162	staph
+NHCE19_3014F	RS_GCF_900186975.1	3	0.9933774834437086	1.0	Cutibacterium	Cutibacterium granulosum	Cutibacterium	0.023809523809523808	Norway	Hjeltefjorden	2019	100	162	staph
+NHCE19_3014F	RS_GCF_900636385.1	12	0.9966887417218543	0.8333333333333334	Staphylococcus	Staphylococcus warneri	Staphylococcus	0.2553191489361702	Norway	Hjeltefjorden	2019	100	162	staph
+UTCE20_6021F	GB_GCA_040062795.1	1	0.952755905511811	0.0	Staphylococcus	Staphylococcus aureus_A	Staphylococcus	0.3333333333333333	United Kingdom	Trag Mor	2020	47	153	staph
+UTCE20_6021F	RS_GCF_001027105.1	2	1.0	1.0	Staphylococcus	Staphylococcus aureus	Staphylococcus	0.6666666666666666	United Kingdom	Trag Mor	2020	47	153	staph
+UTCE20_6021F	RS_GCF_002902525.1	2	0.9320584278300981	0.0	Mammaliicoccus	Mammaliicoccus stepanovicii	Mammaliicoccus	1.0	United Kingdom	Trag Mor	2020	47	153	staph
+UTCE20_6021F	RS_GCF_003030305.1	24	1.0	0.9166666666666666	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.36923076923076925	United Kingdom	Trag Mor	2020	47	153	staph
+UTCE20_6021F	RS_GCF_008326345.1	4	1.0	1.0	Cutibacterium	Cutibacterium modestum	Cutibacterium	0.06153846153846154	United Kingdom	Trag Mor	2020	47	153	staph
+UTCE20_6021F	RS_GCF_009696315.1	37	0.9298245614035088	0.0	Cutibacterium	Cutibacterium porci	Cutibacterium	0.5692307692307692	United Kingdom	Trag Mor	2020	47	153	staph
+ICCE19_469F	GB_GCA_013391405.1	1	0.9120879120879121	0.0	Staphylococcus	Staphylococcus sp013391405	Staphylococcus	0.022727272727272728	Ireland	Cork	2019	274	152	staph
+ICCE19_469F	GB_GCA_020544305.1	1	0.9438202247191011	0.0	Staphylococcus	Staphylococcus taiwanensis	Staphylococcus	0.022727272727272728	Ireland	Cork	2019	274	152	staph
+ICCE19_469F	GB_GCA_040062795.1	7	0.9307692307692308	0.0	Staphylococcus	Staphylococcus aureus_A	Staphylococcus	0.1590909090909091	Ireland	Cork	2019	274	152	staph
+ICCE19_469F	RS_GCF_000227295.1	1	0.9291338582677166	0.0	Cutibacterium	Cutibacterium avidum	Cutibacterium	0.002857142857142857	Ireland	Cork	2019	274	152	staph
+ICCE19_469F	RS_GCF_001642025.1	11	1.0	0.8181818181818182	Cutibacterium	Cutibacterium namnetense	Cutibacterium	0.03142857142857143	Ireland	Cork	2019	274	152	staph
+ICCE19_469F	RS_GCF_002732165.1	2	0.9834437086092715	0.5	Staphylococcus	Staphylococcus xylosus	Staphylococcus	0.045454545454545456	Ireland	Cork	2019	274	152	staph
+ICCE19_469F	RS_GCF_002901705.1	2	0.9933774834437086	1.0	Staphylococcus	Staphylococcus lugdunensis	Staphylococcus	0.045454545454545456	Ireland	Cork	2019	274	152	staph
+ICCE19_469F	RS_GCF_002901845.1	4	0.990066225165563	0.5	Staphylococcus	Staphylococcus hominis	Staphylococcus	0.09090909090909091	Ireland	Cork	2019	274	152	staph
+ICCE19_469F	RS_GCF_002902525.1	5	0.9142857142857143	0.0	Mammaliicoccus	Mammaliicoccus stepanovicii	Mammaliicoccus	1.0	Ireland	Cork	2019	274	152	staph
+ICCE19_469F	RS_GCF_003030305.1	267	1.0	0.8277153558052435	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.7628571428571429	Ireland	Cork	2019	274	152	staph
+ICCE19_469F	RS_GCF_003970495.1	2	0.956953642384106	0.0	Staphylococcus	Staphylococcus pasteuri	Staphylococcus	0.045454545454545456	Ireland	Cork	2019	274	152	staph
+ICCE19_469F	RS_GCF_006742205.1	22	1.0	0.7272727272727273	Staphylococcus	Staphylococcus epidermidis	Staphylococcus	0.5	Ireland	Cork	2019	274	152	staph
+ICCE19_469F	RS_GCF_008326345.1	9	1.0	0.6666666666666666	Cutibacterium	Cutibacterium modestum	Cutibacterium	0.025714285714285714	Ireland	Cork	2019	274	152	staph
+ICCE19_469F	RS_GCF_009696315.1	62	0.9413911550021468	0.08064516129032258	Cutibacterium	Cutibacterium porci	Cutibacterium	0.17714285714285713	Ireland	Cork	2019	274	152	staph
+ICCE19_469F	RS_GCF_900183575.1	3	0.954954954954955	0.3333333333333333	Staphylococcus	Staphylococcus cornubiensis	Staphylococcus	0.06818181818181818	Ireland	Cork	2019	274	152	staph
+ICCE19_469F	RS_GCF_900289195.1	1	0.9038461538461539	0.0	Propionibacterium	Propionibacterium ruminifibrarum	Propionibacterium	1.0	Ireland	Cork	2019	274	152	staph
+IWCE19_209F	GB_GCA_020544305.1	2	0.9437296946068876	0.0	Staphylococcus	Staphylococcus taiwanensis	Staphylococcus	0.09523809523809523	Ireland	Westport	2019	50	140	staph
+IWCE19_209F	GB_GCA_040062795.1	4	0.9393648354462799	0.0	Staphylococcus	Staphylococcus aureus_A	Staphylococcus	0.19047619047619047	Ireland	Westport	2019	50	140	staph
+IWCE19_209F	RS_GCF_000227295.1	1	0.9545454545454546	0.0	Cutibacterium	Cutibacterium avidum	Cutibacterium	0.010101010101010102	Ireland	Westport	2019	50	140	staph
+IWCE19_209F	RS_GCF_003030305.1	38	1.0	0.7368421052631579	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.3838383838383838	Ireland	Westport	2019	50	140	staph
+IWCE19_209F	RS_GCF_006742205.1	6	0.9933774834437086	0.6666666666666666	Staphylococcus	Staphylococcus epidermidis	Staphylococcus	0.2857142857142857	Ireland	Westport	2019	50	140	staph
+IWCE19_209F	RS_GCF_008326345.1	38	1.0	0.9736842105263158	Cutibacterium	Cutibacterium modestum	Cutibacterium	0.3838383838383838	Ireland	Westport	2019	50	140	staph
+IWCE19_209F	RS_GCF_009696315.1	22	0.9558434484905074	0.045454545454545456	Cutibacterium	Cutibacterium porci	Cutibacterium	0.2222222222222222	Ireland	Westport	2019	50	140	staph
+IWCE19_209F	RS_GCF_040739495.1	2	0.9966887417218543	1.0	Staphylococcus	Staphylococcus capitis	Staphylococcus	0.09523809523809523	Ireland	Westport	2019	50	140	staph
+IWCE19_209F	RS_GCF_900183575.1	1	0.975609756097561	0.0	Staphylococcus	Staphylococcus cornubiensis	Staphylococcus	0.047619047619047616	Ireland	Westport	2019	50	140	staph
+IWCE19_209F	RS_GCF_900636385.1	6	0.9933774834437086	0.5	Staphylococcus	Staphylococcus warneri	Staphylococcus	0.2857142857142857	Ireland	Westport	2019	50	140	staph
+FACE17_1576	GB_GCA_020544305.1	1	0.9259259259259259	0.0	Staphylococcus	Staphylococcus taiwanensis	Staphylococcus	0.013888888888888888	France	Arcachon	2017	69	140	staph
+FACE17_1576	GB_GCA_040062795.1	4	0.9519969278033794	0.0	Staphylococcus	Staphylococcus aureus_A	Staphylococcus	0.05555555555555555	France	Arcachon	2017	69	140	staph
+FACE17_1576	RS_GCF_002902525.1	1	0.9344262295081968	0.0	Mammaliicoccus	Mammaliicoccus stepanovicii	Mammaliicoccus	1.0	France	Arcachon	2017	69	140	staph
+FACE17_1576	RS_GCF_002902725.1	1	0.9159663865546218	0.0	Staphylococcus	Staphylococcus caprae	Staphylococcus	0.013888888888888888	France	Arcachon	2017	69	140	staph
+FACE17_1576	RS_GCF_003030305.1	33	0.9933774834437086	0.6666666666666666	Cutibacterium	Cutibacterium acnes	Cutibacterium	0.24087591240875914	France	Arcachon	2017	69	140	staph
+FACE17_1576	RS_GCF_003970495.1	2	0.971655328798186	0.0	Staphylococcus	Staphylococcus pasteuri	Staphylococcus	0.027777777777777776	France	Arcachon	2017	69	140	staph
+FACE17_1576	RS_GCF_006742205.1	6	0.9933774834437086	0.5	Staphylococcus	Staphylococcus epidermidis	Staphylococcus	0.08333333333333333	France	Arcachon	2017	69	140	staph
+FACE17_1576	RS_GCF_008326345.1	71	1.0	0.971830985915493	Cutibacterium	Cutibacterium modestum	Cutibacterium	0.5182481751824818	France	Arcachon	2017	69	140	staph
+FACE17_1576	RS_GCF_009696315.1	33	0.9306930693069306	0.030303030303030304	Cutibacterium	Cutibacterium porci	Cutibacterium	0.24087591240875914	France	Arcachon	2017	69	140	staph
+FACE17_1576	RS_GCF_038789205.1	2	0.9470198675496688	0.0	Staphylococcus	Staphylococcus hsinchuensis	Staphylococcus	0.027777777777777776	France	Arcachon	2017	69	140	staph
+FACE17_1576	RS_GCF_040739495.1	2	0.9735099337748344	0.5	Staphylococcus	Staphylococcus capitis	Staphylococcus	0.027777777777777776	France	Arcachon	2017	69	140	staph
+FACE17_1576	RS_GCF_900636385.1	54	1.0	0.7222222222222222	Staphylococcus	Staphylococcus warneri	Staphylococcus	0.75	France	Arcachon	2017	69	140	staph

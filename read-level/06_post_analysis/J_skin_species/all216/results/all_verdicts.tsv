@@ -1,0 +1,295 @@
+sample_code	genus	genus_reads	top_species	top_share	median_identity	breadth_ratio	verdict	failed	country_name	location_name	sampling_year	flowcell	cuti_detected	staph_detected	cuti_kraken_reads	staph_kraken_reads
+ASCE17_1909F	Cutibacterium	218	Cutibacterium acnes	0.8853211009174312	1.0	0.7230108703177837	not confirmed	d	Germany	Sylt	2017	HYGV2DSXX	True	False	102.0	
+ASCE17_1910F	Cutibacterium	134	Cutibacterium acnes	0.8208955223880597	1.0	0.6955156944041793	not confirmed	d	Germany	Sylt	2017	HYGV2DSXX	True	False	58.0	
+ASCE17_1911F	Cutibacterium	100	Cutibacterium acnes	0.92	1.0	0.7611077136112063	confirmed Cutibacterium acnes		Germany	Sylt	2017	HYFYFDSXX	True	True	47.0	12.0
+ASCE17_1911F	Staphylococcus	17	Staphylococcus epidermidis	0.47058823529411764	0.9866666666666667	0.27756860770805764	not confirmed	cd	Germany	Sylt	2017	HYFYFDSXX	True	True	47.0	12.0
+ASCE17_1912F	Cutibacterium	67	Cutibacterium acnes	0.7313432835820896	1.0	0.8556092763002877	confirmed Cutibacterium acnes		Germany	Sylt	2017	HYFYFDSXX	True	False	25.0	
+ASCE17_1913F	Cutibacterium	123	Cutibacterium acnes	0.8455284552845529	1.0	0.7226817897198267	not confirmed	d	Germany	Sylt	2017	HYFYFDSXX	True	True	55.0	12.0
+ASCE17_1913F	Staphylococcus	26	Staphylococcus caeli	0.38461538461538464	0.9315789473684211	0.16491065512571085	not confirmed	cd	Germany	Sylt	2017	HYFYFDSXX	True	True	55.0	12.0
+ASCE17_1914F	Cutibacterium	160	Cutibacterium acnes	0.925	1.0	0.7542188016802593	confirmed Cutibacterium acnes		Germany	Sylt	2017	HYFYFDSXX	True	True	75.0	22.0
+ASCE17_1914F	Staphylococcus	46	Staphylococcus epidermidis	0.4782608695652174	0.9966666666666666	0.6073824328704365	not confirmed	d	Germany	Sylt	2017	HYFYFDSXX	True	True	75.0	22.0
+ASCE17_1915F	Cutibacterium	428	Cutibacterium acnes	0.7546728971962616	1.0	0.7634714971389522	confirmed Cutibacterium acnes		Germany	Sylt	2017	HYFYFDSXX	True	False	159.0	
+ASCE17_1940F	Cutibacterium	193	Cutibacterium acnes	0.9430051813471503	1.0	0.6434316237341038	not confirmed	d	Germany	Sylt	2017	HYFYFDSXX	True	True	91.0	22.0
+ASCE17_1940F	Staphylococcus	45	Staphylococcus epidermidis	0.3111111111111111	0.9933333333333333	0.5572864003067574	not confirmed	d	Germany	Sylt	2017	HYFYFDSXX	True	True	91.0	22.0
+ASCE17_1984	Cutibacterium	60	Cutibacterium porci	0.43333333333333335	0.9553897180762853	0.7862471252038209	not confirmed	c	Germany	Sylt	2017	HTGNLDSXY	True	False	17.0	
+ASCE17_1985	Cutibacterium	239	Cutibacterium modestum	0.606694560669456	1.0	0.9498668621364945	confirmed Cutibacterium modestum		Germany	Sylt	2017	HTGNLDSXY	True	True	115.0	14.0
+ASCE17_1985	Staphylococcus	28	Staphylococcus epidermidis	0.42857142857142855	0.9854014598540146	0.9235456216497678	not confirmed	c	Germany	Sylt	2017	HTGNLDSXY	True	True	115.0	14.0
+ASCE17_1987	Cutibacterium	152	Cutibacterium modestum	0.42105263157894735	1.0	0.960554711955729	confirmed Cutibacterium modestum		Germany	Sylt	2017	HTGNLDSXY	True	False	59.0	
+ASCE17_1988	Cutibacterium	195	Cutibacterium modestum	0.4666666666666667	1.0	0.9712955602694607	confirmed Cutibacterium modestum		Germany	Sylt	2017	HTGNLDSXY	True	False	88.0	
+ASCE17_1989	Cutibacterium	108	Cutibacterium modestum	0.4074074074074074	1.0	0.9480266240330707	confirmed Cutibacterium modestum		Germany	Sylt	2017	HTGNLDSXY	True	False	42.0	
+DNCE17_3620F	Cutibacterium	32	Cutibacterium acnes	0.875	1.0	0.7406230201878805	not confirmed	d	Denmark	Nykobing Mors	2017	HYG73DSXX	True	False	14.0	
+DNCE17_3637F	Cutibacterium	91	Cutibacterium acnes	0.8351648351648352	1.0	0.9312303385948965	confirmed Cutibacterium acnes		Denmark	Nykobing Mors	2017	HY5YMDSXX	True	False	42.0	
+DNCE17_3646F	Cutibacterium	67	Cutibacterium porci	0.6417910447761194	0.9375	0.48225343075934207	not confirmed	cd	Denmark	Nykobing Mors	2017	HTGTJDSXY	True	False	14.0	
+DNCE19_2031F	Cutibacterium	119	Cutibacterium porci	0.4957983193277311	0.9477611940298507	0.36499970579522173	not confirmed	cd	Denmark	Nykobing Mors	2019	HTGNLDSXY	True	False	32.0	
+DNCE19_2032F	Cutibacterium	61	Cutibacterium acnes	0.5573770491803278	1.0	0.774123983045818	confirmed Cutibacterium acnes		Denmark	Nykobing Mors	2019	HYGJVDSXX	True	False	18.0	
+DNCE19_2033F	Cutibacterium	32	Cutibacterium acnes	0.84375	1.0	0.9806037861704648	confirmed Cutibacterium acnes		Denmark	Nykobing Mors	2019	HTGNLDSXY	True	False	16.0	
+DNCE19_2034F	Cutibacterium	96	Cutibacterium acnes	0.4166666666666667	0.9933774834437086	0.9778342038030056	confirmed Cutibacterium acnes		Denmark	Nykobing Mors	2019	HTGNLDSXY	True	True	37.0	21.0
+DNCE19_2034F	Staphylococcus	34	Staphylococcus warneri	0.7647058823529411	1.0	0.9154248661637631	confirmed Staphylococcus warneri		Denmark	Nykobing Mors	2019	HTGNLDSXY	True	True	37.0	21.0
+DNCE19_2036F	Cutibacterium	128	Cutibacterium acnes	0.71875	0.9933774834437086	0.8902149812305673	confirmed Cutibacterium acnes		Denmark	Nykobing Mors	2019	HT7GCDSXY	True	True	62.0	15.0
+DNCE19_2036F	Staphylococcus	39	Staphylococcus warneri	0.5641025641025641	1.0	0.844346270510784	confirmed Staphylococcus warneri		Denmark	Nykobing Mors	2019	HT7GCDSXY	True	True	62.0	15.0
+DNCE19_2037F	Cutibacterium	150	Cutibacterium acnes	0.84	0.9933774834437086	0.9773101018545557	confirmed Cutibacterium acnes		Denmark	Nykobing Mors	2019	HT7GCDSXY	True	True	72.0	11.0
+DNCE19_2037F	Staphylococcus	30	Staphylococcus epidermidis	0.4	0.990066225165563	0.9965087635916641	confirmed Staphylococcus epidermidis		Denmark	Nykobing Mors	2019	HT7GCDSXY	True	True	72.0	11.0
+DNCE19_2038F	Cutibacterium	195	Cutibacterium porci	0.7692307692307693	0.937984496124031	0.13954000056872246	not confirmed	cd	Denmark	Nykobing Mors	2019	HYGJVDSXX	True	False	20.0	
+DNCE19_2039F	Cutibacterium	251	Cutibacterium acnes	0.6135458167330677	0.9867549668874173	0.9496828434000748	not confirmed	c	Denmark	Nykobing Mors	2019	HT7GCDSXY	True	False	105.0	
+DNCE19_2040F	Cutibacterium	109	Cutibacterium porci	0.6146788990825688	0.9402985074626866	0.3441545558911062	not confirmed	cd	Denmark	Nykobing Mors	2019	HT7GCDSXY	True	False	25.0	
+DNCE19_2041F	Cutibacterium	43	Cutibacterium acnes	0.5116279069767442	0.9933333333333333	0.9688222396302457	confirmed Cutibacterium acnes		Denmark	Nykobing Mors	2019	HYGJVDSXX	True	False	12.0	
+DVCE19_2002F	Cutibacterium	74	Cutibacterium acnes	0.6756756756756757	0.9966666666666666	0.8874658637927415	confirmed Cutibacterium acnes		Denmark	Veno Limfjorden	2019	HYGJVDSXX	True	False	26.0	
+DVCE19_2004F	Cutibacterium	238	Cutibacterium porci	0.6764705882352942	0.9470198675496688	0.16047871536618427	not confirmed	cd	Denmark	Veno Limfjorden	2019	HTGNLDSXY	True	True	38.0	50.0
+DVCE19_2004F	Staphylococcus	43	Staphylococcus warneri	0.32558139534883723	1.0	0.968730424785383	confirmed Staphylococcus warneri		Denmark	Veno Limfjorden	2019	HTGNLDSXY	True	True	38.0	50.0
+DVCE19_2008F	Cutibacterium	164	Cutibacterium acnes	0.7621951219512195	1.0	0.9224079090188853	confirmed Cutibacterium acnes		Denmark	Veno Limfjorden	2019	HYGJVDSXX	True	False	74.0	
+DVCE19_2009F	Cutibacterium	94	Cutibacterium acnes	0.8723404255319149	1.0	0.850567287169328	confirmed Cutibacterium acnes		Denmark	Veno Limfjorden	2019	HYGJVDSXX	True	True	43.0	11.0
+DVCE19_2009F	Staphylococcus	14	Staphylococcus epidermidis	0.42857142857142855	0.9966666666666666	0.8401557548314934	confirmed Staphylococcus epidermidis		Denmark	Veno Limfjorden	2019	HYGJVDSXX	True	True	43.0	11.0
+DVCE19_2010F	Cutibacterium	68	Cutibacterium acnes	0.6764705882352942	1.0	0.8333563912012211	confirmed Cutibacterium acnes		Denmark	Veno Limfjorden	2019	HYGJVDSXX	True	False	23.0	
+DVCE19_2011F	Cutibacterium	37	Cutibacterium acnes	0.6486486486486487	0.990066225165563	0.9606863253612945	confirmed Cutibacterium acnes		Denmark	Veno Limfjorden	2019	HTGNLDSXY	True	False	15.0	
+EBCE17_4571F	Cutibacterium	45	Cutibacterium acnes	0.8	0.9867549668874173	1.002747207303067	not confirmed	c	Spain	Pais Vasco	2017	HNN7CDSXY	True	False	20.0	
+EBCE17_4574F	Staphylococcus	75	Staphylococcus epidermidis	0.6933333333333334	0.9735099337748344	0.9772540975534125	not confirmed	c	Spain	Pais Vasco	2017	HT7GCDSXY	False	True		72.0
+EBCE17_4575F	Cutibacterium	154	Cutibacterium acnes	0.525974025974026	1.0	0.9496154371707459	confirmed Cutibacterium acnes		Spain	Pais Vasco	2017	HT7GCDSXY	True	True	80.0	16.0
+EBCE17_4575F	Staphylococcus	14	Staphylococcus warneri	0.2857142857142857	0.9966887417218543	0.8477875785673191	confirmed Staphylococcus warneri		Spain	Pais Vasco	2017	HT7GCDSXY	True	True	80.0	16.0
+EBCE17_4576F	Cutibacterium	109	Cutibacterium acnes	0.6238532110091743	0.990066225165563	0.9573487843959486	confirmed Cutibacterium acnes		Spain	Pais Vasco	2017	HT7GCDSXY	True	True	54.0	23.0
+EBCE17_4576F	Staphylococcus	44	Staphylococcus warneri	0.4318181818181818	1.0	0.8694857104346204	confirmed Staphylococcus warneri		Spain	Pais Vasco	2017	HT7GCDSXY	True	True	54.0	23.0
+ECCE18_73F	Cutibacterium	50	Cutibacterium acnes	0.64	1.0	0.8854153492446635	confirmed Cutibacterium acnes		Spain	Carril	2018	HT7GCDSXY	True	False	20.0	
+EECE18_920F	Cutibacterium	133	Cutibacterium acnes	0.7218045112781954	0.9933333333333333	0.7463171341280921	not confirmed	d	Spain	Espasante	2018	HVT3CDSXX	True	False	53.0	
+EECE18_925F	Cutibacterium	107	Cutibacterium acnes	0.6542056074766355	1.0	0.8770688499568056	confirmed Cutibacterium acnes		Spain	Espasante	2018	HVT3CDSXX	True	False	40.0	
+EICE18_865F	Cutibacterium	316	Cutibacterium acnes	0.8227848101265823	0.9863844764507017	0.9911948915910676	not confirmed	c	Spain	Camarinas	2018	HTGTJDSXY	True	False	146.0	
+EICE18_866F	Cutibacterium	59	Cutibacterium acnes	0.7796610169491526	0.9834437086092715	0.9505944975163563	not confirmed	c	Spain	Camarinas	2018	HTGTJDSXY	True	False	24.0	
+EICE18_883F	Cutibacterium	92	Cutibacterium modestum	0.6304347826086957	1.0	1.0005993588922428	confirmed Cutibacterium modestum		Spain	Camarinas	2018	HTGNLDSXY	True	False	49.0	
+EICE18_884F	Cutibacterium	50	Cutibacterium modestum	0.58	1.0	0.9826960098549796	confirmed Cutibacterium modestum		Spain	Camarinas	2018	HTGNLDSXY	True	False	19.0	
+EICE18_972F	Cutibacterium	741	Cutibacterium acnes	0.8839406207827261	1.0	0.9753276496418811	confirmed Cutibacterium acnes		Spain	Camarinas	2018	HTH7TDSXY	True	False	361.0	
+ELCE18_234F	Staphylococcus	10	Staphylococcus aureus_A	0.4	0.9623169480458913	0.5849985889089744	not confirmed	cd	Spain	Placeres	2018	HTGTJDSXY	False	True		12.0
+EMCE18_243F	Cutibacterium	90	Cutibacterium porci	0.5777777777777777	0.9341771368447113	0.38221075947316546	not confirmed	cd	Spain	Moana	2018	HNN7CDSXY	True	True	18.0	28.0
+EMCE18_243F	Staphylococcus	65	Staphylococcus ureilyticus	0.2	0.9735099337748344	1.379089978962853	not confirmed	c	Spain	Moana	2018	HNN7CDSXY	True	True	18.0	28.0
+EMCE18_245F	Staphylococcus	16	Staphylococcus epidermidis	0.375	1.0	0.9913549883697879	confirmed Staphylococcus epidermidis		Spain	Moana	2018	HNN7CDSXY	False	True		12.0
+EMCE18_246F	Cutibacterium	28	Cutibacterium acnes	0.7142857142857143	1.0	0.9386900961259083	confirmed Cutibacterium acnes		Spain	Moana	2018	HNN7CDSXY	True	False	10.0	
+EMCE18_248F	Cutibacterium	58	Cutibacterium modestum	0.5172413793103449	1.0	0.9948972980563585	confirmed Cutibacterium modestum		Spain	Moana	2018	HT7GCDSXY	True	False	20.0	
+EMCE18_266F	Cutibacterium	147	Cutibacterium acnes	0.9047619047619048	1.0	0.853168625724274	confirmed Cutibacterium acnes		Spain	Moana	2018	HYHCLDSXX	True	False	73.0	
+EMCE18_268F	Cutibacterium	28	Cutibacterium acnes	0.9285714285714286	1.0	0.5999558384371853	not confirmed	d	Spain	Moana	2018	HYG73DSXX	True	False	13.0	
+ENCE17_302F	Cutibacterium	22	Cutibacterium acnes	0.8181818181818182	1.0	0.7800515492318778	confirmed Cutibacterium acnes		Spain	Noia	2017	HVTCJDSXX	True	True	10.0	11.0
+ENCE17_302F	Staphylococcus	2					too few reads	a	Spain	Noia	2017	HVTCJDSXX	True	True	10.0	11.0
+ENCE17_304F	Cutibacterium	26	Cutibacterium acnes	1.0	0.9933333333333333	0.8960151410885934	confirmed Cutibacterium acnes		Spain	Noia	2017	HVT3CDSXX	True	False	15.0	
+ENCE17_306F	Cutibacterium	35	Cutibacterium acnes	0.6285714285714286	1.0	0.8275720813414084	confirmed Cutibacterium acnes		Spain	Noia	2017	HVTCJDSXX	True	False	13.0	
+ENCE17_308F	Cutibacterium	45	Cutibacterium acnes	0.8888888888888888	1.0	0.8274571903807139	confirmed Cutibacterium acnes		Spain	Noia	2017	HVTF7DSXX	True	False	22.0	
+ENCE17_3570F	Cutibacterium	46	Cutibacterium porci	0.5652173913043478	0.9291813552683117	0.5109023500516973	not confirmed	cd	Spain	Noia	2017	HTGTJDSXY	True	False	10.0	
+ENCE17_3571F	Cutibacterium	55	Cutibacterium porci	0.5636363636363636	0.9523809523809523	0.598433455937373	not confirmed	cd	Spain	Noia	2017	HTGTJDSXY	True	False	13.0	
+ENCE17_3574F	Cutibacterium	36	Cutibacterium porci	0.4722222222222222	0.9403973509933775	0.5780499991931075	not confirmed	cd	Spain	Noia	2017	HTGTJDSXY	True	False	10.0	
+ENCE17_3575F	Cutibacterium	419	Cutibacterium acnes	0.9021479713603818	0.9933774834437086	0.9708271217020793	confirmed Cutibacterium acnes		Spain	Noia	2017	HTGTJDSXY	True	True	204.0	14.0
+ENCE17_3575F	Staphylococcus	9					too few reads	a	Spain	Noia	2017	HTGTJDSXY	True	True	204.0	14.0
+ENCE17_3577F	Cutibacterium	40	Cutibacterium acnes	0.9	0.9867549668874173	0.9530242052880388	not confirmed	c	Spain	Noia	2017	HTGTJDSXY	True	False	20.0	
+ENCE17_3578F	Cutibacterium	334	Cutibacterium acnes	0.9191616766467066	0.9867549668874173	0.967318690052248	not confirmed	c	Spain	Noia	2017	HTGTJDSXY	True	False	166.0	
+ENCE17_3581F	Cutibacterium	50	Cutibacterium acnes	0.64	0.9933774834437086	0.9686526080282627	confirmed Cutibacterium acnes		Spain	Noia	2017	HTGTJDSXY	True	False	18.0	
+EPCE18_499F	Cutibacterium	32	Cutibacterium acnes	0.8125	1.0	0.7905615216870197	confirmed Cutibacterium acnes		Spain	Rio Anllons	2018	HVTF7DSXX	True	False	14.0	
+EPCE18_831F	Cutibacterium	227	Cutibacterium acnes	0.7665198237885462	0.9801324503311258	0.9342226840945876	not confirmed	c	Spain	Rio Anllons	2018	HTGTJDSXY	True	False	98.0	
+EUCE18_1014F	Cutibacterium	46	Cutibacterium acnes	0.7391304347826086	0.9933333333333333	0.7265265297687042	not confirmed	d	Spain	Muros	2018	HVTF7DSXX	True	False	21.0	
+EUCE18_987F	Cutibacterium	62	Cutibacterium acnes	0.7419354838709677	0.9867549668874173	0.9363440937169234	not confirmed	c	Spain	Muros	2018	HTGTJDSXY	True	False	25.0	
+EUCE18_993F	Cutibacterium	412	Cutibacterium acnes	0.9053398058252428	0.9801324503311258	0.929179256821117	not confirmed	c	Spain	Muros	2018	HTGTJDSXY	True	False	214.0	
+EYCE18_18F	Cutibacterium	42	Cutibacterium acnes	0.9523809523809523	1.0	0.8484431088669253	confirmed Cutibacterium acnes		Spain	Baiona	2018	HYG73DSXX	True	False	21.0	
+EYCE18_20F	Cutibacterium	56	Cutibacterium acnes	0.9464285714285714	1.0	0.7924561585046478	confirmed Cutibacterium acnes		Spain	Baiona	2018	HYHCLDSXX	True	True	29.0	31.0
+EYCE18_20F	Staphylococcus	5					too few reads	a	Spain	Baiona	2018	HYHCLDSXX	True	True	29.0	31.0
+EYCE18_21F	Cutibacterium	22	Cutibacterium acnes	0.8181818181818182	1.0	0.8208143380278428	confirmed Cutibacterium acnes		Spain	Baiona	2018	HYG73DSXX	True	False	10.0	
+FACE17_1575	Cutibacterium	75	Cutibacterium modestum	0.4533333333333333	1.0	0.8978771968425655	confirmed Cutibacterium modestum		France	Arcachon	2017	HTGNLDSXY	True	True	29.0	15.0
+FACE17_1575	Staphylococcus	38	Staphylococcus warneri	0.5263157894736842	1.0	0.9621876555040316	confirmed Staphylococcus warneri		France	Arcachon	2017	HTGNLDSXY	True	True	29.0	15.0
+FACE17_1576	Cutibacterium	137	Cutibacterium modestum	0.5182481751824818	1.0	0.9709034526672289	confirmed Cutibacterium modestum		France	Arcachon	2017	HTGNLDSXY	True	True	51.0	37.0
+FACE17_1576	Staphylococcus	72	Staphylococcus warneri	0.75	1.0	0.9574560933477468	confirmed Staphylococcus warneri		France	Arcachon	2017	HTGNLDSXY	True	True	51.0	37.0
+FACE17_1577	Cutibacterium	166	Cutibacterium modestum	0.463855421686747	1.0	0.9057381573467747	confirmed Cutibacterium modestum		France	Arcachon	2017	HTGNLDSXY	True	True	54.0	38.0
+FACE17_1577	Staphylococcus	21	Staphylococcus epidermidis	0.2857142857142857	0.9867549668874173	1.000186658644797	not confirmed	c	France	Arcachon	2017	HTGNLDSXY	True	True	54.0	38.0
+FACE17_1625F	Cutibacterium	31	Cutibacterium acnes	0.967741935483871	0.9933333333333333	0.9139348052037807	confirmed Cutibacterium acnes		France	Arcachon	2017	HVNFLDSXX	True	False	15.0	
+FACE17_1630F	Cutibacterium	47	Cutibacterium acnes	0.723404255319149	0.99	0.8489062440854875	confirmed Cutibacterium acnes		France	Arcachon	2017	HVNFLDSXX	True	False	19.0	
+FACE17_1657F	Cutibacterium	38	Cutibacterium acnes	1.0	0.9933333333333333	0.9054194239819785	confirmed Cutibacterium acnes		France	Arcachon	2017	HVNFLDSXX	True	False	17.0	
+FRCE17_715F	Cutibacterium	90	Cutibacterium acnes	0.34444444444444444	0.9933774834437086	0.9553343327957575	confirmed Cutibacterium acnes		France	Roscoff	2017	HT7GCDSXY	True	False	32.0	
+FRCE17_717F	Cutibacterium	222	Cutibacterium modestum	0.527027027027027	1.0	0.9254338424525347	confirmed Cutibacterium modestum		France	Roscoff	2017	HT7GCDSXY	True	False	94.0	
+FRCE17_723F	Cutibacterium	91	Cutibacterium acnes	0.4945054945054945	0.9933774834437086	0.921821586258529	confirmed Cutibacterium acnes		France	Roscoff	2017	HT7GCDSXY	True	False	38.0	
+FRCE17_773F	Cutibacterium	165	Cutibacterium acnes	0.8303030303030303	1.0	0.8226686675949104	confirmed Cutibacterium acnes		France	Roscoff	2017	HYGV2DSXX	True	False	71.0	
+FRCE17_778F	Cutibacterium	66	Cutibacterium acnes	0.8333333333333334	1.0	0.8599657618651954	confirmed Cutibacterium acnes		France	Roscoff	2017	HY5YMDSXX	True	False	30.0	
+FRCE17_779F	Cutibacterium	88	Cutibacterium acnes	0.7272727272727273	1.0	0.896600023762098	confirmed Cutibacterium acnes		France	Roscoff	2017	HY5YMDSXX	True	False	36.0	
+HSCE17_1532F	Cutibacterium	1692	Cutibacterium acnes	0.9651300236406619	1.0	0.9576649885633078	confirmed Cutibacterium acnes		Netherlands	Slikken van Viane	2017	HNN7CDSXY	True	True	872.0	37.0
+HSCE17_1532F	Staphylococcus	73	Staphylococcus epidermidis	0.4383561643835616	1.0	0.968264544925302	confirmed Staphylococcus epidermidis		Netherlands	Slikken van Viane	2017	HNN7CDSXY	True	True	872.0	37.0
+HSCE17_3077F	Staphylococcus	5					too few reads	a	Netherlands	Slikken van Viane	2017	HYG73DSXX	False	True		11.0
+HSCE17_3083F	Cutibacterium	37	Cutibacterium acnes	0.918918918918919	1.0	0.7724638116492666	confirmed Cutibacterium acnes		Netherlands	Slikken van Viane	2017	HYG73DSXX	True	False	16.0	
+HSCE17_3092F	Cutibacterium	20	Cutibacterium acnes	1.0	1.0	0.8234948885370221	confirmed Cutibacterium acnes		Netherlands	Slikken van Viane	2017	HY5YMDSXX	True	False	10.0	
+HSCE17_3093F	Cutibacterium	35	Cutibacterium acnes	0.8571428571428571	0.9933333333333333	0.8859686274380687	confirmed Cutibacterium acnes		Netherlands	Slikken van Viane	2017	HY5YMDSXX	True	False	17.0	
+HSCE17_3095F	Cutibacterium	55	Cutibacterium acnes	0.8181818181818182	1.0	0.9787191562063122	confirmed Cutibacterium acnes		Netherlands	Slikken van Viane	2017	HY5YMDSXX	True	False	25.0	
+HSCE17_3096F	Cutibacterium	37	Cutibacterium acnes	0.918918918918919	1.0	0.8746085427086555	confirmed Cutibacterium acnes		Netherlands	Slikken van Viane	2017	HY5YMDSXX	True	True	16.0	10.0
+HSCE17_3096F	Staphylococcus	10	Staphylococcus singaporensis	0.2	1.0	1.0785537152298479	confirmed Staphylococcus singaporensis		Netherlands	Slikken van Viane	2017	HY5YMDSXX	True	True	16.0	10.0
+HSCE17_3146	Cutibacterium	77	Cutibacterium acnes	0.5194805194805194	1.0	0.9982230008973878	confirmed Cutibacterium acnes		Netherlands	Slikken van Viane	2017	HTGNLDSXY	True	True	33.0	36.0
+HSCE17_3146	Staphylococcus	64	Staphylococcus epidermidis	0.515625	0.9741379310344828	0.9797411665538566	not confirmed	c	Netherlands	Slikken van Viane	2017	HTGNLDSXY	True	True	33.0	36.0
+HSCE17_3147	Cutibacterium	67	Cutibacterium modestum	0.5522388059701493	1.0	0.8981574480844773	confirmed Cutibacterium modestum		Netherlands	Slikken van Viane	2017	HTGNLDSXY	True	False	28.0	
+HSCE17_3148	Cutibacterium	77	Cutibacterium acnes	0.4805194805194805	0.9867549668874173	0.9129279151181409	not confirmed	c	Netherlands	Slikken van Viane	2017	HTGNLDSXY	True	False	36.0	
+HSCE17_3149	Cutibacterium	261	Cutibacterium modestum	0.6743295019157088	1.0	0.977635303168771	confirmed Cutibacterium modestum		Netherlands	Slikken van Viane	2017	HTGNLDSXY	True	True	133.0	11.0
+HSCE17_3149	Staphylococcus	19	Staphylococcus aureus_A	0.21052631578947367	0.9814918089926803	1.008318307293427	not confirmed	c	Netherlands	Slikken van Viane	2017	HTGNLDSXY	True	True	133.0	11.0
+HSCE17_3150	Staphylococcus	67	Staphylococcus epidermidis	0.4626865671641791	0.9801324503311258	1.0112546412124568	not confirmed	c	Netherlands	Slikken van Viane	2017	HTGNLDSXY	False	True		31.0
+ICCE19_357F	Cutibacterium	48	Cutibacterium acnes	0.9583333333333334	1.0	0.8878932833931338	confirmed Cutibacterium acnes		Ireland	Cork	2019	HY5YMDSXX	True	False	23.0	
+ICCE19_358F	Cutibacterium	96	Cutibacterium modestum	0.5625	1.0	0.9861309327569938	confirmed Cutibacterium modestum		Ireland	Cork	2019	HTGVKDSXY	True	True	48.0	43.0
+ICCE19_358F	Staphylococcus	35	Staphylococcus hominis	0.45714285714285713	0.9768211920529801	0.8754795552906228	not confirmed	c	Ireland	Cork	2019	HTGVKDSXY	True	True	48.0	43.0
+ICCE19_360F_HC	Cutibacterium	125	Cutibacterium acnes	0.8	0.993355408388521	0.8892069685028818	confirmed Cutibacterium acnes		Ireland	Cork	2019	HT7GCDSXY	True	True	54.0	11.0
+ICCE19_360F_HC	Staphylococcus	18	Staphylococcus hominis	0.2222222222222222	1.0	0.8539371815548444	confirmed Staphylococcus hominis		Ireland	Cork	2019	HT7GCDSXY	True	True	54.0	11.0
+ICCE19_361F	Cutibacterium	172	Cutibacterium modestum	0.5348837209302325	1.0	0.9786795543732034	confirmed Cutibacterium modestum		Ireland	Cork	2019	HTGVKDSXY	True	True	88.0	10.0
+ICCE19_361F	Staphylococcus	24	Staphylococcus epidermidis	0.4166666666666667	0.9768211920529801	0.7061798966531656	not confirmed	cd	Ireland	Cork	2019	HTGVKDSXY	True	True	88.0	10.0
+ICCE19_362F	Cutibacterium	46	Cutibacterium acnes	0.8695652173913043	0.9933774834437086	0.9167823632803149	confirmed Cutibacterium acnes		Ireland	Cork	2019	HTGVKDSXY	True	False	23.0	
+ICCE19_364F	Cutibacterium	27	Cutibacterium acnes	0.4074074074074074	0.9801324503311258	0.9774475019917317	not confirmed	c	Ireland	Cork	2019	HTGVKDSXY	True	False	11.0	
+ICCE19_365F	Cutibacterium	73	Cutibacterium acnes	0.5205479452054794	1.0	0.884909593035665	confirmed Cutibacterium acnes		Ireland	Cork	2019	HTGVKDSXY	True	False	28.0	
+ICCE19_366F_HC	Cutibacterium	141	Cutibacterium acnes	0.8581560283687943	1.0	0.8427417474056081	confirmed Cutibacterium acnes		Ireland	Cork	2019	HTGVKDSXY	True	False	67.0	
+ICCE19_367F	Cutibacterium	92	Cutibacterium acnes	0.8369565217391305	0.9933774834437086	0.9599444956903301	confirmed Cutibacterium acnes		Ireland	Cork	2019	HTGVKDSXY	True	False	45.0	
+ICCE19_368F_HC	Cutibacterium	200	Cutibacterium acnes	0.525	1.0	0.8600949684453217	confirmed Cutibacterium acnes		Ireland	Cork	2019	HTGVKDSXY	True	True	79.0	15.0
+ICCE19_368F_HC	Staphylococcus	20	Staphylococcus warneri	0.35	0.9536423841059603	1.0163496386368625	not confirmed	c	Ireland	Cork	2019	HTGVKDSXY	True	True	79.0	15.0
+ICCE19_369F	Cutibacterium	343	Cutibacterium modestum	0.4518950437317784	1.0	0.9426963568070065	confirmed Cutibacterium modestum		Ireland	Cork	2019	HTGVKDSXY	True	True	154.0	21.0
+ICCE19_369F	Staphylococcus	32	Staphylococcus epidermidis	0.375	0.9966887417218543	0.933248065990604	confirmed Staphylococcus epidermidis		Ireland	Cork	2019	HTGVKDSXY	True	True	154.0	21.0
+ICCE19_469F	Cutibacterium	350	Cutibacterium acnes	0.7628571428571429	1.0	0.8394818693656867	confirmed Cutibacterium acnes		Ireland	Cork	2019	HT3HHDSXY	True	False	144.0	
+ICCE19_471F	Cutibacterium	483	Cutibacterium acnes	0.9523809523809523	1.0	0.8958552485585455	confirmed Cutibacterium acnes		Ireland	Cork	2019	HT7YVDSXY	True	True	244.0	77.0
+ICCE19_471F	Staphylococcus	100	Staphylococcus hominis	0.59	1.0	0.9042013185884752	confirmed Staphylococcus hominis		Ireland	Cork	2019	HT7YVDSXY	True	True	244.0	77.0
+IDCE19_602F	Cutibacterium	88	Cutibacterium modestum	0.38636363636363635	1.0	0.9223427514910193	confirmed Cutibacterium modestum		Ireland	Dublin	2019	HTGVKDSXY	True	False	32.0	
+IDCE19_610F	Cutibacterium	127	Cutibacterium acnes	0.5196850393700787	0.9966887417218543	1.020499846984388	confirmed Cutibacterium acnes		Ireland	Dublin	2019	HT7GCDSXY	True	False	56.0	
+IDCE19_611F	Cutibacterium	58	Cutibacterium acnes	0.5862068965517241	0.9801324503311258	0.8721072935097312	not confirmed	c	Ireland	Dublin	2019	HTGVKDSXY	True	False	23.0	
+IDCE19_612F	Cutibacterium	90	Cutibacterium acnes	0.6444444444444445	0.9801324503311258	0.8981761801847818	not confirmed	c	Ireland	Dublin	2019	HTGVKDSXY	True	False	39.0	
+IDCE19_620F	Cutibacterium	112	Cutibacterium acnes	0.8303571428571429	0.9933333333333333	0.8279478116494384	confirmed Cutibacterium acnes		Ireland	Dublin	2019	HYGV2DSXX	True	False	49.0	
+IDCE19_621F	Cutibacterium	238	Cutibacterium acnes	0.8865546218487395	1.0	0.863055807355569	confirmed Cutibacterium acnes		Ireland	Dublin	2019	HYGV2DSXX	True	True	113.0	63.0
+IDCE19_621F	Staphylococcus	32	Staphylococcus epidermidis	0.3125	0.99	0.7635692415734383	confirmed Staphylococcus epidermidis		Ireland	Dublin	2019	HYGV2DSXX	True	True	113.0	63.0
+IDCE19_622F	Cutibacterium	193	Cutibacterium porci	0.5440414507772021	0.9540229885057472	0.21760016980860292	not confirmed	cd	Ireland	Dublin	2019	HYGV2DSXX	True	False	45.0	
+IDCE19_623F	Cutibacterium	625	Cutibacterium porci	0.6176	0.9453165881737311	0.06327577515225626	not confirmed	cd	Ireland	Dublin	2019	HYGV2DSXX	True	False	126.0	
+IDCE19_624F	Cutibacterium	155	Cutibacterium acnes	0.8129032258064516	1.0	0.8613023024918297	confirmed Cutibacterium acnes		Ireland	Dublin	2019	HYGV2DSXX	True	False	66.0	
+IDCE19_643F	Staphylococcus	10	Staphylococcus capitis	0.4	1.0	0.7117528693167381	not confirmed	d	Ireland	Dublin	2019	HY5YMDSXX	False	True		21.0
+IDCE19_644F	Cutibacterium	110	Cutibacterium acnes	0.9454545454545454	1.0	0.832209606745414	confirmed Cutibacterium acnes		Ireland	Dublin	2019	HY5YMDSXX	True	False	53.0	
+IDCE19_645F	Cutibacterium	130	Cutibacterium acnes	0.6461538461538462	1.0	0.7897874539462532	confirmed Cutibacterium acnes		Ireland	Dublin	2019	HY5YMDSXX	True	False	41.0	
+ITCE19_478F	Cutibacterium	138	Cutibacterium porci	0.45652173913043476	0.9536423841059603	0.3535774113989808	not confirmed	cd	Ireland	Inc Beach	2019	HTGVKDSXY	True	False	37.0	
+ITCE19_486F	Cutibacterium	232	Cutibacterium modestum	0.4482758620689655	1.0	0.9687568851437018	confirmed Cutibacterium modestum		Ireland	Inc Beach	2019	HTGVKDSXY	True	True	89.0	62.0
+ITCE19_486F	Staphylococcus	61	Staphylococcus warneri	0.6721311475409836	1.0	0.9358323826375347	confirmed Staphylococcus warneri		Ireland	Inc Beach	2019	HTGVKDSXY	True	True	89.0	62.0
+ITCE19_489F	Cutibacterium	268	Cutibacterium modestum	0.48507462686567165	1.0	0.9327843339791348	confirmed Cutibacterium modestum		Ireland	Inc Beach	2019	HTGVKDSXY	True	True	105.0	18.0
+ITCE19_489F	Staphylococcus	23	Staphylococcus aureus_A	0.43478260869565216	0.9456913499344692	0.3200995582508478	not confirmed	cd	Ireland	Inc Beach	2019	HTGVKDSXY	True	True	105.0	18.0
+IWCE19_209F	Cutibacterium	99	Cutibacterium acnes	0.3838383838383838	1.0	0.9543379178539174	confirmed Cutibacterium acnes		Ireland	Westport	2019	HTGVKDSXY	True	True	40.0	66.0
+IWCE19_209F	Staphylococcus	21	Staphylococcus warneri	0.2857142857142857	0.9933774834437086	0.8472782433616711	confirmed Staphylococcus warneri		Ireland	Westport	2019	HTGVKDSXY	True	True	40.0	66.0
+IWCE19_211F	Cutibacterium	255	Cutibacterium acnes	0.49411764705882355	0.9933774834437086	0.9467603484170592	confirmed Cutibacterium acnes		Ireland	Westport	2019	HTGVKDSXY	True	False	128.0	
+IWCE19_212F	Cutibacterium	48	Cutibacterium porci	0.4583333333333333	0.9384057971014492	0.7579766410092119	not confirmed	c	Ireland	Westport	2019	HTGVKDSXY	True	False	14.0	
+IWCE19_214F	Cutibacterium	646	Cutibacterium modestum	0.5928792569659442	1.0	0.9508530678270232	confirmed Cutibacterium modestum		Ireland	Westport	2019	HTGVKDSXY	True	False	267.0	
+IWCE19_217F	Cutibacterium	209	Cutibacterium acnes	0.5406698564593302	0.9933774834437086	0.9224747047754313	confirmed Cutibacterium acnes		Ireland	Westport	2019	HT7GCDSXY	True	False	92.0	
+IWCE19_220F	Cutibacterium	125	Cutibacterium modestum	0.656	1.0	0.9714383999568575	confirmed Cutibacterium modestum		Ireland	Westport	2019	HTGVKDSXY	True	True	58.0	22.0
+IWCE19_220F	Staphylococcus	9					too few reads	a	Ireland	Westport	2019	HTGVKDSXY	True	True	58.0	22.0
+IWCE19_221F	Cutibacterium	195	Cutibacterium modestum	0.6820512820512821	1.0	0.9825959698283815	confirmed Cutibacterium modestum		Ireland	Westport	2019	HTGVKDSXY	True	True	91.0	17.0
+IWCE19_221F	Staphylococcus	11	Staphylococcus warneri	0.36363636363636365	0.9966887417218543	1.0663578136667062	confirmed Staphylococcus warneri		Ireland	Westport	2019	HTGVKDSXY	True	True	91.0	17.0
+IWCE19_225F	Cutibacterium	213	Cutibacterium acnes	0.45539906103286387	0.9933774834437086	0.9473103904157301	confirmed Cutibacterium acnes		Ireland	Westport	2019	HT7GCDSXY	True	True	101.0	13.0
+IWCE19_225F	Staphylococcus	31	Staphylococcus warneri	0.3225806451612903	0.990066225165563	1.0162100255228645	confirmed Staphylococcus warneri		Ireland	Westport	2019	HT7GCDSXY	True	True	101.0	13.0
+IWCE19_243F	Cutibacterium	124	Cutibacterium acnes	0.8387096774193549	1.0	0.9239114545338376	confirmed Cutibacterium acnes		Ireland	Westport	2019	HYGV2DSXX	True	False	56.0	
+IWCE19_244F	Cutibacterium	63	Cutibacterium acnes	0.8888888888888888	1.0	0.843819284942762	confirmed Cutibacterium acnes		Ireland	Westport	2019	HYGV2DSXX	True	False	29.0	
+IWCE19_245F	Cutibacterium	95	Cutibacterium acnes	0.9473684210526315	1.0	0.7476126295958159	not confirmed	d	Ireland	Westport	2019	HYGV2DSXX	True	True	47.0	10.0
+IWCE19_245F	Staphylococcus	17	Staphylococcus epidermidis	0.35294117647058826	0.9866666666666666	0.7368032611815873	not confirmed	cd	Ireland	Westport	2019	HYGV2DSXX	True	True	47.0	10.0
+IWCE19_246F	Cutibacterium	166	Cutibacterium acnes	0.7891566265060241	1.0	0.8561828082340943	confirmed Cutibacterium acnes		Ireland	Westport	2019	HYGV2DSXX	True	True	67.0	31.0
+IWCE19_246F	Staphylococcus	12	Staphylococcus aureus_A	0.4166666666666667	0.944954128440367	0.36768291797586583	not confirmed	cd	Ireland	Westport	2019	HYGV2DSXX	True	True	67.0	31.0
+IWCE19_247F	Cutibacterium	87	Cutibacterium acnes	0.8275862068965517	1.0	0.8955465737903442	confirmed Cutibacterium acnes		Ireland	Westport	2019	HYGV2DSXX	True	False	40.0	
+IXCE19_528F	Cutibacterium	746	Cutibacterium modestum	0.6876675603217158	1.0	0.9484650264799017	confirmed Cutibacterium modestum		Ireland	Wexford	2019	HTGVKDSXY	True	True	379.0	23.0
+IXCE19_528F	Staphylococcus	48	Staphylococcus warneri	0.6041666666666666	1.0	1.0150734571177704	confirmed Staphylococcus warneri		Ireland	Wexford	2019	HTGVKDSXY	True	True	379.0	23.0
+IXCE19_531F	Cutibacterium	31	Cutibacterium acnes	0.5161290322580645	0.9867549668874173	0.9876082194742828	not confirmed	c	Ireland	Wexford	2019	HTGVKDSXY	True	True	14.0	38.0
+IXCE19_531F	Staphylococcus	2					too few reads	a	Ireland	Wexford	2019	HTGVKDSXY	True	True	14.0	38.0
+IXCE19_536F	Cutibacterium	24	Cutibacterium acnes	0.7916666666666666	0.9933774834437086	0.9998547114540661	confirmed Cutibacterium acnes		Ireland	Wexford	2019	HTGVKDSXY	True	False	12.0	
+IXCE19_537F	Staphylococcus	4					too few reads	a	Ireland	Wexford	2019	HTGVKDSXY	False	True		13.0
+IXCE19_539F	Cutibacterium	58	Cutibacterium porci	0.6896551724137931	0.9279279279279279	0.16431833439838983	not confirmed	cd	Ireland	Wexford	2019	HTGVKDSXY	True	False	10.0	
+IXCE19_554F	Cutibacterium	441	Cutibacterium acnes	0.909297052154195	1.0	0.9477125625796294	confirmed Cutibacterium acnes		Ireland	Wexford	2019	HT7YVDSXY	True	True	216.0	16.0
+IXCE19_554F	Staphylococcus	38	Staphylococcus epidermidis	0.3157894736842105	1.0	1.0097587416117193	confirmed Staphylococcus epidermidis		Ireland	Wexford	2019	HT7YVDSXY	True	True	216.0	16.0
+IXCE19_586F	Cutibacterium	71	Cutibacterium acnes	0.9295774647887324	1.0	0.9271906204634671	confirmed Cutibacterium acnes		Ireland	Wexford	2019	HYGV2DSXX	True	True	35.0	13.0
+IXCE19_586F	Staphylococcus	5					too few reads	a	Ireland	Wexford	2019	HYGV2DSXX	True	True	35.0	13.0
+IXCE19_587F	Cutibacterium	74	Cutibacterium acnes	0.8783783783783784	1.0	0.9062513138808846	confirmed Cutibacterium acnes		Ireland	Wexford	2019	HY5YMDSXX	True	False	36.0	
+IXCE19_588F	Cutibacterium	127	Cutibacterium acnes	0.7952755905511811	1.0	0.8252237943064511	confirmed Cutibacterium acnes		Ireland	Wexford	2019	HY5YMDSXX	True	False	53.0	
+IXCE19_589F	Cutibacterium	164	Cutibacterium acnes	0.9329268292682927	1.0	0.8295871125058271	confirmed Cutibacterium acnes		Ireland	Wexford	2019	HY5YMDSXX	True	True	78.0	18.0
+IXCE19_589F	Staphylococcus	15	Staphylococcus aureus	0.4	0.9966666666666666	0.22781461631919286	not confirmed	d	Ireland	Wexford	2019	HY5YMDSXX	True	True	78.0	18.0
+IXCE19_590F	Cutibacterium	193	Cutibacterium acnes	0.8238341968911918	1.0	0.7526626997765167	confirmed Cutibacterium acnes		Ireland	Wexford	2019	HY5YMDSXX	True	True	83.0	10.0
+IXCE19_590F	Staphylococcus	11	Staphylococcus aureus_A	0.2727272727272727	0.9478260869565217	0.6246809198316279	not confirmed	cd	Ireland	Wexford	2019	HY5YMDSXX	True	True	83.0	10.0
+IXCE19_591F	Cutibacterium	171	Cutibacterium acnes	0.847953216374269	1.0	0.7782679632972418	confirmed Cutibacterium acnes		Ireland	Wexford	2019	HY5YMDSXX	True	True	74.0	10.0
+IXCE19_591F	Staphylococcus	22	Staphylococcus epidermidis	0.45454545454545453	0.9966666666666666	0.698882589667217	not confirmed	d	Ireland	Wexford	2019	HY5YMDSXX	True	True	74.0	10.0
+IXCE19_593F	Cutibacterium	105	Cutibacterium acnes	0.9619047619047619	1.0	0.8285168736828195	confirmed Cutibacterium acnes		Ireland	Wexford	2019	HY5YMDSXX	True	True	52.0	50.0
+IXCE19_593F	Staphylococcus	18	Staphylococcus capitis	0.3333333333333333	1.0	0.7934774783790892	confirmed Staphylococcus capitis		Ireland	Wexford	2019	HY5YMDSXX	True	True	52.0	50.0
+MOCE18_1061F	Cutibacterium	164	Cutibacterium acnes	0.774390243902439	1.0	0.7590469712767105	confirmed Cutibacterium acnes		Morocco	Oualidia	2018	HVTCJDSXX	True	False	64.0	
+MOCE18_1062F	Cutibacterium	73	Cutibacterium acnes	0.7671232876712328	1.0	0.8567978299873277	confirmed Cutibacterium acnes		Morocco	Oualidia	2018	HVT3CDSXX	True	False	28.0	
+MOCE18_1066F	Cutibacterium	38	Cutibacterium acnes	0.5263157894736842	1.0	0.9669029850056169	confirmed Cutibacterium acnes		Morocco	Oualidia	2018	HVNFLDSXX	True	False	10.0	
+MOCE18_1069F	Cutibacterium	53	Cutibacterium acnes	0.6792452830188679	0.99	0.9151363010679636	confirmed Cutibacterium acnes		Morocco	Oualidia	2018	HVTCJDSXX	True	True	21.0	13.0
+MOCE18_1069F	Staphylococcus	1					too few reads	a	Morocco	Oualidia	2018	HVTCJDSXX	True	True	21.0	13.0
+MOCE18_1071F	Cutibacterium	30	Cutibacterium acnes	0.6666666666666666	0.9860340632603406	0.8096575485517419	not confirmed	c	Morocco	Oualidia	2018	HVT3NDSXX	True	False	10.0	
+MOCE18_1280F	Cutibacterium	250	Cutibacterium acnes	0.784	1.0	1.0063600550221563	confirmed Cutibacterium acnes		Morocco	Oualidia	2018	HTH7TDSXY	True	False	104.0	
+MOCE18_1282	Cutibacterium	117	Cutibacterium modestum	0.5897435897435898	1.0	0.8343296707716584	confirmed Cutibacterium modestum		Morocco	Oualidia	2018	HT7GCDSXY	True	True	56.0	12.0
+MOCE18_1282	Staphylococcus	24	Staphylococcus warneri	0.5	0.9933774834437086	0.7276445664134207	not confirmed	d	Morocco	Oualidia	2018	HT7GCDSXY	True	True	56.0	12.0
+MOCE18_1284	Cutibacterium	102	Cutibacterium acnes	0.5196078431372549	1.0	0.9657265509581351	confirmed Cutibacterium acnes		Morocco	Oualidia	2018	HTGNLDSXY	True	True	38.0	59.0
+MOCE18_1284	Staphylococcus	115	Staphylococcus epidermidis	0.391304347826087	0.9735099337748344	1.0594738525886263	not confirmed	c	Morocco	Oualidia	2018	HTGNLDSXY	True	True	38.0	59.0
+MOCE18_1287	Cutibacterium	55	Cutibacterium acnes	0.6181818181818182	0.9867549668874173	0.99829948499785	not confirmed	c	Morocco	Oualidia	2018	HT7GCDSXY	True	True	23.0	10.0
+MOCE18_1287	Staphylococcus	19	Staphylococcus epidermidis	0.5263157894736842	0.9834437086092715	0.9883706504083801	not confirmed	c	Morocco	Oualidia	2018	HT7GCDSXY	True	True	23.0	10.0
+NBCE19_4010F	Cutibacterium	65	Cutibacterium acnes	0.6153846153846154	1.0	0.8937223507049282	confirmed Cutibacterium acnes		Norway	Bodo	2019	HYGJVDSXX	True	False	24.0	
+NBCE19_4011F	Cutibacterium	234	Cutibacterium acnes	0.9358974358974359	1.0	0.926147332711603	confirmed Cutibacterium acnes		Norway	Bodo	2019	HYGJVDSXX	True	True	116.0	16.0
+NBCE19_4011F	Staphylococcus	33	Staphylococcus capitis	0.30303030303030304	0.9933333333333333	0.8654398974499432	confirmed Staphylococcus capitis		Norway	Bodo	2019	HYGJVDSXX	True	True	116.0	16.0
+NHCE17_1804F	Cutibacterium	655	Cutibacterium acnes	0.8656488549618321	0.9867549668874173	0.9489931183447146	not confirmed	c	Norway	Hjeltefjorden	2017	HTGTJDSXY	True	False	321.0	
+NHCE19_3000F	Cutibacterium	77	Cutibacterium acnes	0.6493506493506493	1.0	0.9072288712921887	confirmed Cutibacterium acnes		Norway	Hjeltefjorden	2019	HYGJVDSXX	True	False	28.0	
+NHCE19_3001F	Cutibacterium	85	Cutibacterium acnes	0.8588235294117647	0.9933333333333333	0.8977103058556045	confirmed Cutibacterium acnes		Norway	Hjeltefjorden	2019	HYGJVDSXX	True	False	38.0	
+NHCE19_3002F	Cutibacterium	111	Cutibacterium acnes	0.9009009009009009	0.9933333333333333	0.8368201430601634	confirmed Cutibacterium acnes		Norway	Hjeltefjorden	2019	HYGJVDSXX	True	False	52.0	
+NHCE19_3004F	Cutibacterium	37	Cutibacterium acnes	0.972972972972973	1.0	0.779131438934063	confirmed Cutibacterium acnes		Norway	Hjeltefjorden	2019	HYGJVDSXX	True	True	18.0	11.0
+NHCE19_3004F	Staphylococcus	4					too few reads	a	Norway	Hjeltefjorden	2019	HYGJVDSXX	True	True	18.0	11.0
+NHCE19_3005F	Cutibacterium	59	Cutibacterium acnes	0.8813559322033898	1.0	0.9173298446064014	confirmed Cutibacterium acnes		Norway	Hjeltefjorden	2019	HYGJVDSXX	True	False	26.0	
+NHCE19_3006F	Cutibacterium	23	Cutibacterium acnes	0.8695652173913043	1.0	0.8945020368530223	confirmed Cutibacterium acnes		Norway	Hjeltefjorden	2019	HYGJVDSXX	True	False	10.0	
+NHCE19_3007F	Cutibacterium	44	Cutibacterium acnes	0.8863636363636364	1.0	0.8469910665576723	confirmed Cutibacterium acnes		Norway	Hjeltefjorden	2019	HYGJVDSXX	True	False	20.0	
+NHCE19_3008F	Cutibacterium	53	Cutibacterium acnes	0.8867924528301887	1.0	0.9677768155650959	confirmed Cutibacterium acnes		Norway	Hjeltefjorden	2019	HYGJVDSXX	True	True	23.0	31.0
+NHCE19_3008F	Staphylococcus	0					too few reads	a	Norway	Hjeltefjorden	2019	HYGJVDSXX	True	True	23.0	31.0
+NHCE19_3010F	Cutibacterium	129	Cutibacterium modestum	0.5116279069767442	1.0	0.90045918675971	confirmed Cutibacterium modestum		Norway	Hjeltefjorden	2019	HTGNLDSXY	True	True	60.0	19.0
+NHCE19_3010F	Staphylococcus	28	Staphylococcus warneri	0.5714285714285714	0.9834437086092715	0.8608337735062038	not confirmed	c	Norway	Hjeltefjorden	2019	HTGNLDSXY	True	True	60.0	19.0
+NHCE19_3013F	Cutibacterium	87	Cutibacterium acnes	0.6781609195402298	1.0	0.984746586417369	confirmed Cutibacterium acnes		Norway	Hjeltefjorden	2019	HTGNLDSXY	True	True	40.0	34.0
+NHCE19_3013F	Staphylococcus	66	Staphylococcus warneri	0.7878787878787878	0.9966887417218543	0.9333043077038541	confirmed Staphylococcus warneri		Norway	Hjeltefjorden	2019	HTGNLDSXY	True	True	40.0	34.0
+NHCE19_3014F	Cutibacterium	126	Cutibacterium acnes	0.42063492063492064	1.0	0.9932564611461362	confirmed Cutibacterium acnes		Norway	Hjeltefjorden	2019	HTGNLDSXY	True	True	44.0	16.0
+NHCE19_3014F	Staphylococcus	47	Staphylococcus warneri	0.2553191489361702	0.9966887417218543	1.0003732582254312	confirmed Staphylococcus warneri		Norway	Hjeltefjorden	2019	HTGNLDSXY	True	True	44.0	16.0
+PACE17_425F	Cutibacterium	807	Cutibacterium acnes	0.9368029739776952	1.0	0.8961248092992924	confirmed Cutibacterium acnes		Portugal	Ria Formosa (Algarve)	2017	HVT3CDSXX	True	False	410.0	
+PACE17_426F	Cutibacterium	77	Cutibacterium acnes	0.6753246753246753	1.0	0.8307242930154372	confirmed Cutibacterium acnes		Portugal	Ria Formosa (Algarve)	2017	HVT3CDSXX	True	False	28.0	
+PACE17_427F	Cutibacterium	56	Cutibacterium acnes	0.9285714285714286	1.0	0.8781024840438363	confirmed Cutibacterium acnes		Portugal	Ria Formosa (Algarve)	2017	HVTCJDSXX	True	False	27.0	
+PACE17_461F	Cutibacterium	86	Cutibacterium acnes	0.7674418604651163	1.0	0.8795589105674417	confirmed Cutibacterium acnes		Portugal	Ria Formosa (Algarve)	2017	HVT3CDSXX	True	False	41.0	
+PACE17_480F	Cutibacterium	190	Cutibacterium acnes	0.9105263157894737	1.0	0.9716995751960301	confirmed Cutibacterium acnes		Portugal	Ria Formosa (Algarve)	2017	HNVKFDSXY	True	False	87.0	
+PACE17_491F	Cutibacterium	58	Cutibacterium acnes	0.7758620689655172	0.9867549668874173	0.99472021389957	not confirmed	c	Portugal	Ria Formosa (Algarve)	2017	HTGTJDSXY	True	False	22.0	
+PACE17_492F	Cutibacterium	233	Cutibacterium acnes	0.9055793991416309	0.9933774834437086	0.995501210008266	confirmed Cutibacterium acnes		Portugal	Ria Formosa (Algarve)	2017	HTGTJDSXY	True	False	115.0	
+PACE17_493F	Cutibacterium	110	Cutibacterium porci	0.5727272727272728	0.9673202614379085	0.35715836985693117	not confirmed	cd	Portugal	Ria Formosa (Algarve)	2017	HTGTJDSXY	True	False	23.0	
+PACE17_495F	Cutibacterium	81	Cutibacterium acnes	0.7901234567901234	0.9867549668874173	0.9283002041169728	not confirmed	c	Portugal	Ria Formosa (Algarve)	2017	HTGTJDSXY	True	False	42.0	
+PACE17_496F	Cutibacterium	150	Cutibacterium acnes	0.9	0.9801324503311258	0.9508160103552329	not confirmed	c	Portugal	Ria Formosa (Algarve)	2017	HTGTJDSXY	True	True	78.0	11.0
+PACE17_496F	Staphylococcus	7					too few reads	a	Portugal	Ria Formosa (Algarve)	2017	HTGTJDSXY	True	True	78.0	11.0
+PACE17_498F	Cutibacterium	38	Cutibacterium acnes	0.6842105263157895	0.9966887417218543	1.0007869795690942	confirmed Cutibacterium acnes		Portugal	Ria Formosa (Algarve)	2017	HTGTJDSXY	True	True	15.0	28.0
+PACE17_498F	Staphylococcus	57	Staphylococcus hominis	0.38596491228070173	0.9933774834437086	1.000750688537967	confirmed Staphylococcus hominis		Portugal	Ria Formosa (Algarve)	2017	HTGTJDSXY	True	True	15.0	28.0
+PACE17_499F	Cutibacterium	60	Cutibacterium porci	0.7	0.9709056284384256	0.39572726824058735	not confirmed	cd	Portugal	Ria Formosa (Algarve)	2017	HTGTJDSXY	True	False	10.0	
+PACE17_685F	Cutibacterium	25	Cutibacterium acnes	0.8	0.9933333333333333	0.6762982576281523	not confirmed	d	Portugal	Ria Formosa (Algarve)	2017	HVT3CDSXX	True	False	10.0	
+PACE17_686F	Cutibacterium	100	Cutibacterium acnes	0.61	1.0	0.9022372306249801	confirmed Cutibacterium acnes		Portugal	Ria Formosa (Algarve)	2017	HVTCJDSXX	True	True	30.0	25.0
+PACE17_686F	Staphylococcus	11	Staphylococcus epidermidis	0.36363636363636365	1.0	0.9151131053453362	confirmed Staphylococcus epidermidis		Portugal	Ria Formosa (Algarve)	2017	HVTCJDSXX	True	True	30.0	25.0
+PVCE17_1258F	Cutibacterium	1883	Cutibacterium acnes	0.9564524694636218	0.9867549668874173	0.947741830865882	not confirmed	c	Portugal	Aveiro	2017	HTGTJDSXY	True	False	1002.0	
+PVCE17_1259F	Cutibacterium	191	Cutibacterium acnes	0.6230366492146597	0.9801324503311258	0.9994666789371227	not confirmed	c	Portugal	Aveiro	2017	HTGTJDSXY	True	False	70.0	
+PVCE17_1264F	Cutibacterium	46	Cutibacterium acnes	0.6086956521739131	1.0	0.8927902819069562	confirmed Cutibacterium acnes		Portugal	Aveiro	2017	HT7GCDSXY	True	True	24.0	21.0
+PVCE17_1264F	Staphylococcus	38	Staphylococcus warneri	0.5789473684210527	0.9801324503311258	0.8441799576567025	not confirmed	c	Portugal	Aveiro	2017	HT7GCDSXY	True	True	24.0	21.0
+PVCE17_1267F	Cutibacterium	136	Cutibacterium acnes	0.7647058823529411	1.0	0.865446719541366	confirmed Cutibacterium acnes		Portugal	Aveiro	2017	HT7GCDSXY	True	False	61.0	
+PVCE17_1280F	Cutibacterium	26	Cutibacterium acnes	1.0	0.9966666666666666	0.8813234583305718	confirmed Cutibacterium acnes		Portugal	Aveiro	2017	HYGJVDSXX	True	False	13.0	
+PVCE17_1282F	Cutibacterium	18	Cutibacterium acnes	0.8888888888888888	0.9866666666666667	0.6448934029517431	not confirmed	cd	Portugal	Aveiro	2017	HYGJVDSXX	True	False	10.0	
+PVCE17_1296F	Cutibacterium	54	Cutibacterium acnes	0.9814814814814815	1.0	0.8033015960040361	confirmed Cutibacterium acnes		Portugal	Aveiro	2017	HVTCJDSXX	True	False	27.0	
+PVCE17_1297F	Cutibacterium	118	Cutibacterium acnes	0.8220338983050848	1.0	0.8853036518362062	confirmed Cutibacterium acnes		Portugal	Aveiro	2017	HVTCJDSXX	True	False	51.0	
+PVCE17_1323F	Cutibacterium	34	Cutibacterium acnes	0.9411764705882353	1.0	0.8159927527922357	confirmed Cutibacterium acnes		Portugal	Aveiro	2017	HYGV2DSXX	True	False	17.0	
+RDCE17_CB08F	Cutibacterium	74	Cutibacterium acnes	0.918918918918919	1.0	0.9156571525944598	confirmed Cutibacterium acnes		Russia	Dalnye Zelentsy	2017	HYT3WDSXY	True	False	36.0	
+RDCE17_CB11F	Cutibacterium	90	Cutibacterium acnes	0.9888888888888889	0.9933774834437086	0.926843184001304	confirmed Cutibacterium acnes		Russia	Dalnye Zelentsy	2017	HYT3WDSXY	True	True	43.0	30.0
+RDCE17_CB11F	Staphylococcus	40	Staphylococcus aureus_A	0.85	0.9602649006622517	0.8161112509569243	not confirmed	c	Russia	Dalnye Zelentsy	2017	HYT3WDSXY	True	True	43.0	30.0
+RDCE17_CB12F	Cutibacterium	70	Cutibacterium acnes	0.7428571428571429	0.9867549668874173	0.9184221494842142	not confirmed	c	Russia	Dalnye Zelentsy	2017	HYT3WDSXY	True	False	34.0	
+RDCE17_CB13F	Cutibacterium	57	Cutibacterium acnes	0.9649122807017544	0.9933774834437086	0.9757308038393498	confirmed Cutibacterium acnes		Russia	Dalnye Zelentsy	2017	HYT3WDSXY	True	False	31.0	
+RDCE17_CB14F	Cutibacterium	66	Cutibacterium acnes	0.8787878787878788	1.0	0.9736509004661446	confirmed Cutibacterium acnes		Russia	Dalnye Zelentsy	2017	HYT3WDSXY	True	False	31.0	
+RDCE17_CB16F	Cutibacterium	51	Cutibacterium acnes	0.8431372549019608	0.9933774834437086	0.9048136637485891	confirmed Cutibacterium acnes		Russia	Dalnye Zelentsy	2017	HYT3WDSXY	True	False	25.0	
+RDCE17_CB17F	Cutibacterium	51	Cutibacterium acnes	0.9019607843137255	0.9867549668874173	0.9901274880099741	not confirmed	c	Russia	Dalnye Zelentsy	2017	HYT3WDSXY	True	True	25.0	70.0
+RDCE17_CB17F	Staphylococcus	43	Staphylococcus cohnii	0.4186046511627907	1.0	0.864753038194368	confirmed Staphylococcus cohnii		Russia	Dalnye Zelentsy	2017	HYT3WDSXY	True	True	25.0	70.0
+RDCE17_CB18F	Cutibacterium	44	Cutibacterium acnes	0.9090909090909091	0.9932404658597853	0.9894791557581712	confirmed Cutibacterium acnes		Russia	Dalnye Zelentsy	2017	HYT3WDSXY	True	False	25.0	
+RDCE17_CB24F	Cutibacterium	119	Cutibacterium acnes	0.9327731092436975	0.9933774834437086	0.9056768122383094	confirmed Cutibacterium acnes		Russia	Dalnye Zelentsy	2017	HYT3WDSXY	True	False	57.0	
+RDCE17_CB25F	Cutibacterium	122	Cutibacterium acnes	0.9672131147540983	0.9967105263157895	0.9788060882756857	confirmed Cutibacterium acnes		Russia	Dalnye Zelentsy	2017	HYT3WDSXY	True	True	61.0	11.0
+RDCE17_CB25F	Staphylococcus	25	Staphylococcus epidermidis	0.48	0.990066225165563	1.0003727223239673	confirmed Staphylococcus epidermidis		Russia	Dalnye Zelentsy	2017	HYT3WDSXY	True	True	61.0	11.0
+UDCE17_1011F	Cutibacterium	104	Cutibacterium acnes	0.7788461538461539	0.9933333333333333	0.8478714697620015	confirmed Cutibacterium acnes		United Kingdom	Plymouth	2017	HY5YMDSXX	True	False	43.0	
+UDCE17_1061F	Cutibacterium	176	Cutibacterium acnes	0.6363636363636364	0.9867549668874173	0.9639523058968772	not confirmed	c	United Kingdom	Plymouth	2017	HTGTJDSXY	True	False	62.0	
+UDCE17_1089F	Cutibacterium	46	Cutibacterium acnes	0.7391304347826086	1.0	0.7229493194764055	not confirmed	d	United Kingdom	Plymouth	2017	HYG73DSXX	True	False	17.0	
+UDCE17_1100F	Cutibacterium	1145	Cutibacterium acnes	0.5310043668122271	0.9867549668874173	0.9737130678602518	not confirmed	c	United Kingdom	Plymouth	2017	HTGTJDSXY	True	False	343.0	
+UGCE17_2102F	Staphylococcus	1					too few reads	a	United Kingdom	Wales	2017	HYG73DSXX	False	True		10.0
+UGCE17_2118F	Cutibacterium	281	Cutibacterium modestum	0.5302491103202847	1.0	0.6975897383903337	not confirmed	d	United Kingdom	Wales	2017	HT7GCDSXY	True	True	128.0	935.0
+UGCE17_2118F	Staphylococcus	1407	Staphylococcus warneri	0.8059701492537313	0.9933774834437086	0.7467849930884727	not confirmed	d	United Kingdom	Wales	2017	HT7GCDSXY	True	True	128.0	935.0
+UGCE17_2119F	Cutibacterium	64	Cutibacterium porci	0.484375	0.9477124183006536	0.7578674239181961	not confirmed	c	United Kingdom	Wales	2017	HNN7CDSXY	True	False	14.0	
+UGCE17_2122F	Cutibacterium	58	Cutibacterium porci	0.5172413793103449	0.9330528307523775	0.6250740082567382	not confirmed	cd	United Kingdom	Wales	2017	HNN7CDSXY	True	False	15.0	
+UGCE17_2135F	Cutibacterium	31	Cutibacterium acnes	0.6451612903225806	1.0	0.9361378092272329	confirmed Cutibacterium acnes		United Kingdom	Wales	2017	HY5YMDSXX	True	False	12.0	
+UGCE17_2138F	Cutibacterium	103	Cutibacterium acnes	0.8932038834951457	0.9933333333333333	0.8405962016988358	confirmed Cutibacterium acnes		United Kingdom	Wales	2017	HY5YMDSXX	True	True	50.0	35.0
+UGCE17_2138F	Staphylococcus	62	Staphylococcus epidermidis	0.45161290322580644	0.98	0.9034281009296727	not confirmed	c	United Kingdom	Wales	2017	HY5YMDSXX	True	True	50.0	35.0
+UGCE17_2144F	Cutibacterium	92	Cutibacterium porci	0.782608695652174	0.9633614910163583	0.31871369850356296	not confirmed	cd	United Kingdom	Wales	2017	HVNFLDSXX	True	True	10.0	27.0
+UGCE17_2144F	Staphylococcus	8					too few reads	a	United Kingdom	Wales	2017	HVNFLDSXX	True	True	10.0	27.0
+UGCE17_2152F	Cutibacterium	64	Cutibacterium acnes	0.53125	1.0	0.9932299954255954	confirmed Cutibacterium acnes		United Kingdom	Wales	2017	HT7GCDSXY	True	True	22.0	16.0
+UGCE17_2152F	Staphylococcus	18	Staphylococcus warneri	0.5555555555555556	1.0	1.0003110420727024	confirmed Staphylococcus warneri		United Kingdom	Wales	2017	HT7GCDSXY	True	True	22.0	16.0
+UGCE17_2153F	Cutibacterium	49	Cutibacterium acnes	0.6122448979591837	1.0	0.9761163193125656	confirmed Cutibacterium acnes		United Kingdom	Wales	2017	HT7GCDSXY	True	False	24.0	
+UGCE17_2159F	Cutibacterium	290	Cutibacterium porci	0.8344827586206897	0.9523809523809523	0.10543240820139682	not confirmed	cd	United Kingdom	Wales	2017	HT7GCDSXY	True	False	19.0	
+ULCE20_6004F	Cutibacterium	761	Cutibacterium acnes	0.8896189224704336	1.0	0.8300004676741586	confirmed Cutibacterium acnes		United Kingdom	Loc Gair	2020	HT3HHDSXY	True	True	356.0	77.0
+ULCE20_6004F	Staphylococcus	145	Staphylococcus epidermidis	0.46206896551724136	0.9933774834437086	0.7943326208909703	confirmed Staphylococcus epidermidis		United Kingdom	Loc Gair	2020	HT3HHDSXY	True	True	356.0	77.0
+ULCE20_6009F	Cutibacterium	216	Cutibacterium acnes	0.9768518518518519	1.0	0.9755970163542541	confirmed Cutibacterium acnes		United Kingdom	Loc Gair	2020	HTC5KDSXY	True	False	112.0	
+USCE20_6068F	Cutibacterium	199	Cutibacterium acnes	0.7738693467336684	1.0	0.9455450734397817	confirmed Cutibacterium acnes		United Kingdom	Strollamus	2020	HTHYTDSXY	True	False	91.0	
+USCE20_6069F	Cutibacterium	18579	Cutibacterium acnes	0.9621077560686797	1.0	0.9266020162509212	confirmed Cutibacterium acnes		United Kingdom	Strollamus	2020	HT7YVDSXY	True	True	9588.0	259.0
+USCE20_6069F	Staphylococcus	506	Staphylococcus epidermidis	0.45454545454545453	1.0	0.9129653104545945	confirmed Staphylococcus epidermidis		United Kingdom	Strollamus	2020	HT7YVDSXY	True	True	9588.0	259.0
+UTCE20_6021F	Cutibacterium	65	Cutibacterium porci	0.5692307692307692	0.9298245614035088	0.19713491220313054	not confirmed	cd	United Kingdom	Trag Mor	2020	HTC5KDSXY	True	True	14.0	13.0
+UTCE20_6021F	Staphylococcus	3					too few reads	a	United Kingdom	Trag Mor	2020	HTC5KDSXY	True	True	14.0	13.0
+UTCE20_6043F	Cutibacterium	354	Cutibacterium acnes	0.9322033898305084	1.0	0.9247990949362759	confirmed Cutibacterium acnes		United Kingdom	Trag Mor	2020	HTC5KDSXY	True	False	174.0	
