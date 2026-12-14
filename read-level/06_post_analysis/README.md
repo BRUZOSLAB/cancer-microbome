@@ -16,9 +16,11 @@ whole-genome amplified, WGA), country, disease status and pair tier are columns,
 | [`E_gtdb/`](E_gtdb/) | microbial reads Kraken 2 standard-16 misses, rescued with GTDB r226; GTDB names of the atlas genera |
 | [`F_parasite_viral/`](F_parasite_viral/) | read-level screen for bivalve parasites and viruses; viral fraction |
 | [`G_headline_figures/`](G_headline_figures/) | atlas genus figures with the contamination-flagged genera removed (sensitivity) |
+| [`H_talk/`](H_talk/) | presentation figures and the checks behind them: contamination status, run or place, library totals, figure audit |
 | [`I_batch_strain/`](I_batch_strain/) | strain test: the batch-lane *Brevundimonas* and *Agrobacterium* are one strain each |
 | [`J_skin_species/`](J_skin_species/) | species of *Cutibacterium* and *Staphylococcus* in healthy foot |
 | [`K_blastn_task/`](K_blastn_task/) | `blastn -task blastn` re-check of six genera megablast never confirmed |
+| [`report_checks/`](report_checks/) | full-precision recomputation of report Tables 3 and 10 |
 
 Folder names keep the original spelling (`D_tumour_burden`) because the scripts refer to them. Task labels
 in script names and comments (T1–T12) number the questions of the analysis plan.

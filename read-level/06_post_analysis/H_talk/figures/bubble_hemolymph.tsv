@@ -1,0 +1,9 @@
+taxon_name	n_samples	n_detected	prevalence	blast_confirmed
+Vibrio	6	6	1.0	6
+Galvornvirus	6	5	0.833333	4
+Polaribacter	6	5	0.833333	5
+Pseudoalteromonas	6	5	0.833333	5
+Sulfitobacter	6	5	0.833333	2
+Shewanella	6	4	0.666667	4
+Tenacibaculum	6	4	0.666667	1
+Flavobacterium	6	3	0.5	0

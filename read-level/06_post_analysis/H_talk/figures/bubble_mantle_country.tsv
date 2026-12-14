@@ -1,0 +1,46 @@
+taxon_id	column	k	n	median_rel	taxon_name
+41275	Norway	2.0	2	0.1010518	Brevundimonas
+41275	Spain	11.0	12	0.380022	Brevundimonas
+41275	Portugal	3.0	3	0.552757	Brevundimonas
+357	Norway	1.0	2	0.00700065	Agrobacterium
+357	Spain	11.0	12	0.0275198	Agrobacterium
+357	Portugal	3.0	3	0.0222509	Agrobacterium
+286	Norway	0.0	2		Pseudomonas
+286	Spain	9.0	12	0.0562464	Pseudomonas
+286	Portugal	3.0	3	0.0242878	Pseudomonas
+662	Norway	2.0	2	0.45662	Vibrio
+662	Spain	8.0	12	0.00716632	Vibrio
+662	Portugal	2.0	3	0.019231915	Vibrio
+469	Norway	0.0	2		Acinetobacter
+469	Spain	8.0	12	0.0156265	Acinetobacter
+469	Portugal	3.0	3	0.0174187	Acinetobacter
+475	Norway	0.0	2		Moraxella (incl. Faucicola)
+475	Spain	9.0	12	0.0100488	Moraxella (incl. Faucicola)
+475	Portugal	2.0	3	0.0358777	Moraxella (incl. Faucicola)
+305899	Norway	0.0	2		Endozoicomonas
+305899	Spain	7.0	12	0.213307	Endozoicomonas
+305899	Portugal	3.0	3	0.0201371	Endozoicomonas
+40323	Norway	0.0	2		Stenotrophomonas
+40323	Spain	5.0	12	0.0157899	Stenotrophomonas
+40323	Portugal	1.0	3	0.00928779	Stenotrophomonas
+53246	Norway	2.0	2	0.05256255	Pseudoalteromonas
+53246	Spain	4.0	12	0.008899555	Pseudoalteromonas
+53246	Portugal	0.0	3		Pseudoalteromonas
+22	Norway	2.0	2	0.0482239	Shewanella
+22	Spain	3.0	12	0.011439	Shewanella
+22	Portugal	1.0	3	0.0128814	Shewanella
+2056696	Norway	0.0	2		Cysteiniphilum
+2056696	Spain	5.0	12	0.0202167	Cysteiniphilum
+2056696	Portugal	1.0	3	0.0178233	Cysteiniphilum
+407	Norway	0.0	2		Methylobacterium
+407	Spain	5.0	12	0.0131719	Methylobacterium
+407	Portugal	0.0	3		Methylobacterium
+497	Norway	0.0	2		Psychrobacter
+497	Spain	4.0	12	0.01581285	Psychrobacter
+497	Portugal	0.0	3		Psychrobacter
+2808963	Norway	2.0	2	0.1003241	Arcobacteraceae
+2808963	Spain	1.0	12	0.116939	Arcobacteraceae
+2808963	Portugal	1.0	3	0.0165758	Arcobacteraceae
+60136	Norway	1.0	2	0.0113771	Sulfitobacter
+60136	Spain	2.0	12	0.0213828	Sulfitobacter
+60136	Portugal	1.0	3	0.00951003	Sulfitobacter

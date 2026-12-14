@@ -1,0 +1,7 @@
+input	classifier	reads	false_calls	pct	one_in
+frags	std	2000000	107	0.00535	18692
+frags	kaiju	2000000	1394	0.0697	1435
+escaped	std	2200000	204	0.0092727	10784
+escaped	kaiju	2200000	115152	5.2342	19
+frags	gtdb	2000000	43419	2.1709	46
+escaped	gtdb	2200000	42926	1.9512	51

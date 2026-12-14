@@ -1,0 +1,321 @@
+taxon_id	taxon_name	n_detected	n_samples	n_blast_approved	share_kaiju	rho_ge5	n_ge5	null_lo	decontam_p	eta_run	eta_place	early_pct	late_pct	flags	contamination_risk	status	reasons	lab_like	kit_list	varies_by_run	dilutes	decontam_call	human_strain	collection_batch	origin_unknown	no_blast	mostly_kaiju	animal_reads
+662	Vibrio	295	438	293	0.0	-0.1562	389.0	-0.2719	1.0	0.0535	0.242	80.2	59.0		low	no contamination flag		False	False	False	False	False	False	False	False	False	False	False
+286	Pseudomonas	279	438	271	0.0	-0.27	354.0	-0.2805	0.2687	0.05	0.2466	89.1	23.0	reagent_list	low	follows collection batch	kit list, collection batch	False	True	False	False	False	False	True	False	False	False	False
+2808963	Arcobacteraceae	248	438	68	0.6946	0.0032	425.0	-0.1588	1.0	-0.0019	0.1285	59.4	55.7		low	no contamination flag	Kaiju	False	False	False	False	False	False	False	False	False	True	False
+469	Acinetobacter	247	438	244	0.0	-0.2914	321.0	-0.3038	0.0994	0.0967	0.3039	87.1	31.1	flowcell_batch;reagent_list	moderate	follows collection batch	run, kit list, decontam, collection batch	False	True	True	False	True	False	True	False	False	False	False
+1912216	Cutibacterium	216	438	216	0.0091	-0.7259	401.0	-0.3397	0.0	0.0615	0.0725	45.5	86.9	flowcell_batch;human_skin;reagent_list	high	looks like contamination	run, human skin genus, kit list, dilutes, decontam, human strain	False	True	True	True	True	True	False	False	False	False	False
+40323	Stenotrophomonas	199	438	199	0.3365	-0.4045	292.0	-0.3591	0.3187	0.0451	0.3806	76.2	0.0	flowcell_batch;reagent_list	moderate	follows collection batch	run, kit list, dilutes, collection batch	False	True	True	True	False	False	True	False	False	False	False
+305899	Endozoicomonas	187	438	132	0.9228	-0.1872	407.0	-0.2166	0.9797	0.0264	0.4446	34.7	67.2		low	no contamination flag	Kaiju	False	False	False	False	False	False	False	False	False	True	False
+237	Flavobacterium	186	438	70	0.9234	-0.3785	432.0	-0.1806	0.9909	0.0285	0.1208	39.6	80.3	flowcell_batch;reagent_list	moderate	origin open	run, kit list, Kaiju	False	True	True	False	False	False	False	False	False	True	False
+83654	Leclercia	149	438	145	0.0288	-0.3816	232.0	-0.3862	0.0061	0.0233	0.1937	49.5	0.0	verify_origin	moderate	follows collection batch	real DNA, source unknown, decontam, collection batch	False	False	False	False	True	False	True	True	False	False	False
+104267	Tenacibaculum	145	438	124	0.3013	-0.3192	418.0	-0.2095	1.0	-0.001	0.1622	32.7	39.3		low	no contamination flag		False	False	False	False	False	False	False	False	False	False	False
+497	Psychrobacter	119	438	119	0.2904	-0.3963	358.0	-0.3323	0.7475	0.027	0.3325	28.7	3.3	reagent_list	low	follows collection batch	kit list, collection batch	False	True	False	False	False	False	True	False	False	False	False
+22	Shewanella	115	438	92	0.8794	-0.1238	401.0	-0.2208	1.0	-0.0237	0.283	42.6	8.2		low	no contamination flag	Kaiju	False	False	False	False	False	False	False	False	False	True	False
+53246	Pseudoalteromonas	114	438	107	0.5389	-0.1435	408.0	-0.2298	1.0	0.0154	0.1301	22.8	36.1		low	no contamination flag	Kaiju	False	False	False	False	False	False	False	False	False	True	False
+60136	Sulfitobacter	107	438	79	0.8331	-0.3326	410.0	-0.2388	0.9955	-0.0084	0.0863	35.6	21.3		low	no contamination flag	Kaiju	False	False	False	False	False	False	False	False	False	True	False
+146	Spirochaeta	98	438	0	0.9986	-0.5567	403.0	-0.2518	0.0007	0.0196	0.0685	19.8	37.7		moderate	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+157	Treponema	96	438	0	0.9995	-0.488	413.0	-0.2381	0.0029	0.0086	0.1014	20.8	34.4		moderate	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+52959	Polaribacter	91	438	44	0.8672	-0.3762	417.0	-0.2341	1.0	0.0071	0.0768	20.8	21.3		low	no contamination flag	Kaiju	False	False	False	False	False	False	False	False	False	True	False
+1298	Deinococcus	83	438	0	0.1493	-0.7254	281.0	-0.4768	0.0	0.0228	-0.0101	19.8	13.1	reagent_list	moderate	unconfirmed	kit list, dilutes, decontam, follows run, no BLAST	True	True	False	True	True	False	False	False	True	False	False
+1279	Staphylococcus	78	438	55	0.0	-0.8254	251.0	-0.5183	0.0	0.0348	0.015	17.8	36.1	human_skin	high	looks like contamination	human skin genus, dilutes, decontam, human strain, follows run	True	False	False	True	True	True	False	False	False	False	False
+1849822	Paraclostridium	71	438	0	0.0	-0.7488	117.0	-0.4385	0.0028	-0.0109	-0.0336	15.8	27.9	animal_dna	moderate	unconfirmed	animal reads, dilutes, decontam, no BLAST	False	False	False	True	True	False	False	False	True	False	True
+1485	Clostridium	70	438	0	0.9843	-0.5218	421.0	-0.2354	0.2167	-0.0138	0.093	10.9	19.7		low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+59732	Chryseobacterium	67	438	57	0.6823	-0.267	388.0	-0.2877	0.9642	0.0016	0.3557	13.9	1.6	reagent_list	low	follows collection batch	kit list, collection batch, Kaiju	False	True	False	False	False	False	True	False	False	True	False
+374	Bradyrhizobium	61	438	61	0.4646	-0.5564	350.0	-0.3505	0.7946	0.1906	0.1396	1.0	0.0	flowcell_batch;reagent_list	moderate	looks like contamination	run, kit list, dilutes, follows run	True	True	True	True	False	False	False	False	False	False	False
+1645	Renibacterium-related (not R. salmoninarum)	56	438	56	0.5	-0.2015	93.0	-0.5202	0.2446	0.0423	0.0942	11.9	16.4	flowcell_batch;verify_origin	moderate	origin open	run, real DNA, source unknown	False	False	True	False	False	False	False	True	False	False	False
+28228	Colwellia	55	438	10	0.9071	-0.2152	338.0	-0.3588	1.0	0.0001	0.1211	15.8	13.1		low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+149698	Massilia	54	438	53	0.2909	-0.4705	281.0	-0.4716	0.8758	0.0255	0.1534	25.7	1.6	reagent_list	low	follows collection batch	kit list, collection batch	False	True	False	False	False	False	True	False	False	False	False
+48736	Ralstonia	54	438	53	0.1098	-0.8455	142.0	-0.5931	0.0	0.2312	0.0944	8.9	27.9	flowcell_batch;reagent_list	moderate	looks like contamination	run, kit list, dilutes, decontam, follows run	True	True	True	True	True	False	False	False	False	False	False
+41275	Brevundimonas	52	438	51	0.5827	-0.4314	272.0	-0.4674	0.8693	0.1474	0.1907	20.8	0.0	flowcell_batch;reagent_list	moderate	looks like contamination	run, kit list, Kaiju	False	True	True	False	False	False	False	False	False	True	False
+80865	Delftia	52	438	51	0.0507	-0.6704	157.0	-0.5713	0.0023	-0.0009	0.2339	24.8	0.0	reagent_list	moderate	follows collection batch	kit list, dilutes, decontam, collection batch	False	True	False	True	True	False	True	False	False	False	False
+234	Brucella	50	438	0	0.184	-0.7552	280.0	-0.5164	0.0	-0.0121	0.036	3.0	16.4	host_noise;animal_dna	moderate	unconfirmed	host noise, animal reads, dilutes, decontam, no BLAST	False	False	False	True	True	False	False	False	True	False	True
+1036132	Kistimonas	40	438	32	1.0	-0.2935	163.0	-0.4895	0.195	0.0378	0.1846	4.0	6.6		low	no contamination flag	Kaiju	False	False	False	False	False	False	False	False	False	True	False
+1658781	Aliiroseovarius	37	438	28	0.774	-0.4605	374.0	-0.3316	0.9068	-0.0026	0.2219	10.9	0.0		low	origin open	dilutes, Kaiju	False	False	False	True	False	False	False	False	False	True	False
+358023	Lutibacter	35	438	0	0.9987	-0.6285	366.0	-0.3619	0.1987	0.0085	0.0226	8.9	8.2	animal_dna	low	unconfirmed	animal reads, dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	True
+2056696	Cysteiniphilum	34	438	31	0.9287	-0.5738	196.0	-0.4655	0.0124	0.0242	0.0627	8.9	9.8		low	origin open	dilutes, decontam, Kaiju	False	False	False	True	True	False	False	False	False	True	False
+74030	Roseovarius	30	438	0	0.9942	-0.4206	380.0	-0.3106	0.9651	-0.0161	0.1028	9.9	1.6		low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+1716	Corynebacterium	29	438	28	0.204	-0.7871	302.0	-0.4787	0.0	0.031	-0.0148	2.0	9.8	human_skin;reagent_list	moderate	looks like contamination	human skin genus, kit list, dilutes, decontam, follows run	True	True	False	True	True	False	False	False	False	False	False
+816	Bacteroides	28	438	26	0.522	-0.4454	364.0	-0.3448	0.1711	0.3398	0.064	3.0	14.8	flowcell_batch;human_gut	high	looks like contamination	run, human gut genus, dilutes, human strain, follows run, Kaiju	True	False	True	True	False	True	False	False	False	True	False
+221065	Kordia	27	438	5	0.9808	-0.4865	323.0	-0.4135	0.9185	-0.0292	0.0882	5.0	3.3		low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+28253	Marinomonas	26	438	15	0.9377	-0.0442	367.0	-0.306	1.0	0.0033	0.1448	6.9	3.3		low	no contamination flag	Kaiju	False	False	False	False	False	False	False	False	False	True	False
+3018276	Aliamphritea	25	438	22	0.7134	-0.5293	224.0	-0.5394	0.976	0.0014	0.12	9.9	0.0		low	no contamination flag	Kaiju	False	False	False	False	False	False	False	False	False	True	False
+1386	Bacillus	25	438	2	0.6049	-0.4097	388.0	-0.31	0.3234	-0.0167	0.0122	5.0	11.5	animal_dna;reagent_list	low	unconfirmed	animal reads, kit list, dilutes, no BLAST, Kaiju	False	True	False	True	False	False	False	False	True	True	True
+338	Xanthomonas	25	438	3	0.0	-0.8563	87.0	-0.6509	0.0	-0.0023	0.0194	5.9	8.2	run1_artefact;reagent_list	moderate	unconfirmed	run artefact, kit list, dilutes, decontam, no BLAST	False	True	False	True	True	False	False	False	True	False	False
+2848171	Cognaticolwellia	24	438	5	0.9998	-0.296	173.0	-0.5468	0.9909	0.012	0.4232	7.9	0.0		low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+1883	Streptomyces	24	438	0	0.0	-0.9059	265.0	-0.5409	0.0	-0.0126	-0.0218	5.0	6.6	animal_dna	moderate	unconfirmed	animal reads, dilutes, decontam, no BLAST	False	False	False	True	True	False	False	False	True	False	True
+59753	Alcanivorax	23	438	0	1.0	-0.5736	141.0	-0.6503	0.6702	-0.0025	0.0629	8.9	0.0	animal_dna	low	unconfirmed	animal reads, no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	True
+2093	Mycoplasma	23	438	0	0.9906	-0.4522	364.0	-0.3516	0.5203	0.0179	0.0486	5.0	4.9		low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+44249	Paenibacillus	23	438	0	0.6727	-0.5092	409.0	-0.2602	0.4024	-0.0177	0.0757	5.0	8.2	host_noise;reagent_list	low	unconfirmed	host noise, kit list, dilutes, no BLAST, Kaiju	False	True	False	True	False	False	False	False	True	True	False
+379	Rhizobium	21	438	17	0.3428	-0.3394	364.0	-0.3189	0.9502	0.015	0.1148	7.9	0.0	reagent_list	low	origin open	kit list	False	True	False	False	False	False	False	False	False	False	False
+202746	Sulfurimonas	21	438	0	0.9984	-0.1732	326.0	-0.3531	1.0	0.015	0.0661	2.0	14.8		low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+216851	Faecalibacterium	19	438	19	0.1366	-0.8307	64.0	-0.6981	0.0					flowcell_batch;human_gut	high	looks like contamination	run, human gut genus, dilutes, decontam	False	False	True	True	True	False	False	False	False	False	False
+1129	Synechococcus	19	438	18	0.351	-0.3536	277.0	-0.435	0.3184						low	no contamination flag		False	False	False	False	False	False	False	False	False	False	False
+252356	Maribacter	18	438	7	0.9503	-0.3742	393.0	-0.273	0.9925						low	no contamination flag	Kaiju	False	False	False	False	False	False	False	False	False	True	False
+475	Moraxella (incl. Faucicola)	18	438	16	0.0209	-0.6031	182.0	-0.5792	0.0136					flowcell_batch;reagent_list	moderate	origin open	run, kit list, dilutes, decontam	False	True	True	True	True	False	False	False	False	False	False
+1177	Nostoc	18	438	0	0.1904	-0.8496	165.0	-0.6003	0.0						low	unconfirmed	dilutes, decontam, no BLAST	False	False	False	True	True	False	False	False	True	False	False
+67572	Psychromonas	18	438	1	0.9911	-0.1636	349.0	-0.3312	1.0						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+1663	Arthrobacter	17	438	0	0.993	-0.4637	178.0	-0.5625	0.0126					reagent_list	low	unconfirmed	kit list, decontam, no BLAST, Kaiju	False	True	False	False	True	False	False	False	True	True	False
+1434014	Lentibacter	17	438	17	0.4999	-0.4671	140.0	-0.6061	0.4262						low	no contamination flag		False	False	False	False	False	False	False	False	False	False	False
+290174	Aquimarina	15	438	0	0.9925	-0.4445	400.0	-0.2828	0.9996						low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+75687	Neptunomonas	15	438	14	0.7101	-0.2392	272.0	-0.443	1.0						low	no contamination flag	Kaiju	False	False	False	False	False	False	False	False	False	True	False
+222	Achromobacter	14	438	14	0.1294	-0.6696	155.0	-0.6577	0.0529					reagent_list	low	origin open	kit list, dilutes, decontam	False	True	False	True	True	False	False	False	False	False	False
+357	Agrobacterium	14	438	14	0.0826	-0.4038	98.0	-0.674	0.2735					flowcell_batch;reagent_list	moderate	looks like contamination	run, kit list	False	True	True	False	False	False	False	False	False	False	False
+909656	Phocaeicola	14	438	14	0.0429	-0.8772	86.0	-0.7034	0.0					flowcell_batch;human_gut	high	looks like contamination	run, human gut genus, dilutes, decontam	False	False	True	True	True	False	False	False	False	False	False
+13687	Sphingomonas	14	438	6	0.9069	-0.3613	321.0	-0.383	0.9567					reagent_list	low	origin open	kit list, Kaiju	False	True	False	False	False	False	False	False	False	True	False
+45247	Leucothrix	13	438	0	1.0	-0.4825	268.0	-0.4573	0.8623					animal_dna	low	unconfirmed	animal reads, dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	True
+407	Methylobacterium	13	438	11	0.6942	-0.3695	248.0	-0.4908	0.987					reagent_list	low	origin open	kit list, Kaiju	False	True	False	False	False	False	False	False	False	True	False
+1269	Micrococcus	13	438	13	0.05	-0.8203	97.0	-0.6667	0.0					human_skin;reagent_list	moderate	origin open	human skin genus, kit list, dilutes, decontam	False	True	False	True	True	False	False	False	False	False	False
+2078575	Psychromicrobium	13	438	0	0.9998	-0.1338	41.0	-0.6512	0.2219						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+2370	Xylella	13	438	0	0.0	-0.9507	54.0	-0.6972	0.0						moderate	unconfirmed	dilutes, decontam, no BLAST	False	False	False	True	True	False	False	False	True	False	False
+239759	Alistipes	12	438	12	0.2	-0.6891	222.0	-0.5155	0.0002					flowcell_batch;human_gut	high	looks like contamination	run, human gut genus, dilutes, decontam	False	False	True	True	True	False	False	False	False	False	False
+262	Francisella	12	438	12	0.5343	-0.2273	268.0	-0.4254	0.7061						low	no contamination flag	Kaiju	False	False	False	False	False	False	False	False	False	True	False
+265	Paracoccus	12	438	7	0.7253	-0.2847	365.0	-0.3364	0.9659					reagent_list	low	origin open	kit list, Kaiju	False	True	False	False	False	False	False	False	False	True	False
+572511	Blautia	11	438	11	0.0	-0.9178	21.0	-0.7162	0.0					flowcell_batch;human_gut	high	looks like contamination	run, human gut genus, dilutes, decontam	False	False	True	True	True	False	False	False	False	False	False
+2901164	Stutzerimonas	11	438	9	0.6956	-0.7381	123.0	-0.6689	0.5218					animal_dna	low	origin open	animal reads, dilutes, Kaiju	False	False	False	True	False	False	False	False	False	True	True
+32008	Burkholderia	10	438	1	0.0	-0.8819	47.0	-0.7171	0.0					reagent_list	moderate	unconfirmed	kit list, dilutes, decontam, no BLAST	False	True	False	True	True	False	False	False	True	False	False
+3115661	Candidatus Haliotispira	10	438	0	1.0	-0.5694	345.0	-0.3492	0.0008						moderate	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+204286	Cobetia	10	438	10	0.0367	-0.8224	71.0	-0.7426	0.0						low	origin open	dilutes, decontam	False	False	False	True	True	False	False	False	False	False	False
+1350	Enterococcus	10	438	0	0.9991	-0.5986	281.0	-0.4534	0.523					animal_dna;human_gut	moderate	unconfirmed	animal reads, human gut genus, dilutes, human strain, no BLAST, Kaiju	False	False	False	True	False	True	False	False	True	True	True
+34072	Variovorax	10	438	1	0.2826	-0.5174	202.0	-0.5588	0.9842					reagent_list	low	unconfirmed	kit list, no BLAST	False	True	False	False	False	False	False	False	True	False	False
+33882	Microbacterium	9	438	9	0.0	-0.5683	64.0	-0.7014	0.0097					reagent_list	low	origin open	kit list, decontam	False	True	False	False	True	False	False	False	False	False	False
+623282	Psychrilyobacter	9	438	0	1.0	-0.3358	125.0	-0.6008	0.9123						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+361050	Rubritalea	9	438	0	1.0	-0.6227	255.0	-0.4954	0.264						low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+1766253	Agathobacter	8	438	8	0.0461	-0.913	24.0	-0.7269	0.0					flowcell_batch	high	looks like contamination	run, dilutes, decontam	False	False	True	True	True	False	False	False	False	False	False
+188907	Oleispira	8	438	1	1.0	-0.3441	202.0	-0.5223	0.9966						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+1301	Streptococcus	8	438	8	0.0	-0.8337	57.0	-0.6813	0.0					animal_dna;human_skin;reagent_list	moderate	origin open	animal reads, human skin genus, kit list, dilutes, decontam, human strain	False	True	False	True	True	True	False	False	False	False	True
+299261	Tateyamaria	8	438	0	0.9991	-0.3408	263.0	-0.4468	0.6411						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+286104	Winogradskyella	8	438	2	0.9699	-0.4754	392.0	-0.295	0.9996						low	origin open	dilutes, Kaiju	False	False	False	True	False	False	False	False	False	True	False
+12914	Acidianus	7	438	0	0.0	-0.9259	23.0	-0.7709	0.0						moderate	unconfirmed	dilutes, decontam, no BLAST	False	False	False	True	True	False	False	False	True	False	False
+642	Aeromonas	7	438	6	0.5514	-0.6474	321.0	-0.4541	0.9937						low	origin open	dilutes, Kaiju	False	False	False	True	False	False	False	False	False	True	False
+178469	Arenibacter	7	438	7	0.4718	-0.4093	295.0	-0.412	0.8526						low	no contamination flag		False	False	False	False	False	False	False	False	False	False	False
+1891669	Candidatus Neptunichlamydia	7	438	7	0.4748	-0.5881	49.0	-0.7323	0.0007						moderate	origin open	decontam	False	False	False	False	True	False	False	False	False	False	False
+75	Caulobacter	7	438	7	0.8184	-0.334	123.0	-0.6585	0.3414					reagent_list	low	origin open	kit list, Kaiju	False	True	False	False	False	False	False	False	False	True	False
+682522	Ilumatobacter	7	438	0	0.9935	-0.6275	253.0	-0.4947	0.0103						low	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+2066475	Parendozoicomonas	7	438	0	1.0	-0.4828	213.0	-0.5447	0.615						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+97050	Ruegeria	7	438	0	0.99	-0.2973	362.0	-0.3128	0.9968						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+165779	Anaerococcus	6	438	0	0.0157	-0.9251	49.0	-0.7525	0.0					animal_dna	moderate	unconfirmed	animal reads, dilutes, decontam, no BLAST	False	False	False	True	True	False	False	False	True	False	True
+198251	Candidatus Pelagibacter	6	438	6	0.5841	-0.3438	244.0	-0.4636	0.2213						low	no contamination flag	Kaiju	False	False	False	False	False	False	False	False	False	True	False
+547	Enterobacter	6	438	6	0.0	-0.8476	31.0	-0.7863	0.0					reagent_list	low	origin open	kit list, dilutes, decontam	False	True	False	True	True	False	False	False	False	False	False
+1217416	Halioglobus	6	438	3	0.8085	-0.4467	219.0	-0.513	0.4765						low	no contamination flag	Kaiju	False	False	False	False	False	False	False	False	False	True	False
+28050	Lachnospira	6	438	0	0.0042	-0.8435	34.0	-0.7621	0.0					animal_dna	moderate	unconfirmed	animal reads, dilutes, decontam, no BLAST	False	False	False	True	True	False	False	False	True	False	True
+445	Legionella	6	438	0	0.9818	-0.4784	284.0	-0.4475	0.962						low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+863253	Marinicella	6	438	0	1.0	-0.5045	275.0	-0.4603	0.853						low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+58050	Moritella	6	438	1	0.9652	-0.3828	191.0	-0.5672	1.0						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+657	Photobacterium	6	438	4	0.0	-0.3158	47.0	-0.7505	0.984						low	no contamination flag		False	False	False	False	False	False	False	False	False	False	False
+1284657	Planktomarina	6	438	6	0.2247	-0.5263	74.0	-0.7221	0.0072						low	origin open	decontam	False	False	False	False	True	False	False	False	False	False	False
+1263	Ruminococcus (incl. Hominimerdicola)	6	438	3	0.6	-0.8673	98.0	-0.7028	0.0					human_gut	high	looks like contamination	human gut genus, dilutes, decontam, Kaiju	False	False	False	True	True	False	False	False	False	True	False
+511678	Aliivibrio	5	438	5	0.8664	-0.2351	193.0	-0.5613	1.0						low	no contamination flag	Kaiju	False	False	False	False	False	False	False	False	False	True	False
+2024958	Alkalispirochaeta	5	438	0	1.0	-0.667	329.0	-0.3848	0.0						moderate	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+501783	Cloacibacterium	5	438	5	0.2032	-0.9027	97.0	-0.6828	0.0						low	origin open	dilutes, decontam	False	False	False	True	True	False	False	False	False	False	False
+106589	Cupriavidus	5	438	4	0.8032	-0.7289	212.0	-0.5538	0.0031					reagent_list	low	origin open	kit list, dilutes, decontam, Kaiju	False	True	False	True	True	False	False	False	False	True	False
+2299	Desulfosarcina	5	438	2	0.9747	-0.5935	225.0	-0.5132	0.2152						low	origin open	dilutes, Kaiju	False	False	False	True	False	False	False	False	False	True	False
+57493	Kocuria	5	438	5	0.1304	-0.8237	41.0	-0.723	0.0					human_skin;reagent_list	moderate	origin open	human skin genus, kit list, dilutes, decontam, human strain	False	True	False	True	True	True	False	False	False	False	False
+291183	Lacinutrix	5	438	2	0.8464	-0.4359	288.0	-0.4223	0.9999						low	origin open	dilutes, Kaiju	False	False	False	True	False	False	False	False	False	True	False
+53945	Octadecabacter	5	438	3	0.9374	-0.542	231.0	-0.5091	0.8407						low	origin open	dilutes, Kaiju	False	False	False	True	False	False	False	False	False	True	False
+2795783	Pirellulimonas	5	438	0	0.0	-0.9194	55.0	-0.7983	0.0						low	unconfirmed	dilutes, decontam, no BLAST	False	False	False	True	True	False	False	False	True	False	False
+1616789	Salinispira	5	438	0	1.0	-0.7282	297.0	-0.4639	0.0						moderate	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+590	Salmonella	5	438	0	0.9977	-0.8333	102.0	-0.7045	0.0032					animal_dna;verify_pathogen_name	low	unconfirmed	animal reads, name unverified, dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	True
+2974251	Segatella	5	438	5	0.0876	-0.9088	63.0	-0.7486	0.0					flowcell_batch	high	looks like contamination	run, dilutes, decontam	False	False	True	True	True	False	False	False	False	False	False
+28453	Sphingobacterium	5	438	5	0.1267	-0.5787	330.0	-0.3915	0.4325						low	origin open	dilutes	False	False	False	True	False	False	False	False	False	False	False
+239934	Akkermansia	4	438	3	0.799	-0.4845	98.0	-0.6983	0.036					human_gut	moderate	origin open	human gut genus, decontam, Kaiju	False	False	False	False	True	False	False	False	False	True	False
+226	Alteromonas	4	438	2	0.6313	-0.3979	310.0	-0.42	1.0						low	no contamination flag	Kaiju	False	False	False	False	False	False	False	False	False	True	False
+1678	Bifidobacterium	4	438	4	0.0649	-0.7135	170.0	-0.5821	0.0					flowcell_batch;human_gut	high	looks like contamination	run, human gut genus, dilutes, decontam	False	False	True	True	True	False	False	False	False	False	False
+283	Comamonas	4	438	4	0.0	-0.6086	33.0	-0.7642	0.007					reagent_list	low	origin open	kit list, decontam	False	True	False	False	True	False	False	False	False	False	False
+57495	Dermacoccus	4	438	4	0.0725	-0.8765	46.0	-0.7297	0.0						moderate	origin open	dilutes, decontam	False	False	False	True	True	False	False	False	False	False	False
+963	Herbaspirillum	4	438	0	0.0179	-0.8932	57.0	-0.7579	0.0					reagent_list	low	unconfirmed	kit list, dilutes, decontam, no BLAST	False	True	False	True	True	False	False	False	True	False	False
+2948815	Maltschvirus	4	438	1	1.0	-0.652	216.0	-0.5454	0.3244						low	origin open	dilutes, Kaiju	False	False	False	True	False	False	False	False	False	True	False
+48075	Marinobacterium	4	438	0	1.0	-0.2001	307.0	-0.3986	1.0						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+133	Methylocystis	4	438	0	1.0	-0.7494	93.0	-0.6877	0.0003					animal_dna	low	unconfirmed	animal reads, dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	True
+459520	Neptuniibacter	4	438	2	0.8975	-0.556	192.0	-0.5682	0.9997						low	no contamination flag	Kaiju	False	False	False	False	False	False	False	False	False	True	False
+914	Nitrosomonas	4	438	0	1.0	-0.2653	259.0	-0.453	0.9558						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+363408	Nonlabens	4	438	0	0.8667	-0.6742	317.0	-0.4332	0.0747					animal_dna	low	unconfirmed	animal reads, dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	True
+2795426	Novipirellula	4	438	0	1.0	-0.6009	124.0	-0.6372	0.0034						low	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+165696	Novosphingobium	4	438	1	0.8358	-0.6942	198.0	-0.5639	0.068					reagent_list	low	origin open	kit list, dilutes, decontam, Kaiju	False	True	False	True	True	False	False	False	False	True	False
+375288	Parabacteroides	4	438	4	0.0395	-0.8311	164.0	-0.6183	0.0					human_gut	moderate	origin open	human gut genus, dilutes, decontam	False	False	False	True	True	False	False	False	False	False	False
+2675229	Peribacillus	4	438	0	0.1552	-0.8354	147.0	-0.6023	0.0						moderate	unconfirmed	dilutes, decontam, no BLAST	False	False	False	True	True	False	False	False	True	False	False
+1237	Piscirickettsia	4	438	0	0.9981	-0.5893	30.0	-0.8169	0.0258					verify_pathogen_name	low	unconfirmed	name unverified, decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+838	Prevotella	4	438	0	0.9792	-0.7472	233.0	-0.5377	0.0003					human_gut	moderate	unconfirmed	human gut genus, dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+93681	Roseateles	4	438	0	0.9872	-0.3974	203.0	-0.5001	0.4327						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+1569	Sporosarcina	4	438	0	0.369	-0.7915	100.0	-0.6915	0.0						low	unconfirmed	dilutes, decontam, no BLAST	False	False	False	True	True	False	False	False	True	False	False
+2000	Streptosporangium	4	438	0	0.0566	-0.799	22.0	-0.7897	0.0						moderate	unconfirmed	dilutes, decontam, no BLAST	False	False	False	True	True	False	False	False	True	False	False
+2706948	Aureibaculum	3	438	0	1.0	-0.726	136.0	-0.6257	0.0003						low	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+365032	Aureispira	3	438	0	0.9809	-0.6796	156.0	-0.6075	0.0217						low	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+327159	Candidatus Accumulibacter	3	438	0	1.0	-0.6155	74.0	-0.7335	0.2925						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+2126330	Candidatus Kentrum	3	438	0	1.0	-0.2717	229.0	-0.4666	0.4564						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+776	Coxiella	3	438	0	0.9597	-0.6873	99.0	-0.6833	0.0503						low	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+225842	Formosa	3	438	2	0.1905	-0.7244	198.0	-0.5839	0.1276						low	origin open	dilutes	False	False	False	True	False	False	False	False	False	False	False
+379068	Galbibacter	3	438	3	0.376	-0.7631	102.0	-0.6972	0.0061						low	origin open	dilutes, decontam	False	False	False	True	True	False	False	False	False	False	False
+209	Helicobacter	3	438	1	0.4808	-0.6842	361.0	-0.3873	0.0099						low	origin open	dilutes, decontam	False	False	False	True	True	False	False	False	False	False	False
+2063	Kitasatospora	3	438	0	0.0	-0.9591	24.0	-0.7142	0.0						moderate	unconfirmed	dilutes, decontam, no BLAST	False	False	False	True	True	False	False	False	True	False	False
+417293	Lentimonas	3	438	0	1.0	-0.6955	42.0	-0.79	0.6393						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+429	Methylobacter	3	438	0	1.0	-0.5663	177.0	-0.5922	0.7133						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+416	Methylomonas	3	438	0	1.0	-0.7288	108.0	-0.7001	0.4659						low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+1839	Nocardioides	3	438	0	0.9441	-0.6606	314.0	-0.4312	0.1583						low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+302485	Phaeobacter	3	438	2	0.9529	-0.4453	253.0	-0.4616	0.9998						low	no contamination flag	Kaiju	False	False	False	False	False	False	False	False	False	True	False
+2036025	Pontibacterium	3	438	0	1.0	-0.7536	108.0	-0.6972	0.1516						low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+586	Providencia	3	438	0	0.0		9.0		0.0009					animal_dna;human_gut	moderate	unconfirmed	animal reads, human gut genus, decontam, no BLAST	False	False	False	False	True	False	False	False	True	False	True
+1541822	Pseudophaeobacter	3	438	3	0.4605	-0.6384	168.0	-0.6038	0.6716						low	origin open	dilutes	False	False	False	True	False	False	False	False	False	False	False
+49277	Psychroserpens	3	438	0	1.0	-0.5139	311.0	-0.4148	0.9427						low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+841	Roseburia	3	438	3	0.3867	-0.6996	113.0	-0.6422	0.0					human_gut	moderate	origin open	human gut genus, dilutes, decontam	False	False	False	True	True	False	False	False	False	False	False
+573139	Shimia	3	438	0	1.0	-0.4664	310.0	-0.4001	0.9619						low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+107	Spirosoma	3	438	0	0.1017	-0.4628	172.0	-0.5722	0.3176						low	unconfirmed	no BLAST	False	False	False	False	False	False	False	False	True	False	False
+265570	Sulfurovum	3	438	0	0.9897	-0.2669	312.0	-0.3886	0.9999						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+1865	Actinoplanes	2	438	0	0.4	-0.5513	140.0	-0.6198	0.027					animal_dna	low	unconfirmed	animal reads, decontam, no BLAST	False	False	False	False	True	False	False	False	True	False	True
+2823232	Allosphingosinicella	2	438	0	1.0	-0.7393	50.0	-0.789	0.0118						low	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+31988	Aminobacter	2	438	0	0.3117	-0.3665	142.0	-0.6013	0.0911					animal_dna	low	unconfirmed	animal reads, decontam, no BLAST	False	False	False	False	True	False	False	False	True	False	True
+2716172	Candidatus Bandiella	2	438	1	0.7286	-0.6218	53.0	-0.7207	0.0756						low	origin open	decontam, Kaiju	False	False	False	False	True	False	False	False	False	True	False
+655184	Candidatus Thioglobus	2	438	2	0.0		2.0								not_assessed	no contamination flag		False	False	False	False	False	False	False	False	False	False	False
+104264	Cellulophaga	2	438	2	0.5319	-0.5973	251.0	-0.4887	0.8283						low	origin open	dilutes, Kaiju	False	False	False	True	False	False	False	False	False	True	False
+79328	Chitinophaga	2	438	1	0.504	-0.3744	305.0	-0.4101	0.9085						low	no contamination flag	Kaiju	False	False	False	False	False	False	False	False	False	True	False
+1091	Chlorobium	2	438	2	0.7489	-0.6001	153.0	-0.6047	0.0001						low	origin open	decontam, Kaiju	False	False	False	False	True	False	False	False	False	True	False
+2752546	Denitrobaculum	2	438	0	1.0	-0.6999	91.0	-0.7155	0.0						low	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+326319	Dokdonia	2	438	2	0.377	-0.6412	116.0	-0.6336	0.0463						low	origin open	dilutes, decontam	False	False	False	True	True	False	False	False	False	False	False
+3236654	Ectopseudomonas	2	438	2	0.1138	-0.6193	53.0	-0.7802	0.2597						low	no contamination flag		False	False	False	False	False	False	False	False	False	False	False
+635	Edwardsiella	2	438	0	1.0	-0.8956	27.0	-0.8341	0.0001					animal_dna	moderate	unconfirmed	animal reads, dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	True
+444459	Flagellimonas	2	438	0	1.0	-0.4403	345.0	-0.364	0.8515						low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+311207	Gaetbulibacter	2	438	0	1.0	-0.7017	166.0	-0.6013	0.1002						low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+1433402	Glycocaulis	2	438	0	1.0	-0.7522	82.0	-0.6896	0.0						moderate	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+214906	Histophilus	2	438	0	1.0		4.0		0.0						moderate	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+1578	Lactobacillus	2	438	0	0.4545	-0.725	148.0	-0.6068	0.0					animal_dna;human_gut	moderate	unconfirmed	animal reads, human gut genus, dilutes, decontam, no BLAST	False	False	False	True	True	False	False	False	True	False	True
+1357	Lactococcus	2	438	2	0.0		6.0		0.0753						low	origin open	decontam	False	False	False	False	True	False	False	False	False	False	False
+191028	Leisingera	2	438	2	0.52	-0.6437	162.0	-0.6143	0.6648						low	origin open	dilutes, Kaiju	False	False	False	True	False	False	False	False	False	True	False
+2004797	Luteitalea	2	438	1	0.7733	-0.9278	20.0	-0.7818	0.0						moderate	origin open	dilutes, decontam, Kaiju	False	False	False	True	True	False	False	False	False	True	False
+68287	Mesorhizobium	2	438	0	1.0	-0.3322	359.0	-0.3396	0.9812					reagent_list	low	unconfirmed	kit list, no BLAST, Kaiju	False	True	False	False	False	False	False	False	True	True	False
+3236656	Metapseudomonas	2	438	0	1.0		8.0		0.0226						low	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+2282523	Methylorubrum	2	438	2	0.0531	-0.6195	75.0	-0.7328	0.2133						low	no contamination flag		False	False	False	False	False	False	False	False	False	False	False
+213485	Micavibrio	2	438	0	1.0	-0.6637	199.0	-0.5494	0.0007						low	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+423349	Mucilaginibacter	2	438	0	0.8649	-0.3324	343.0	-0.3669	0.8519						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+1866885	Mycolicibacterium	2	438	0	1.0	-0.8572	89.0	-0.6789	0.0					animal_dna	low	unconfirmed	animal reads, dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	True
+2767358	Mycoplasmopsis	2	438	0	0.9956	-0.5956	154.0	-0.6065	0.2366						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+482	Neisseria	2	438	2	0.0		9.0		0.0						moderate	origin open	decontam	False	False	False	False	True	False	False	False	False	False	False
+33993	Neorickettsia	2	438	0	0.9914	-0.7488	29.0	-0.8394	0.0225						low	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+1775424	Nioella	2	438	2	0.2951	-0.8765	50.0	-0.7563	0.0						low	origin open	dilutes, decontam	False	False	False	True	True	False	False	False	False	False	False
+2035349	Oceanispirochaeta	2	438	0	1.0	-0.707	294.0	-0.4507	0.0						moderate	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+196079	Oceanobacter	2	438	0	1.0	-0.8713	64.0	-0.7804	0.0005						low	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+543311	Parvimonas	2	438	0	0.0		5.0		0.0					animal_dna	moderate	unconfirmed	animal reads, decontam, no BLAST	False	False	False	False	True	False	False	False	True	False	True
+84567	Pedobacter	2	438	0	0.9107	-0.3495	356.0	-0.3535	0.9964					reagent_list	low	unconfirmed	kit list, no BLAST, Kaiju	False	True	False	False	False	False	False	False	True	True	False
+44013	Polynucleobacter	2	438	2	0.5179	-0.737	150.0	-0.6148	0.0241						low	origin open	dilutes, decontam, Kaiju	False	False	False	True	True	False	False	False	False	True	False
+2750657	Pontiella	2	438	0	1.0	-0.4877	170.0	-0.5642	0.0827						low	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+1060	Rhodobacter	2	438	0	0.8324	-0.4142	209.0	-0.5215	0.4189						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+2433	Roseobacter	2	438	0	0.9932	-0.4376	312.0	-0.3907	0.9967						low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+1579505	Rubripirellula	2	438	0	0.9992	-0.6859	121.0	-0.6493	0.0008						low	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+165695	Sphingobium	2	438	2	0.217	-0.527	119.0	-0.6492	0.4394					reagent_list	low	origin open	kit list	False	True	False	False	False	False	False	False	False	False	False
+1335745	Spiribacter	2	438	0	1.0	-0.549	90.0	-0.698	0.1563						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+2132	Spiroplasma	2	438	0	0.1628	-0.6509	158.0	-0.6032	0.0012					animal_dna	low	unconfirmed	animal reads, dilutes, decontam, no BLAST	False	False	False	True	True	False	False	False	True	False	True
+2795973	Stieleria	2	438	2	0.9326	-0.6063	109.0	-0.6381	0.0012						low	origin open	decontam, Kaiju	False	False	False	False	True	False	False	False	False	True	False
+2795780	Symmachiella	2	438	2	0.3544	-0.7405	57.0	-0.7246	0.0						low	origin open	dilutes, decontam	False	False	False	True	True	False	False	False	False	False	False
+187492	Thalassolituus (incl. Venatoribacter)	2	438	2	0.0674	-0.6158	103.0	-0.71	0.9779						low	no contamination flag		False	False	False	False	False	False	False	False	False	False	False
+933	Thiomicrospira	2	438	2	0.4176	-0.8058	63.0	-0.7757	0.1462						low	origin open	dilutes	False	False	False	True	False	False	False	False	False	False	False
+1858563	Alkalimarinus	1	438	0	0.9677	-0.5949	231.0	-0.529	0.9959						low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+222991	Alkanindiges	1	438	0	0.9946	-0.3842	19.0	-0.8541	0.0024						low	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+361177	Altererythrobacter	1	438	1	0.44	-0.725	76.0	-0.7252	0.0056						low	origin open	decontam	False	False	False	False	True	False	False	False	False	False	False
+515417	Amphritea	1	438	0	0.9143	-0.5537	223.0	-0.5452	1.0						low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+177399	Anaerophaga	1	438	0	1.0	-0.2481	128.0	-0.6066	0.2347						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+768	Anaplasma	1	438	0	1.0	-0.699	84.0	-0.6781	0.0011						moderate	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+74032	Antarctobacter	1	438	1	1.0	-0.4682	163.0	-0.5832	0.2462						low	no contamination flag	Kaiju	False	False	False	False	False	False	False	False	False	True	False
+1769012	Arachidicoccus	1	438	1	0.5401	-0.8755	27.0	-0.814	0.0						moderate	origin open	dilutes, decontam, Kaiju	False	False	False	True	True	False	False	False	False	True	False
+1648492	Ascidiaceihabitans	1	438	0	1.0	-0.7827	95.0	-0.7265	0.0079						low	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+232244	Belliella	1	438	1	0.5424	-0.5631	155.0	-0.5921	0.0005						low	origin open	decontam, Kaiju	False	False	False	False	True	False	False	False	False	True	False
+1696	Brevibacterium	1	438	1	0.0714	-0.4233	111.0	-0.639	0.0					reagent_list	low	origin open	kit list, decontam	False	True	False	False	True	False	False	False	False	False	False
+194	Campylobacter	1	438	0	0.9474	-0.3994	366.0	-0.3485	0.9092					host_noise	low	unconfirmed	host noise, no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+2603321	Candidatus Deianiraea	1	438	0	1.0		4.0		0.0004						low	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+1859128	Candidatus Electrothrix	1	438	0	0.9342	-0.7844	48.0	-0.7514	0.0						low	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+1802983	Candidatus Fokinia	1	438	0	1.0		3.0		0.01						moderate	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+1541445	Candidatus Phaeomarinibacter	1	438	1	0.1026		6.0		0.0						low	origin open	decontam	False	False	False	False	True	False	False	False	False	False	False
+810	Chlamydia	1	438	0	1.0	-0.5216	86.0	-0.6594	0.0012					animal_dna	low	unconfirmed	animal reads, decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	True
+3076670	Claveliimonas	1	438	0	0.0		2.0							animal_dna	not_assessed	unconfirmed	animal reads, no BLAST	False	False	False	False	False	False	False	False	True	False	True
+998014	Cocleimonas	1	438	0	1.0	-0.5944	191.0	-0.5573	0.1875						low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+33042	Coprococcus (incl. Allocoprococcus, Pseudocoprococcus)	1	438	1	0.1333	-0.7483	12.0	-0.7888	0.0						moderate	origin open	decontam	False	False	False	False	True	False	False	False	False	False	False
+246873	Crocinitomix	1	438	0	1.0	-0.6481	199.0	-0.5692	0.869						low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+2034	Curtobacterium	1	438	0	0.0062	-0.7609	20.0	-0.8357	0.0					animal_dna;reagent_list	low	unconfirmed	animal reads, kit list, decontam, no BLAST	False	True	False	False	True	False	False	False	True	False	True
+39948	Dialister	1	438	0	0.7692	-0.8893	15.0	-0.7978	0.0						moderate	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+238749	Diaphorobacter	1	438	1	0.3333	-0.8558	75.0	-0.7184	0.0						low	origin open	dilutes, decontam	False	False	False	True	True	False	False	False	False	False	False
+1471399	Draconibacterium	1	438	0	0.5517	-0.6928	151.0	-0.6164	0.0476						low	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+2662189	Dulcicalothrix	1	438	0	1.0		1.0		0.261						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+1747770	Egibacter	1	438	0	0.0		2.0		0.0036					animal_dna	low	unconfirmed	animal reads, decontam, no BLAST	False	False	False	False	True	False	False	False	True	False	True
+308865	Elizabethkingia	1	438	1	0.0437	-0.6608	157.0	-0.6095	0.0009						low	origin open	dilutes, decontam	False	False	False	True	True	False	False	False	False	False	False
+1926556	Emergencia	1	438	0	0.0		2.0							animal_dna	moderate	unconfirmed	animal reads, no BLAST	False	False	False	False	False	False	False	False	True	False	True
+12059	Enterovirus	1	438	1	0.1489		4.0		0.0378						moderate	origin open	decontam	False	False	False	False	True	False	False	False	False	False	False
+2782229	Epilithonimonas	1	438	1	0.3462	-0.514	100.0	-0.6881	0.0717						low	origin open	decontam	False	False	False	False	True	False	False	False	False	False	False
+2820788	Facilibium	1	438	0	1.0	-0.3522	83.0	-0.7046	0.3023						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+59739	Flammeovirga	1	438	1	0.2039	-0.5419	245.0	-0.4931	0.5754						low	origin open	dilutes	False	False	False	True	False	False	False	False	False	False	False
+392332	Geoalkalibacter	1	438	0	1.0	-0.7123	54.0	-0.7736	0.0002						low	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+1193503	Gilliamella	1	438	0	0.5	-0.8117	100.0	-0.6742	0.0						moderate	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+2053	Gordonia	1	438	0	1.0	-0.3671	116.0	-0.6415	0.1325						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+45667	Halobacillus	1	438	0	0.3529	-0.6518	141.0	-0.5941	0.0						low	unconfirmed	dilutes, decontam, no BLAST	False	False	False	True	True	False	False	False	True	False	False
+1652133	Halobacteriovorax	1	438	0	0.9911	-0.3404	221.0	-0.4892	0.9369						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+1579315	Halocynthiibacter	1	438	0	1.0	-0.5524	172.0	-0.578	0.9206						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+2745	Halomonas	1	438	1	0.5391	-0.181	315.0	-0.393	1.0						low	no contamination flag	Kaiju	False	False	False	False	False	False	False	False	False	True	False
+89966	Hymenobacter	1	438	0	0.88	-0.3855	308.0	-0.4059	0.6746						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+29580	Janthinobacterium	1	438	1	0.4346	-0.8528	85.0	-0.7204	0.0007					reagent_list	low	origin open	kit list, dilutes, decontam	False	True	False	True	True	False	False	False	False	False	False
+227979	Jeotgalicoccus	1	438	0	1.0	-0.8885	68.0	-0.67	0.0						moderate	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+2782231	Kaistella	1	438	0	0.7297	-0.5837	144.0	-0.6058	0.0804						low	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+1354809	Keratinibaculum	1	438	0	0.0	-0.9758	10.0	-0.9518	0.0						moderate	unconfirmed	dilutes, decontam, no BLAST	False	False	False	True	True	False	False	False	True	False	False
+454159	Kiloniella	1	438	0	1.0	-0.4357	216.0	-0.5354	0.9975						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+570	Klebsiella	1	438	0	0.0		2.0		0.0					animal_dna;human_gut	moderate	unconfirmed	animal reads, human gut genus, decontam, no BLAST	False	False	False	False	True	False	False	False	True	False	True
+136099	Knoellia	1	438	0	0.9429		5.0		0.0						low	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+2060722	Labilibaculum	1	438	0	0.9531	-0.5668	106.0	-0.6912	0.6753						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+2767842	Lactiplantibacillus	1	438	1	0.0		1.0		0.1521						low	no contamination flag		False	False	False	False	False	False	False	False	False	False	False
+47670	Lautropia	1	438	1	0.0		4.0		0.1339						low	no contamination flag		False	False	False	False	False	False	False	False	False	False	False
+1847725	Lawsonella	1	438	0	0.9963	-0.8277	35.0	-0.7544	0.0					human_skin	low	unconfirmed	human skin genus, dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+110932	Leifsonia	1	438	1	0.891	-0.4888	36.0	-0.7636	0.0001						low	origin open	decontam, Kaiju	False	False	False	False	True	False	False	False	False	True	False
+665874	Limnohabitans	1	438	1	0.5455	-0.9036	104.0	-0.726	0.0						low	origin open	dilutes, decontam, Kaiju	False	False	False	True	True	False	False	False	False	True	False
+947567	Litoreibacter	1	438	0	1.0	-0.6229	207.0	-0.5528	0.4384						low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+1407056	Litorilituus	1	438	0	0.9867	-0.6655	63.0	-0.7622	0.9394						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+245186	Loktanella	1	438	1	0.7976	-0.3847	250.0	-0.4651	0.6732						low	no contamination flag	Kaiju	False	False	False	False	False	False	False	False	False	True	False
+1931200	Marinibacterium	1	438	0	1.0	-0.9059	16.0	-0.8403	0.0						low	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+866673	Marinifilum	1	438	1	0.0	-0.8909	10.0	-0.9273	0.0					animal_dna	moderate	origin open	animal reads, decontam	False	False	False	False	True	False	False	False	False	False	True
+50056	Marinosulfonomonas	1	438	0	1.0	-0.6055	66.0	-0.7558	0.0016						low	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+659428	Marivita	1	438	0	1.0	-0.4889	189.0	-0.561	0.3408						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+2923352	Mesomycoplasma	1	438	0	1.0	-0.5438	83.0	-0.6801	0.0001						low	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+2895509	Metamycoplasma	1	438	0	1.0	-0.5639	87.0	-0.6808	0.0184						low	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+1485594	Methyloligella	1	438	0	1.0	-0.9542	40.0	-0.8102	0.0						low	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+762296	Methylovulum	1	438	1	0.0	-0.8316	67.0	-0.7588	0.0019						low	origin open	dilutes, decontam	False	False	False	True	True	False	False	False	False	False	False
+1769735	Mongoliibacter	1	438	0	1.0	-0.8865	18.0	-0.8649	0.0						low	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+57494	Nesterenkonia	1	438	0	1.0	-0.7975	43.0	-0.8103	0.0						low	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+83681	Nonomuraea	1	438	0	1.0	-0.8856	78.0	-0.7304	0.0						low	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+2886881	Oceaniferula	1	438	0	1.0	-0.6576	120.0	-0.6494	0.0004						low	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+141450	Oleiphilus	1	438	0	1.0	-0.5985	242.0	-0.5145	0.9927						low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+2060084	Pandoravirus	1	438	0	0.0		1.0		0.0399						low	unconfirmed	decontam, no BLAST	False	False	False	False	True	False	False	False	True	False	False
+53335	Pantoea	1	438	1	0.0	-0.7483	12.0	-0.8332	0.0						moderate	origin open	decontam	False	False	False	False	True	False	False	False	False	False	False
+1822464	Paraburkholderia	1	438	1	0.6	-0.5104	296.0	-0.4373	0.6208						low	origin open	dilutes, Kaiju	False	False	False	True	False	False	False	False	False	True	False
+3240234	Paractinoplanes	1	438	0	1.0	-0.9182	53.0	-0.7725	0.0						low	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+1234545	Parasphingopyxis	1	438	1	0.75	-0.7053	62.0	-0.7051	0.0						low	origin open	dilutes, decontam, Kaiju	False	False	False	True	True	False	False	False	False	True	False
+643951	Pelagibius	1	438	0	1.0	-0.6402	112.0	-0.6566	0.0297						low	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+1195766	Planktotalea	1	438	0	1.0	-0.6984	137.0	-0.6569	0.2554						low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+132607	Planktothricoides	1	438	0	0.9789	-0.7085	75.0	-0.6982	0.0029						low	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+1101	Prosthecochloris	1	438	1	0.8571	-0.4919	123.0	-0.6437	0.1524						low	no contamination flag	Kaiju	False	False	False	False	False	False	False	False	False	True	False
+354349	Pseudochrobactrum	1	438	0	0.0	-0.9	15.0	-0.8522	0.0					animal_dna	moderate	unconfirmed	animal reads, dilutes, decontam, no BLAST	False	False	False	True	True	False	False	False	True	False	True
+1522432	Pseudoduganella	1	438	0	0.0	-0.8452	68.0	-0.781	0.0002						low	unconfirmed	dilutes, decontam, no BLAST	False	False	False	True	True	False	False	False	True	False	False
+1847	Pseudonocardia	1	438	0	1.0	-0.6997	163.0	-0.6042	0.1399						low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+2854186	Pseudosulfitobacter	1	438	0	0.2069	-0.7272	35.0	-0.8038	0.0002						low	unconfirmed	decontam, no BLAST	False	False	False	False	True	False	False	False	True	False	False
+1573826	Psychrobium	1	438	0	1.0	-0.5323	55.0	-0.774	0.904						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+907197	Psychrosphaera	1	438	0	0.9558	-0.4687	203.0	-0.537	0.9982						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+2772525	Putridiphycobacter	1	438	0	1.0	-0.6095	76.0	-0.6998	0.077						low	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+573012	Raphidovirus	1	438	0	1.0		2.0								low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+1827	Rhodococcus	1	438	1	0.2308	-0.3924	187.0	-0.5665	0.4121					reagent_list	low	origin open	kit list	False	True	False	False	False	False	False	False	False	False	False
+2680018	Rhodophyticola	1	438	1	0.0	-0.6581	48.0	-0.7774	0.0						low	origin open	decontam	False	False	False	False	True	False	False	False	False	False	False
+265488	Rhodopirellula	1	438	0	0.9982	-0.5032	161.0	-0.5853	0.2076						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+518755	Roseibacillus	1	438	0	0.9955	-0.6659	74.0	-0.6943	0.0						low	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+143222	Salegentibacter	1	438	0	1.0	-0.5859	168.0	-0.585	0.4864						low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+3149250	Schauerella	1	438	0	1.0	-0.2308	40.0	-0.6557	0.0154						low	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+1911556	Sediminispirochaeta	1	438	0	1.0	-0.7607	233.0	-0.5214	0.0						moderate	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+2944193	Simiaoa	1	438	1	0.0		4.0		0.0					human_gut	moderate	origin open	human gut genus, decontam	False	False	False	False	True	False	False	False	False	False	False
+34093	Simkania	1	438	0	1.0	-0.6636	11.0	-0.8222	0.0024						moderate	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+207599	Solirubrobacter	1	438	0	1.0	-0.4538	82.0	-0.6833	0.0681						low	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+1434046	Sphingorhabdus	1	438	1	0.381	-0.5968	112.0	-0.6594	0.0917						low	origin open	decontam	False	False	False	False	True	False	False	False	False	False	False
+1154	Spirulina	1	438	0	1.0	-0.7204	52.0	-0.7556	0.0004						low	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+1382832	Telmatocola	1	438	0	1.0	-0.8962	101.0	-0.6773	0.0						moderate	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+72763	Tessaracoccus	1	438	0	0.1786	-0.4714	96.0	-0.6576	0.0006						low	unconfirmed	decontam, no BLAST	False	False	False	False	True	False	False	False	True	False	False
+168934	Thalassospira	1	438	0	0.5	-0.3033	228.0	-0.504	0.7144						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+1518149	Thalassotalea	1	438	0	0.9953	-0.3119	267.0	-0.461	1.0						low	unconfirmed	no BLAST, Kaiju	False	False	False	False	False	False	False	False	True	True	False
+335927	Thalassovita	1	438	0	1.0	-0.7406	89.0	-0.6786	0.0009						low	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+57488	Thiorhodococcus	1	438	0	1.0	-0.756	62.0	-0.7311	0.0004						low	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+2792240	Thiospirochaeta	1	438	0	0.0625	-0.8639	125.0	-0.6428	0.0						moderate	unconfirmed	dilutes, decontam, no BLAST	False	False	False	True	True	False	False	False	True	False	False
+745153	Umboniibacter	1	438	0	1.0	-0.6298	119.0	-0.6489	0.0159						low	unconfirmed	decontam, no BLAST, Kaiju	False	False	False	False	True	False	False	False	True	True	False
+2058169	Vicingus	1	438	0	1.0	-0.5999	274.0	-0.4514	0.1565						low	unconfirmed	dilutes, no BLAST, Kaiju	False	False	False	True	False	False	False	False	True	True	False
+1518147	Wenyingzhuangia	1	438	0	0.0	-0.7837	85.0	-0.715	0.0652					run1_artefact	low	unconfirmed	run artefact, dilutes, decontam, no BLAST	False	False	False	True	True	False	False	False	True	False	False
+3129724	Xiashengella	1	438	1	0.6429	-0.7402	71.0	-0.744	0.0						low	origin open	decontam, Kaiju	False	False	False	False	True	False	False	False	False	True	False
+3118928	Xylocopilactobacillus	1	438	0	0.0		1.0								not_assessed	unconfirmed	no BLAST	False	False	False	False	False	False	False	False	True	False	False
+2211641	Yoonia	1	438	0	0.9885	-0.5832	173.0	-0.5544	0.0923						low	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False
+33073	Zymobacter	1	438	0	1.0	-0.9614	19.0	-0.85	0.0						moderate	unconfirmed	dilutes, decontam, no BLAST, Kaiju	False	False	False	True	True	False	False	False	True	True	False

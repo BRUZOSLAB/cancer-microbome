@@ -1,0 +1,36 @@
+set	item	n
+all	libraries	563
+all	animals	525
+healthy	libraries	462
+cancer	libraries	101
+cancer	animals	63
+pairs	total	38
+healthy	no tissue label	1
+Foot	native	438
+Mantle	native	17
+Hemolymph	native	0
+Host tissue	native	28
+Tumor hemolymph	native	26
+Foot	WGA	0
+Mantle	WGA	0
+Hemolymph	WGA	6
+Host tissue	WGA	12
+Tumor hemolymph	WGA	35
+host tissue	foot	20
+host tissue	adductor	11
+host tissue	mantle	9
+pairs	tier 1	9
+pairs	tier 2	8
+pairs	tier 3	5
+pairs	tier 4	16
+country	Spain	174
+country	Ireland	95
+country	Portugal	71
+country	United Kingdom	55
+country	France	45
+country	Denmark	33
+country	Norway	24
+country	Germany	18
+country	Netherlands	18
+country	Morocco	18
+country	Russia	12

@@ -1,0 +1,6 @@
+RS_GCF_009467805.1	Stenotrophomonas nematodicola
+RS_GCF_000368045.1	Acinetobacter johnsonii
+RS_GCF_000369005.1	Acinetobacter beijerinckii
+RS_GCF_001606025.1	Psychrobacter alimentarius
+RS_GCF_001439845.1	Pseudomonas_E lactis
+RS_GCF_000730565.1	Pseudomonas_E fulva

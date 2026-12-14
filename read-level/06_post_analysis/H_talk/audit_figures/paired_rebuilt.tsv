@@ -1,0 +1,49 @@
+genus	design	n	pc	mean	median	fold_median	fold_mean	lower	higher	p
+Acinetobacter	all38	38	0.1	-2.3654	-2.482	11.965	10.648	31	7	
+Acinetobacter	all38	38	0.5	-2.2547	-2.3955	10.973	9.5328	32	6	1.5e-05
+Acinetobacter	all38	38	1	-2.2044	-2.3456	10.44	9.0647	32	6	
+Acinetobacter	all38	38	5	-2.0667	-2.0169	7.5147	7.8987	32	6	
+Acinetobacter	tiers123	22	0.1	-2.6431	-2.482	11.965	14.056	17	5	
+Acinetobacter	tiers123	22	0.5	-2.3913	-2.3224	10.2	10.927	19	3	5e-05
+Acinetobacter	tiers123	22	1	-2.2803	-2.3277	10.254	9.7801	19	3	
+Acinetobacter	tiers123	22	5	-2.0043	-1.9454	6.9964	7.421	19	3	
+Acinetobacter	tiers12	17	0.1	-2.7135	-2.6297	13.87	15.082	14	3	
+Acinetobacter	tiers12	17	0.5	-2.413	-2.3781	10.784	11.168	14	3	0.00019836
+Acinetobacter	tiers12	17	1	-2.2806	-2.3377	10.357	9.783	14	3	
+Acinetobacter	tiers12	17	5	-1.9509	-1.938	6.9452	7.0351	14	3	
+Acinetobacter	tier1	9	0.1	-2.3127	-2.3343	10.322	10.102	7	2	
+Acinetobacter	tier1	9	0.5	-1.9653	-2.0506	7.7723	7.137	7	2	0.019531
+Acinetobacter	tier1	9	1	-1.8144	-1.9194	6.8169	6.1371	7	2	
+Acinetobacter	tier1	9	5	-1.4541	-1.4406	4.2232	4.2805	7	2	
+Stenotrophomonas	all38	38	0.1	-2.8974	-3.7693	43.349	18.127	28	10	
+Stenotrophomonas	all38	38	0.5	-2.4919	-3.3854	29.529	12.084	28	10	0.00025
+Stenotrophomonas	all38	38	1	-2.3159	-3.0173	20.436	10.134	28	10	
+Stenotrophomonas	all38	38	5	-1.8967	-2.6673	14.4	6.6636	29	9	
+Stenotrophomonas	tiers123	22	0.1	-3.3717	-4.2068	67.14	29.128	17	5	
+Stenotrophomonas	tiers123	22	0.5	-2.9021	-3.6068	36.847	18.212	17	5	0.00073
+Stenotrophomonas	tiers123	22	1	-2.6986	-3.2467	25.706	14.86	17	5	
+Stenotrophomonas	tiers123	22	5	-2.2175	-2.7372	15.443	9.1845	17	5	
+Stenotrophomonas	tiers12	17	0.1	-3.7493	-4.635	103.03	42.491	14	3	
+Stenotrophomonas	tiers12	17	0.5	-3.2608	-3.667	39.135	26.072	14	3	0.001236
+Stenotrophomonas	tiers12	17	1	-3.0486	-3.6157	37.176	21.085	14	3	
+Stenotrophomonas	tiers12	17	5	-2.5407	-2.9363	18.847	12.688	14	3	
+Stenotrophomonas	tier1	9	0.1	-3.1782	-3.061	21.349	24.004	7	2	
+Stenotrophomonas	tier1	9	0.5	-2.6547	-2.7371	15.442	14.221	7	2	0.019531
+Stenotrophomonas	tier1	9	1	-2.4301	-2.596	13.41	11.36	7	2	
+Stenotrophomonas	tier1	9	5	-1.9148	-2.2556	9.5415	6.7857	7	2	
+Psychrobacter	all38	38	0.1	-2.8259	-2.7564	15.742	16.876	29	9	
+Psychrobacter	all38	38	0.5	-2.3797	-2.0763	7.9748	10.801	28	10	1e-05
+Psychrobacter	all38	38	1	-2.1874	-1.885	6.5866	8.9122	28	10	
+Psychrobacter	all38	38	5	-1.7402	-1.3777	3.9656	5.6984	29	9	
+Psychrobacter	tiers123	22	0.1	-2.8668	-2.7803	16.124	17.58	18	4	
+Psychrobacter	tiers123	22	0.5	-2.399	-2.1132	8.2748	11.012	18	4	5.5e-05
+Psychrobacter	tiers123	22	1	-2.1978	-1.939	6.9521	9.0053	18	4	
+Psychrobacter	tiers123	22	5	-1.7324	-1.3777	3.9656	5.6544	18	4	
+Psychrobacter	tiers12	17	0.1	-2.553	-2.3135	10.11	12.846	13	4	
+Psychrobacter	tiers12	17	0.5	-2.1602	-2.0766	7.9769	8.6733	13	4	0.00074768
+Psychrobacter	tiers12	17	1	-1.9899	-1.9194	6.8169	7.315	13	4	
+Psychrobacter	tiers12	17	5	-1.5857	-1.3875	4.0048	4.8827	13	4	
+Psychrobacter	tier1	9	0.1	-1.7885	-2.2907	9.8821	5.9804	6	3	
+Psychrobacter	tier1	9	0.5	-1.4436	-1.9906	7.3199	4.2358	6	3	0.046875
+Psychrobacter	tier1	9	1	-1.2957	-1.8507	6.3641	3.6535	6	3	
+Psychrobacter	tier1	9	5	-0.95775	-1.3678	3.9269	2.6058	6	3	

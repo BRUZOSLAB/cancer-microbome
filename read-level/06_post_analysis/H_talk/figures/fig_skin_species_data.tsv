@@ -1,0 +1,23 @@
+genus	species	reads	hemolymph_samples	tissue_samples	habitat
+Cutibacterium	Cutibacterium acnes	47567	38	38	skin
+Cutibacterium	Cutibacterium granulosum	724	12	5	skin
+Cutibacterium	Cutibacterium modestum	500	6	3	
+Cutibacterium	Cutibacterium avidum	197	0	1	skin
+Staphylococcus	Staphylococcus epidermidis	26387	22	11	skin
+Staphylococcus	Staphylococcus petrasii	9684	1	0	
+Staphylococcus	Staphylococcus capitis	7378	10	7	skin
+Staphylococcus	Staphylococcus aureus	2521	1	1	skin
+Staphylococcus	Staphylococcus hominis	1839	9	4	skin
+Staphylococcus	8 other species	4013	9	3	
+Corynebacterium	Corynebacterium sp. LaCa97	1206	0	1	
+Corynebacterium	Corynebacterium tuberculostearicum	1018	1	2	skin
+Corynebacterium	Corynebacterium diphtheriae	438	0	1	mouth/throat
+Corynebacterium	Corynebacterium efficiens	287	1	0	
+Corynebacterium	Corynebacterium ureicelerivorans	249	3	0	
+Corynebacterium	10 other species	813	4	6	
+Streptococcus	Streptococcus agalactiae	22523	0	2	
+Streptococcus	Streptococcus sanguinis	7236	2	1	mouth/throat
+Streptococcus	Streptococcus oralis	5864	1	3	mouth/throat
+Streptococcus	Streptococcus mitis	4935	3	3	mouth/throat
+Streptococcus	Streptococcus sp. DTU_2020_1001019_1_SI_AUS_MUR_006	3399	0	1	
+Streptococcus	31 other species	19534	6	5	

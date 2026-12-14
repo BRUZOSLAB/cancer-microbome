@@ -1,0 +1,26 @@
+taxon_name	status	n_detected	n_samples	n_blast_approved	why
+Vibrio	no contamination flag	295	438	293	
+Arcobacteraceae	no contamination flag	248	438	68	mostly Kaiju
+Endozoicomonas	no contamination flag	187	438	132	mostly Kaiju
+Tenacibaculum	no contamination flag	145	438	124	
+Shewanella	no contamination flag	115	438	92	mostly Kaiju
+Pseudoalteromonas	no contamination flag	114	438	107	mostly Kaiju
+Sulfitobacter	no contamination flag	107	438	79	mostly Kaiju
+Polaribacter	no contamination flag	91	438	44	mostly Kaiju
+Pseudomonas	follows collection batch	279	438	271	89% → 23% on the same flowcells
+Acinetobacter	follows collection batch	247	438	244	87% → 31% on the same flowcells
+Stenotrophomonas	follows collection batch	199	438	199	76% → 0% on the same flowcells
+Leclercia	follows collection batch	149	438	145	50% → 0% on the same flowcells
+Psychrobacter	follows collection batch	119	438	119	29% → 3% on the same flowcells
+Chryseobacterium	follows collection batch	67	438	57	14% → 2% on the same flowcells
+Cutibacterium	looks like contamination	216	438	216	human-skin species; ρ −0.73
+Staphylococcus	looks like contamination	78	438	55	human-skin species; ρ −0.83
+Bradyrhizobium	looks like contamination	61	438	61	follows the run more than the place; ρ −0.56
+Flavobacterium	origin open	186	438	70	varies by run; mostly Kaiju
+Renibacterium-related (not R. salmoninarum)	origin open	56	438	56	strains differ by country; varies by run
+Spirochaeta	unconfirmed	98	438	0	BLAST confirmed 0 of 98
+Treponema	unconfirmed	96	438	0	BLAST confirmed 0 of 96
+Deinococcus	unconfirmed	83	438	0	BLAST confirmed 0 of 83
+Paraclostridium	unconfirmed	71	438	0	BLAST confirmed 0 of 71
+Clostridium	unconfirmed	70	438	0	BLAST confirmed 0 of 70
+Colwellia	unconfirmed	55	438	10	BLAST confirmed 10 of 55

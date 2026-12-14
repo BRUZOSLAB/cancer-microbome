@@ -1,0 +1,13 @@
+genus	rule	healthy_k	healthy_n	sick_foot_k	sick_foot_n	fisher_p
+Acinetobacter	atlas_v5	247	438	9	16	1
+Acinetobacter	bracken_10_1pct	208	438	10	16	0.3101
+Stenotrophomonas	atlas_v5	199	438	9	16	0.4497
+Stenotrophomonas	bracken_10_1pct	174	438	9	16	0.2027
+Psychrobacter	atlas_v5	119	438	7	16	0.1596
+Psychrobacter	bracken_10_1pct	85	438	5	16	0.3328
+Vibrio	atlas_v5	295	438	10	16	0.7872
+Vibrio	bracken_10_1pct	236	438	10	16	0.6128
+Endozoicomonas	atlas_v5	187	438	8	16	0.6128
+Endozoicomonas	bracken_10_1pct	88	438	5	16	0.3395
+Cutibacterium	atlas_v5	216	438	14	16	0.00363
+Cutibacterium	bracken_10_1pct	128	438	11	16	0.001568

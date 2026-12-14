@@ -1,0 +1,64 @@
+taxon_id	column	k	n	median_rel	taxon_name
+22	foot	115.0	438	0.0205259	Shewanella
+22	mantle	6.0	17	0.0227803	Shewanella
+22	haemolymph	4.0	6	0.0165635	Shewanella
+237	foot	186.0	438	0.0141144	Flavobacterium
+237	mantle	1.0	17	0.0123985	Flavobacterium
+237	haemolymph	3.0	6	0.0223412	Flavobacterium
+286	foot	279.0	438	0.0432418	Pseudomonas
+286	mantle	12.0	17	0.0274064	Pseudomonas
+286	haemolymph	2.0	6	0.0110683	Pseudomonas
+357	foot	14.0	438	0.0271948	Agrobacterium
+357	mantle	15.0	17	0.0222509	Agrobacterium
+357	haemolymph	0.0	6		Agrobacterium
+407	foot	13.0	438	0.0116925	Methylobacterium
+407	mantle	5.0	17	0.0131719	Methylobacterium
+407	haemolymph	0.0	6		Methylobacterium
+469	foot	247.0	438	0.0278351	Acinetobacter
+469	mantle	11.0	17	0.0161994	Acinetobacter
+469	haemolymph	1.0	6	0.00535578	Acinetobacter
+475	foot	18.0	438	0.00606349	Moraxella (incl. Faucicola)
+475	mantle	11.0	17	0.019891	Moraxella (incl. Faucicola)
+475	haemolymph	0.0	6		Moraxella (incl. Faucicola)
+497	foot	119.0	438	0.0250998	Psychrobacter
+497	mantle	4.0	17	0.0158128	Psychrobacter
+497	haemolymph	2.0	6	0.00341499	Psychrobacter
+662	foot	295.0	438	0.0150971	Vibrio
+662	mantle	12.0	17	0.0171609	Vibrio
+662	haemolymph	6.0	6	0.0963767	Vibrio
+40323	foot	199.0	438	0.0449534	Stenotrophomonas
+40323	mantle	6.0	17	0.0127818	Stenotrophomonas
+40323	haemolymph	0.0	6		Stenotrophomonas
+41275	foot	52.0	438	0.014227	Brevundimonas
+41275	mantle	16.0	17	0.370605	Brevundimonas
+41275	haemolymph	0.0	6		Brevundimonas
+52959	foot	91.0	438	0.0138814	Polaribacter
+52959	mantle	3.0	17	0.0145486	Polaribacter
+52959	haemolymph	5.0	6	0.0657806	Polaribacter
+53246	foot	114.0	438	0.0102674	Pseudoalteromonas
+53246	mantle	6.0	17	0.0153625	Pseudoalteromonas
+53246	haemolymph	5.0	6	0.017418	Pseudoalteromonas
+60136	foot	107.0	438	0.0126494	Sulfitobacter
+60136	mantle	4.0	17	0.0157432	Sulfitobacter
+60136	haemolymph	5.0	6	0.0237184	Sulfitobacter
+83654	foot	149.0	438	0.00806292	Leclercia
+83654	mantle	3.0	17	0.00719954	Leclercia
+83654	haemolymph	0.0	6		Leclercia
+104267	foot	145.0	438	0.0123494	Tenacibaculum
+104267	mantle	2.0	17	0.0226103	Tenacibaculum
+104267	haemolymph	4.0	6	0.0154375	Tenacibaculum
+305899	foot	187.0	438	0.0700389	Endozoicomonas
+305899	mantle	10.0	17	0.053186	Endozoicomonas
+305899	haemolymph	2.0	6	0.0128875	Endozoicomonas
+1912216	foot	216.0	438	0.00615326	Cutibacterium
+1912216	mantle	2.0	17	0.00577814	Cutibacterium
+1912216	haemolymph	1.0	6	0.011612	Cutibacterium
+2056696	foot	34.0	438	0.0197597	Cysteiniphilum
+2056696	mantle	6.0	17	0.01902	Cysteiniphilum
+2056696	haemolymph	0.0	6		Cysteiniphilum
+2808963	foot	248.0	438	0.0236026	Arcobacteraceae
+2808963	mantle	4.0	17	0.100324	Arcobacteraceae
+2808963	haemolymph	1.0	6	0.0120888	Arcobacteraceae
+2948715	foot	0.0	438		Galvornvirus
+2948715	mantle	0.0	17		Galvornvirus
+2948715	haemolymph	5.0	6	0.0232877	Galvornvirus

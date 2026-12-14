@@ -1,0 +1,13 @@
+set	genus	n	cancer_dna_median	spearman	perm_p
+all_host_tissues	Acinetobacter	40	0.0709	-0.2659	0.1074
+all_host_tissues	Stenotrophomonas	40	0.0709	0.02439	0.8681
+all_host_tissues	Psychrobacter	40	0.0709	-0.06323	0.7066
+all_host_tissues	Vibrio	40	0.0709	0.1987	0.2234
+native_host_tissues	Acinetobacter	28	0.09895	-0.2879	0.1309
+native_host_tissues	Stenotrophomonas	28	0.09895	-0.06951	0.7146
+native_host_tissues	Psychrobacter	28	0.09895	-0.1899	0.3318
+native_host_tissues	Vibrio	28	0.09895	0.3569	0.05397
+host_foot	Acinetobacter	20	0.09515	-0.2226	0.3443
+host_foot	Stenotrophomonas	20	0.09515	-0.1429	0.5567
+host_foot	Psychrobacter	20	0.09515	-0.1985	0.4113
+host_foot	Vibrio	20	0.09515	-0.0391	0.8651

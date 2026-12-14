@@ -1,0 +1,9 @@
+genus	n_tumour_wga	n_healthy_haem_wga	median_share_pct_tumour	median_share_pct_healthy_haem	mean_log10_diff_tumour_minus_healthy	perm_p
+Acinetobacter	35	6	0.03693	0.01191	0.3484	0.6409
+Psychrobacter	35	6	0	0.001128	-0.7289	0.06013
+Stenotrophomonas	35	6	0	0	0.5818	0.3957
+Endozoicomonas	35	6	0	0	-0.4839	0.4842
+Staphylococcus	35	6	0.002287	0.4054	-0.2627	0.7067
+Cutibacterium	35	6	0.8462	0.1676	0.8818	0.1388
+Corynebacterium	35	6	0	0	0.3615	0.4058
+Vibrio	35	6	59.18	41.6	-0.8169	0.3252

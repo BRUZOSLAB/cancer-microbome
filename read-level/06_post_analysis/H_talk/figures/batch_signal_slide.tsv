@@ -1,0 +1,17 @@
+genus	same_fc_early_%	same_fc_late_%	all_early	all_late	q_era
+Pseudomonas	89.1	23.0	253/317	26/121	0.0007
+Acinetobacter	87.1	31.1	225/317	22/121	0.0007
+Stenotrophomonas	76.2	0.0	199/317	0/121	0.0007
+Leclercia	49.5	0.0	149/317	0/121	0.0007
+Psychrobacter	28.7	3.3	117/317	2/121	0.0007
+Massilia	25.7	1.6	53/317	1/121	0.0106
+Delftia	24.8	0.0	51/317	1/121	0.0007
+Chryseobacterium	13.9	1.6	66/317	1/121	0.0133
+Vibrio	80.2	59.0	214/317	81/121	0.0523
+Arcobacteraceae	59.4	55.7	176/317	72/121	0.8417
+Shewanella	42.6	8.2	95/317	20/121	0.001
+Sulfitobacter	35.6	21.3	80/317	27/121	0.1375
+Endozoicomonas	34.7	67.2	126/317	61/121	0.0007
+Tenacibaculum	32.7	39.3	97/317	48/121	0.8453
+Pseudoalteromonas	22.8	36.1	65/317	49/121	0.0825
+Polaribacter	20.8	21.3	66/317	25/121	1.0

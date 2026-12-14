@@ -1,0 +1,50 @@
+genus	n_detected	status	r_neighbour	null_mean	p	q
+Polaribacter	91	no contamination flag	0.1	-0.073	0.001999800019998	0.098
+Acinetobacter	247	follows collection batch	0.067	-0.082	0.006799320067993201	0.1666
+Bacteroides	28	looks like contamination	0.102	-0.071	0.0131986801319868	0.2156
+Massilia	54	follows collection batch	0.033	-0.083	0.039996000399960006	0.3468
+Clostridium	70	unconfirmed	0.035	-0.079	0.0415958404159584	0.3468
+Treponema	96	unconfirmed	0.017	-0.079	0.04989501049895011	0.3468
+Staphylococcus	78	looks like contamination	0.009	-0.086	0.05349465053494651	0.3468
+Cutibacterium	216	looks like contamination	0.003	-0.077	0.0633936606339366	0.3468
+Leclercia	149	follows collection batch	0.029	-0.067	0.06369363063693631	0.3468
+Deinococcus	83	unconfirmed	-0.006	-0.084	0.07239276072392761	0.3547
+Psychrobacter	119	follows collection batch	0.01	-0.07	0.10728927107289271	0.4779
+Bacillus	25	unconfirmed	-0.01	-0.078	0.143985601439856	0.5117
+Kistimonas	40	no contamination flag	0.009	-0.073	0.16198380161983802	0.5117
+Cysteiniphilum	34	origin open	-0.014	-0.08	0.1735826417358264	0.5117
+Pseudoalteromonas	114	no contamination flag	-0.035	-0.085	0.17898210178982102	0.5117
+Bradyrhizobium	61	looks like contamination	-0.022	-0.095	0.18568143185681432	0.5117
+Delftia	52	follows collection batch	-0.016	-0.085	0.19068093190680932	0.5117
+Vibrio	295	no contamination flag	-0.035	-0.082	0.20137986201379862	0.5117
+Rhizobium	21	origin open	0.007	-0.065	0.2116788321167883	0.5117
+Spirochaeta	98	unconfirmed	-0.03	-0.075	0.2146785321467853	0.5117
+Brucella	50	unconfirmed	-0.041	-0.088	0.22727727227277272	0.5117
+Arcobacteraceae	248	no contamination flag	-0.039	-0.076	0.23837616238376164	0.5117
+Aliiroseovarius	37	origin open	-0.017	-0.069	0.24017598240175983	0.5117
+Aliamphritea	25	no contamination flag	-0.004	-0.061	0.28177182281771823	0.5753
+Roseovarius	30	unconfirmed	-0.045	-0.088	0.2937706229377062	0.5758
+Lutibacter	35	unconfirmed	-0.063	-0.084	0.36996300369963003	0.6972
+Renibacterium-related (not R	56	origin open	-0.055	-0.074	0.39316068393160686	0.7054
+Flavobacterium	186	origin open	-0.067	-0.079	0.40305969403059694	0.7054
+Tenacibaculum	145	no contamination flag	-0.07	-0.079	0.4320567943205679	0.7104
+Mycoplasma	23	unconfirmed	-0.058	-0.066	0.43495650434956507	0.7104
+Chryseobacterium	67	follows collection batch	-0.067	-0.071	0.47525247475252475	0.7512
+Pseudomonas	279	follows collection batch	-0.088	-0.076	0.5751424857514249	0.8807
+Shewanella	115	no contamination flag	-0.103	-0.078	0.656034396560344	0.8874
+Brevundimonas	52	looks like contamination	-0.098	-0.064	0.664033596640336	0.8874
+Kordia	27	unconfirmed	-0.124	-0.083	0.6876312368763123	0.8874
+Corynebacterium	29	looks like contamination	-0.114	-0.08	0.6936306369363063	0.8874
+Ralstonia	54	looks like contamination	-0.102	-0.067	0.6994300569943006	0.8874
+Endozoicomonas	187	no contamination flag	-0.113	-0.079	0.7062293770622937	0.8874
+Paenibacillus	23	unconfirmed	-0.117	-0.074	0.7176282371762823	0.8874
+Stenotrophomonas	199	follows collection batch	-0.116	-0.071	0.7244275572442755	0.8874
+Streptomyces	24	unconfirmed	-0.119	-0.074	0.8053194680531947	0.9195
+Colwellia	55	unconfirmed	-0.147	-0.089	0.8118188181181882	0.9195
+Marinomonas	26	no contamination flag	-0.176	-0.1	0.8252174782521747	0.9195
+Sulfitobacter	107	no contamination flag	-0.138	-0.081	0.8257174282571743	0.9195
+Sulfurimonas	21	unconfirmed	-0.166	-0.088	0.8816118388161184	0.96
+Xanthomonas	25	unconfirmed	-0.161	-0.074	0.9357064293570643	0.9751
+Paraclostridium	71	unconfirmed	-0.167	-0.087	0.9659034096590341	0.9751
+Alcanivorax	23	unconfirmed	-0.217	-0.081	0.9673032696730327	0.9751
+Cognaticolwellia	24	unconfirmed	-0.22	-0.07	0.9751024897510249	0.9751

@@ -1,0 +1,10 @@
+RS_GCF_006742205.1	Staphylococcus epidermidis
+RS_GCF_003030305.1	Cutibacterium acnes
+RS_GCF_024347615.1	Vibrio splendidus
+RS_GCF_900456975.1	Shewanella baltica
+RS_GCF_964036635.1	Tenacibaculum dicentrarchi
+RS_GCF_000430545.1	Tenacibaculum ovolyticum
+RS_GCF_030549005.1	Tenacibaculum soleae
+RS_GCF_000710775.1	Endozoicomonas elysicola
+RS_GCF_024347635.1	Vibrio tasmaniensis
+RS_GCF_024347315.1	Vibrio atlanticus

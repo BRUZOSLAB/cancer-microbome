@@ -1,0 +1,14 @@
+reference	row	pairs	median_per_kb	min	max	largest_kb
+acin_beijerinckii	Acinetobacter beijerinckii-like	1	0.003	0.003	0.003	2301.063
+steno_nematodicola	Stenotrophomonas nematodicola-like	10	0.1281	0.0252	0.3955	2457.93
+pseu_fulva	Pseudomonas fulva-like	4	0.3343	0.0526	0.5202	665.796
+steno	Stenotrophomonas bentonitica-like	10	4.7434	0.2744	5.0415	678.935
+pseu_lactis	Pseudomonas lactis-like	14	1.868	0.7136	4.2747	680.526
+acin_johnsonii	Acinetobacter johnsonii-like	6	2.4668	1.8064	3.4082	293.414
+ctl_vibr_splendidus	Vibrio splendidus-like	25	1.8701	0.3026	5.6491	10978.246
+ctl_vibr_atlanticus	Vibrio atlanticus-like	17	3.5851	1.0834	12.5357	1781.455
+ctl_vibr_tasmaniensis	Vibrio tasmaniensis-like	14	3.0225	1.3381	6.1882	335.545
+ctl_tena_soleae	Tenacibaculum soleae-like	11	3.3144	0.0689	9.6336	2473.112
+ctl_tena_ovolyticum	Tenacibaculum ovolyticum-like	3	4.7755	1.9439	9.984	2713.012
+reni	Renibacterium sp.	20	0.5198	0.2376	1.5137	4334.357
+ctl_endo_elysicola	Endozoicomonas elysicola-like	3	0.2712	0.0981	0.4985	264.949

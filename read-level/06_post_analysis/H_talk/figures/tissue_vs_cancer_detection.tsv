@@ -1,0 +1,16 @@
+genus	group	n	k_detected	prevalence_pct	wilson_lo_pct	wilson_hi_pct
+Acinetobacter	healthy_foot_native	438	247	56.4	51.7	61
+Acinetobacter	host_tissue_native	28	20	71.4	52.9	84.7
+Acinetobacter	tumour_haemolymph_native	26	10	38.5	22.4	57.5
+Acinetobacter	tumour_haemolymph_wga	35	9	25.7	14.2	42.1
+Acinetobacter	healthy_haemolymph_wga	6	1	16.7	3.01	56.4
+Stenotrophomonas	healthy_foot_native	438	199	45.4	40.8	50.1
+Stenotrophomonas	host_tissue_native	28	19	67.9	49.3	82.1
+Stenotrophomonas	tumour_haemolymph_native	26	4	15.4	6.15	33.5
+Stenotrophomonas	tumour_haemolymph_wga	35	3	8.57	2.96	22.4
+Stenotrophomonas	healthy_haemolymph_wga	6	0	0	0	39
+Psychrobacter	healthy_foot_native	438	119	27.2	23.2	31.5
+Psychrobacter	host_tissue_native	28	17	60.7	42.4	76.4
+Psychrobacter	tumour_haemolymph_native	26	3	11.5	4	29
+Psychrobacter	tumour_haemolymph_wga	35	3	8.57	2.96	22.4
+Psychrobacter	healthy_haemolymph_wga	6	2	33.3	9.68	70

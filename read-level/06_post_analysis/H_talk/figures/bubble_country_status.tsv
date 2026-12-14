@@ -1,0 +1,331 @@
+taxon_id	column	k	n	median_rel	taxon_name
+662	Norway	12.0	21	0.0659538	Vibrio
+662	Russia	5.0	12	0.0106232	Vibrio
+662	Denmark	19.0	33	0.00308615	Vibrio
+662	Germany	17.0	17	0.0872584	Vibrio
+662	Netherlands	9.0	18	0.00782949	Vibrio
+662	Ireland	54.0	79	0.006519275	Vibrio
+662	United Kingdom	46.0	46	0.051877900000000005	Vibrio
+662	France	35.0	40	0.029105	Vibrio
+662	Spain	49.0	101	0.0132363	Vibrio
+662	Portugal	30.0	44	0.00848255	Vibrio
+662	Morocco	15.0	17	0.017558	Vibrio
+286	Norway	3.0	21	0.00151825	Pseudomonas
+286	Russia	1.0	12	0.000805477	Pseudomonas
+286	Denmark	16.0	33	0.01069701	Pseudomonas
+286	Germany	15.0	17	0.00938086	Pseudomonas
+286	Netherlands	13.0	18	0.0164993	Pseudomonas
+286	Ireland	16.0	79	0.00341604	Pseudomonas
+286	United Kingdom	30.0	46	0.02712865	Pseudomonas
+286	France	35.0	40	0.120012	Pseudomonas
+286	Spain	88.0	101	0.07175165	Pseudomonas
+286	Portugal	38.0	44	0.05852665	Pseudomonas
+286	Morocco	16.0	17	0.0258838	Pseudomonas
+2808963	Norway	12.0	21	0.0284647	Arcobacteraceae
+2808963	Russia	7.0	12	0.0154351	Arcobacteraceae
+2808963	Denmark	9.0	33	0.0205794	Arcobacteraceae
+2808963	Germany	13.0	17	0.0240425	Arcobacteraceae
+2808963	Netherlands	8.0	18	0.018984149999999998	Arcobacteraceae
+2808963	Ireland	53.0	79	0.0304844	Arcobacteraceae
+2808963	United Kingdom	31.0	46	0.0304762	Arcobacteraceae
+2808963	France	27.0	40	0.01909	Arcobacteraceae
+2808963	Spain	49.0	101	0.0172671	Arcobacteraceae
+2808963	Portugal	23.0	44	0.0193343	Arcobacteraceae
+2808963	Morocco	13.0	17	0.0205525	Arcobacteraceae
+469	Norway	6.0	21	0.0013362525	Acinetobacter
+469	Russia	0.0	12		Acinetobacter
+469	Denmark	2.0	33	0.00723981	Acinetobacter
+469	Germany	15.0	17	0.0184934	Acinetobacter
+469	Netherlands	13.0	18	0.00826446	Acinetobacter
+469	Ireland	14.0	79	0.001391625	Acinetobacter
+469	United Kingdom	27.0	46	0.0160668	Acinetobacter
+469	France	35.0	40	0.0303481	Acinetobacter
+469	Spain	80.0	101	0.060951	Acinetobacter
+469	Portugal	35.0	44	0.0681404	Acinetobacter
+469	Morocco	15.0	17	0.0140035	Acinetobacter
+1912216	Norway	14.0	21	0.004408205	Cutibacterium
+1912216	Russia	10.0	12	0.03081035	Cutibacterium
+1912216	Denmark	19.0	33	0.00304028	Cutibacterium
+1912216	Germany	13.0	17	0.0103209	Cutibacterium
+1912216	Netherlands	10.0	18	0.00757583	Cutibacterium
+1912216	Ireland	52.0	79	0.00595391	Cutibacterium
+1912216	United Kingdom	19.0	46	0.00642398	Cutibacterium
+1912216	France	12.0	40	0.002677995	Cutibacterium
+1912216	Spain	34.0	101	0.00663883	Cutibacterium
+1912216	Portugal	23.0	44	0.00737327	Cutibacterium
+1912216	Morocco	8.0	17	0.0043492949999999996	Cutibacterium
+40323	Norway	0.0	21		Stenotrophomonas
+40323	Russia	0.0	12		Stenotrophomonas
+40323	Denmark	7.0	33	0.010329	Stenotrophomonas
+40323	Germany	10.0	17	0.014077300000000001	Stenotrophomonas
+40323	Netherlands	10.0	18	0.0112347	Stenotrophomonas
+40323	Ireland	0.0	79		Stenotrophomonas
+40323	United Kingdom	23.0	46	0.0550258	Stenotrophomonas
+40323	France	32.0	40	0.04315215	Stenotrophomonas
+40323	Spain	75.0	101	0.0748134	Stenotrophomonas
+40323	Portugal	25.0	44	0.0930072	Stenotrophomonas
+40323	Morocco	13.0	17	0.0275239	Stenotrophomonas
+237	Norway	15.0	21	0.0191646	Flavobacterium
+237	Russia	5.0	12	0.0113314	Flavobacterium
+237	Denmark	16.0	33	0.0151655	Flavobacterium
+237	Germany	10.0	17	0.013289200000000001	Flavobacterium
+237	Netherlands	11.0	18	0.0150646	Flavobacterium
+237	Ireland	39.0	79	0.013904	Flavobacterium
+237	United Kingdom	6.0	46	0.01618865	Flavobacterium
+237	France	16.0	40	0.015462199999999999	Flavobacterium
+237	Spain	42.0	101	0.01321195	Flavobacterium
+237	Portugal	21.0	44	0.0158152	Flavobacterium
+237	Morocco	5.0	17	0.0152478	Flavobacterium
+305899	Norway	3.0	21	0.0110619	Endozoicomonas
+305899	Russia	0.0	12		Endozoicomonas
+305899	Denmark	33.0	33	0.435365	Endozoicomonas
+305899	Germany	1.0	17	0.0107945	Endozoicomonas
+305899	Netherlands	5.0	18	0.05804	Endozoicomonas
+305899	Ireland	38.0	79	0.0678869	Endozoicomonas
+305899	United Kingdom	23.0	46	0.241435	Endozoicomonas
+305899	France	0.0	40		Endozoicomonas
+305899	Spain	50.0	101	0.04257745	Endozoicomonas
+305899	Portugal	30.0	44	0.042439550000000006	Endozoicomonas
+305899	Morocco	2.0	17	0.017375050000000003	Endozoicomonas
+83654	Norway	0.0	21		Leclercia
+83654	Russia	0.0	12		Leclercia
+83654	Denmark	8.0	33	0.0062911	Leclercia
+83654	Germany	8.0	17	0.00482342	Leclercia
+83654	Netherlands	3.0	18	0.0104231	Leclercia
+83654	Ireland	0.0	79		Leclercia
+83654	United Kingdom	11.0	46	0.00692308	Leclercia
+83654	France	18.0	40	0.00730412	Leclercia
+83654	Spain	70.0	101	0.009289175	Leclercia
+83654	Portugal	19.0	44	0.00991618	Leclercia
+83654	Morocco	9.0	17	0.00878932	Leclercia
+104267	Norway	12.0	21	0.01181335	Tenacibaculum
+104267	Russia	3.0	12	0.0125779	Tenacibaculum
+104267	Denmark	10.0	33	0.007471115	Tenacibaculum
+104267	Germany	9.0	17	0.0187997	Tenacibaculum
+104267	Netherlands	8.0	18	0.01286165	Tenacibaculum
+104267	Ireland	31.0	79	0.0080547	Tenacibaculum
+104267	United Kingdom	27.0	46	0.0282743	Tenacibaculum
+104267	France	10.0	40	0.01238735	Tenacibaculum
+104267	Spain	21.0	101	0.0119461	Tenacibaculum
+104267	Portugal	5.0	44	0.0211795	Tenacibaculum
+104267	Morocco	9.0	17	0.0147713	Tenacibaculum
+497	Norway	1.0	21	0.00776551	Psychrobacter
+497	Russia	0.0	12		Psychrobacter
+497	Denmark	0.0	33		Psychrobacter
+497	Germany	4.0	17	0.016390099999999998	Psychrobacter
+497	Netherlands	0.0	18		Psychrobacter
+497	Ireland	1.0	79	0.00513485	Psychrobacter
+497	United Kingdom	7.0	46	0.00820448	Psychrobacter
+497	France	8.0	40	0.02138275	Psychrobacter
+497	Spain	64.0	101	0.0393962	Psychrobacter
+497	Portugal	18.0	44	0.01721035	Psychrobacter
+497	Morocco	14.0	17	0.033497700000000005	Psychrobacter
+22	Norway	6.0	21	0.0264229	Shewanella
+22	Russia	2.0	12	0.0108494	Shewanella
+22	Denmark	3.0	33	0.0120867	Shewanella
+22	Germany	9.0	17	0.0127248	Shewanella
+22	Netherlands	4.0	18	0.0213782	Shewanella
+22	Ireland	15.0	79	0.0252538	Shewanella
+22	United Kingdom	24.0	46	0.02292685	Shewanella
+22	France	23.0	40	0.0211389	Shewanella
+22	Spain	8.0	101	0.04309425	Shewanella
+22	Portugal	10.0	44	0.0103321	Shewanella
+22	Morocco	9.0	17	0.0160753	Shewanella
+53246	Norway	10.0	21	0.01912705	Pseudoalteromonas
+53246	Russia	3.0	12	0.0114345	Pseudoalteromonas
+53246	Denmark	7.0	33	0.0100264	Pseudoalteromonas
+53246	Germany	6.0	17	0.008018685000000001	Pseudoalteromonas
+53246	Netherlands	0.0	18		Pseudoalteromonas
+53246	Ireland	35.0	79	0.00714205	Pseudoalteromonas
+53246	United Kingdom	18.0	46	0.01093355	Pseudoalteromonas
+53246	France	4.0	40	0.0178016	Pseudoalteromonas
+53246	Spain	10.0	101	0.0112164	Pseudoalteromonas
+53246	Portugal	7.0	44	0.00975293	Pseudoalteromonas
+53246	Morocco	12.0	17	0.0076045999999999996	Pseudoalteromonas
+60136	Norway	4.0	21	0.01474988	Sulfitobacter
+60136	Russia	5.0	12	0.0241783	Sulfitobacter
+60136	Denmark	9.0	33	0.00564379	Sulfitobacter
+60136	Germany	8.0	17	0.0153953	Sulfitobacter
+60136	Netherlands	11.0	18	0.0164531	Sulfitobacter
+60136	Ireland	11.0	79	0.0125049	Sulfitobacter
+60136	United Kingdom	14.0	46	0.00918444	Sulfitobacter
+60136	France	17.0	40	0.0128237	Sulfitobacter
+60136	Spain	15.0	101	0.0128205	Sulfitobacter
+60136	Portugal	2.0	44	0.011905510000000001	Sulfitobacter
+60136	Morocco	11.0	17	0.0148838	Sulfitobacter
+146	Norway	10.0	21	0.0150595	Spirochaeta
+146	Russia	2.0	12	0.0272427	Spirochaeta
+146	Denmark	0.0	33		Spirochaeta
+146	Germany	4.0	17	0.01614145	Spirochaeta
+146	Netherlands	7.0	18	0.0131537	Spirochaeta
+146	Ireland	35.0	79	0.0221265	Spirochaeta
+146	United Kingdom	9.0	46	0.0142857	Spirochaeta
+146	France	7.0	40	0.0140845	Spirochaeta
+146	Spain	15.0	101	0.0129045	Spirochaeta
+146	Portugal	7.0	44	0.0165593	Spirochaeta
+146	Morocco	2.0	17	0.01888465	Spirochaeta
+157	Norway	9.0	21	0.0127957	Treponema
+157	Russia	2.0	12	0.01980465	Treponema
+157	Denmark	0.0	33		Treponema
+157	Germany	4.0	17	0.01393325	Treponema
+157	Netherlands	11.0	18	0.0122624	Treponema
+157	Ireland	32.0	79	0.01751805	Treponema
+157	United Kingdom	9.0	46	0.0127375	Treponema
+157	France	7.0	40	0.0132434	Treponema
+157	Spain	15.0	101	0.0115082	Treponema
+157	Portugal	5.0	44	0.0128795	Treponema
+157	Morocco	2.0	17	0.0126729	Treponema
+52959	Norway	3.0	21	0.0164786	Polaribacter
+52959	Russia	10.0	12	0.02310815	Polaribacter
+52959	Denmark	4.0	33	0.010176935	Polaribacter
+52959	Germany	9.0	17	0.0120461	Polaribacter
+52959	Netherlands	3.0	18	0.0140845	Polaribacter
+52959	Ireland	19.0	79	0.01086	Polaribacter
+52959	United Kingdom	15.0	46	0.0171429	Polaribacter
+52959	France	9.0	40	0.0158794	Polaribacter
+52959	Spain	7.0	101	0.0117257	Polaribacter
+52959	Portugal	3.0	44	0.0199014	Polaribacter
+52959	Morocco	8.0	17	0.014064799999999999	Polaribacter
+1298	Norway	2.0	21	0.00431022	Deinococcus
+1298	Russia	5.0	12	0.0419269	Deinococcus
+1298	Denmark	4.0	33	0.00421787	Deinococcus
+1298	Germany	5.0	17	0.00776836	Deinococcus
+1298	Netherlands	6.0	18	0.015292050000000001	Deinococcus
+1298	Ireland	8.0	79	0.011783565	Deinococcus
+1298	United Kingdom	5.0	46	0.0078332	Deinococcus
+1298	France	4.0	40	0.014084174999999999	Deinococcus
+1298	Spain	27.0	101	0.00890279	Deinococcus
+1298	Portugal	12.0	44	0.008691205	Deinococcus
+1298	Morocco	5.0	17	0.00505902	Deinococcus
+1279	Norway	6.0	21	0.00279674	Staphylococcus
+1279	Russia	3.0	12	0.0288739	Staphylococcus
+1279	Denmark	5.0	33	0.00177735	Staphylococcus
+1279	Germany	5.0	17	0.00310121	Staphylococcus
+1279	Netherlands	6.0	18	0.004995645	Staphylococcus
+1279	Ireland	25.0	79	0.00256598	Staphylococcus
+1279	United Kingdom	8.0	46	0.004955195	Staphylococcus
+1279	France	3.0	40	0.00132341	Staphylococcus
+1279	Spain	9.0	101	0.0060906	Staphylococcus
+1279	Portugal	4.0	44	0.007415895	Staphylococcus
+1279	Morocco	4.0	17	0.002215005	Staphylococcus
+1849822	Norway	7.0	21	0.00308884	Paraclostridium
+1849822	Russia	2.0	12	0.009659785	Paraclostridium
+1849822	Denmark	6.0	33	0.002967015	Paraclostridium
+1849822	Germany	3.0	17	0.00857799	Paraclostridium
+1849822	Netherlands	3.0	18	0.0107111	Paraclostridium
+1849822	Ireland	14.0	79	0.0067854049999999996	Paraclostridium
+1849822	United Kingdom	7.0	46	0.00707098	Paraclostridium
+1849822	France	4.0	40	0.00497483	Paraclostridium
+1849822	Spain	17.0	101	0.00600525	Paraclostridium
+1849822	Portugal	6.0	44	0.008870375	Paraclostridium
+1849822	Morocco	2.0	17	0.015203999999999999	Paraclostridium
+1485	Norway	3.0	21	0.0133215	Clostridium
+1485	Russia	3.0	12	0.0144499	Clostridium
+1485	Denmark	0.0	33		Clostridium
+1485	Germany	3.0	17	0.0100989	Clostridium
+1485	Netherlands	9.0	18	0.0114778	Clostridium
+1485	Ireland	25.0	79	0.0147256	Clostridium
+1485	United Kingdom	5.0	46	0.0113636	Clostridium
+1485	France	1.0	40	0.0143043	Clostridium
+1485	Spain	12.0	101	0.01371325	Clostridium
+1485	Portugal	8.0	44	0.0129318	Clostridium
+1485	Morocco	1.0	17	0.0128673	Clostridium
+59732	Norway	0.0	21		Chryseobacterium
+59732	Russia	0.0	12		Chryseobacterium
+59732	Denmark	0.0	33		Chryseobacterium
+59732	Germany	0.0	17		Chryseobacterium
+59732	Netherlands	0.0	18		Chryseobacterium
+59732	Ireland	1.0	79	0.0110981	Chryseobacterium
+59732	United Kingdom	1.0	46	0.0318663	Chryseobacterium
+59732	France	2.0	40	0.013241550000000001	Chryseobacterium
+59732	Spain	43.0	101	0.0354528	Chryseobacterium
+59732	Portugal	11.0	44	0.0139293	Chryseobacterium
+59732	Morocco	8.0	17	0.024731049999999997	Chryseobacterium
+374	Norway	0.0	21		Bradyrhizobium
+374	Russia	8.0	12	0.0339683	Bradyrhizobium
+374	Denmark	1.0	33	0.00313904	Bradyrhizobium
+374	Germany	1.0	17	0.0122994	Bradyrhizobium
+374	Netherlands	0.0	18		Bradyrhizobium
+374	Ireland	0.0	79		Bradyrhizobium
+374	United Kingdom	4.0	46	0.0554267	Bradyrhizobium
+374	France	0.0	40		Bradyrhizobium
+374	Spain	35.0	101	0.00901346	Bradyrhizobium
+374	Portugal	12.0	44	0.0153252	Bradyrhizobium
+374	Morocco	0.0	17		Bradyrhizobium
+1645	Norway	7.0	21	0.233428	Renibacterium-related (not R. salmoninarum)
+1645	Russia	0.0	12		Renibacterium-related (not R. salmoninarum)
+1645	Denmark	0.0	33		Renibacterium-related (not R. salmoninarum)
+1645	Germany	7.0	17	0.0167664	Renibacterium-related (not R. salmoninarum)
+1645	Netherlands	1.0	18	0.0166473	Renibacterium-related (not R. salmoninarum)
+1645	Ireland	12.0	79	0.17390730000000001	Renibacterium-related (not R. salmoninarum)
+1645	United Kingdom	4.0	46	0.015892049999999998	Renibacterium-related (not R. salmoninarum)
+1645	France	11.0	40	0.0110604	Renibacterium-related (not R. salmoninarum)
+1645	Spain	12.0	101	0.03766195	Renibacterium-related (not R. salmoninarum)
+1645	Portugal	0.0	44		Renibacterium-related (not R. salmoninarum)
+1645	Morocco	2.0	17	0.00474797	Renibacterium-related (not R. salmoninarum)
+48736	Norway	0.0	21		Ralstonia
+48736	Russia	0.0	12		Ralstonia
+48736	Denmark	2.0	33	0.008670545	Ralstonia
+48736	Germany	8.0	17	0.009579145	Ralstonia
+48736	Netherlands	4.0	18	0.00689329	Ralstonia
+48736	Ireland	19.0	79	0.00207708	Ralstonia
+48736	United Kingdom	4.0	46	0.003405665	Ralstonia
+48736	France	7.0	40	0.00458318	Ralstonia
+48736	Spain	8.0	101	0.0131953	Ralstonia
+48736	Portugal	0.0	44		Ralstonia
+48736	Morocco	2.0	17	0.0033475049999999998	Ralstonia
+28228	Norway	4.0	21	0.01316355	Colwellia
+28228	Russia	2.0	12	0.02945795	Colwellia
+28228	Denmark	7.0	33	0.0144788	Colwellia
+28228	Germany	4.0	17	0.022667	Colwellia
+28228	Netherlands	0.0	18		Colwellia
+28228	Ireland	10.0	79	0.01777025	Colwellia
+28228	United Kingdom	17.0	46	0.0165697	Colwellia
+28228	France	7.0	40	0.013466	Colwellia
+28228	Spain	0.0	101		Colwellia
+28228	Portugal	1.0	44	0.0159564	Colwellia
+28228	Morocco	2.0	17	0.01974275	Colwellia
+80865	Norway	0.0	21		Delftia
+80865	Russia	1.0	12	0.0310786	Delftia
+80865	Denmark	0.0	33		Delftia
+80865	Germany	4.0	17	0.003279695	Delftia
+80865	Netherlands	0.0	18		Delftia
+80865	Ireland	0.0	79		Delftia
+80865	United Kingdom	2.0	46	0.03687955	Delftia
+80865	France	7.0	40	0.0162584	Delftia
+80865	Spain	18.0	101	0.00803251	Delftia
+80865	Portugal	16.0	44	0.01361705	Delftia
+80865	Morocco	4.0	17	0.00739552	Delftia
+149698	Norway	0.0	21		Massilia
+149698	Russia	0.0	12		Massilia
+149698	Denmark	5.0	33	0.0203853	Massilia
+149698	Germany	0.0	17		Massilia
+149698	Netherlands	6.0	18	0.059006835	Massilia
+149698	Ireland	0.0	79		Massilia
+149698	United Kingdom	3.0	46	0.0072601	Massilia
+149698	France	4.0	40	0.00891318	Massilia
+149698	Spain	21.0	101	0.0131492	Massilia
+149698	Portugal	3.0	44	0.0137468	Massilia
+149698	Morocco	10.0	17	0.013067249999999999	Massilia
+234	Norway	1.0	21	0.000988443	Brucella
+234	Russia	0.0	12		Brucella
+234	Denmark	2.0	33	0.005010015	Brucella
+234	Germany	4.0	17	0.00521862	Brucella
+234	Netherlands	1.0	18	0.00735745	Brucella
+234	Ireland	23.0	79	0.00314429	Brucella
+234	United Kingdom	1.0	46	0.00789022	Brucella
+234	France	0.0	40		Brucella
+234	Spain	14.0	101	0.004983100000000001	Brucella
+234	Portugal	2.0	44	0.005325405	Brucella
+234	Morocco	2.0	17	0.003401425	Brucella
+41275	Norway	0.0	21		Brevundimonas
+41275	Russia	1.0	12	0.0165485	Brevundimonas
+41275	Denmark	0.0	33		Brevundimonas
+41275	Germany	4.0	17	0.009978895	Brevundimonas
+41275	Netherlands	2.0	18	0.039202025	Brevundimonas
+41275	Ireland	0.0	79		Brevundimonas
+41275	United Kingdom	3.0	46	0.0200672	Brevundimonas
+41275	France	6.0	40	0.01835645	Brevundimonas
+41275	Spain	9.0	101	0.0115139	Brevundimonas
+41275	Portugal	13.0	44	0.0134344	Brevundimonas
+41275	Morocco	4.0	17	0.030391010000000003	Brevundimonas
