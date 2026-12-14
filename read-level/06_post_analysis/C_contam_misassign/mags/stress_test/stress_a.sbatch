@@ -5,9 +5,11 @@
 #          only; writes to stress_test/.
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && sbatch read-level/06_post_analysis/C_contam_misassign/mags/stress_test/stress_a.sbatch
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/C_contam_misassign" && sbatch mags/stress_test/stress_a.sbatch
 #          #SBATCH --chdir/--output below are the original locations;
 #          override them on the sbatch command line.
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/C_contam_misassign/mags/stress_test/stress_a.sbatch
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 # stress_a.sbatch - purity checks of the read-label bins (reni, endo_wga, lecl). Reads only; writes to stress_test/.
 #SBATCH --job-name=c_stress_a

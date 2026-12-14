@@ -4,9 +4,11 @@
 # Purpose: Slurm wrapper for 02_sample_denominators.py.
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && sbatch read-level/06_post_analysis/B_negative_controls/scripts/02_sample_denominators.sbatch
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/B_negative_controls" && sbatch scripts/02_sample_denominators.sbatch
 #          #SBATCH --chdir/--output below are the original locations;
 #          override them on the sbatch command line.
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/B_negative_controls/scripts/02_sample_denominators.sbatch
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 #SBATCH --job-name=B_denoms
 #SBATCH --partition=slurm

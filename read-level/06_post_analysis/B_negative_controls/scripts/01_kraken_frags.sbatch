@@ -7,9 +7,11 @@
 #          pseudo-samples need the per-read calls. Same flag
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && sbatch read-level/06_post_analysis/B_negative_controls/scripts/01_kraken_frags.sbatch
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/B_negative_controls" && sbatch scripts/01_kraken_frags.sbatch
 #          #SBATCH --chdir/--output below are the original locations;
 #          override them on the sbatch command line.
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/B_negative_controls/scripts/01_kraken_frags.sbatch
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 # 01_kraken_frags.sbatch — per-read Kraken2 standard-16 calls on the 2,000,000
 # pure-cockle assembly fragments (calibration/false_positive_floor/frags.fa.gz).

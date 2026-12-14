@@ -7,9 +7,11 @@
 #          Moraxellaceae and Endozoicomonadaceae): 6,072 genomes
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && sbatch read-level/06_post_analysis/C_contam_misassign/scripts/m0_sketch.sbatch
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/C_contam_misassign" && sbatch scripts/m0_sketch.sbatch
 #          #SBATCH --chdir/--output below are the original locations;
 #          override them on the sbatch command line.
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/C_contam_misassign/scripts/m0_sketch.sbatch
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 # m0_sketch.sbatch - skani sketch of the GTDB r226 species representatives of the families/order
 # that hold the target genera (Micrococcaceae, Enterobacteriaceae, Xanthomonadaceae, order

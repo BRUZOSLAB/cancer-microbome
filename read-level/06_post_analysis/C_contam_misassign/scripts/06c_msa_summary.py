@@ -4,7 +4,9 @@
 # Purpose: the Renibacterium msa/p57 arithmetic, per sample.
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && python read-level/06_post_analysis/C_contam_misassign/scripts/06c_msa_summary.py
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/C_contam_misassign" && python scripts/06c_msa_summary.py
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/C_contam_misassign/scripts/06c_msa_summary.py
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 """06c_msa_summary.py - the Renibacterium msa/p57 arithmetic, per sample.
 
@@ -83,4 +85,4 @@ out = pd.DataFrame(rows)
 out.to_csv(C / "tables/renibacterium_msa.tsv", sep="\t", index=False)
 pd.set_option("display.width", 250)
 print(out.to_string())
-print("PLAN threshold: assigned >= 3 * 3155250 / 1700 =", 3 * G / 1700)
+print("Plan threshold: assigned >= 3 * 3155250 / 1700 =", 3 * G / 1700)

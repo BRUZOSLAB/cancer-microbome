@@ -7,7 +7,9 @@
 #          tasks.tsv) are streamed fro
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && bash read-level/06_post_analysis/C_contam_misassign/scripts/04c_readlevel_staged.sh
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/C_contam_misassign" && bash scripts/04c_readlevel_staged.sh
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/C_contam_misassign/scripts/04c_readlevel_staged.sh
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 # 04c_readlevel_staged.sh NODE - run 04b_readlevel.sbatch for every task on another slurm
 # node while slurm-406 is fully allocated. The inputs (Kraken2 reports, per-read calls,

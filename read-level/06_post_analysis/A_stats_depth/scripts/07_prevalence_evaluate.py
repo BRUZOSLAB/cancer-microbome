@@ -5,7 +5,9 @@
 #          results.
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && python read-level/06_post_analysis/A_stats_depth/scripts/07_prevalence_evaluate.py
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/A_stats_depth" && python scripts/07_prevalence_evaluate.py
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/A_stats_depth/scripts/07_prevalence_evaluate.py
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 """Score each prevalence cutoff on criteria fixed before looking at results.
 

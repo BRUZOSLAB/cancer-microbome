@@ -7,7 +7,9 @@
 #          rpoB rpoC gyrB recA dnaK infB, first C
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && python read-level/06_post_analysis/C_contam_misassign/scripts/m1_markers.py
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/C_contam_misassign" && python scripts/m1_markers.py
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/C_contam_misassign/scripts/m1_markers.py
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 """m1_markers.py ACC OUTPREFIX - marker proteins and rRNA genes of one reference genome
 (refs/genomes/<ACC>/genome.fna + RefSeq GFF), for MAG quality checks by tblastn/blastn.

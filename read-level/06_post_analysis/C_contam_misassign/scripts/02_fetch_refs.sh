@@ -7,7 +7,9 @@
 #          species' RefSeq reference genome (reference_only=true). Writes
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && bash read-level/06_post_analysis/C_contam_misassign/scripts/02_fetch_refs.sh
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/C_contam_misassign" && bash scripts/02_fetch_refs.sh
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/C_contam_misassign/scripts/02_fetch_refs.sh
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 # 02_fetch_refs.sh - download the reference genomes (FASTA + GFF) of refs/references_request.tsv
 # from the NCBI Datasets v2 API into refs/genomes/<accession>/. A "taxon:<id>" query is

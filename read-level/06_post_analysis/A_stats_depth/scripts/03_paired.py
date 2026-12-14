@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 # ------------------------------------------------------------------------------
 # 03_paired.py
-# Purpose: All-samples paired analysis (user decision 2026-10-16): all 38 pairs
+# Purpose: All-samples paired analysis (decision of 2026-10-16): all 38 pairs
 #          first, tiers as caveats.
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && python read-level/06_post_analysis/A_stats_depth/scripts/03_paired.py
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/A_stats_depth" && python scripts/03_paired.py
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/A_stats_depth/scripts/03_paired.py
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 """All-samples paired analysis (decision of 2026-10-16): all 38 pairs first, tiers as caveats.
 

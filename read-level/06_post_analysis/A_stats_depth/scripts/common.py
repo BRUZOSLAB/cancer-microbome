@@ -4,7 +4,9 @@
 #          in the cancer env).
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && python read-level/06_post_analysis/A_stats_depth/scripts/common.py
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/A_stats_depth" && python scripts/common.py
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/A_stats_depth/scripts/common.py
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 """Shared helpers for A_stats_depth (numpy only; no scipy/statsmodels in the cancer env).
 

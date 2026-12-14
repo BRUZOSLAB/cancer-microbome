@@ -4,7 +4,9 @@
 #          2023) and WGS estimates. usage: 04_assemble.py <set> <outdir>
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && python read-level/06_post_analysis/D_tumour_burden/scripts/04_assemble.py
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/D_tumour_burden" && python scripts/04_assemble.py
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/D_tumour_burden/scripts/04_assemble.py
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 """Assemble burden_estimates.tsv from published values (Bruzos et al. 2023) and WGS estimates.
 usage: 04_assemble.py <set> <outdir>"""

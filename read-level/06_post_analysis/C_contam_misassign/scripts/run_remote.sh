@@ -7,7 +7,9 @@
 #          relative layout under ROOT: this fo
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && bash read-level/06_post_analysis/C_contam_misassign/scripts/run_remote.sh
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/C_contam_misassign" && bash scripts/run_remote.sh
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/C_contam_misassign/scripts/run_remote.sh
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 # run_remote.sh PY_SCRIPT - run a light Python step of this folder on a slurm node other
 # than slurm-406 (used while slurm-406 was fully allocated). Compute nodes cannot see

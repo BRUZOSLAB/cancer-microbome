@@ -7,7 +7,9 @@
 #          mirror, streams msa_tblastn.* back.
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && bash read-level/06_post_analysis/C_contam_misassign/scripts/06b_msa_staged.sh
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/C_contam_misassign" && bash scripts/06b_msa_staged.sh
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/C_contam_misassign/scripts/06b_msa_staged.sh
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 # 06b_msa_staged.sh - run 06b_msa.sbatch on a slurm node other than slurm-406 (full):
 # streams the Renibacterium read sets (+ one Leclercia negative control) and the msa

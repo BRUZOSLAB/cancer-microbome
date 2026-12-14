@@ -5,9 +5,11 @@
 #          the 563 matched pseudo-samples)
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && sbatch read-level/06_post_analysis/B_negative_controls/scripts/03_pseudo_samples.sbatch
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/B_negative_controls" && sbatch scripts/03_pseudo_samples.sbatch
 #          #SBATCH --chdir/--output below are the original locations;
 #          override them on the sbatch command line.
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/B_negative_controls/scripts/03_pseudo_samples.sbatch
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 # REPS=<n> sbatch 03_pseudo_samples.sbatch   (default 200 replicates of the 563 matched pseudo-samples)
 #SBATCH --job-name=B_pseudo

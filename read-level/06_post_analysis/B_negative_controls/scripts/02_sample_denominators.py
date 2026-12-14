@@ -4,7 +4,9 @@
 # Purpose: per-sample host burden and atlas denominators, all 563 samples.
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && python read-level/06_post_analysis/B_negative_controls/scripts/02_sample_denominators.py
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/B_negative_controls" && python scripts/02_sample_denominators.py
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/B_negative_controls/scripts/02_sample_denominators.py
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 """02_sample_denominators.py — per-sample host burden and atlas denominators, all 563 samples.
 

@@ -7,7 +7,9 @@
 #          the result.
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && python read-level/06_post_analysis/C_contam_misassign/mags/stress_test/stress_b.py
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/C_contam_misassign" && python mags/stress_test/stress_b.py
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/C_contam_misassign/mags/stress_test/stress_b.py
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 """stress_b.py WORK OUT SAMPLES... - bin the Kraken-free assembly with no Kraken label and no reference:
 contigs >= 2.5 kb clustered on log depth across the six samples plus GC. The reference and the old

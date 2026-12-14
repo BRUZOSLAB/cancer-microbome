@@ -8,7 +8,9 @@
 #          position
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && bash read-level/06_post_analysis/D_tumour_burden/scripts/fetch_count.sh
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/D_tumour_burden" && bash scripts/fetch_count.sh
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/D_tumour_burden/scripts/fetch_count.sh
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 #SBATCH --partition=slurm
 #SBATCH -w slurm-406

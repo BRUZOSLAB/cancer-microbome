@@ -7,7 +7,9 @@
 #          mapped mates (robust Aitchison distanc
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && python read-level/06_post_analysis/C_contam_misassign/mags/stress_test/stress_a.py
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/C_contam_misassign" && python mags/stress_test/stress_a.py
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/C_contam_misassign/mags/stress_test/stress_a.py
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 """stress_a.py GROUPDIR PAF OUT - independent purity checks of one read-label bin.
 Per contig: alignment to the reference (PAF), GC, canonical 4-mer composition (robust distance in

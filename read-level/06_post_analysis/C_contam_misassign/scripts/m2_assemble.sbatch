@@ -7,9 +7,11 @@
 #          cap per sample), from results/04_r
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && sbatch read-level/06_post_analysis/C_contam_misassign/scripts/m2_assemble.sbatch
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/C_contam_misassign" && sbatch scripts/m2_assemble.sbatch
 #          #SBATCH --chdir/--output below are the original locations;
 #          override them on the sbatch command line.
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/C_contam_misassign/scripts/m2_assemble.sbatch
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 # m2_assemble.sbatch - one array task per row of mags/groups.tsv.
 #  1. reads: per sample, all pairs Kraken2 placed in the target genus clade (clade_reads.py, no cap)

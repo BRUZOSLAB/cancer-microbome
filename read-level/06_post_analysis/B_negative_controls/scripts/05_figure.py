@@ -4,7 +4,9 @@
 # Purpose: one figure for T2 (+ the Kaiju row of T9).
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && python read-level/06_post_analysis/B_negative_controls/scripts/05_figure.py
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/B_negative_controls" && python scripts/05_figure.py
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/B_negative_controls/scripts/05_figure.py
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 """05_figure.py — one figure for T2 (+ the Kaiju row of T9).
 

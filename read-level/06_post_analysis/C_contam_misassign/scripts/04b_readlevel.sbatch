@@ -7,9 +7,11 @@
 #          gate = report clade count. Cap 50,000 p
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && sbatch read-level/06_post_analysis/C_contam_misassign/scripts/04b_readlevel.sbatch
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/C_contam_misassign" && sbatch scripts/04b_readlevel.sbatch
 #          #SBATCH --chdir/--output below are the original locations;
 #          override them on the sbatch command line.
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/C_contam_misassign/scripts/04b_readlevel.sbatch
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 # 04b_readlevel.sbatch - one array task per row of work/tasks.tsv (set, taxid, sample).
 #  1. clade_reads.py: read ids Kraken2 (std-16, conf 0.05) placed in the genus clade, from

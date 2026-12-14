@@ -4,7 +4,9 @@
 # Purpose: choose the samples for the read-level checks (T4 (3), T5 (a)-(c)).
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && python read-level/06_post_analysis/C_contam_misassign/scripts/04a_make_tasks.py
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/C_contam_misassign" && python scripts/04a_make_tasks.py
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/C_contam_misassign/scripts/04a_make_tasks.py
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 """04a_make_tasks.py - choose the samples for the read-level checks (T4 (3), T5 (a)-(c)).
 

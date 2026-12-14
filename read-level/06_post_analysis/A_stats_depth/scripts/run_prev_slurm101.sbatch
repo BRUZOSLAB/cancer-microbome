@@ -5,9 +5,11 @@
 #          slurm-101; results copied back to slurm-406.
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && sbatch read-level/06_post_analysis/A_stats_depth/scripts/run_prev_slurm101.sbatch
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/A_stats_depth" && sbatch scripts/run_prev_slurm101.sbatch
 #          #SBATCH --chdir/--output below are the original locations;
 #          override them on the sbatch command line.
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/A_stats_depth/scripts/run_prev_slurm101.sbatch
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 #SBATCH --job-name=prev_sens
 #SBATCH --partition=slurm

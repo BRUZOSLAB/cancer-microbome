@@ -24,8 +24,17 @@ source read-level/config/paths.env
 ```
 
 The scripts read inputs under `$COCKLE_ROOT` and write into `$COCKLE_ROOT/analysis_20261016/<folder>/`, the
-folder layout they were run in. Copy (or `rsync`) a folder's scripts there before running them; the sbatch
-wrappers `cd` into that folder. Python steps ran in the `cancer` environment (Python 3.12.13, numpy, pandas,
+folder layout they were run in. Several find their neighbors relative to their own location and the sbatch
+wrappers `cd` into that folder, so deploy the scripts there and run them from it (each script's header gives
+its Run line):
+
+```bash
+F=A_stats_depth
+rsync -a --include='*/' --include='*.py' --include='*.sh' --include='*.sbatch' --exclude='*' \
+    "read-level/06_post_analysis/$F/" "$COCKLE_ROOT/analysis_20261016/$F/"
+```
+
+Python steps ran in the `cancer` environment (Python 3.12.13, numpy, pandas,
 matplotlib; no scipy, so statistics are written in numpy). Jobs ran on the `slurm` partition, mostly on
 node slurm-406, which holds the data.
 

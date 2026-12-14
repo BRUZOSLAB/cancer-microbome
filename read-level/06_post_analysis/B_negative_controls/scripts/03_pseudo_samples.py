@@ -5,7 +5,9 @@
 #          T9).
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && python read-level/06_post_analysis/B_negative_controls/scripts/03_pseudo_samples.py
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/B_negative_controls" && python scripts/03_pseudo_samples.py
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/B_negative_controls/scripts/03_pseudo_samples.py
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 """03_pseudo_samples.py — pure-cockle negative control through the atlas detection rule (T2, T9).
 

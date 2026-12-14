@@ -4,7 +4,9 @@
 # Purpose: usage: sbatch [opts] scripts/run.sh script.py [args]
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && bash read-level/06_post_analysis/A_stats_depth/scripts/run.sh
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/A_stats_depth" && bash scripts/run.sh
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/A_stats_depth/scripts/run.sh
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 # usage: sbatch [opts] scripts/run.sh script.py [args]
 #SBATCH --partition=slurm

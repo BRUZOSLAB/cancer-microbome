@@ -7,9 +7,11 @@
 #          every Renibacterium read set in readlevel/ (and one L
 # Inputs:  see the description below
 # Outputs: see the description below
-# Run:     source read-level/config/paths.env && sbatch read-level/06_post_analysis/C_contam_misassign/scripts/06b_msa.sbatch
+# Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/C_contam_misassign" && sbatch scripts/06b_msa.sbatch
 #          #SBATCH --chdir/--output below are the original locations;
 #          override them on the sbatch command line.
+# Note:    Deploy first: copy this file to $COCKLE_ROOT/analysis_20261016/C_contam_misassign/scripts/06b_msa.sbatch
+# Note:    (paths are relative to that folder; see 06_post_analysis/README.md).
 # ------------------------------------------------------------------------------
 # 06b_msa.sbatch - protein-level msa/p57 search in the Renibacterium-assigned reads.
 # tblastn of refs/msa_test/queries.faa (4 msa/p57 records + 7 housekeeping controls of
