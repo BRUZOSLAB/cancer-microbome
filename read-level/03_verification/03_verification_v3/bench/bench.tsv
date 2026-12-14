@@ -1,0 +1,4 @@
+q200_cold	queries=200	with_hit=165	wall_s=1452 cum_child_cpu_s=0	page_cache_GB=636.5
+q200_warm	queries=200	with_hit=165	wall_s=148 cum_child_cpu_s=0	page_cache_GB=636.5
+q1000_warm	queries=1000	with_hit=876	wall_s=188 cum_child_cpu_s=0	page_cache_GB=636.6
+q4000_warm	queries=4000	with_hit=3528	wall_s=539 cum_child_cpu_s=0	page_cache_GB=636.9

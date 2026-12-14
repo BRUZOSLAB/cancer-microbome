@@ -1,0 +1,70 @@
+100.00	1000	113	R	1	root
+ 85.20	852	52	R1	131567	  cellular organisms
+ 77.40	774	0	D	2759	    Eukaryota
+ 77.40	774	0	D1	33154	      Opisthokonta
+ 77.40	774	0	K	33208	        Metazoa
+ 77.40	774	0	K1	6072	          Eumetazoa
+ 77.40	774	0	K2	33213	            Bilateria
+ 77.40	774	0	K3	33511	              Deuterostomia
+ 77.40	774	0	P	7711	                Chordata
+ 77.40	774	0	P1	89593	                  Craniata
+ 77.40	774	0	P2	7742	                    Vertebrata
+ 77.40	774	0	P3	7776	                      Gnathostomata
+ 77.40	774	0	P4	117570	                        Teleostomi
+ 77.40	774	0	P5	117571	                          Euteleostomi
+ 77.40	774	0	P6	8287	                            Sarcopterygii
+ 77.40	774	0	P7	1338369	                              Dipnotetrapodomorpha
+ 77.40	774	0	P8	32523	                                Tetrapoda
+ 77.40	774	0	P9	32524	                                  Amniota
+ 77.40	774	0	C	40674	                                    Mammalia
+ 77.40	774	0	C1	32525	                                      Theria
+ 77.40	774	0	C2	9347	                                        Eutheria
+ 77.40	774	0	C3	1437010	                                          Boreoeutheria
+ 77.40	774	0	C4	314146	                                            Euarchontoglires
+ 77.40	774	0	O	9443	                                              Primates
+ 77.40	774	0	O1	376913	                                                Haplorrhini
+ 77.40	774	0	O2	314293	                                                  Simiiformes
+ 77.40	774	0	O3	9526	                                                    Catarrhini
+ 77.40	774	0	O4	314295	                                                      Hominoidea
+ 77.40	774	0	F	9604	                                                        Hominidae
+ 77.40	774	0	F1	207598	                                                          Homininae
+ 77.40	774	0	G	9605	                                                            Homo
+ 77.40	774	774	S	9606	                                                              Homo sapiens
+  2.60	26	0	D	2	    Bacteria
+  1.50	15	0	K	1783272	      Bacillati
+  1.40	14	0	P	201174	        Actinomycetota
+  1.40	14	0	C	1760	          Actinomycetes
+  1.40	14	0	O	85007	            Mycobacteriales
+  1.40	14	0	F	1762	              Mycobacteriaceae
+  1.40	14	0	G	1763	                Mycobacterium
+  1.40	14	0	G1	77643	                  Mycobacterium tuberculosis complex
+  1.40	14	14	S	78331	                    Mycobacterium canetti
+  0.10	1	0	P	1239	        Bacillota
+  0.10	1	0	C	91061	          Bacilli
+  0.10	1	0	O	1385	            Bacillales
+  0.10	1	0	F	90964	              Staphylococcaceae
+  0.10	1	0	G	1279	                Staphylococcus
+  0.10	1	0	G1	2815305	                  Staphylococcus intermedius group
+  0.10	1	1	S	283734	                    Staphylococcus pseudintermedius
+  1.10	11	0	K	3379134	      Pseudomonadati
+  1.10	11	1	P	1224	        Pseudomonadota
+  0.70	7	0	C	1236	          Gammaproteobacteria
+  0.50	5	0	O	135614	            Lysobacterales
+  0.50	5	0	F	32033	              Lysobacteraceae
+  0.50	5	0	G	338	                Xanthomonas
+  0.50	5	0	S	456327	                  Xanthomonas euvesicatoria
+  0.50	5	0	S1	359387	                    Xanthomonas euvesicatoria pv. alfalfae
+  0.50	5	5	S2	1365647	                      Xanthomonas euvesicatoria pv. alfalfae CFBP 3836
+  0.20	2	0	O	72274	            Pseudomonadales
+  0.20	2	0	F	135621	              Pseudomonadaceae
+  0.20	2	0	G	286	                Pseudomonas
+  0.10	1	1	S	2745482	                  Pseudomonas kermanshahensis
+  0.10	1	0	G1	136843	                  Pseudomonas fluorescens group
+  0.10	1	1	S	29442	                    Pseudomonas tolaasii
+  0.30	3	0	C	28216	          Betaproteobacteria
+  0.30	3	0	O	206351	            Neisseriales
+  0.30	3	0	F	481	              Neisseriaceae
+  0.30	3	0	G	482	                Neisseria
+  0.30	3	3	S	485	                  Neisseria gonorrhoeae
+  3.50	35	0	R1	2787854	  other entries
+  3.50	35	35	R2	28384	    other sequences

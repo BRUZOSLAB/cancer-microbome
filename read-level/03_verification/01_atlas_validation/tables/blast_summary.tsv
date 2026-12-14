@@ -1,0 +1,17 @@
+category	n	no_hit	cockle	other_eukaryote	virus	bacteria/archaea	good_hits(>=97%id,>=80%len)	median_pident	median_alen	top_best_genera
+Bernardetia_OM2101	30	19	11	0	0	0	10	100.0	151.0	NO_HIT:19; Cerastoderma:11
+Bordetella_spN	13	0	13	0	0	0	1	94.531	130.0	Cerastoderma:13
+Brucella_pseudogrig	30	26	4	0	0	0	1	92.30449999999999	151.0	NO_HIT:26; Cerastoderma:4
+Buchnera	29	14	5	2	0	8	2	85.714	109.0	NO_HIT:14; Cerastoderma:5; Acholeplasmataceae:2; Arcobacter:1; Amniculibacterium:1; Synechococcus:1
+Chlorogloeopsis	15	7	8	0	0	0	6	97.351	151.0	Cerastoderma:8; NO_HIT:7
+Cutibacterium_acnes	24	0	0	0	0	24	24	100.0	151.0	Cutibacterium:24
+Dyella_BiH032	30	0	30	0	0	0	18	97.6755	151.0	Cerastoderma:30
+HIGH	120	38	38	4	20	20	31	96.10849999999999	149.0	NO_HIT:38; Cerastoderma:38; Orf:19; uncultured:4; Brevundimonas:4; Halarcobacter:1
+MC	258	25	26	21	180	6	3	90.0	92.0	Orf:158; Cerastoderma:26; NO_HIT:25; Severe:11; Cyprinus:11; Gallid:9
+Methanosarcina_mazei	1	0	1	0	0	0	1	99.338	151.0	Cerastoderma:1
+Obesumbacterium	30	30	0	0	0	0	0			NO_HIT:30
+Piscirickettsia	14	2	3	0	0	9	3	91.362	151.0	Prolixibacteraceae:5; Candidatus:4; Cerastoderma:3; NO_HIT:2
+Pxanthomonas_daej	19	0	19	0	0	0	6	95.364	149.0	Cerastoderma:19
+Vibrio_splendidus	7	0	0	0	0	7	5	98.013	151.0	Vibrio:7
+XE	162	33	5	11	111	2	0	90.164	92.0	Orf:87; NO_HIT:33; Paenibacillus:10; Severe:7; Gallid:7; Cyprinus:5
+Xoth	288	232	5	10	0	41	23	95.00200000000001	151.0	NO_HIT:232; Stenotrophomonas:28; Cerastoderma:5; Physalis:4; Brevundimonas:4; Xanthomonas:3

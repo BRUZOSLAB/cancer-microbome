@@ -1,0 +1,12 @@
+srun: job 683890 queued and waiting for resources
+srun: job 683890 has been allocated resources
+sample	tissue	dna_prep	vibrio_clade_pairs	pairs_on_pileup_contigs
+ECCE18_96H-wga	H	wga	445	44
+ECCE18_99H-wga	H	wga	3211	5565
+ELCE18_238H-wga	H	wga	541846	372279
+ELCE18_240H-wga	H	wga	10931	14101
+ELCE18_241H-wga	H	wga	249	211
+ELCE18_242H-wga	H	wga	365	428
+PACE17_668H-wga	H	wga	10409556	12055389
+ASCE17_1983	none	native	2959639	41909
+NHCE17_1803F	F	native	1070554	96

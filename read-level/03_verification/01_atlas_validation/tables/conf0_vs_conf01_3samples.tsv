@@ -1,0 +1,654 @@
+sample	rank	taxon	conf0	conf0_noHigh	conf0.1
+DNCE17_3646F	S	Bacillus sp. DTU_2020_1000418_1_SI_GHA_SEK_038	87.0	87.0	0.0
+DNCE17_3646F	S	Bernardetia sp. OM2101	29.0	29.0	0.0
+DNCE17_3646F	S	Brucella pseudogrignonensis	61.0	51.0	0.0
+DNCE17_3646F	S	Buchnera aphidicola	14.0	14.0	0.0
+DNCE17_3646F	S	Burkholderia lata	18.0	12.0	0.0
+DNCE17_3646F	S	Candidatus Contubernalis alkalaceticus	26.0	26.0	0.0
+DNCE17_3646F	S	Cutibacterium acnes	22.0	22.0	21.0
+DNCE17_3646F	S	Cysteiniphilum sp. QT6929	11.0	11.0	0.0
+DNCE17_3646F	S	Deinococcus sp.	10.0	10.0	0.0
+DNCE17_3646F	S	Dyella sp. BiH032	53.0	53.0	0.0
+DNCE17_3646F	S	Echinicola marina	15.0	15.0	0.0
+DNCE17_3646F	S	Emergencia sp. JLR.KK010	25.0	25.0	0.0
+DNCE17_3646F	S	Endozoicomonas euniceicola	25.0	25.0	0.0
+DNCE17_3646F	S	Endozoicomonas sp.	622.0	621.0	58.0
+DNCE17_3646F	S	Endozoicomonas sp. GU-1	187.0	187.0	0.0
+DNCE17_3646F	S	Endozoicomonas sp. SCSIO W0465	265.0	264.0	0.0
+DNCE17_3646F	S	Flavobacterium acetivorans	29.0	29.0	0.0
+DNCE17_3646F	S	Junduvirus copri	29.0	29.0	0.0
+DNCE17_3646F	S	Kitasatospora sp. YST-16	24.0	24.0	0.0
+DNCE17_3646F	S	Lactobacillus ultunensis	15.0	15.0	0.0
+DNCE17_3646F	S	Mariniflexile fucanivorans	19.0	19.0	0.0
+DNCE17_3646F	S	Methanocaldococcus sp. FS406-22	10.0	10.0	0.0
+DNCE17_3646F	S	Moraxella osloensis	42.0	40.0	0.0
+DNCE17_3646F	S	Mycobacterium canetti	188.0	186.0	0.0
+DNCE17_3646F	S	Mycoplasma sp. E35C	20.0	20.0	0.0
+DNCE17_3646F	S	Neptuniibacter marinus	12.0	12.0	0.0
+DNCE17_3646F	S	Neptunomonas japonica	15.0	15.0	0.0
+DNCE17_3646F	S	Neptunomonas phycophila	19.0	19.0	20.0
+DNCE17_3646F	S	Nocardioides dokdonensis	19.0	19.0	0.0
+DNCE17_3646F	S	Obesumbacterium proteus	148.0	102.0	0.0
+DNCE17_3646F	S	Opitutus terrae	16.0	16.0	0.0
+DNCE17_3646F	S	Paenibacillus sp. JJ1722	67.0	67.0	0.0
+DNCE17_3646F	S	Polaribacter sp. HL-MS24	22.0	22.0	0.0
+DNCE17_3646F	S	Polaribacter sp. Hel1_33_78	108.0	108.0	0.0
+DNCE17_3646F	S	Pragia fontium	10.0	10.0	0.0
+DNCE17_3646F	S	Pseudoxanthomonas daejeonensis	411.0	410.0	123.0
+DNCE17_3646F	S	Staphylococcus carnosus	14.0	13.0	0.0
+DNCE17_3646F	S	Staphylococcus pseudintermedius	65.0	16.0	0.0
+DNCE17_3646F	S	Sulfitobacter sp. S223	23.0	23.0	0.0
+DNCE17_3646F	S	Tenacibaculum aestuariivivum	36.0	36.0	0.0
+DNCE17_3646F	S	Tenacibaculum jejuense	17.0	17.0	0.0
+DNCE17_3646F	S	Thalassobaculum sp.	34.0	34.0	0.0
+DNCE17_3646F	S	Variovorax sp. PBL-H6	121.0	119.0	0.0
+DNCE17_3646F	S	Xanthomonas euvesicatoria	923.0	349.0	0.0
+DNCE17_3646F	G	Acetobacter	28.0	28.0	0.0
+DNCE17_3646F	G	Acinetobacter	65.0	43.0	0.0
+DNCE17_3646F	G	Alteromonas	24.0	24.0	0.0
+DNCE17_3646F	G	Arcobacter	18.0	18.0	0.0
+DNCE17_3646F	G	Bacillus	273.0	118.0	0.0
+DNCE17_3646F	G	Bacteroides	32.0	32.0	0.0
+DNCE17_3646F	G	Bernardetia	29.0	29.0	0.0
+DNCE17_3646F	G	Blattabacterium	16.0	16.0	0.0
+DNCE17_3646F	G	Brachyspira	10.0	10.0	0.0
+DNCE17_3646F	G	Bradyrhizobium	53.0	53.0	0.0
+DNCE17_3646F	G	Brucella	52.0	49.0	0.0
+DNCE17_3646F	G	Buchnera	14.0	14.0	0.0
+DNCE17_3646F	G	Burkholderia	24.0	20.0	0.0
+DNCE17_3646F	G	Campylobacter	21.0	21.0	0.0
+DNCE17_3646F	G	Candidatus Contubernalis	26.0	26.0	0.0
+DNCE17_3646F	G	Capnocytophaga	10.0	10.0	0.0
+DNCE17_3646F	G	Chryseobacterium	25.0	24.0	0.0
+DNCE17_3646F	G	Clostridium	278.0	77.0	0.0
+DNCE17_3646F	G	Corynebacterium	18.0	17.0	0.0
+DNCE17_3646F	G	Cutibacterium	18.0	18.0	19.0
+DNCE17_3646F	G	Cysteiniphilum	11.0	11.0	0.0
+DNCE17_3646F	G	Dehalobacter	10.0	10.0	0.0
+DNCE17_3646F	G	Deinococcus	10.0	10.0	0.0
+DNCE17_3646F	G	Dyella	53.0	53.0	0.0
+DNCE17_3646F	G	Echinicola	11.0	11.0	0.0
+DNCE17_3646F	G	Emergencia	16.0	16.0	0.0
+DNCE17_3646F	G	Endozoicomonas	1126.0	1125.0	78.0
+DNCE17_3646F	G	Escherichia	137.0	21.0	0.0
+DNCE17_3646F	G	Flavobacterium	79.0	78.0	0.0
+DNCE17_3646F	G	Fusobacterium	14.0	14.0	0.0
+DNCE17_3646F	G	Halomonas	17.0	17.0	0.0
+DNCE17_3646F	G	Helicobacter	11.0	11.0	0.0
+DNCE17_3646F	G	Homo	38366.0	37501.0	2123.0
+DNCE17_3646F	G	Junduvirus	29.0	29.0	0.0
+DNCE17_3646F	G	Kitasatospora	29.0	29.0	0.0
+DNCE17_3646F	G	Klebsiella	122.0	16.0	0.0
+DNCE17_3646F	G	Lactobacillus	26.0	26.0	0.0
+DNCE17_3646F	G	Legionella	12.0	12.0	0.0
+DNCE17_3646F	G	Leptospira	12.0	12.0	0.0
+DNCE17_3646F	G	Mariniflexile	21.0	21.0	0.0
+DNCE17_3646F	G	Marivirga	11.0	11.0	0.0
+DNCE17_3646F	G	Methanocaldococcus	12.0	12.0	0.0
+DNCE17_3646F	G	Microbacterium	13.0	13.0	0.0
+DNCE17_3646F	G	Moraxella	42.0	41.0	0.0
+DNCE17_3646F	G	Mucilaginibacter	16.0	16.0	0.0
+DNCE17_3646F	G	Mycobacterium	181.0	180.0	0.0
+DNCE17_3646F	G	Mycoplasma	37.0	36.0	0.0
+DNCE17_3646F	G	Neptuniibacter	16.0	16.0	0.0
+DNCE17_3646F	G	Neptunomonas	37.0	37.0	28.0
+DNCE17_3646F	G	Nocardioides	17.0	17.0	0.0
+DNCE17_3646F	G	Obesumbacterium	110.0	97.0	0.0
+DNCE17_3646F	G	Opitutus	16.0	16.0	0.0
+DNCE17_3646F	G	Paenibacillus	72.0	72.0	0.0
+DNCE17_3646F	G	Pantoea	14.0	14.0	0.0
+DNCE17_3646F	G	Paraglaciecola	11.0	11.0	0.0
+DNCE17_3646F	G	Photobacterium	15.0	15.0	0.0
+DNCE17_3646F	G	Polaribacter	145.0	145.0	0.0
+DNCE17_3646F	G	Pragia	10.0	10.0	0.0
+DNCE17_3646F	G	Pseudoalteromonas	18.0	18.0	0.0
+DNCE17_3646F	G	Pseudomonas	89.0	87.0	34.0
+DNCE17_3646F	G	Pseudoxanthomonas	411.0	410.0	102.0
+DNCE17_3646F	G	Shewanella	14.0	14.0	0.0
+DNCE17_3646F	G	Sphingobacterium	16.0	16.0	0.0
+DNCE17_3646F	G	Spiroplasma	12.0	12.0	0.0
+DNCE17_3646F	G	Staphylococcus	159.0	57.0	0.0
+DNCE17_3646F	G	Streptococcus	27.0	22.0	0.0
+DNCE17_3646F	G	Streptomyces	143.0	143.0	14.0
+DNCE17_3646F	G	Sulfitobacter	32.0	32.0	0.0
+DNCE17_3646F	G	Tenacibaculum	82.0	82.0	33.0
+DNCE17_3646F	G	Thalassobaculum	32.0	32.0	0.0
+DNCE17_3646F	G	Treponema	15.0	15.0	0.0
+DNCE17_3646F	G	Variovorax	121.0	120.0	0.0
+DNCE17_3646F	G	Vibrio	56.0	52.0	13.0
+DNCE17_3646F	G	Winogradskyella	13.0	13.0	0.0
+DNCE17_3646F	G	Xanthomonas	706.0	355.0	0.0
+EICE18_872F	S	Acetivibrio thermocellus	17.0	17.0	0.0
+EICE18_872F	S	Acidianus brierleyi	10.0	10.0	0.0
+EICE18_872F	S	Acinetobacter baumannii	75.0	73.0	0.0
+EICE18_872F	S	Acinetobacter haemolyticus	13.0	13.0	0.0
+EICE18_872F	S	Acinetobacter johnsonii	316.0	314.0	390.0
+EICE18_872F	S	Acinetobacter sp. WCHA55	18.0	17.0	0.0
+EICE18_872F	S	Acinetobacter sp. Z1	238.0	238.0	299.0
+EICE18_872F	S	Actinosynnema mirum	14.0	14.0	0.0
+EICE18_872F	S	Alteromonas gracilis	22.0	22.0	0.0
+EICE18_872F	S	Anaerocolumna sp. AGMB13025	11.0	11.0	0.0
+EICE18_872F	S	Anthocerotibacter panamensis	11.0	11.0	0.0
+EICE18_872F	S	Arenibacter antarcticus	12.0	12.0	0.0
+EICE18_872F	S	Bacillus methanolicus	26.0	26.0	0.0
+EICE18_872F	S	Bacillus sp. THAF10	26.0	26.0	0.0
+EICE18_872F	S	Bernardetia sp. OM2101	35.0	35.0	0.0
+EICE18_872F	S	Blattabacterium cuenoti	15.0	15.0	0.0
+EICE18_872F	S	Blattabacterium punctulatus	17.0	17.0	0.0
+EICE18_872F	S	Brachyspira hyodysenteriae	15.0	15.0	0.0
+EICE18_872F	S	Brucella pseudogrignonensis	22.0	22.0	0.0
+EICE18_872F	S	Buchnera aphidicola	35.0	35.0	0.0
+EICE18_872F	S	Caballeronia grimmiae	19.0	19.0	0.0
+EICE18_872F	S	Campylobacter hominis	20.0	20.0	0.0
+EICE18_872F	S	Candidatus Contubernalis alkalaceticus	18.0	18.0	0.0
+EICE18_872F	S	Candidatus Marinarcus sp.	15.0	15.0	0.0
+EICE18_872F	S	Candidatus Megaera polyxenophila	11.0	11.0	0.0
+EICE18_872F	S	Candidatus Pelagibacter sp. RS39	21.0	21.0	0.0
+EICE18_872F	S	Candidatus Phytoplasma luffae	13.0	13.0	0.0
+EICE18_872F	S	Capnocytophaga cynodegmi	23.0	23.0	0.0
+EICE18_872F	S	Chlorogloeopsis fritschii	51.0	51.0	0.0
+EICE18_872F	S	Clostridium fermenticellae	13.0	13.0	0.0
+EICE18_872F	S	Clostridium intestinale	19.0	19.0	0.0
+EICE18_872F	S	Clostridium tetani	36.0	22.0	0.0
+EICE18_872F	S	Corynebacterium choanae	15.0	15.0	0.0
+EICE18_872F	S	Corynebacterium sp. LK10	13.0	13.0	0.0
+EICE18_872F	S	Cyclobacterium amurskyense	12.0	12.0	0.0
+EICE18_872F	S	Dyella sp. BiH032	19.0	19.0	0.0
+EICE18_872F	S	Elephant endotheliotropic herpesvirus 3	16.0	16.0	0.0
+EICE18_872F	S	Emergencia sp. JLR.KK010	28.0	28.0	0.0
+EICE18_872F	S	Endomicrobium proavitum	11.0	11.0	0.0
+EICE18_872F	S	Endozoicomonas sp.	252.0	252.0	29.0
+EICE18_872F	S	Endozoicomonas sp. GU-1	69.0	69.0	0.0
+EICE18_872F	S	Endozoicomonas sp. SCSIO W0465	90.0	89.0	0.0
+EICE18_872F	S	Erythrobacter sp. 3-20A1M	16.0	16.0	0.0
+EICE18_872F	S	Escherichia coli	74.0	58.0	0.0
+EICE18_872F	S	Flavobacterium acetivorans	67.0	66.0	0.0
+EICE18_872F	S	Formosa sp. L2A11	20.0	20.0	0.0
+EICE18_872F	S	Fusobacterium hominis	17.0	17.0	0.0
+EICE18_872F	S	Gracilibacillus salitolerans	11.0	11.0	0.0
+EICE18_872F	S	Hoeflea sp.	17.0	17.0	0.0
+EICE18_872F	S	Kineococcus sp. DHX-1	13.0	13.0	0.0
+EICE18_872F	S	Lachnoclostridium phytofermentans	37.0	37.0	0.0
+EICE18_872F	S	Leclercia adecarboxylata	112.0	109.0	0.0
+EICE18_872F	S	Leclercia sp. 29361	31.0	30.0	0.0
+EICE18_872F	S	Lederbergia lenta	16.0	16.0	0.0
+EICE18_872F	S	Mariniflexile fucanivorans	12.0	12.0	0.0
+EICE18_872F	S	Mycobacterium canetti	179.0	178.0	0.0
+EICE18_872F	S	Mycobacterium sp. Z3061	56.0	56.0	0.0
+EICE18_872F	S	Nocardioides dokdonensis	33.0	33.0	0.0
+EICE18_872F	S	Nostoc sp. PCC 7524	19.0	19.0	0.0
+EICE18_872F	S	Obesumbacterium proteus	134.0	133.0	125.0
+EICE18_872F	S	Oceanicoccus sagamiensis	10.0	10.0	0.0
+EICE18_872F	S	Okeanomitos corallinicola	20.0	20.0	0.0
+EICE18_872F	S	Paenibacillus sp. AN1007	22.0	22.0	0.0
+EICE18_872F	S	Paenibacillus sp. DR312	93.0	93.0	0.0
+EICE18_872F	S	Paludibacterium paludis	18.0	18.0	0.0
+EICE18_872F	S	Paraclostridium bifermentans	55.0	54.0	0.0
+EICE18_872F	S	Patiriisocius sp. Uisw_017	11.0	11.0	0.0
+EICE18_872F	S	Patiriisocius sp. Uisw_047	13.0	13.0	0.0
+EICE18_872F	S	Photobacterium damselae	31.0	31.0	0.0
+EICE18_872F	S	Piscirickettsia salmonis	11.0	11.0	0.0
+EICE18_872F	S	Polaribacter huanghezhanensis	24.0	24.0	0.0
+EICE18_872F	S	Polaribacter sp. HL-MS24	27.0	27.0	0.0
+EICE18_872F	S	Polaribacter sp. Hel1_33_78	14.0	14.0	0.0
+EICE18_872F	S	Poseidonibacter lekithochrous	32.0	32.0	0.0
+EICE18_872F	S	Pragia fontium	18.0	18.0	0.0
+EICE18_872F	S	Pseudomonas fulva	43.0	42.0	0.0
+EICE18_872F	S	Pseudomonas lactis	142.0	142.0	0.0
+EICE18_872F	S	Pseudomonas siliginis	64.0	64.0	0.0
+EICE18_872F	S	Pseudomonas sp. J380	101.0	101.0	0.0
+EICE18_872F	S	Psychrobacter alimentarius	219.0	219.0	0.0
+EICE18_872F	S	Psychrobacter sp. 28M-43	149.0	149.0	0.0
+EICE18_872F	S	Psychrobacter sp. ER1	134.0	134.0	0.0
+EICE18_872F	S	Psychrobacter sp. P11G3	150.0	150.0	0.0
+EICE18_872F	S	Runella slithyformis	16.0	16.0	0.0
+EICE18_872F	S	Serratia sp. 3ACOL1	10.0	10.0	0.0
+EICE18_872F	S	Sinanaerobacter sp. ZZT-01	13.0	13.0	0.0
+EICE18_872F	S	Stenotrophomonas maltophilia	101.0	100.0	0.0
+EICE18_872F	S	Stenotrophomonas rhizophila	43.0	43.0	0.0
+EICE18_872F	S	Stenotrophomonas sp. BIO128-Bstrain	54.0	53.0	0.0
+EICE18_872F	S	Stenotrophomonas sp. LGBM10	477.0	474.0	431.0
+EICE18_872F	S	Stenotrophomonas sp. LM091	39.0	39.0	0.0
+EICE18_872F	S	Sulfurospirillum sp. 1612	11.0	11.0	0.0
+EICE18_872F	S	Tenacibaculum jejuense	33.0	33.0	0.0
+EICE18_872F	S	Tenacibaculum maritimum	18.0	18.0	0.0
+EICE18_872F	S	Tenacibaculum pacificus	26.0	26.0	0.0
+EICE18_872F	S	Thalassobaculum sp.	24.0	24.0	0.0
+EICE18_872F	S	Treponema saccharophilum	11.0	11.0	0.0
+EICE18_872F	S	Tunicatimonas pelagia	14.0	14.0	0.0
+EICE18_872F	S	Virgibacillus sp. CBA3643	13.0	13.0	0.0
+EICE18_872F	S	Wenyingzhuangia fucanilytica	63.0	63.0	0.0
+EICE18_872F	S	Winogradskyella schleiferi	14.0	14.0	0.0
+EICE18_872F	S	Xanthomonas euvesicatoria	963.0	575.0	0.0
+EICE18_872F	S	Xanthomonas sp. SS	220.0	219.0	0.0
+EICE18_872F	S	Xiashengella succiniciproducens	81.0	81.0	0.0
+EICE18_872F	S	cyanobacterium endosymbiont of Epithemia turgida	15.0	15.0	0.0
+EICE18_872F	G	Acetivibrio	17.0	17.0	0.0
+EICE18_872F	G	Acetobacter	21.0	21.0	0.0
+EICE18_872F	G	Achromobacter	16.0	16.0	10.0
+EICE18_872F	G	Acidianus	11.0	11.0	0.0
+EICE18_872F	G	Acinetobacter	717.0	713.0	659.0
+EICE18_872F	G	Actinosynnema	15.0	14.0	0.0
+EICE18_872F	G	Algibacter	11.0	11.0	0.0
+EICE18_872F	G	Alteromonas	21.0	21.0	0.0
+EICE18_872F	G	Anaerocolumna	11.0	11.0	0.0
+EICE18_872F	G	Anthocerotibacter	11.0	11.0	0.0
+EICE18_872F	G	Arenibacter	13.0	13.0	0.0
+EICE18_872F	G	Bacillus	98.0	91.0	0.0
+EICE18_872F	G	Bacteroides	33.0	33.0	0.0
+EICE18_872F	G	Bernardetia	34.0	34.0	0.0
+EICE18_872F	G	Blattabacterium	27.0	27.0	0.0
+EICE18_872F	G	Brachyspira	15.0	15.0	0.0
+EICE18_872F	G	Bradyrhizobium	75.0	75.0	17.0
+EICE18_872F	G	Brucella	22.0	22.0	0.0
+EICE18_872F	G	Buchnera	35.0	35.0	0.0
+EICE18_872F	G	Burkholderia	22.0	22.0	0.0
+EICE18_872F	G	Caballeronia	17.0	17.0	0.0
+EICE18_872F	G	Campylobacter	36.0	36.0	0.0
+EICE18_872F	G	Candidatus Contubernalis	18.0	18.0	0.0
+EICE18_872F	G	Candidatus Marinarcus	15.0	15.0	0.0
+EICE18_872F	G	Candidatus Megaera	11.0	11.0	0.0
+EICE18_872F	G	Candidatus Pelagibacter	21.0	21.0	0.0
+EICE18_872F	G	Candidatus Phytoplasma	13.0	13.0	0.0
+EICE18_872F	G	Capnocytophaga	25.0	25.0	0.0
+EICE18_872F	G	Chlorogloeopsis	51.0	51.0	0.0
+EICE18_872F	G	Chryseobacterium	94.0	94.0	0.0
+EICE18_872F	G	Clostridium	82.0	70.0	0.0
+EICE18_872F	G	Cobetia	28.0	28.0	18.0
+EICE18_872F	G	Corynebacterium	34.0	34.0	0.0
+EICE18_872F	G	Cyclobacterium	12.0	12.0	0.0
+EICE18_872F	G	Dokdonia	11.0	11.0	0.0
+EICE18_872F	G	Dolichospermum	12.0	12.0	0.0
+EICE18_872F	G	Dyella	19.0	19.0	0.0
+EICE18_872F	G	Emergencia	28.0	28.0	0.0
+EICE18_872F	G	Endomicrobium	11.0	11.0	0.0
+EICE18_872F	G	Endozoicomonas	423.0	423.0	36.0
+EICE18_872F	G	Erythrobacter	14.0	14.0	0.0
+EICE18_872F	G	Escherichia	71.0	57.0	0.0
+EICE18_872F	G	Flavobacterium	108.0	108.0	0.0
+EICE18_872F	G	Formosa	19.0	19.0	0.0
+EICE18_872F	G	Fusobacterium	26.0	26.0	0.0
+EICE18_872F	G	Gimesia	10.0	10.0	0.0
+EICE18_872F	G	Gracilibacillus	10.0	10.0	0.0
+EICE18_872F	G	Hoeflea	16.0	16.0	0.0
+EICE18_872F	G	Homo	42977.0	41973.0	1902.0
+EICE18_872F	G	Kineococcus	12.0	12.0	0.0
+EICE18_872F	G	Kitasatospora	13.0	13.0	0.0
+EICE18_872F	G	Klebsiella	14.0	12.0	0.0
+EICE18_872F	G	Lachnoclostridium	37.0	36.0	0.0
+EICE18_872F	G	Leclercia	143.0	139.0	154.0
+EICE18_872F	G	Lederbergia	14.0	14.0	0.0
+EICE18_872F	G	Leptospira	25.0	25.0	0.0
+EICE18_872F	G	Mariniflexile	12.0	12.0	0.0
+EICE18_872F	G	Mycobacterium	221.0	220.0	0.0
+EICE18_872F	G	Mycoplasmopsis	10.0	10.0	0.0
+EICE18_872F	G	Neobacillus	10.0	10.0	0.0
+EICE18_872F	G	Niallia	17.0	17.0	0.0
+EICE18_872F	G	Nocardioides	33.0	33.0	0.0
+EICE18_872F	G	Nostoc	22.0	22.0	0.0
+EICE18_872F	G	Obesumbacterium	134.0	133.0	68.0
+EICE18_872F	G	Oceanicoccus	10.0	10.0	0.0
+EICE18_872F	G	Okeanomitos	19.0	19.0	0.0
+EICE18_872F	G	Paenibacillus	147.0	146.0	0.0
+EICE18_872F	G	Paludibacterium	18.0	18.0	0.0
+EICE18_872F	G	Parabacteroides	15.0	15.0	0.0
+EICE18_872F	G	Paraclostridium	53.0	53.0	0.0
+EICE18_872F	G	Patiriisocius	23.0	23.0	0.0
+EICE18_872F	G	Pedobacter	17.0	17.0	0.0
+EICE18_872F	G	Peribacillus	25.0	24.0	0.0
+EICE18_872F	G	Photobacterium	37.0	37.0	0.0
+EICE18_872F	G	Piscirickettsia	11.0	11.0	0.0
+EICE18_872F	G	Planococcus	11.0	11.0	0.0
+EICE18_872F	G	Polaribacter	72.0	72.0	0.0
+EICE18_872F	G	Poseidonibacter	32.0	32.0	0.0
+EICE18_872F	G	Pragia	18.0	18.0	0.0
+EICE18_872F	G	Proboscivirus	16.0	16.0	0.0
+EICE18_872F	G	Pseudanabaena	13.0	13.0	0.0
+EICE18_872F	G	Pseudoalteromonas	14.0	14.0	0.0
+EICE18_872F	G	Pseudomonas	446.0	444.0	369.0
+EICE18_872F	G	Pseudoxanthomonas	13.0	13.0	0.0
+EICE18_872F	G	Psychrobacter	706.0	706.0	322.0
+EICE18_872F	G	Raoultella	16.0	16.0	0.0
+EICE18_872F	G	Rhizobium	13.0	13.0	0.0
+EICE18_872F	G	Roseobacter	14.0	14.0	0.0
+EICE18_872F	G	Runella	16.0	16.0	0.0
+EICE18_872F	G	Serratia	11.0	11.0	0.0
+EICE18_872F	G	Shewanella	16.0	16.0	0.0
+EICE18_872F	G	Sinanaerobacter	13.0	13.0	0.0
+EICE18_872F	G	Sphingobacterium	18.0	18.0	0.0
+EICE18_872F	G	Spiroplasma	11.0	11.0	0.0
+EICE18_872F	G	Staphylococcus	28.0	28.0	0.0
+EICE18_872F	G	Stenotrophomonas	772.0	765.0	424.0
+EICE18_872F	G	Streptococcus	12.0	12.0	0.0
+EICE18_872F	G	Streptomyces	92.0	92.0	0.0
+EICE18_872F	G	Sulfitobacter	16.0	16.0	0.0
+EICE18_872F	G	Sulfurimonas	11.0	11.0	0.0
+EICE18_872F	G	Sulfurospirillum	11.0	11.0	0.0
+EICE18_872F	G	Tenacibaculum	85.0	85.0	23.0
+EICE18_872F	G	Thalassobaculum	19.0	19.0	0.0
+EICE18_872F	G	Treponema	11.0	11.0	0.0
+EICE18_872F	G	Tunicatimonas	14.0	14.0	0.0
+EICE18_872F	G	Vagococcus	15.0	15.0	0.0
+EICE18_872F	G	Vibrio	88.0	88.0	13.0
+EICE18_872F	G	Virgibacillus	11.0	11.0	0.0
+EICE18_872F	G	Wenyingzhuangia	60.0	60.0	0.0
+EICE18_872F	G	Winogradskyella	17.0	17.0	0.0
+EICE18_872F	G	Xanthomonas	1187.0	805.0	0.0
+EICE18_872F	G	Xiashengella	70.0	70.0	0.0
+ECCE18_75M	S	Acidianus brierleyi	13.0	13.0	0.0
+ECCE18_75M	S	Acidianus sulfidivorans	12.0	12.0	0.0
+ECCE18_75M	S	Acinetobacter baumannii	297.0	283.0	0.0
+ECCE18_75M	S	Acinetobacter johnsonii	27.0	27.0	0.0
+ECCE18_75M	S	Acinetobacter lwoffii	27.0	27.0	0.0
+ECCE18_75M	S	Acinetobacter sp. Z1	29.0	29.0	0.0
+ECCE18_75M	S	Agrobacterium leguminum	25.0	25.0	0.0
+ECCE18_75M	S	Agrobacterium pusense	6174.0	6161.0	5443.0
+ECCE18_75M	S	Agrobacterium salinitolerans	81.0	80.0	76.0
+ECCE18_75M	S	Agrobacterium sp. 33MFTa1.1	61.0	61.0	0.0
+ECCE18_75M	S	Agrobacterium sp. S7/73	90.0	90.0	0.0
+ECCE18_75M	S	Agrobacterium tumefaciens	224.0	223.0	0.0
+ECCE18_75M	S	Aliamphritea ceti	15.0	15.0	0.0
+ECCE18_75M	S	Aliiroseovarius sp. M344	32.0	32.0	0.0
+ECCE18_75M	S	Amphritea japonica	22.0	22.0	0.0
+ECCE18_75M	S	Bacillus sp. DTU_2020_1000418_1_SI_GHA_SEK_038	40.0	40.0	0.0
+ECCE18_75M	S	Bernardetia sp. OM2101	15.0	15.0	0.0
+ECCE18_75M	S	Bordetella sp. N	141.0	141.0	0.0
+ECCE18_75M	S	Brevundimonas albigilva	791.0	791.0	0.0
+ECCE18_75M	S	Brevundimonas bullata	164.0	164.0	0.0
+ECCE18_75M	S	Brevundimonas diminuta	814.0	814.0	0.0
+ECCE18_75M	S	Brevundimonas fontaquae	733.0	733.0	0.0
+ECCE18_75M	S	Brevundimonas goettingensis	132.0	132.0	0.0
+ECCE18_75M	S	Brevundimonas intermedia	475.0	475.0	0.0
+ECCE18_75M	S	Brevundimonas mediterranea	721.0	721.0	77.0
+ECCE18_75M	S	Brevundimonas naejangsanensis	271.0	270.0	0.0
+ECCE18_75M	S	Brevundimonas nasdae	1774.0	1762.0	0.0
+ECCE18_75M	S	Brevundimonas olei	88.0	88.0	0.0
+ECCE18_75M	S	Brevundimonas pondensis	135.0	135.0	0.0
+ECCE18_75M	S	Brevundimonas sanguinis	94.0	94.0	0.0
+ECCE18_75M	S	Brevundimonas sp. 'scallop'	543.0	542.0	0.0
+ECCE18_75M	S	Brevundimonas sp. AJA228-03	60.0	60.0	0.0
+ECCE18_75M	S	Brevundimonas sp. BH3	48.0	46.0	0.0
+ECCE18_75M	S	Brevundimonas sp. Bb-A	375.0	375.0	0.0
+ECCE18_75M	S	Brevundimonas sp. C43	574.0	572.0	0.0
+ECCE18_75M	S	Brevundimonas sp. DS20	621.0	621.0	313.0
+ECCE18_75M	S	Brevundimonas sp. GW460-12-10-14-LB2	937.0	937.0	504.0
+ECCE18_75M	S	Brevundimonas sp. LM2	118.0	118.0	0.0
+ECCE18_75M	S	Brevundimonas sp. M20	160.0	160.0	0.0
+ECCE18_75M	S	Brevundimonas sp. MF30-B	124.0	124.0	0.0
+ECCE18_75M	S	Brevundimonas sp. NIBR10	164.0	164.0	63.0
+ECCE18_75M	S	Brevundimonas sp. NIBR11	111.0	111.0	0.0
+ECCE18_75M	S	Brevundimonas sp. PAMC22021	216.0	216.0	0.0
+ECCE18_75M	S	Brevundimonas sp. R86498	55.0	55.0	0.0
+ECCE18_75M	S	Brevundimonas sp. S1H14	61.0	61.0	0.0
+ECCE18_75M	S	Brevundimonas sp. SGAir0440	1288.0	1287.0	1046.0
+ECCE18_75M	S	Brevundimonas sp. SL130	573.0	572.0	0.0
+ECCE18_75M	S	Brevundimonas staleyi	210.0	209.0	58.0
+ECCE18_75M	S	Brevundimonas subvibrioides	176.0	176.0	0.0
+ECCE18_75M	S	Brevundimonas vancanneytii	94.0	94.0	0.0
+ECCE18_75M	S	Brevundimonas vesicularis	3468.0	3465.0	1862.0
+ECCE18_75M	S	Brevundimonas vitisensis	85.0	85.0	0.0
+ECCE18_75M	S	Brucella anthropi	27.0	27.0	0.0
+ECCE18_75M	S	Brucella sp. MAB-22	61.0	61.0	0.0
+ECCE18_75M	S	Buchnera aphidicola	16.0	16.0	0.0
+ECCE18_75M	S	Candidatus Bandiella numerosa	22.0	22.0	0.0
+ECCE18_75M	S	Candidatus Bodocaedibacter vickermanii	14.0	14.0	0.0
+ECCE18_75M	S	Candidatus Contubernalis alkalaceticus	17.0	17.0	0.0
+ECCE18_75M	S	Candidatus Thalassolituus haligoni	10.0	10.0	0.0
+ECCE18_75M	S	Caulobacter segnis	24.0	24.0	0.0
+ECCE18_75M	S	Caulobacter sp. UC70_42	22.0	22.0	0.0
+ECCE18_75M	S	Chlorogloeopsis fritschii	12.0	12.0	0.0
+ECCE18_75M	S	Chryseobacterium taklimakanense	45.0	45.0	0.0
+ECCE18_75M	S	Cloacibacterium caeni	128.0	128.0	0.0
+ECCE18_75M	S	Cloacibacterium normanense	43.0	43.0	0.0
+ECCE18_75M	S	Cloacibacterium sp. TD35	18.0	18.0	0.0
+ECCE18_75M	S	Clostridioides difficile	16.0	15.0	0.0
+ECCE18_75M	S	Clostridium botulinum	12.0	12.0	0.0
+ECCE18_75M	S	Clostridium perfringens	29.0	29.0	0.0
+ECCE18_75M	S	Corynebacterium tuberculostearicum	31.0	31.0	0.0
+ECCE18_75M	S	Cucumber mosaic virus	15.0	15.0	0.0
+ECCE18_75M	S	Cutibacterium acnes	181.0	180.0	185.0
+ECCE18_75M	S	Cysteiniphilum sp. QT6929	263.0	263.0	0.0
+ECCE18_75M	S	Dinoroseobacter shibae	268.0	268.0	0.0
+ECCE18_75M	S	Dyella sp. BiH032	33.0	33.0	0.0
+ECCE18_75M	S	Endozoicomonas euniceicola	89.0	89.0	0.0
+ECCE18_75M	S	Endozoicomonas sp. SCSIO W0465	127.0	127.0	12.0
+ECCE18_75M	S	Fannyhessea vaginae	40.0	40.0	32.0
+ECCE18_75M	S	Francisella uliginis	58.0	58.0	36.0
+ECCE18_75M	S	Gardnerella leopoldii	41.0	41.0	0.0
+ECCE18_75M	S	Gardnerella swidsinskii	518.0	517.0	457.0
+ECCE18_75M	S	Gardnerella vaginalis	35.0	35.0	0.0
+ECCE18_75M	S	Haematobacter massiliensis	68.0	68.0	102.0
+ECCE18_75M	S	Haliangium ochraceum	28.0	28.0	0.0
+ECCE18_75M	S	Kitasatospora herbaricolor	16.0	16.0	0.0
+ECCE18_75M	S	Kitasatospora sp. YST-16	14.0	14.0	0.0
+ECCE18_75M	S	Lacrimispora xylanisolvens	23.0	23.0	0.0
+ECCE18_75M	S	Leclercia adecarboxylata	144.0	137.0	0.0
+ECCE18_75M	S	Leclercia sp. 29361	91.0	89.0	0.0
+ECCE18_75M	S	Lentibacter algarum	47.0	47.0	25.0
+ECCE18_75M	S	Maribacter sp. HTCC2170	26.0	26.0	0.0
+ECCE18_75M	S	Massilia oculi	43.0	43.0	0.0
+ECCE18_75M	S	Massilia sp. NP310	31.0	31.0	0.0
+ECCE18_75M	S	Methanocaldococcus sp. FS406-22	10.0	10.0	0.0
+ECCE18_75M	S	Methanosarcina mazei	42.0	42.0	0.0
+ECCE18_75M	S	Methylobacterium radiodurans	173.0	172.0	0.0
+ECCE18_75M	S	Methylorubrum populi	17.0	17.0	0.0
+ECCE18_75M	S	Microbacterium sp. PM5	39.0	39.0	0.0
+ECCE18_75M	S	Moraxella osloensis	1643.0	1640.0	1306.0
+ECCE18_75M	S	Moraxella sp. DOX410	311.0	310.0	467.0
+ECCE18_75M	S	Moraxella sp. K02	66.0	66.0	0.0
+ECCE18_75M	S	Moraxella sp. K23	205.0	205.0	0.0
+ECCE18_75M	S	Mycobacterium canetti	170.0	169.0	0.0
+ECCE18_75M	S	Nostoc sp. UHCC 0302	35.0	35.0	0.0
+ECCE18_75M	S	Obesumbacterium proteus	43.0	42.0	0.0
+ECCE18_75M	S	Paracoccus albus	16.0	16.0	0.0
+ECCE18_75M	S	Paracoccus yeei	50.0	50.0	0.0
+ECCE18_75M	S	Paraglaciecola mesophila	16.0	16.0	0.0
+ECCE18_75M	S	Pedobacter sp. WC2423	14.0	14.0	0.0
+ECCE18_75M	S	Peribacillus sp. S4	39.0	38.0	0.0
+ECCE18_75M	S	Pigmentibacter sp. JX0631	22.0	22.0	0.0
+ECCE18_75M	S	Pleionea litopenaei	10.0	10.0	0.0
+ECCE18_75M	S	Polaribacter sp. Hel1_33_78	76.0	76.0	0.0
+ECCE18_75M	S	Pontimicrobium sp. IMCC45349	47.0	47.0	0.0
+ECCE18_75M	S	Pontimicrobium sp. SW4	45.0	45.0	0.0
+ECCE18_75M	S	Prochlorococcus marinus	14.0	14.0	0.0
+ECCE18_75M	S	Pseudoalteromonas carrageenovora	58.0	58.0	0.0
+ECCE18_75M	S	Pseudoalteromonas rhizosphaerae	50.0	50.0	0.0
+ECCE18_75M	S	Pseudomonas aeruginosa	203.0	196.0	0.0
+ECCE18_75M	S	Pseudomonas alloputida	342.0	340.0	0.0
+ECCE18_75M	S	Pseudomonas atacamensis	42.0	42.0	0.0
+ECCE18_75M	S	Pseudomonas fulva	2220.0	2190.0	3023.0
+ECCE18_75M	S	Pseudomonas lactis	316.0	316.0	0.0
+ECCE18_75M	S	Pseudomonas mandelii	68.0	68.0	0.0
+ECCE18_75M	S	Pseudomonas putida	433.0	431.0	1567.0
+ECCE18_75M	S	Pseudomonas siliginis	448.0	448.0	0.0
+ECCE18_75M	S	Pseudomonas sp. I3-I5	343.0	342.0	0.0
+ECCE18_75M	S	Pseudomonas sp. NY5710	45.0	45.0	0.0
+ECCE18_75M	S	Pseudomonas sp. URMO17WK12:I11	206.0	206.0	0.0
+ECCE18_75M	S	Rhizobium cremeum	10.0	10.0	0.0
+ECCE18_75M	S	Rhizobium oryzihabitans	84.0	84.0	481.0
+ECCE18_75M	S	Rhizobium sp. X9	27.0	27.0	0.0
+ECCE18_75M	S	Rhizobium sp. ZX09	226.0	223.0	0.0
+ECCE18_75M	S	Rhodococcus aetherivorans	20.0	19.0	0.0
+ECCE18_75M	S	Roseomonas mucosa	13.0	13.0	0.0
+ECCE18_75M	S	Roseovarius indicus	56.0	56.0	0.0
+ECCE18_75M	S	Ruminococcus bicirculans (ex Wegman et al. 2014)	44.0	44.0	26.0
+ECCE18_75M	S	Shewanella mesophila	43.0	43.0	25.0
+ECCE18_75M	S	Shinella sp. HZN7	12.0	12.0	0.0
+ECCE18_75M	S	Sphingobium yanoikuyae	47.0	47.0	0.0
+ECCE18_75M	S	Staphylococcus capitis	28.0	25.0	68.0
+ECCE18_75M	S	Staphylococcus epidermidis	111.0	100.0	290.0
+ECCE18_75M	S	Stenotrophomonas maltophilia	80.0	78.0	0.0
+ECCE18_75M	S	Stenotrophomonas rhizophila	23.0	23.0	0.0
+ECCE18_75M	S	Stenotrophomonas sp. BIO128-Bstrain	59.0	59.0	0.0
+ECCE18_75M	S	Stenotrophomonas sp. LGBM10	109.0	108.0	0.0
+ECCE18_75M	S	Stenotrophomonas sp. LM091	38.0	37.0	0.0
+ECCE18_75M	S	Streptomyces sp. NBC_00029	70.0	70.0	0.0
+ECCE18_75M	S	Streptomyces sp. T12	33.0	33.0	0.0
+ECCE18_75M	S	Sulfitobacter mediterraneus	40.0	40.0	0.0
+ECCE18_75M	S	Tenacibaculum jejuense	43.0	43.0	0.0
+ECCE18_75M	S	Vibrio splendidus	69.0	69.0	0.0
+ECCE18_75M	S	Wenyingzhuangia fucanilytica	44.0	44.0	0.0
+ECCE18_75M	S	Xanthomonas albilineans	12.0	12.0	0.0
+ECCE18_75M	S	Xanthomonas euvesicatoria	1319.0	823.0	0.0
+ECCE18_75M	S	uncultured Pseudomonas sp.	11.0	11.0	0.0
+ECCE18_75M	G	Achromobacter	28.0	28.0	0.0
+ECCE18_75M	G	Acidianus	30.0	30.0	0.0
+ECCE18_75M	G	Acidovorax	45.0	45.0	0.0
+ECCE18_75M	G	Acinetobacter	438.0	425.0	157.0
+ECCE18_75M	G	Aeromonas	17.0	17.0	0.0
+ECCE18_75M	G	Agrobacterium	6693.0	6679.0	5359.0
+ECCE18_75M	G	Alcanivorax	12.0	12.0	0.0
+ECCE18_75M	G	Algibacter	31.0	31.0	0.0
+ECCE18_75M	G	Aliamphritea	15.0	15.0	0.0
+ECCE18_75M	G	Aliarcobacter	23.0	23.0	0.0
+ECCE18_75M	G	Aliiroseovarius	35.0	35.0	0.0
+ECCE18_75M	G	Alteromonas	11.0	11.0	0.0
+ECCE18_75M	G	Aminobacter	14.0	14.0	0.0
+ECCE18_75M	G	Amphritea	23.0	23.0	0.0
+ECCE18_75M	G	Amycolatopsis	14.0	14.0	0.0
+ECCE18_75M	G	Aquimarina	21.0	21.0	0.0
+ECCE18_75M	G	Arcobacter	15.0	15.0	0.0
+ECCE18_75M	G	Arthrobacter	17.0	17.0	0.0
+ECCE18_75M	G	Asticcacaulis	11.0	11.0	0.0
+ECCE18_75M	G	Azospirillum	11.0	11.0	0.0
+ECCE18_75M	G	Bacillus	98.0	95.0	0.0
+ECCE18_75M	G	Bacteroides	30.0	30.0	0.0
+ECCE18_75M	G	Bernardetia	19.0	19.0	0.0
+ECCE18_75M	G	Blattabacterium	15.0	15.0	0.0
+ECCE18_75M	G	Bordetella	120.0	119.0	0.0
+ECCE18_75M	G	Bradyrhizobium	47.0	47.0	0.0
+ECCE18_75M	G	Brevundimonas	16254.0	16232.0	3823.0
+ECCE18_75M	G	Brucella	96.0	95.0	0.0
+ECCE18_75M	G	Buchnera	15.0	15.0	0.0
+ECCE18_75M	G	Burkholderia	25.0	25.0	0.0
+ECCE18_75M	G	Campylobacter	32.0	32.0	0.0
+ECCE18_75M	G	Candidatus Bandiella	24.0	24.0	0.0
+ECCE18_75M	G	Candidatus Bodocaedibacter	14.0	14.0	0.0
+ECCE18_75M	G	Candidatus Contubernalis	17.0	17.0	0.0
+ECCE18_75M	G	Capnocytophaga	10.0	10.0	0.0
+ECCE18_75M	G	Caulobacter	96.0	96.0	0.0
+ECCE18_75M	G	Cellulophaga	26.0	26.0	0.0
+ECCE18_75M	G	Chlorogloeopsis	12.0	12.0	0.0
+ECCE18_75M	G	Chryseobacterium	100.0	100.0	30.0
+ECCE18_75M	G	Citrobacter	18.0	16.0	0.0
+ECCE18_75M	G	Cloacibacterium	172.0	172.0	82.0
+ECCE18_75M	G	Clostridioides	15.0	14.0	0.0
+ECCE18_75M	G	Clostridium	97.0	96.0	0.0
+ECCE18_75M	G	Colwellia	10.0	10.0	0.0
+ECCE18_75M	G	Corynebacterium	51.0	51.0	32.0
+ECCE18_75M	G	Cucumovirus	15.0	15.0	0.0
+ECCE18_75M	G	Cutibacterium	186.0	185.0	179.0
+ECCE18_75M	G	Cysteiniphilum	263.0	263.0	0.0
+ECCE18_75M	G	Dinoroseobacter	154.0	154.0	0.0
+ECCE18_75M	G	Dyella	40.0	40.0	0.0
+ECCE18_75M	G	Endozoicomonas	234.0	234.0	11.0
+ECCE18_75M	G	Enterobacter	21.0	18.0	0.0
+ECCE18_75M	G	Enterococcus	19.0	18.0	0.0
+ECCE18_75M	G	Fannyhessea	40.0	40.0	29.0
+ECCE18_75M	G	Flagellimonas	13.0	13.0	0.0
+ECCE18_75M	G	Flavobacterium	138.0	138.0	0.0
+ECCE18_75M	G	Formosa	15.0	15.0	0.0
+ECCE18_75M	G	Francisella	70.0	70.0	34.0
+ECCE18_75M	G	Fusobacterium	23.0	23.0	0.0
+ECCE18_75M	G	Gardnerella	585.0	584.0	464.0
+ECCE18_75M	G	Gordonia	13.0	13.0	0.0
+ECCE18_75M	G	Haematobacter	47.0	46.0	87.0
+ECCE18_75M	G	Haliangium	28.0	28.0	0.0
+ECCE18_75M	G	Halomonas	21.0	21.0	0.0
+ECCE18_75M	G	Halopseudomonas	10.0	10.0	0.0
+ECCE18_75M	G	Homo	151262.0	150061.0	7848.0
+ECCE18_75M	G	Kitasatospora	33.0	33.0	0.0
+ECCE18_75M	G	Klebsiella	27.0	22.0	0.0
+ECCE18_75M	G	Kordia	13.0	13.0	0.0
+ECCE18_75M	G	Lacinutrix	29.0	29.0	0.0
+ECCE18_75M	G	Lacrimispora	23.0	23.0	0.0
+ECCE18_75M	G	Lactobacillus	16.0	16.0	0.0
+ECCE18_75M	G	Leclercia	223.0	214.0	221.0
+ECCE18_75M	G	Legionella	22.0	22.0	0.0
+ECCE18_75M	G	Leisingera	18.0	18.0	0.0
+ECCE18_75M	G	Lentibacter	41.0	41.0	20.0
+ECCE18_75M	G	Leptospira	18.0	18.0	0.0
+ECCE18_75M	G	Lutibacter	16.0	16.0	0.0
+ECCE18_75M	G	Lysinibacillus	19.0	19.0	0.0
+ECCE18_75M	G	Maribacter	40.0	40.0	0.0
+ECCE18_75M	G	Mariniflexile	19.0	19.0	0.0
+ECCE18_75M	G	Marinobacter	11.0	11.0	0.0
+ECCE18_75M	G	Massilia	61.0	61.0	0.0
+ECCE18_75M	G	Mesorhizobium	21.0	21.0	0.0
+ECCE18_75M	G	Methanocaldococcus	13.0	13.0	0.0
+ECCE18_75M	G	Methanosarcina	47.0	47.0	0.0
+ECCE18_75M	G	Methylobacterium	216.0	216.0	0.0
+ECCE18_75M	G	Methylomonas	13.0	13.0	0.0
+ECCE18_75M	G	Methylorubrum	22.0	22.0	0.0
+ECCE18_75M	G	Microbacterium	45.0	45.0	0.0
+ECCE18_75M	G	Micrococcus	22.0	22.0	0.0
+ECCE18_75M	G	Micromonospora	13.0	13.0	0.0
+ECCE18_75M	G	Moraxella	2231.0	2228.0	1710.0
+ECCE18_75M	G	Mucilaginibacter	15.0	15.0	0.0
+ECCE18_75M	G	Mycobacterium	167.0	166.0	0.0
+ECCE18_75M	G	Mycolicibacterium	24.0	24.0	0.0
+ECCE18_75M	G	Mycoplasma	32.0	32.0	0.0
+ECCE18_75M	G	Mycoplasmopsis	11.0	11.0	0.0
+ECCE18_75M	G	Neisseria	17.0	17.0	0.0
+ECCE18_75M	G	Neobacillus	13.0	13.0	0.0
+ECCE18_75M	G	Nitrosomonas	38.0	38.0	0.0
+ECCE18_75M	G	Nocardia	15.0	15.0	0.0
+ECCE18_75M	G	Nocardioides	20.0	20.0	0.0
+ECCE18_75M	G	Nostoc	38.0	38.0	0.0
+ECCE18_75M	G	Novosphingobium	26.0	26.0	0.0
+ECCE18_75M	G	Obesumbacterium	42.0	42.0	0.0
+ECCE18_75M	G	Octadecabacter	16.0	16.0	0.0
+ECCE18_75M	G	Paenibacillus	39.0	39.0	0.0
+ECCE18_75M	G	Pantoea	18.0	18.0	0.0
+ECCE18_75M	G	Paracoccus	221.0	220.0	0.0
+ECCE18_75M	G	Paraglaciecola	28.0	28.0	0.0
+ECCE18_75M	G	Pedobacter	25.0	25.0	0.0
+ECCE18_75M	G	Peribacillus	34.0	33.0	0.0
+ECCE18_75M	G	Phaeobacter	16.0	16.0	0.0
+ECCE18_75M	G	Phenylobacterium	17.0	17.0	0.0
+ECCE18_75M	G	Photobacterium	23.0	23.0	0.0
+ECCE18_75M	G	Pigmentibacter	22.0	22.0	0.0
+ECCE18_75M	G	Pleionea	10.0	10.0	0.0
+ECCE18_75M	G	Polaribacter	142.0	142.0	0.0
+ECCE18_75M	G	Polynucleobacter	15.0	15.0	0.0
+ECCE18_75M	G	Pontimicrobium	41.0	41.0	0.0
+ECCE18_75M	G	Priestia	12.0	11.0	0.0
+ECCE18_75M	G	Prochlorococcus	18.0	18.0	0.0
+ECCE18_75M	G	Providencia	20.0	19.0	0.0
+ECCE18_75M	G	Pseudoalteromonas	235.0	235.0	133.0
+ECCE18_75M	G	Pseudomonas	4907.0	4867.0	4860.0
+ECCE18_75M	G	Pseudosulfitobacter	26.0	26.0	0.0
+ECCE18_75M	G	Psychrobacter	11.0	11.0	0.0
+ECCE18_75M	G	Rhizobium	395.0	393.0	546.0
+ECCE18_75M	G	Rhodococcus	21.0	21.0	0.0
+ECCE18_75M	G	Roseivivax	12.0	12.0	0.0
+ECCE18_75M	G	Roseobacter	15.0	15.0	0.0
+ECCE18_75M	G	Roseomonas	20.0	20.0	0.0
+ECCE18_75M	G	Roseovarius	87.0	87.0	0.0
+ECCE18_75M	G	Ruegeria	40.0	40.0	0.0
+ECCE18_75M	G	Ruminococcus	42.0	42.0	26.0
+ECCE18_75M	G	Seonamhaeicola	23.0	23.0	0.0
+ECCE18_75M	G	Shewanella	93.0	93.0	23.0
+ECCE18_75M	G	Shinella	20.0	20.0	0.0
+ECCE18_75M	G	Sinorhizobium	43.0	43.0	0.0
+ECCE18_75M	G	Sphingobacterium	19.0	19.0	0.0
+ECCE18_75M	G	Sphingobium	48.0	48.0	0.0
+ECCE18_75M	G	Sphingomonas	67.0	67.0	0.0
+ECCE18_75M	G	Sphingopyxis	15.0	15.0	0.0
+ECCE18_75M	G	Spiroplasma	19.0	19.0	0.0
+ECCE18_75M	G	Staphylococcus	175.0	159.0	302.0
+ECCE18_75M	G	Stenotrophomonas	337.0	333.0	129.0
+ECCE18_75M	G	Streptococcus	46.0	42.0	0.0
+ECCE18_75M	G	Streptomyces	261.0	260.0	0.0
+ECCE18_75M	G	Sulfitobacter	108.0	108.0	32.0
+ECCE18_75M	G	Tenacibaculum	73.0	73.0	0.0
+ECCE18_75M	G	Thalassolituus	17.0	17.0	0.0
+ECCE18_75M	G	Thalassotalea	19.0	19.0	0.0
+ECCE18_75M	G	Variovorax	31.0	31.0	0.0
+ECCE18_75M	G	Vibrio	147.0	146.0	61.0
+ECCE18_75M	G	Wenyingzhuangia	23.0	23.0	0.0
+ECCE18_75M	G	Winogradskyella	71.0	71.0	0.0
+ECCE18_75M	G	Xanthomonas	1315.0	835.0	0.0
+ECCE18_75M	G	Xenorhabdus	10.0	10.0	0.0
+ECCE18_75M	G	Yersinia	13.0	12.0	0.0
+ECCE18_75M	G	Yoonia	13.0	13.0	0.0

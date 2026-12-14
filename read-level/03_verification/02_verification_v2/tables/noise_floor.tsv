@@ -1,0 +1,7 @@
+set	conf	pairs	bacterial_pairs	floor_frac
+escaped	0	2200000	1982	0.0009009
+escaped	0.05	2200000	189	8.591e-05
+escaped	0.1	2200000	44	2e-05
+sim	0	1999983	775	0.0003875
+sim	0.05	1999983	61	3.05e-05
+sim	0.1	1999983	17	8.5e-06

@@ -1,0 +1,8 @@
+name	taxonomy_id	taxonomy_lvl	kraken_assigned_reads	added_reads	new_est_reads	fraction_total_reads
+Homo sapiens	9606	S	774	71	845	0.87565
+Mycobacterium canetti	78331	S	14	0	14	0.01451
+Staphylococcus pseudintermedius	283734	S	1	6	7	0.00725
+Xanthomonas euvesicatoria	456327	S	5	84	89	0.09223
+Pseudomonas kermanshahensis	2745482	S	1	0	1	0.00104
+Pseudomonas tolaasii	29442	S	1	2	3	0.00311
+Neisseria gonorrhoeae	485	S	3	1	4	0.00415

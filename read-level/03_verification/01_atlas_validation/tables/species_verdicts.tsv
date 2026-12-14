@@ -1,0 +1,28 @@
+species	foot_prev	mantle_prev	verdict	evidence
+Mycobacterium canetti	0.95	0.71	database/index artefact (adapter dimers)	77% of reads carry TruSeq adapter, 83% poly-G; 0/258 BLAST to Mycobacterium (best: Orf virus/adapter-bearing nt records, cockle, no hit); synthetic adapter dimers land on it; 2/258 survive conf0.1; Kaiju: no MTBC
+Xanthomonas euvesicatoria	0.88	1.00	database/index artefact (adapter dimers) + Bracken inflation	94% of cohort count is Bracken-added; direct reads sit on strain CFBP 3836; 80% adapter, 91% poly-G; 0/162 BLAST to Xanthomonas; 0/162 survive conf0.1; Kaiju X. euvesicatoria ~0
+Bordetella sp. N	0.73	-	host-derived false positive	13/13 reads best-hit C. edule chromosomes; 0 survive conf0.1
+Dyella sp. BiH032	0.73	-	host-derived false positive	30/30 C. edule; GC 34.7 +/-1.6 (Dyella ~63%); one repeated locus; 0 survive conf0.1
+Obesumbacterium proteus	0.69	-	host-derived false positive (satellite repeat)	reads = 20-mer tandem satellite (GACAGCAATGCTTAAACAAT)n, GC 33.5; brewery organism; Kaiju 0
+Bernardetia sp. OM2101	0.58	-	host-derived false positive (low complexity)	11/30 C. edule, rest no hit (DUST); (ATGATGATAAT)-type repeats; genus is marine but reads are not
+Chlorogloeopsis fritschii	0.54	-	host-derived false positive (low complexity)	8/15 C. edule, 7 no hit; GC 28; soil/hot-spring cyanobacterium
+Cutibacterium acnes	0.50	-	human-skin contamination	24/24 BLAST C. acnes 100% id; survives conf0.1; Salter 2014 (Propionibacterium)
+Pseudoxanthomonas daejeonensis	0.48	-	host-derived false positive	19/19 C. edule; compost isolate; partly survives conf0.1
+Brucella pseudogrignonensis	0.47	-	likely host-derived	26/30 no hit, 4/30 C. edule; GC 38 (genome ~56%); Ochrobactrum is a Salter kitome genus
+Pseudomonas putida	0.46	0.94(genus)	plausible genus, implausible species	76% Bracken-added; Pseudomonas real (survives conf0.1, Kaiju 93%) but Salter kitome genus
+Vibrio splendidus	0.45	-	plausible marine/bivalve-associated	7/7 BLAST Vibrio 98% id; Kaiju concordant; known cockle-associated
+Acinetobacter johnsonii	0.43	-	real DNA, likely reagent contaminant	survives conf0.1; Kaiju genus concordant; Salter kitome genus (not BLASTed)
+Moraxella osloensis	0.41	0.65	likely skin/reagent contamination	Enhydrobacter/M. osloensis in Salter; survives conf0.1 (mantle) (not BLASTed)
+Methanosarcina mazei	0.40	-	likely host-derived (weak)	1 read tested -> C. edule; constant rate per host DNA (CV 0.73); Kaiju species 0
+Piscirickettsia salmonis	0.37	-	plausible marine genus-level signal, wrong species	reads hit Prolixibacteraceae/uncultured at ~91%, 3/14 cockle; not P. salmonis
+Buchnera aphidicola	0.33	-	host-derived false positive (AT-rich)	14/29 no hit, 5 cockle, rest low-id misc; PlusPF calibration assigns pure cockle DNA to Buchnera (83 frags)
+Stenotrophomonas spp.	0.30-0.32	-	real DNA, likely reagent contaminant	survives conf0.1 (90%); BLAST hits Stenotrophomonas; Salter kitome genus
+Leclercia adecarboxylata	0.36	-	likely contaminant (enteric)	51% Bracken-added; survives conf0.1 in 1 sample (not BLASTed)
+Escherichia coli	0.30	-	likely contaminant/Bracken artefact	86% Bracken-added; Salter kitome genus
+Vibrio anguillarum	0.34	-	plausible marine/bivalve-associated	not BLASTed; Vibrio genus Kaiju 100% prevalence
+Wenyingzhuangia fucanilytica	0.29	-	plausible marine	coastal seawater flavobacterium (not BLASTed)
+Streptomyces sp. T12 / Microbispora / Kitasatospora	0.29-0.30	-	suspect artefact	Kaiju rank 115 / 2663 for these genera; constant-rate (CV 0.5-1.0) (not BLASTed)
+Lactobacillus ultunensis / Intestinimonas butyriciproducens	0.29	-	suspect artefact	gut taxa; constant-rate CV ~0.5-0.6 (not BLASTed)
+Brevundimonas spp. (~20 species)	-	0.59-0.94	real DNA at genus level; species split is Bracken artefact; kitome genus	Kaiju top mantle genus (24%); survives conf0.1; BLAST HIGH reads hit Brevundimonas; Salter kitome genus; mantle-only at all 8 sites (tissue/batch confounded)
+Agrobacterium pusense	-	0.94	real DNA, genus uncertain species; kitome-type genus	88% survives conf0.1; Kaiju assigns A. tumefaciens/genomosp. instead; Rhizobium in Salter
+Methylobacterium radiodurans	-	0.82	likely reagent contaminant	Salter kitome genus

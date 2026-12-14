@@ -1,0 +1,35 @@
+{
+  "root": "/mnt/slurm-406/ahakimzadeh/Alicia_nature_data",
+  "jobs": 8,
+  "min_agree": 5,
+  "min_frac": 0.5,
+  "genus_close_pident": 90.0,
+  "species_pident": 97.0,
+  "min_qcov": 0.8,
+  "taxonomy": "/mnt/slurm-406/ahakimzadeh/Alicia_nature_data/verification_v3/taxonomy/taxdump_20260928",
+  "taxonomy_md5": [
+    "a6c245ae9eddc17d35fe588ee3c27edb  nodes.dmp",
+    "41a8ac6110283fc0d46d65960bff88ce  names.dmp",
+    "937818d911a7f73cdd94e0e9e80726ef  merged.dmp",
+    "da894eff7bb319929ceb3d7dde7f0c6b  delnodes.dmp"
+  ],
+  "samples": 559,
+  "units": 4082,
+  "blast_queries": 104987,
+  "blast_chunks": 42,
+  "tiers": {
+    "genus:double": 419,
+    "genus:single": 1662,
+    "genus:triple": 161,
+    "species:double": 111,
+    "species:single": 1724,
+    "species:triple": 5
+  },
+  "unit_list_md5": "3273cc9168c9afe5a769b5d3dd99a218",
+  "outputs_md5": {
+    "confirmation_long.tsv": "6dc004b8290bdcc623354965e9453c52",
+    "blast_reads.tsv.gz": "5b6f61ae665c08f792e3ade0e65e675e",
+    "summary.tsv": "4aedc8de9784e323bedf9e01c4415987"
+  },
+  "script_md5": "16a5addc53ec05a086e7c878eff6b247"
+}
