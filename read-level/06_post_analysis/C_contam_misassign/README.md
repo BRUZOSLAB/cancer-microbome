@@ -6,7 +6,8 @@ All 563 samples. Tissue, DNA prep, country, disease and pair tier are columns of
 
 1. **Counts** (`01_build_counts.py`): genus counts and atlas-rule detections for all 563 samples, with the
    atlas's own code (`04_atlas/make_atlas.py`, read-only). On the 462 healthy samples it reproduces
-   `atlas_genus.tsv` exactly (`tables/check_atlas_reproduced.txt`).
+   `atlas_genus.tsv` exactly (`tables/check_atlas_reproduced.txt`). Its main output, `tables/genus_counts_long.tsv` (64 MB), is
+   not in the repository; later folders read it, so run this script first.
 2. **Pattern and decontam** (`03_patterns_decontam.py`, `stats_np.py`): 40 human-associated genera plus marine
    and run-contaminant controls. Prevalence by group, prep, disease, country and flowcell with Wilson
    intervals; dilution (Spearman ρ of relative abundance against microbial load); decontam's frequency method
