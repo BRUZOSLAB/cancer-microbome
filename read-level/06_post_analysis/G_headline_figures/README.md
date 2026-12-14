@@ -3,10 +3,12 @@
 Sensitivity figures. The headline figures are those of `../../04_atlas/figures/`, where contamination-flagged
 taxa have gray names; the figures here show that the conclusions hold when those genera are removed.
 
-- **Removed (34 genera):** every genus that `../C_contam_misassign/` rated high or moderate contamination risk
-  (human skin, oral and gut taxa), with their atlas prevalences in `tables/removed_genera.tsv`.
-- **Not removed:** genera flagged only by the decontam or batch screens (for example *Acinetobacter*,
-  *Stenotrophomonas*, *Leclercia*); they keep the atlas's gray-name flag.
+- **Removed (34 genera):** the human-associated genera (skin, oral and gut taxa) that the contamination test of
+  `../C_contam_misassign/` rated high (11) or moderate (23) risk (`../C_contam_misassign/tables/t4_verdicts.tsv`),
+  with their atlas prevalences in `tables/removed_genera.tsv`.
+- **Not removed:** genera rated moderate in `../C_contam_misassign/atlas_genus_flagged.tsv` only by the decontam
+  or batch screens (for example *Acinetobacter*, *Stenotrophomonas*), and *Leclercia*, whose origin is
+  unresolved; they keep the atlas's gray-name flag.
 - **Recomputed, not filtered:** removing taxa shrinks each sample's denominator, so detections, prevalence,
   Wilson intervals and abundances are recomputed with `../C_contam_misassign/scripts/sensitivity.py`. Its
   no-removal run reproduces the atlas genus table exactly, which the script asserts. Kaiju's own detection rule

@@ -59,3 +59,6 @@ genomes of *Perkinsus marinus*, *P. olseni*, *P. chesapeaki*, *Marteilia pararef
 
 References: *M. cocosarum*, Skujina et al. 2022, J Invertebr Pathol 192:107786, doi:10.1016/j.jip.2022.107786;
 BiIV1, Hooper et al. 2025, Microb Genom 11(9):001494, doi:10.1099/mgen.0.001494.
+
+Not in the repository: the raw BLAST output `blast/passing_mates.nt.tsv` (5.5 MB), written by
+`scripts/08_blast.sbatch` and scored by `scripts/09_blast_verdicts.py`.

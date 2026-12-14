@@ -66,3 +66,7 @@ slurm nodes while slurm-406 was full, by streaming the inputs into node-local sc
 Caveats: no CheckM (marker counts stand in for completeness); the *Renibacterium* bin's rRNA fragments are
 only 88–90% similar to *R. salmoninarum*; the *Leclercia* bin is about 30% of a genome. decontam had low power:
 with the load proxy it calls the gut cluster but not the skin genera or the batch contaminants.
+
+Not in the repository: the read-to-contig maps of the MAG checks (`mags/*/map.tsv`, 44–125 MB each, written by
+`scripts/m2_assemble.sbatch`), and the working reports that the evidence column of `atlas_genus_flagged.tsv`
+cites (`misassignment_report.md`); their results are summarized above.

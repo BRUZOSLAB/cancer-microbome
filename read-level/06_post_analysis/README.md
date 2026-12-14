@@ -38,13 +38,23 @@ its Run line):
 
 ```bash
 F=A_stats_depth
-rsync -a --include='*/' --include='*.py' --include='*.sh' --include='*.sbatch' --exclude='*' \
+rsync -a --include='*/' --include='*.py' --include='*.sh' --include='*.sbatch' --include='*.txt' \
+    --include='lists/***' --exclude='*' \
     "read-level/06_post_analysis/$F/" "$COCKLE_ROOT/analysis_20261016/$F/"
 ```
 
-Python steps ran in the `cancer` environment (Python 3.12.13, numpy, pandas,
-matplotlib; no scipy, so statistics are written in numpy). Jobs ran on the `slurm` partition, mostly on
-node slurm-406, which holds the data.
+This also copies the sample and reference lists the scripts read (`lists/`, `samples.txt`, `refs*.txt`). The
+mapping jobs of I and J run in a staged copy under `$SCRATCH_DIR`; their READMEs list what to stage.
+
+**Versions.** Folders A–G ran in the `cancer` environment with the versions in `../README.md`. The environment
+was upgraded on 2026-11-04; everything run after that date used Python 3.12.16, pandas 3.1.0, NumPy 2.5.4,
+samtools 1.25, Kraken 2 2.17.2, Kaiju 1.10.3, fastp 1.4.0 and SeqKit 2.14.0 (minimap2, BLAST+ and matplotlib
+unchanged). That covers I, J, K, `report_checks`, the H_talk outputs from 2026-11-04 on, and
+`A_stats_depth/prevalence_sensitivity/` and `paired_all_tiers/prep_groups_bracken_genus.tsv`. The environment
+had no SciPy at the time, so statistics are written in NumPy. The exception is `H_talk/sick_tissue_checks.py`,
+which imports SciPy; it looks like it ran with the system Python 3.11.2 (SciPy 1.10.1), the version
+`report_checks` compares against. Jobs ran on the `slurm` partition, mostly on node slurm-406, which holds the
+data.
 
 Large intermediate files (per-sample count tables over 5 MB, read sets, BAM slices, assemblies, logs) are not
 in the repository; the scripts rebuild them.

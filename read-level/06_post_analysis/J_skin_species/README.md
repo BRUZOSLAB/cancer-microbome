@@ -55,3 +55,9 @@ All samples (`all216/results/all_verdicts.tsv`):
 *Cutibacterium* in healthy foot is mostly *C. acnes*, the main bacterium of human skin. Where the
 *Staphylococcus* DNA is genuine it is human-skin staphylococci, but in most samples the reads called
 *Staphylococcus* do not hold up. The reads are too few to type strains.
+
+**Staging.** `scripts/01_map.sbatch` runs in `$SCRATCH_DIR/J_skin_species` and `all216/03_all_map.sbatch` in
+`$SCRATCH_DIR/J_skin_all`. Each folder must hold the scripts, `ref/genomes.tsv` and `ref/samples.txt` (copies
+of `lists/genomes.tsv` and of `lists/samples.txt` or `all216/samples.txt`), and
+`reads/<sample>.refined_{1,2}.fastq.gz` from `results/04_refined`. The genome paths in `genomes.tsv` are under
+`/slurm-databases`; edit them if the GTDB r226 database is elsewhere.

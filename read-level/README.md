@@ -27,7 +27,8 @@ ENA PRJEB58149 (FASTQ + BAM)
 
 ## Running the scripts
 
-1. Install the `cancer` conda environment (versions below) and the databases.
+1. Install the `cancer` conda environment (versions below), the environments in
+   [`config/envs/`](config/envs/) that a folder's README names, and the databases.
 2. Set the paths once in [`config/paths.env`](config/paths.env), or put overrides in
    `config/paths.local.env`.
 3. Source it, then run a script or submit an `.sbatch` file:
@@ -63,8 +64,10 @@ export RESULTS_DIR=/path/to/results_links
 
 ## Software and databases
 
-These are the versions that produced the results. The `cancer` environment was upgraded on 2026-11-04,
-after the phase-1 runs.
+These are the versions that produced most of the results. The `cancer` environment was upgraded on
+2026-11-04; the analyses run after that date, and their versions, are listed in
+[`06_post_analysis/README.md`](06_post_analysis/README.md). The other environments are in
+[`config/envs/`](config/envs/).
 
 | tool | version |
 |---|---|
@@ -80,7 +83,9 @@ after the phase-1 runs.
 | SeqKit | 2.13.0 |
 | MEGAHIT | 1.2.9 (MAG and virus checks in `06_post_analysis/C_contam_misassign`, `F_parasite_viral`) |
 | skani | 0.4.0 |
-| Python | 3.12.13 (pandas, NumPy, SciPy, statsmodels, matplotlib) |
+| Python, `cancer` env | 3.12.13 (pandas 3.0.6, NumPy 2.5.3, matplotlib 3.11.2; no SciPy) |
+| Python, atlas env | 3.12.14 (pandas 3.0.6, NumPy 2.5.3, SciPy 1.18.1, matplotlib 3.11.2; `config/envs/atlas.explicit.txt`) |
+| Python, stats env | SciPy 1.18.0, statsmodels 0.14.6 (`config/envs/stats.requirements.txt`) |
 
 | database | version |
 |---|---|

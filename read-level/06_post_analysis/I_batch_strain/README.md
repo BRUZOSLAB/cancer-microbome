@@ -35,3 +35,8 @@ one technical source shared by the lanes. Lab records are needed to tell a reage
 co-sequenced libraries.
 
 The mapped reads (`bam/`) are not in the repository; `scripts/01_map.sbatch` rebuilds them.
+
+**Staging.** `scripts/01_map.sbatch` runs in `$SCRATCH_DIR/I_batch_strain`, which must hold the scripts,
+`ref/genomes.tsv` and `ref/samples.txt` (copies of the files in `lists/`), and
+`reads/<sample>.refined_{1,2}.fastq.gz` for the 54 samples, from `results/04_refined`. The genome paths in
+`genomes.tsv` are under `/slurm-databases`; edit them if the GTDB r226 database is elsewhere.

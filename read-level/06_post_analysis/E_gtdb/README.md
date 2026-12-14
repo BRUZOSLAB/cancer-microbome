@@ -8,8 +8,9 @@ map to GTDB names?
 1. **Gate** (`01_gate.py`, `02_gate_checks.py`): for all 563 samples, the share of microbial reads (Kaiju genus
    calls outside the 184 host-noise genera) that standard-16 leaves unclassified, with the Kaiju host floor
    checked in-sample and held out (`gate/`).
-2. **Database**: the prebuilt GTDB r226 Kraken 2 index (`k2_gtdb_genome_reps_20250609`, 645 GB) and the GTDB
-   226.0 metadata, md5-verified (`03`–`05_*.sbatch`). Not in the repository.
+2. **Database**: the prebuilt GTDB r226 Kraken 2 index (`k2_gtdb_genome_reps_20250609` in the Kraken 2 index
+   collection, 645 GB; stored as `db/k2_gtdb_r226_20250609`) and the GTDB 226.0 metadata, md5-verified
+   (`03`–`05_*.sbatch`). Not in the repository.
 3. **Rescue** (`07_classify.sbatch`, `08_rescue_counts.py`, `09_delta_atlas.py`): all 1.44 billion refined pairs
    classified with GTDB at confidence 0.05 and merged per read (standard-16 first, then GTDB, then Kaiju). The
    atlas rule was applied under five variants:
@@ -46,8 +47,9 @@ map to GTDB names?
   The core and common genera do not change. 122 new foot genera pass the recurrence test; none has BLAST
   support and some are soil or gut genera, so they are candidates only.
 - **Negative control.** GTDB classifies 2.17% of the cockle fragments and 1.95% of escaped host pairs
-  (0.28–0.29% at genus rank), against 0.005–0.009% for standard-16. The rescue reads of the 37 GTDB host-noise
-  genera are removed (`rescue/gtdb_host_noise_genera.tsv`).
+  (0.28–0.29% at genus rank), against 0.005–0.009% for standard-16. The GTDB rescue reads of the 252 genera
+  that fail the host-noise test are removed (`rescue/gtdb_host_noise_genera.tsv`); 37 of them occur in the atlas
+  groups (`gtdb_host_noise_genus` in `atlas_genus_delta_gtdb_rescue.tsv`).
 - **Naming.** Of the 330 atlas genera, 133 map one-to-one to GTDB (`naming/mapping_class_summary.tsv`); the
   others are split, merged, renamed or take a suffix (*Pseudomonas* → Pseudomonas_E). NCBI *Arcobacter* spreads
   over more than 20 GTDB genera, so the atlas's family-level Arcobacteraceae entry stands.
