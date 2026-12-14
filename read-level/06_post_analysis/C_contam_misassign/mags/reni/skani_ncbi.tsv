@@ -1,0 +1,2 @@
+Ref_file	Query_file	ANI	Align_fraction_ref	Align_fraction_query	Ref_name	Query_name
+/scratch/ahakimzadeh/Alicia_nature_data/analysis_20261016/C_contam_misassign/refs/genomes/GCF_000018885.1/genome.fna	/scratch/ahakimzadeh/Alicia_nature_data/analysis_20261016/C_contam_misassign/mags/reni//bin.fa	94.39	72.93	86.76	NC_010168.1 Renibacterium salmoninarum ATCC 33209, complete sequence	k141_25904

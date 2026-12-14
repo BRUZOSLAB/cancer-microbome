@@ -1,0 +1,291 @@
+set	sample	genome	which	contig	start	mates	share	features
+Renibacterium	ICCE19_359F_HC	GCF_000018885.1	claimed	NC_010168.1	1061001	108	0.0011236422655957385	CDS:YlbL family protein; CDS:UPF0182 family membrane protein
+Renibacterium	ICCE19_359F_HC	GCF_000018885.1	claimed	NC_010168.1	599001	107	0.001113238170543926	CDS:helix-turn-helix domain-containing protein; CDS:MarR family winged helix-turn-helix transcriptional regulator; CDS:DUF3046 domain-containing protein
+Renibacterium	ICCE19_359F_HC	GCF_000018885.1	claimed	NC_010168.1	634001	102	0.0010612176952848641	CDS:SIMPL domain-containing protein; CDS:pheS phenylalanine--tRNA ligase subunit alpha
+Renibacterium	ICCE19_359F_HC	GCF_000018885.1	claimed	NC_010168.1	1548001	101	0.0010508136002330517	CDS:ATP-dependent DNA helicase RecG; CDS:DAK2 domain-containing protein
+Renibacterium	ICCE19_359F_HC	GCF_000018885.1	claimed	NC_010168.1	1952001	99	0.001030005410129427	CDS:mnhG monovalent cation/H(+) antiporter subunit G; CDS:monovalent cation/H+ antiporter complex subunit F; CDS:Na+/H+ antiporter subunit E
+Renibacterium	ICCE19_363F_HC	GCF_000018885.1	claimed	NC_010168.1	2008001	63	0.0014929971324975709	CDS:gap type I glyceraldehyde-3-phosphate dehydrogenase; CDS:superoxide dismutase
+Renibacterium	ICCE19_363F_HC	GCF_000018885.1	claimed	NC_010168.1	714001	57	0.0013508069294025642	CDS:APC family permease
+Renibacterium	ICCE19_363F_HC	GCF_000018885.1	claimed	NC_010168.1	418001	56	0.001327108562220063	CDS:C40 family peptidase; CDS:NlpC/P60 family protein
+Renibacterium	ICCE19_363F_HC	GCF_000018885.1	claimed	NC_010168.1	1225001	56	0.001327108562220063	CDS:prfA peptide chain release factor 1; CDS:prmC peptide chain release factor N(5)-glutamine methyltransferase
+Renibacterium	ICCE19_363F_HC	GCF_000018885.1	claimed	NC_010168.1	381001	55	0.001303410195037562	CDS:otsA alpha%2Calpha-trehalose-phosphate synthase (UDP-forming); CDS:DsbA family protein
+Renibacterium	ENCE17_3569F	GCF_000018885.1	claimed	NC_010168.1	1483001	38	0.0017210144927536232	CDS:gcvP aminomethyl-transferring glycine dehydrogenase
+Renibacterium	ENCE17_3569F	GCF_000018885.1	claimed	NC_010168.1	2872001	31	0.0014039855072463768	CDS:pheA prephenate dehydratase; CDS:rhodanese-like domain-containing protein; CDS:Type 1 glutamine amidotransferase-like domain-containing protein
+Renibacterium	ENCE17_3569F	GCF_000018885.1	claimed	NC_010168.1	1868001	29	0.0013134057971014492	CDS:biotin transporter BioY; CDS:energy-coupling factor ABC transporter ATP-binding protein
+Renibacterium	ENCE17_3569F	GCF_000018885.1	claimed	NC_010168.1	2709001	29	0.0013134057971014492	CDS:DUF4245 domain-containing protein; CDS:carbonic anhydrase
+Renibacterium	ENCE17_3569F	GCF_000018885.1	claimed	NC_010168.1	1059001	29	0.0013134057971014492	CDS:zinc-dependent metalloprotease
+Renibacterium	NBCE19_4012F	GCF_000018885.1	claimed	NC_010168.1	1283001	29	0.0020251396648044693	CDS:MFS transporter; CDS:flavin reductase family protein; CDS:4-hydroxyphenylacetate 3-hydroxylase N-terminal domain-containing protein
+Renibacterium	NBCE19_4012F	GCF_000018885.1	claimed	NC_010168.1	1060001	27	0.0018854748603351955	CDS:zinc-dependent metalloprotease; CDS:YlbL family protein
+Renibacterium	NBCE19_4012F	GCF_000018885.1	claimed	NC_010168.1	2175001	26	0.0018156424581005587	CDS:S41 family peptidase
+Renibacterium	NBCE19_4012F	GCF_000018885.1	claimed	NC_010168.1	258001	24	0.0016759776536312849	CDS:amidohydrolase; CDS:zinc-binding dehydrogenase
+Renibacterium	NBCE19_4012F	GCF_000018885.1	claimed	NC_010168.1	634001	24	0.0016759776536312849	CDS:SIMPL domain-containing protein; CDS:pheS phenylalanine--tRNA ligase subunit alpha
+Renibacterium	IWCE19_215F	GCF_000018885.1	claimed	NC_010168.1	671001	20	0.0018539117538005192	CDS:HelD family protein
+Renibacterium	IWCE19_215F	GCF_000018885.1	claimed	NC_010168.1	2893001	19	0.0017612161661104931	CDS:Rne/Rng family ribonuclease
+Renibacterium	IWCE19_215F	GCF_000018885.1	claimed	NC_010168.1	1963001	18	0.0016685205784204673	CDS:SRPBCC family protein; CDS:alpha/beta fold hydrolase
+Renibacterium	IWCE19_215F	GCF_000018885.1	claimed	NC_010168.1	236001	18	0.0016685205784204673	CDS:MMPL family transporter
+Renibacterium	IWCE19_215F	GCF_000018885.1	claimed	NC_010168.1	1239001	18	0.0016685205784204673	CDS:F0F1 ATP synthase subunit gamma; CDS:atpD F0F1 ATP synthase subunit beta
+Renibacterium	FACE17_1505F	GCF_000018885.1	claimed	NC_010168.1	2601001	22	0.002450707363261669	CDS:DUF1295 domain-containing protein; CDS:lysophospholipid acyltransferase family protein
+Renibacterium	FACE17_1505F	GCF_000018885.1	claimed	NC_010168.1	2173001	20	0.002227915784783335	CDS:S41 family peptidase
+Renibacterium	FACE17_1505F	GCF_000018885.1	claimed	NC_010168.1	1096001	19	0.0021165199955441682	CDS:gatC Asp-tRNA(Asn)/Glu-tRNA(Gln) amidotransferase subunit GatC; CDS:gatA Asp-tRNA(Asn)/Glu-tRNA(Gln) amidotransferase subunit GatA
+Renibacterium	FACE17_1505F	GCF_000018885.1	claimed	NC_010168.1	835001	19	0.0021165199955441682	CDS:secE preprotein translocase subunit SecE; CDS:nusG transcription termination/antitermination protein NusG
+Renibacterium	FACE17_1505F	GCF_000018885.1	claimed	NC_010168.1	1906001	19	0.0021165199955441682	CDS:rpsQ 30S ribosomal protein S17; CDS:rpmC 50S ribosomal protein L29; CDS:rplP 50S ribosomal protein L16; CDS:rpsC 30S ribosomal protein S3
+Renibacterium	NHCE19_3003F	GCF_000018885.1	claimed	NC_010168.1	1534001	19	0.002769275615799446	CDS:groL chaperonin GroEL; CDS:groES co-chaperone GroES
+Renibacterium	NHCE19_3003F	GCF_000018885.1	claimed	NC_010168.1	3018001	18	0.0026235242675994755	CDS:TrmH family RNA methyltransferase; CDS:HAD-IIA family hydrolase
+Renibacterium	NHCE19_3003F	GCF_000018885.1	claimed	NC_010168.1	1082001	15	0.0021862702229995625	CDS:trypsin-like peptidase domain-containing protein; CDS:FtsX-like permease family protein
+Renibacterium	NHCE19_3003F	GCF_000018885.1	claimed	NC_010168.1	612001	15	0.0021862702229995625	CDS:ATP-dependent DNA helicase
+Renibacterium	NHCE19_3003F	GCF_000018885.1	claimed	NC_010168.1	1723001	14	0.002040518874799592	CDS:carB carbamoyl-phosphate synthase large subunit
+Renibacterium	FRCE17_711F	GCF_000018885.1	claimed	NC_010168.1	1245001	15	0.0026127852290541717	CDS:alpha/beta hydrolase; CDS:AI-2E family transporter
+Renibacterium	FRCE17_711F	GCF_000018885.1	claimed	NC_010168.1	822001	15	0.0026127852290541717	CDS:heme-binding beta-barrel domain-containing protein; CDS:ygfZ CAF17-like 4Fe-4S cluster assembly/insertion protein YgfZ
+Renibacterium	FRCE17_711F	GCF_000018885.1	claimed	NC_010168.1	1391001	13	0.0022644138651802823	CDS:WhiB family transcriptional regulator; CDS:sensor histidine kinase
+Renibacterium	FRCE17_711F	GCF_000018885.1	claimed	NC_010168.1	130001	12	0.0020902281832433376	CDS:ROK family protein; CDS:glutathione peroxidase
+Renibacterium	FRCE17_711F	GCF_000018885.1	claimed	NC_010168.1	2711001	12	0.0020902281832433376	CDS:class II fumarate hydratase
+Renibacterium	FRCE17_840F-wga	GCF_000018885.1	claimed	NC_010168.1	484001	11	0.003935599284436494	CDS:aminotransferase-like domain-containing protein
+Renibacterium	FRCE17_840F-wga	GCF_000018885.1	claimed	NC_010168.1	2772001	10	0.0035778175313059034	CDS:spermidine synthase; CDS:O-methyltransferase; CDS:O-methyltransferase
+Renibacterium	FRCE17_840F-wga	GCF_000018885.1	claimed	NC_010168.1	1388001	9	0.0032200357781753132	CDS:glf UDP-galactopyranose mutase
+Renibacterium	FRCE17_840F-wga	GCF_000018885.1	claimed	NC_010168.1	913001	9	0.0032200357781753132	CDS:thiC phosphomethylpyrimidine synthase ThiC; CDS:GNAT family N-acetyltransferase; CDS:hypothetical protein
+Renibacterium	FRCE17_840F-wga	GCF_000018885.1	claimed	NC_010168.1	670001	9	0.0032200357781753132	CDS:adenine phosphoribosyltransferase; CDS:HelD family protein
+Leclercia	PACE17_433M-wga	GCF_020097395.1	claimed	NZ_CP083630.1	975001	4645	0.07242196513767189	CDS:znuA zinc ABC transporter substrate-binding protein ZnuA; CDS:mepM murein DD-endopeptidase MepM
+Leclercia	PACE17_433M-wga	GCF_020097395.1	claimed	NZ_CP083630.1	298001	150	0.0023387071626804704	rRNA:23S ribosomal RNA; rRNA:rrf 5S ribosomal RNA; CDS:DUF4385 domain-containing protein; CDS:MFS transporter
+Leclercia	PACE17_433M-wga	GCF_020097395.1	claimed	NZ_CP083630.1	299001	147	0.0022919330194268606	CDS:MFS transporter
+Leclercia	PACE17_433M-wga	GCF_020097395.1	claimed	NZ_CP083630.1	1387001	102	0.0015903208706227199	CDS:hypothetical protein; CDS:formylglycine-generating enzyme family protein
+Leclercia	PACE17_433M-wga	GCF_020097395.1	claimed	NZ_CP083630.1	4074001	93	0.0014499984408618916	rRNA:rrf 5S ribosomal RNA; CDS:mobB molybdopterin-guanine dinucleotide biosynthesis protein MobB; CDS:mobA molybdenum cofactor guanylyltransferase MobA
+Leclercia	DNCE17_3657F	GCF_020097395.1	claimed	NZ_CP083630.1	3411001	14	0.0015228978570651583	CDS:tsr methyl-accepting chemotaxis protein
+Leclercia	DNCE17_3657F	GCF_020097395.1	claimed	NZ_CP083630.1	3741001	14	0.0015228978570651583	CDS:Na+/H+ antiporter; CDS:ghxP guanine/hypoxanthine transporter GhxP
+Leclercia	DNCE17_3657F	GCF_020097395.1	claimed	NZ_CP083630.1	4344001	12	0.0013053410203415642	CDS:hotdog family protein; CDS:beta-ketoacyl-[acyl-carrier-protein] synthase family protein
+Leclercia	DNCE17_3657F	GCF_020097395.1	claimed	NZ_CP083630.1	3850001	12	0.0013053410203415642	CDS:L-lactate MFS transporter; CDS:autotransporter domain-containing protein
+Leclercia	DNCE17_3657F	GCF_020097395.1	claimed	NZ_CP083630.1	2868001	11	0.0011965626019797672	CDS:alpha/beta hydrolase-fold protein; CDS:TonB-dependent siderophore receptor
+Leclercia	UGCE17_2106F-wga	GCF_020097395.1	claimed	NZ_CP083630.1	4120001	534	0.06152782578638092	CDS:hemagglutinin repeat-containing protein
+Leclercia	UGCE17_2106F-wga	GCF_020097395.1	claimed	NZ_CP083630.1	3572001	56	0.0064523562622421935	CDS:yjgA ribosome biogenesis factor YjgA; CDS:mpl UDP-N-acetylmuramate:L-alanyl-gamma-D-glutamyl-meso-diaminopimelate ligase
+Leclercia	UGCE17_2106F-wga	GCF_020097395.1	claimed	NZ_CP083630.1	3570001	50	0.005761032377001958	CDS:pmbA metalloprotease PmbA
+Leclercia	UGCE17_2106F-wga	GCF_020097395.1	claimed	NZ_CP083630.1	3569001	50	0.005761032377001958	CDS:Hok/Gef family protein; CDS:cybC cytochrome b562
+Leclercia	UGCE17_2106F-wga	GCF_020097395.1	claimed	NZ_CP083630.1	3576001	46	0.005300149786841802	CDS:methyl-accepting chemotaxis protein
+Leclercia	EOCE18_483M	GCF_020097395.1	claimed	NZ_CP083630.1	619001	10	0.0017834849295523454	CDS:Bcr/CflA family multidrug efflux MFS transporter; CDS:YejG family protein
+Leclercia	EOCE18_483M	GCF_020097395.1	claimed	NZ_CP083630.1	1058001	9	0.0016051364365971107	CDS:putative virulence factor
+Leclercia	EOCE18_483M	GCF_020097395.1	claimed	NZ_CP083630.1	966001	9	0.0016051364365971107	CDS:DUF72 domain-containing protein; CDS:hydrolase
+Leclercia	EOCE18_483M	GCF_020097395.1	claimed	NZ_CP083630.1	1716001	8	0.0014267879436418763	CDS:aminotransferase-like domain-containing protein
+Leclercia	EOCE18_483M	GCF_020097395.1	claimed	NZ_CP083630.1	4615001	8	0.0014267879436418763	CDS:mlaE lipid asymmetry maintenance ABC transporter permease subunit MlaE; CDS:mlaD outer membrane lipid asymmetry maintenance protein MlaD; CDS:mlaC phospholipid-binding protein MlaC
+Leclercia	MOCE18_1286	GCF_020097395.1	claimed	NZ_CP083630.1	3739001	8	0.002531645569620253	CDS:CidA/LrgA family protein; CDS:LysR family transcriptional regulator
+Leclercia	MOCE18_1286	GCF_020097395.1	claimed	NZ_CP083630.1	763001	8	0.002531645569620253	CDS:wcaJ undecaprenyl-phosphate glucose phosphotransferase
+Leclercia	MOCE18_1286	GCF_020097395.1	claimed	NZ_CP083630.1	1368001	8	0.002531645569620253	CDS:peptide ABC transporter substrate-binding protein
+Leclercia	MOCE18_1286	GCF_020097395.1	claimed	NZ_CP083630.1	215001	8	0.002531645569620253	CDS:BapA/Bap/LapF family large adhesin
+Leclercia	MOCE18_1286	GCF_020097395.1	claimed	NZ_CP083630.1	1410001	7	0.0022151898734177216	CDS:GFA family protein; CDS:KTSC domain-containing protein; CDS:ompC porin OmpC
+Leclercia	ENCE17_4511M-wga	GCF_020097395.1	claimed	NZ_CP083630.1	5024001	47	0.021038495971351837	CDS:ABC transporter substrate-binding protein; CDS:M20 aminoacylase family protein
+Leclercia	ENCE17_4511M-wga	GCF_020097395.1	claimed	NZ_CP083630.1	1580001	43	0.019247985675917637	CDS:virulence factor SrfB; CDS:SrfA family protein
+Leclercia	ENCE17_4511M-wga	GCF_020097395.1	claimed	NZ_CP083630.1	1071001	39	0.017457475380483437	CDS:hypothetical protein; CDS:hypothetical protein
+Leclercia	ENCE17_4511M-wga	GCF_020097395.1	claimed	NZ_CP083630.1	1048001	39	0.017457475380483437	CDS:IrmA family protein; CDS:hypothetical protein
+Leclercia	ENCE17_4511M-wga	GCF_020097395.1	claimed	NZ_CP083630.1	1587001	37	0.01656222023276634	CDS:curA NADPH-dependent curcumin/dihydrocurcumin reductase; CDS:GntR family transcriptional regulator
+Leclercia	UGCE17_2333F	GCF_020097395.1	claimed	NZ_CP083630.1	3247001	7	0.0029548332629801602	CDS:hofC protein transport protein HofC; CDS:GMP reductase
+Leclercia	UGCE17_2333F	GCF_020097395.1	claimed	NZ_CP083630.1	3561001	6	0.002532714225411566	CDS:BglG family transcription antiterminator; CDS:lactonase family protein
+Leclercia	UGCE17_2333F	GCF_020097395.1	claimed	NZ_CP083630.1	4403001	6	0.002532714225411566	CDS:glgX glycogen debranching protein GlgX; CDS:glgC glucose-1-phosphate adenylyltransferase
+Leclercia	UGCE17_2333F	GCF_020097395.1	claimed	NZ_CP083630.1	2740001	6	0.002532714225411566	CDS:nagE N-acetylglucosamine-specific PTS transporter subunit IIBC; CDS:nagB glucosamine-6-phosphate deaminase
+Leclercia	UGCE17_2333F	GCF_020097395.1	claimed	NZ_CP083630.1	2927001	6	0.002532714225411566	CDS:hemH ferrochelatase
+Leclercia	PVCE17_1302F	GCF_020097395.1	claimed	NZ_CP083630.1	3072001	8	0.003208985158443642	CDS:MFS transporter
+Leclercia	PVCE17_1302F	GCF_020097395.1	claimed	NZ_CP083630.1	1322001	8	0.003208985158443642	CDS:YmiA family putative membrane protein; CDS:YciX family protein; CDS:ymiC small membrane protein YmiC; CDS:acnA aconitate hydratase AcnA
+Leclercia	PVCE17_1302F	GCF_020097395.1	claimed	NZ_CP083630.1	1647001	6	0.0024067388688327317	CDS:branched-chain amino acid ABC transporter substrate-binding protein; CDS:ABC transporter ATP-binding protein
+Leclercia	PVCE17_1302F	GCF_020097395.1	claimed	NZ_CP083630.1	4715001	6	0.0024067388688327317	CDS:lsrF 3-hydroxy-5-phosphonooxypentane-2%2C4-dione thiolase; CDS:lsrG (4S)-4-hydroxy-5-phosphonooxypentane-2%2C3-dione isomerase; CDS:B3/B4 domain-containing protein
+Leclercia	PVCE17_1302F	GCF_020097395.1	claimed	NZ_CP083630.1	1147001	6	0.0024067388688327317	CDS:yebS membrane integrity lipid transport subunit YebS; CDS:free L-methionine (R)-S-oxide reductase MsrC
+Endozoicomonas	ENCE17_4511M-wga	GCF_001647025.1	claimed	NZ_LUKQ02000635.1	232	2493	0.04464061884468001	CDS:IS1595 family transposase
+Endozoicomonas	ENCE17_4511M-wga	GCF_001647025.1	claimed	NZ_LUKQ02000058.1	26755	517	0.009257601260609533	CDS:symmetrical bis(5'-nucleosyl)-tetraphosphatase; CDS:type II secretion system F family protein
+Endozoicomonas	ENCE17_4511M-wga	GCF_001647025.1	claimed	NZ_LUKQ02000016.1	93	500	0.008953192708519858	CDS:transposase; CDS:hypothetical protein; CDS:hypothetical protein
+Endozoicomonas	ENCE17_4511M-wga	GCF_001647025.1	claimed	NZ_LUKQ02000111.1	2198	473	0.008469720302259787	CDS:recD2 SF1B family DNA helicase RecD2
+Endozoicomonas	ENCE17_4511M-wga	GCF_001647025.1	claimed	NZ_LUKQ02000634.1	151	420	0.007520681875156681	CDS:argR transcriptional regulator ArgR; CDS:IS630 family transposase
+Endozoicomonas	DNCE17_3648F	GCF_001647025.1	claimed	NZ_LUKQ02000635.1	232	432	0.039123347219706575	CDS:IS1595 family transposase
+Endozoicomonas	DNCE17_3648F	GCF_001647025.1	claimed	NZ_LUKQ02000172.1	5121	95	0.008603513856185473	CDS:hypothetical protein; CDS:hypothetical protein
+Endozoicomonas	DNCE17_3648F	GCF_001647025.1	claimed	NZ_LUKQ02000172.1	6121	93	0.008422387248686831	CDS:hypothetical protein; CDS:hypothetical protein
+Endozoicomonas	DNCE17_3648F	GCF_001647025.1	claimed	NZ_LUKQ02000016.1	93	75	0.006792247781199058	CDS:transposase; CDS:hypothetical protein; CDS:hypothetical protein
+Endozoicomonas	DNCE17_3648F	GCF_001647025.1	claimed	NZ_LUKQ02000634.1	151	74	0.006701684477449737	CDS:argR transcriptional regulator ArgR; CDS:IS630 family transposase
+Endozoicomonas	DNCE17_3657F	GCF_001647025.1	claimed	NZ_LUKQ02000635.1	232	363	0.03651544110250478	CDS:IS1595 family transposase
+Endozoicomonas	DNCE17_3657F	GCF_001647025.1	claimed	NZ_LUKQ02000111.1	2198	98	0.009858163162659693	CDS:recD2 SF1B family DNA helicase RecD2
+Endozoicomonas	DNCE17_3657F	GCF_001647025.1	claimed	NZ_LUKQ02000172.1	6121	86	0.008651041142742179	CDS:hypothetical protein; CDS:hypothetical protein
+Endozoicomonas	DNCE17_3657F	GCF_001647025.1	claimed	NZ_LUKQ02000111.1	3198	75	0.007544512624484459	CDS:recD2 SF1B family DNA helicase RecD2
+Endozoicomonas	DNCE17_3657F	GCF_001647025.1	claimed	NZ_LUKQ02000172.1	5121	67	0.006739764611206116	CDS:hypothetical protein; CDS:hypothetical protein
+Endozoicomonas	IDCE19_623F	GCF_001647025.1	claimed	NZ_LUKQ02000635.1	232	364	0.03678997372144734	CDS:IS1595 family transposase
+Endozoicomonas	IDCE19_623F	GCF_001647025.1	claimed	NZ_LUKQ02000172.1	6121	68	0.006872852233676976	CDS:hypothetical protein; CDS:hypothetical protein
+Endozoicomonas	IDCE19_623F	GCF_001647025.1	claimed	NZ_LUKQ02000016.1	93	65	0.006569638164544168	CDS:transposase; CDS:hypothetical protein; CDS:hypothetical protein
+Endozoicomonas	IDCE19_623F	GCF_001647025.1	claimed	NZ_LUKQ02000391.1	284	61	0.006165352739033758	CDS:hypothetical protein; CDS:ATP-binding protein
+Endozoicomonas	IDCE19_623F	GCF_001647025.1	claimed	NZ_LUKQ02000111.1	2198	58	0.00586213866990095	CDS:recD2 SF1B family DNA helicase RecD2
+Endozoicomonas	UGCE17_2401M-wga	GCF_001647025.1	claimed	NZ_LUKQ02000174.1	8227	546	0.06507747318235996	CDS:terL phage terminase large subunit; CDS:DUF935 domain-containing protein
+Endozoicomonas	UGCE17_2401M-wga	GCF_001647025.1	claimed	NZ_LUKQ02000074.1	24160	507	0.060429082240762814	CDS:argB acetylglutamate kinase; CDS:slmA nucleoid occlusion factor SlmA
+Endozoicomonas	UGCE17_2401M-wga	GCF_001647025.1	claimed	NZ_LUKQ02000635.1	232	387	0.04612634088200238	CDS:IS1595 family transposase
+Endozoicomonas	UGCE17_2401M-wga	GCF_001647025.1	claimed	NZ_LUKQ02000292.1	5797	189	0.022526817640047676	CDS:BLUF domain-containing protein
+Endozoicomonas	UGCE17_2401M-wga	GCF_001647025.1	claimed	NZ_LUKQ02000016.1	93	89	0.010607866507747319	CDS:transposase; CDS:hypothetical protein; CDS:hypothetical protein
+Endozoicomonas	IDCE19_605F	GCF_001647025.1	claimed	NZ_LUKQ02000319.1	1136	163	0.659919028340081	rRNA:23S ribosomal RNA
+Endozoicomonas	IDCE19_605F	GCF_001647025.1	claimed	NZ_LUKQ02000319.1	4136	41	0.1659919028340081	rRNA:16S ribosomal RNA
+Endozoicomonas	IDCE19_605F	GCF_001647025.1	claimed	NZ_LUKQ02000319.1	2136	21	0.08502024291497975	rRNA:23S ribosomal RNA
+Endozoicomonas	IDCE19_605F	GCF_001647025.1	claimed	NZ_LUKQ02000319.1	136	15	0.06072874493927125	rRNA:23S ribosomal RNA
+Endozoicomonas	IDCE19_605F	GCF_001647025.1	claimed	NZ_LUKQ02000586.1	1182	2	0.008097165991902834	CDS:IS630 family transposase
+Endozoicomonas	IDCE19_605F	GCF_002864045.1	best	NZ_PJPV01000074.1	75285	789	0.7645348837209303	CDS:RNA-guided endonuclease InsQ/TnpB family protein; CDS:aspartate kinase
+Endozoicomonas	IDCE19_605F	GCF_002864045.1	best	NZ_PJPV01000237.1	7854	107	0.10368217054263566	CDS:DUF1601 domain-containing protein
+Endozoicomonas	IDCE19_605F	GCF_002864045.1	best	NZ_PJPV01000238.1	834	56	0.05426356589147287	rRNA:23S ribosomal RNA
+Endozoicomonas	IDCE19_605F	GCF_002864045.1	best	NZ_PJPV01000151.1	792	32	0.031007751937984496	rRNA:16S ribosomal RNA
+Endozoicomonas	IDCE19_605F	GCF_002864045.1	best	NZ_PJPV01000227.1	9147	15	0.014534883720930232	CDS:IS3-like element ISGur5 family transposase
+Endozoicomonas	DNCE17_3666F	GCF_001647025.1	claimed	NZ_LUKQ02000635.1	232	341	0.043055555555555555	CDS:IS1595 family transposase
+Endozoicomonas	DNCE17_3666F	GCF_001647025.1	claimed	NZ_LUKQ02000016.1	93	75	0.00946969696969697	CDS:transposase; CDS:hypothetical protein; CDS:hypothetical protein
+Endozoicomonas	DNCE17_3666F	GCF_001647025.1	claimed	NZ_LUKQ02000111.1	2198	69	0.008712121212121213	CDS:recD2 SF1B family DNA helicase RecD2
+Endozoicomonas	DNCE17_3666F	GCF_001647025.1	claimed	NZ_LUKQ02000172.1	6121	68	0.008585858585858586	CDS:hypothetical protein; CDS:hypothetical protein
+Endozoicomonas	DNCE17_3666F	GCF_001647025.1	claimed	NZ_LUKQ02000172.1	5121	56	0.007070707070707071	CDS:hypothetical protein; CDS:hypothetical protein
+Endozoicomonas	DVCE19_2006F	GCF_001647025.1	claimed	NZ_LUKQ02000635.1	232	262	0.041383667667035225	CDS:IS1595 family transposase
+Endozoicomonas	DVCE19_2006F	GCF_001647025.1	claimed	NZ_LUKQ02000634.1	151	43	0.006791975991154636	CDS:argR transcriptional regulator ArgR; CDS:IS630 family transposase
+Endozoicomonas	DVCE19_2006F	GCF_001647025.1	claimed	NZ_LUKQ02000016.1	93	40	0.00631811720107408	CDS:transposase; CDS:hypothetical protein; CDS:hypothetical protein
+Endozoicomonas	DVCE19_2006F	GCF_001647025.1	claimed	NZ_LUKQ02000276.1	3231	38	0.006002211341020376	CDS:AAA family ATPase
+Endozoicomonas	DVCE19_2006F	GCF_001647025.1	claimed	NZ_LUKQ02000111.1	15198	36	0.005686305480966672	CDS:3'-5' exonuclease; CDS:calcium-binding protein; CDS:hypothetical protein
+Cutibacterium	USCE20_6069F	GCF_006739385.1	claimed	NZ_AP019723.1	470001	24	0.001321949876067199	CDS:energy-coupling factor ABC transporter ATP-binding protein; CDS:DUF4118 domain-containing protein
+Cutibacterium	USCE20_6069F	GCF_006739385.1	claimed	NZ_AP019723.1	443001	23	0.0012668686312310659	CDS:ABC transporter permease; CDS:ABC transporter permease; CDS:ABC transporter ATP-binding protein
+Cutibacterium	USCE20_6069F	GCF_006739385.1	claimed	NZ_AP019723.1	2418001	22	0.0012117873863949325	CDS:GHMP family kinase ATP-binding protein; CDS:nucleotidyltransferase family protein
+Cutibacterium	USCE20_6069F	GCF_006739385.1	claimed	NZ_AP019723.1	2131001	21	0.0011567061415587992	CDS:biotin/lipoyl-containing protein; CDS:hypothetical protein; CDS:acyl-CoA carboxylase subunit beta
+Cutibacterium	USCE20_6069F	GCF_006739385.1	claimed	NZ_AP019723.1	2034001	21	0.0011567061415587992	CDS:nuoL NADH-quinone oxidoreductase subunit L; CDS:nuoK NADH-quinone oxidoreductase subunit NuoK
+Cutibacterium	EICE18_889F	GCF_006739385.1	claimed	NZ_AP019723.1	2327001	13	0.002220703792278784	CDS:dermatan-sulfate adhesin DsA2
+Cutibacterium	EICE18_889F	GCF_006739385.1	claimed	NZ_AP019723.1	1522001	12	0.0020498804236419544	CDS:alpha/beta hydrolase; CDS:serine aminopeptidase domain-containing protein
+Cutibacterium	EICE18_889F	GCF_006739385.1	claimed	NZ_AP019723.1	1457001	11	0.0018790570550051248	CDS:FtsK/SpoIIIE family DNA translocase; CDS:hypothetical protein
+Cutibacterium	EICE18_889F	GCF_006739385.1	claimed	NZ_AP019723.1	910001	11	0.0018790570550051248	CDS:peptidoglycan recognition protein family protein
+Cutibacterium	EICE18_889F	GCF_006739385.1	claimed	NZ_AP019723.1	2228001	11	0.0018790570550051248	CDS:MFS transporter; CDS:ribonucleoside-diphosphate reductase subunit alpha
+Cutibacterium	UGCE17_2333H	GCF_006739385.1	claimed	NZ_AP019723.1	1020001	14	0.003198537811286269	CDS:MsnO8 family LLM class oxidoreductase; CDS:alpha%2Calpha-trehalose-phosphate synthase (UDP-forming)
+Cutibacterium	UGCE17_2333H	GCF_006739385.1	claimed	NZ_AP019723.1	2374001	12	0.0027416038382453737	CDS:amino acid permease; CDS:MarR family winged helix-turn-helix transcriptional regulator
+Cutibacterium	UGCE17_2333H	GCF_006739385.1	claimed	NZ_AP019723.1	140001	11	0.002513136851724926	CDS:kdpB potassium-transporting ATPase subunit KdpB
+Cutibacterium	UGCE17_2333H	GCF_006739385.1	claimed	NZ_AP019723.1	1974001	10	0.002284669865204478	CDS:bifunctional UDP-sugar hydrolase/5'-nucleotidase; CDS:5'-nucleotidase C-terminal domain-containing protein
+Cutibacterium	UGCE17_2333H	GCF_006739385.1	claimed	NZ_AP019723.1	1658001	10	0.002284669865204478	CDS:LacI family DNA-binding transcriptional regulator
+Cutibacterium	ENCE17_4511M-wga	GCF_006739385.1	claimed	NZ_AP019723.1	1027001	146	0.014267565718753053	CDS:pdxT pyridoxal 5'-phosphate synthase glutaminase subunit PdxT; CDS:bioA adenosylmethionine--8-amino-7-oxononanoate transaminase
+Cutibacterium	ENCE17_4511M-wga	GCF_006739385.1	claimed	NZ_AP019723.1	1026001	146	0.014267565718753053	CDS:pdxS pyridoxal 5'-phosphate synthase lyase subunit PdxS; CDS:pdxT pyridoxal 5'-phosphate synthase glutaminase subunit PdxT
+Cutibacterium	ENCE17_4511M-wga	GCF_006739385.1	claimed	NZ_AP019723.1	787001	137	0.01338805824293951	CDS:ROK family glucokinase; CDS:hypothetical protein; CDS:lysophospholipid acyltransferase family protein
+Cutibacterium	ENCE17_4511M-wga	GCF_006739385.1	claimed	NZ_AP019723.1	786001	129	0.012606273819994136	CDS:ROK family glucokinase
+Cutibacterium	ENCE17_4511M-wga	GCF_006739385.1	claimed	NZ_AP019723.1	1028001	119	0.01162904329131242	CDS:bioA adenosylmethionine--8-amino-7-oxononanoate transaminase; CDS:bioD dethiobiotin synthase
+Staphylococcus	UGCE17_2118F	GCF_006094375.1	claimed	NZ_CP035288.1	2272001	4	0.047619047619047616	CDS:rplA 50S ribosomal protein L1; CDS:rplK 50S ribosomal protein L11
+Staphylococcus	UGCE17_2118F	GCF_006094375.1	claimed	NZ_CP035288.1	1293001	4	0.047619047619047616	CDS:ybeY rRNA maturation RNase YbeY; CDS:diacylglycerol kinase family protein; CDS:cdd cytidine deaminase
+Staphylococcus	UGCE17_2118F	GCF_006094375.1	claimed	NZ_CP035288.1	1831001	4	0.047619047619047616	CDS:qoxA cytochrome aa3 quinol oxidase subunit II; CDS:qoxB cytochrome aa3 quinol oxidase subunit I
+Staphylococcus	UGCE17_2118F	GCF_006094375.1	claimed	NZ_CP035288.1	2307001	2	0.023809523809523808	CDS:lysS lysine--tRNA ligase
+Staphylococcus	UGCE17_2118F	GCF_006094375.1	claimed	NZ_CP035288.1	2314001	2	0.023809523809523808	CDS:ftsH ATP-dependent zinc metalloprotease FtsH
+Staphylococcus	UGCE17_2118F	GCF_003571725.1	best	NZ_CP032159.1	56001	7	0.005083514887436456	CDS:CitMHS family transporter
+Staphylococcus	UGCE17_2118F	GCF_003571725.1	best	NZ_CP032159.1	44001	6	0.004357298474945534	CDS:winged helix-turn-helix transcriptional regulator; CDS:NAD(P)H-dependent flavin oxidoreductase
+Staphylococcus	UGCE17_2118F	GCF_003571725.1	best	NZ_CP032159.1	920001	6	0.004357298474945534	CDS:nitric oxide synthase oxygenase
+Staphylococcus	UGCE17_2118F	GCF_003571725.1	best	NZ_CP032159.1	1128001	6	0.004357298474945534	CDS:citrate synthase; CDS:icd NADP-dependent isocitrate dehydrogenase
+Staphylococcus	UGCE17_2118F	GCF_003571725.1	best	NZ_CP032159.1	888001	6	0.004357298474945534	CDS:carbon-nitrogen family hydrolase; CDS:nitroreductase family protein
+Staphylococcus	EPCE18_851H	GCF_006094375.1	claimed	NZ_CP035288.1	167001	17	0.11258278145695365	CDS:IS3 family transposase; CDS:IS3 family transposase; CDS:isoprenylcysteine carboxyl methyltransferase family protein
+Staphylococcus	EPCE18_851H	GCF_006094375.1	claimed	NZ_CP035288.1	116001	11	0.0728476821192053	CDS:IS3 family transposase
+Staphylococcus	EPCE18_851H	GCF_006094375.1	claimed	NZ_CP035288.1	1941001	4	0.026490066225165563	CDS:peptidylprolyl isomerase; CDS:kinase-associated lipoprotein B
+Staphylococcus	EPCE18_851H	GCF_006094375.1	claimed	NZ_CP035288.1	166001	4	0.026490066225165563	CDS:SDR family NAD(P)-dependent oxidoreductase; CDS:IS3 family transposase
+Staphylococcus	EPCE18_851H	GCF_006094375.1	claimed	NZ_CP035288.1	2412001	4	0.026490066225165563	CDS:LysE family translocator; CDS:hypothetical protein
+Staphylococcus	USCE20_6069F	GCF_006094375.1	claimed	NZ_CP035288.1	1509001	6	0.024793388429752067	CDS:HAD-IIB family hydrolase
+Staphylococcus	USCE20_6069F	GCF_006094375.1	claimed	NZ_CP035288.1	1922001	4	0.01652892561983471	CDS:addA helicase-exonuclease AddAB subunit AddA
+Staphylococcus	USCE20_6069F	GCF_006094375.1	claimed	NZ_CP035288.1	2312001	4	0.01652892561983471	CDS:hslO Hsp33 family molecular chaperone HslO
+Staphylococcus	USCE20_6069F	GCF_006094375.1	claimed	NZ_CP035288.1	388001	4	0.01652892561983471	CDS:assimilatory sulfite reductase (NADPH) flavoprotein subunit
+Staphylococcus	USCE20_6069F	GCF_006094375.1	claimed	NZ_CP035288.1	21001	3	0.012396694214876033	CDS:dnaB replicative DNA helicase
+Staphylococcus	UGCE17_2106H-wga	GCF_006094375.1	claimed	NZ_CP035288.1	2236001	3	0.07142857142857142	CDS:SdrD B-like domain-containing protein
+Staphylococcus	UGCE17_2106H-wga	GCF_006094375.1	claimed	NZ_CP035288.1	540001	2	0.047619047619047616	CDS:hypothetical protein; CDS:DUF1413 domain-containing protein
+Staphylococcus	UGCE17_2106H-wga	GCF_006094375.1	claimed	NZ_CP035288.1	1157001	2	0.047619047619047616	CDS:hypothetical protein; CDS:universal stress protein
+Staphylococcus	UGCE17_2106H-wga	GCF_006094375.1	claimed	NZ_CP035288.1	2231001	2	0.047619047619047616	CDS:bshB2 bacillithiol biosynthesis deacetylase BshB2; CDS:folE2 GTP cyclohydrolase FolE2
+Staphylococcus	UGCE17_2106H-wga	GCF_006094375.1	claimed	NZ_CP035288.1	1754001	2	0.047619047619047616	CDS:pheS phenylalanine--tRNA ligase subunit alpha
+Staphylococcus	UGCE17_2106H-wga	GCF_040739365.1	best	NZ_CP145260.1	2826	756	0.5924764890282131	CDS:qacC quaternary ammonium compound efflux SMR transporter QacC
+Staphylococcus	UGCE17_2106H-wga	GCF_040739365.1	best	NZ_CP145260.1	1826	511	0.4004702194357367	CDS:mobV MobV family relaxase; CDS:qacC quaternary ammonium compound efflux SMR transporter QacC
+Staphylococcus	UGCE17_2106H-wga	GCF_040739365.1	best	NZ_CP145258.1	429001	2	0.001567398119122257	CDS:sodium:proton antiporter; CDS:fructose-bisphosphatase class III
+Staphylococcus	UGCE17_2106H-wga	GCF_040739365.1	best	NZ_CP145258.1	997001	1	0.0007836990595611285	CDS:pckA phosphoenolpyruvate carboxykinase (ATP); CDS:metK methionine adenosyltransferase
+Staphylococcus	UGCE17_2106H-wga	GCF_040739365.1	best	NZ_CP145258.1	2230001	1	0.0007836990595611285	CDS:bshB2 bacillithiol biosynthesis deacetylase BshB2; CDS:folE2 GTP cyclohydrolase FolE2
+Corynebacterium	UGCE17_2401H	GCF_016728365.1	claimed	NZ_CP068156.1	970001	5	0.01020408163265306	CDS:hypothetical protein; CDS:glf UDP-galactopyranose mutase
+Corynebacterium	UGCE17_2401H	GCF_016728365.1	claimed	NZ_CP068156.1	2238001	5	0.01020408163265306	CDS:DoxX family protein; CDS:MBL fold metallo-hydrolase
+Corynebacterium	UGCE17_2401H	GCF_016728365.1	claimed	NZ_CP068156.1	285001	4	0.00816326530612245	CDS:FtsW/RodA/SpoVE family cell cycle protein; CDS:murD UDP-N-acetylmuramoyl-L-alanine--D-glutamate ligase
+Corynebacterium	UGCE17_2401H	GCF_016728365.1	claimed	NZ_CP068156.1	454001	4	0.00816326530612245	CDS:dnaG DNA primase
+Corynebacterium	UGCE17_2401H	GCF_016728365.1	claimed	NZ_CP068156.1	644001	4	0.00816326530612245	CDS:pgm phosphoglucomutase (alpha-D-glucose-1%2C6-bisphosphate-dependent); CDS:alanine/glycine:cation symporter family protein
+Corynebacterium	EICE18_889F	GCF_016728365.1	claimed	NZ_CP068156.1	1179001	4	0.014035087719298246	CDS:FtsW/RodA/SpoVE family cell cycle protein
+Corynebacterium	EICE18_889F	GCF_016728365.1	claimed	NZ_CP068156.1	617001	4	0.014035087719298246	CDS:DUF3817 domain-containing protein; CDS:rdgB RdgB/HAM1 family non-canonical purine NTP pyrophosphatase; CDS:rph ribonuclease PH
+Corynebacterium	EICE18_889F	GCF_016728365.1	claimed	NZ_CP068156.1	1218001	4	0.014035087719298246	CDS:LOG family protein; CDS:DUF885 domain-containing protein
+Corynebacterium	EICE18_889F	GCF_016728365.1	claimed	NZ_CP068156.1	1154001	4	0.014035087719298246	CDS:ABC transporter ATP-binding protein
+Corynebacterium	EICE18_889F	GCF_016728365.1	claimed	NZ_CP068156.1	686001	3	0.010526315789473684	CDS:ygfZ CAF17-like 4Fe-4S cluster assembly/insertion protein YgfZ; CDS:DUF3073 domain-containing protein
+Corynebacterium	FRCE17_840H	GCF_016728365.1	claimed	NZ_CP068156.1	1870001	4	0.057971014492753624	CDS:type B 50S ribosomal protein L31; CDS:rpmF 50S ribosomal protein L32; CDS:response regulator transcription factor
+Corynebacterium	FRCE17_840H	GCF_016728365.1	claimed	NZ_CP068156.1	1486001	4	0.057971014492753624	CDS:ABC transporter ATP-binding protein
+Corynebacterium	FRCE17_840H	GCF_016728365.1	claimed	NZ_CP068156.1	900001	3	0.043478260869565216	CDS:sulfate adenylyltransferase subunit 1; CDS:cysD sulfate adenylyltransferase subunit CysD
+Corynebacterium	FRCE17_840H	GCF_016728365.1	claimed	NZ_CP068156.1	2112001	3	0.043478260869565216	CDS:prfA peptide chain release factor 1; CDS:prmC peptide chain release factor N(5)-glutamine methyltransferase
+Corynebacterium	FRCE17_840H	GCF_016728365.1	claimed	NZ_CP068156.1	1651001	2	0.028985507246376812	CDS:acyl-CoA carboxylase subunit beta
+Corynebacterium	ENCE17_4511M-wga	GCF_016728365.1	claimed	NZ_CP068156.1	1915001	904	0.5271137026239067	CDS:hypothetical protein; CDS:hypothetical protein
+Corynebacterium	ENCE17_4511M-wga	GCF_016728365.1	claimed	NZ_CP068156.1	1914001	697	0.40641399416909624	CDS:IS6 family transposase; CDS:hypothetical protein; CDS:hypothetical protein
+Corynebacterium	ENCE17_4511M-wga	GCF_016728365.1	claimed	NZ_CP068156.1	1524001	18	0.010495626822157435	CDS:rpsH 30S ribosomal protein S8; CDS:rplF 50S ribosomal protein L6; CDS:rplR 50S ribosomal protein L18
+Corynebacterium	ENCE17_4511M-wga	GCF_016728365.1	claimed	NZ_CP068156.1	1531001	15	0.008746355685131196	CDS:FAD-binding oxidoreductase; CDS:class I SAM-dependent methyltransferase
+Corynebacterium	ENCE17_4511M-wga	GCF_016728365.1	claimed	NZ_CP068156.1	1533001	14	0.00816326530612245	CDS:class I SAM-dependent methyltransferase; CDS:secY preprotein translocase subunit SecY
+Streptococcus	EICE18_887A	GCF_949788565.1	claimed	NZ_OX460931.1	1592001	24	0.001763150161622098	CDS:pyridoxal phosphate-dependent aminotransferase; CDS:universal stress protein
+Streptococcus	EICE18_887A	GCF_949788565.1	claimed	NZ_OX460931.1	1264001	23	0.0016896855715545108	CDS:GTP pyrophosphokinase; CDS:ABC transporter ATP-binding protein
+Streptococcus	EICE18_887A	GCF_949788565.1	claimed	NZ_OX460931.1	1014001	21	0.001542756391419336	CDS:lplA lipoate--protein ligase; CDS:SIR2 family NAD-dependent protein deacylase
+Streptococcus	EICE18_887A	GCF_949788565.1	claimed	NZ_OX460931.1	1242001	20	0.0014692918013517484	CDS:AAA family ATPase
+Streptococcus	EICE18_887A	GCF_949788565.1	claimed	NZ_OX460931.1	1041001	20	0.0014692918013517484	CDS:MFS transporter
+Streptococcus	FRCE17_840H	GCF_949788565.1	claimed	NZ_OX460931.1	77001	5	0.11904761904761904	CDS:rpsJ 30S ribosomal protein S10; CDS:rplC 50S ribosomal protein L3
+Streptococcus	FRCE17_840H	GCF_949788565.1	claimed	NZ_OX460931.1	169001	4	0.09523809523809523	rRNA:23S ribosomal RNA
+Streptococcus	FRCE17_840H	GCF_949788565.1	claimed	NZ_OX460931.1	677001	4	0.09523809523809523	CDS:tuf elongation factor Tu; CDS:tpiA triose-phosphate isomerase
+Streptococcus	FRCE17_840H	GCF_949788565.1	claimed	NZ_OX460931.1	1754001	3	0.07142857142857142	CDS:rpsB 30S ribosomal protein S2; CDS:ahpC alkyl hydroperoxide reductase subunit C
+Streptococcus	FRCE17_840H	GCF_949788565.1	claimed	NZ_OX460931.1	247001	3	0.07142857142857142	rRNA:rrf 5S ribosomal RNA
+Streptococcus	FRCE17_840H	GCF_019046945.1	best	NZ_CP077224.1	179001	8	0.0055286800276434	CDS:tsf translation elongation factor Ts; CDS:hypothetical protein
+Streptococcus	FRCE17_840H	GCF_019046945.1	best	NZ_CP077224.1	497001	7	0.0048375950241879755	CDS:LacI family DNA-binding transcriptional regulator; CDS:hypothetical protein
+Streptococcus	FRCE17_840H	GCF_019046945.1	best	NZ_CP077224.1	217001	7	0.0048375950241879755	CDS:ntdP nucleoside tri-diphosphate phosphatase; CDS:recX recombination regulator RecX
+Streptococcus	FRCE17_840H	GCF_019046945.1	best	NZ_CP077224.1	2125001	7	0.0048375950241879755	CDS:adhE bifunctional acetaldehyde-CoA/alcohol dehydrogenase
+Streptococcus	FRCE17_840H	GCF_019046945.1	best	NZ_CP077224.1	2078001	6	0.00414651002073255	CDS:galU UTP--glucose-1-phosphate uridylyltransferase GalU; CDS:abpB C69 family dipeptidase AbpB
+Streptococcus	EUCE18_1032H	GCF_018603625.2	best	NZ_CP190759.1	229001	4	0.022727272727272728	CDS:PolC-type DNA polymerase III
+Streptococcus	EUCE18_1032H	GCF_018603625.2	best	NZ_CP190759.1	677001	4	0.022727272727272728	CDS:UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--L-lysine ligase; CDS:putative polysaccharide biosynthesis protein
+Streptococcus	EUCE18_1032H	GCF_018603625.2	best	NZ_CP190759.1	963001	4	0.022727272727272728	CDS:rexB ATP-dependent nuclease subunit B; CDS:addA helicase-exonuclease AddAB subunit AddA
+Streptococcus	EUCE18_1032H	GCF_018603625.2	best	NZ_CP190759.1	301001	3	0.017045454545454544	CDS:GNAT family N-acetyltransferase; CDS:pheS phenylalanine--tRNA ligase subunit alpha
+Streptococcus	EUCE18_1032H	GCF_018603625.2	best	NZ_CP190759.1	863001	3	0.017045454545454544	CDS:L-lactate dehydrogenase; CDS:gyrA DNA gyrase subunit A
+Streptococcus	PACE17_670M-wga	GCF_949788565.1	claimed	NZ_OX460931.1	1970001	55	0.1049618320610687	CDS:tyrosine-type recombinase/integrase; CDS:rpsD 30S ribosomal protein S4
+Streptococcus	PACE17_670M-wga	GCF_949788565.1	claimed	NZ_OX460931.1	231001	44	0.08396946564885496	CDS:helix-turn-helix transcriptional regulator; CDS:rplM 50S ribosomal protein L13; CDS:rpsI 30S ribosomal protein S9
+Streptococcus	PACE17_670M-wga	GCF_949788565.1	claimed	NZ_OX460931.1	1459001	40	0.07633587786259542	CDS:rplA 50S ribosomal protein L1
+Streptococcus	PACE17_670M-wga	GCF_949788565.1	claimed	NZ_OX460931.1	1932001	32	0.061068702290076333	CDS:hisS histidine--tRNA ligase; CDS:rpmF 50S ribosomal protein L32; CDS:rpmG 50S ribosomal protein L33
+Streptococcus	PACE17_670M-wga	GCF_949788565.1	claimed	NZ_OX460931.1	1460001	23	0.04389312977099236	CDS:rplK 50S ribosomal protein L11; CDS:MFS transporter
+Streptococcus	PACE17_670M-wga	GCF_018603625.2	best	NZ_CP190759.1	106001	418	0.018804264699266722	CDS:HAMP domain-containing sensor histidine kinase; CDS:rpsD 30S ribosomal protein S4
+Streptococcus	PACE17_670M-wga	GCF_018603625.2	best	NZ_CP190759.1	105001	330	0.014845472131000044	CDS:response regulator transcription factor; CDS:HAMP domain-containing sensor histidine kinase
+Streptococcus	PACE17_670M-wga	GCF_018603625.2	best	NZ_CP190759.1	104001	274	0.012326240496648521	CDS:SSURE domain-containing protein; CDS:response regulator transcription factor
+Streptococcus	PACE17_670M-wga	GCF_018603625.2	best	NZ_CP190759.1	102001	215	0.009672050024742454	CDS:SSURE domain-containing protein
+Streptococcus	PACE17_670M-wga	GCF_018603625.2	best	NZ_CP190759.1	1837001	201	0.009042242116154573	CDS:mnmG tRNA uridine-5-carboxymethylaminomethyl(34) synthesis enzyme MnmG
+Enterococcus	ICCE19_431F	GCF_009734005.1	claimed	NZ_CP038996.1	839001	11	0.0031241124680488497	CDS:tnpC IS66 family transposase
+Enterococcus	ICCE19_431F	GCF_009734005.1	claimed	NZ_CP038996.1	21001	10	0.0028401022436807723	CDS:spxB pyruvate oxidase
+Enterococcus	ICCE19_431F	GCF_009734005.1	claimed	NZ_CP038996.1	2194001	10	0.0028401022436807723	CDS:xylulokinase; CDS:sugar porter family MFS transporter
+Enterococcus	ICCE19_431F	GCF_009734005.1	claimed	NZ_CP038996.1	81001	8	0.002272081794944618	CDS:rpsH 30S ribosomal protein S8; CDS:rplF 50S ribosomal protein L6; CDS:rplR 50S ribosomal protein L18
+Enterococcus	ICCE19_431F	GCF_009734005.1	claimed	NZ_CP038996.1	796001	8	0.002272081794944618	CDS:phage tail tape measure protein; CDS:phage tail protein
+Enterococcus	EMCE18_276F	GCF_009734005.1	claimed	NZ_CP038996.1	2323001	2	0.07142857142857142	CDS:HlyD family secretion protein; CDS:peptide cleavage/export ABC transporter
+Enterococcus	EMCE18_276F	GCF_009734005.1	claimed	NZ_CP038996.1	591001	2	0.07142857142857142	CDS:methionine ABC transporter ATP-binding protein
+Enterococcus	EMCE18_276F	GCF_009734005.1	claimed	NZ_CP038996.1	1777001	2	0.07142857142857142	CDS:yidC membrane protein insertase YidC; CDS:lacD tagatose-bisphosphate aldolase
+Enterococcus	EMCE18_276F	GCF_009734005.1	claimed	NZ_CP038996.1	1949001	2	0.07142857142857142	CDS:malolactic enzyme
+Enterococcus	EMCE18_276F	GCF_009734005.1	claimed	NZ_CP038996.1	2675001	2	0.07142857142857142	CDS:tcpF conjugal transfer ATPase TcpF
+Micrococcus	PACE17_433H	GCF_900475555.1	claimed	NZ_LS483396.1	708001	8	0.004965859714463066	CDS:fumarylacetoacetate hydrolase family protein
+Micrococcus	PACE17_433H	GCF_900475555.1	claimed	NZ_LS483396.1	881001	8	0.004965859714463066	CDS:beta-phosphoglucomutase family hydrolase
+Micrococcus	PACE17_433H	GCF_900475555.1	claimed	NZ_LS483396.1	1181001	7	0.004345127250155183	CDS:tilS tRNA lysidine(34) synthetase TilS; CDS:hpt hypoxanthine phosphoribosyltransferase; CDS:hypothetical protein
+Micrococcus	PACE17_433H	GCF_900475555.1	claimed	NZ_LS483396.1	1212001	6	0.0037243947858473	CDS:lysS lysine--tRNA ligase
+Micrococcus	PACE17_433H	GCF_900475555.1	claimed	NZ_LS483396.1	2146001	6	0.0037243947858473	CDS:glutamate-5-semialdehyde dehydrogenase
+Micrococcus	PVCE17_1247H	GCF_900475555.1	claimed	NZ_LS483396.1	1918001	5	0.013054830287206266	CDS:lysA diaminopimelate decarboxylase; CDS:homoserine dehydrogenase
+Micrococcus	PVCE17_1247H	GCF_900475555.1	claimed	NZ_LS483396.1	1185001	4	0.010443864229765013	CDS:ftsH ATP-dependent zinc metalloprotease FtsH; CDS:folE GTP cyclohydrolase I FolE; CDS:folP dihydropteroate synthase
+Micrococcus	PVCE17_1247H	GCF_900475555.1	claimed	NZ_LS483396.1	936001	4	0.010443864229765013	CDS:YhgE/Pip domain-containing protein
+Micrococcus	PVCE17_1247H	GCF_900475555.1	claimed	NZ_LS483396.1	2487001	4	0.010443864229765013	CDS:DNA gyrase/topoisomerase IV subunit A
+Micrococcus	PVCE17_1247H	GCF_900475555.1	claimed	NZ_LS483396.1	457001	4	0.010443864229765013	CDS:AMP-binding protein
+Micrococcus	FRCE17_840H	GCF_900475555.1	claimed	NZ_LS483396.1	16001	6	0.017595307917888565	CDS:hypothetical protein; CDS:serine/threonine-protein kinase
+Micrococcus	FRCE17_840H	GCF_900475555.1	claimed	NZ_LS483396.1	723001	6	0.017595307917888565	CDS:HPP family protein; CDS:histidinol-phosphate transaminase
+Micrococcus	FRCE17_840H	GCF_900475555.1	claimed	NZ_LS483396.1	1392001	4	0.011730205278592375	CDS:N-6 DNA methylase
+Micrococcus	FRCE17_840H	GCF_900475555.1	claimed	NZ_LS483396.1	819001	4	0.011730205278592375	CDS:aminotransferase class I/II-fold pyridoxal phosphate-dependent enzyme
+Micrococcus	FRCE17_840H	GCF_900475555.1	claimed	NZ_LS483396.1	2405001	4	0.011730205278592375	CDS:primosomal protein N' family DNA-binding protein
+Micrococcus	PACE17_668H-wga	GCF_900475555.1	claimed	NZ_LS483396.1	738001	4	0.06060606060606061	CDS:enoyl-CoA hydratase/isomerase family protein; CDS:3-hydroxyacyl-CoA dehydrogenase family protein
+Micrococcus	PACE17_668H-wga	GCF_900475555.1	claimed	NZ_LS483396.1	1336001	3	0.045454545454545456	CDS:recR recombination mediator RecR; CDS:DNA polymerase III subunit gamma and tau
+Micrococcus	PACE17_668H-wga	GCF_900475555.1	claimed	NZ_LS483396.1	1156001	2	0.030303030303030304	CDS:amino acid permease; CDS:threonine aldolase family protein
+Micrococcus	PACE17_668H-wga	GCF_900475555.1	claimed	NZ_LS483396.1	489001	2	0.030303030303030304	CDS:aspartate:alanine exchanger family transporter
+Micrococcus	PACE17_668H-wga	GCF_900475555.1	claimed	NZ_LS483396.1	731001	2	0.030303030303030304	CDS:paaC 1%2C2-phenylacetyl-CoA epoxidase subunit PaaC; CDS:paaD 1%2C2-phenylacetyl-CoA epoxidase subunit PaaD
+Kocuria	UGCE17_2333H	GCF_035990065.1	claimed	NZ_CP108528.1	963001	4	0.027972027972027972	CDS:primary-amine oxidase
+Kocuria	UGCE17_2333H	GCF_035990065.1	claimed	NZ_CP108528.1	868001	4	0.027972027972027972	CDS:amino-acid N-acetyltransferase; CDS:ATP-dependent Clp protease ATP-binding subunit
+Kocuria	UGCE17_2333H	GCF_035990065.1	claimed	NZ_CP108528.1	671001	4	0.027972027972027972	CDS:mca mycothiol conjugate amidase Mca; CDS:DUF4307 domain-containing protein
+Kocuria	UGCE17_2333H	GCF_035990065.1	claimed	NZ_CP108528.1	2345001	3	0.02097902097902098	CDS:FtsK/SpoIIIE domain-containing protein
+Kocuria	UGCE17_2333H	GCF_035990065.1	claimed	NZ_CP108528.1	2074001	2	0.013986013986013986	CDS:mgrA L-glyceraldehyde 3-phosphate reductase; CDS:LysE family translocator
+Kocuria	ENCE17_3576F	GCF_035990065.1	claimed	NZ_CP108528.1	1415001	4	0.05714285714285714	CDS:cysteine desulfurase family protein
+Kocuria	ENCE17_3576F	GCF_035990065.1	claimed	NZ_CP108528.1	800001	3	0.04285714285714286	CDS:glgB 1%2C4-alpha-glucan branching protein GlgB
+Kocuria	ENCE17_3576F	GCF_035990065.1	claimed	NZ_CP108528.1	1947001	2	0.02857142857142857	CDS:family 16 glycoside hydrolase; CDS:glycosyltransferase family 2 protein
+Kocuria	ENCE17_3576F	GCF_035990065.1	claimed	NZ_CP108528.1	1877001	2	0.02857142857142857	CDS:ssd septum site-determining protein Ssd; CDS:TadA family conjugal transfer-associated ATPase
+Kocuria	ENCE17_3576F	GCF_035990065.1	claimed	NZ_CP108528.1	2125001	2	0.02857142857142857	CDS:corA magnesium/cobalt transporter CorA; CDS:NUDIX hydrolase; CDS:ABC transporter substrate-binding protein
+Bacteroides	EYCE18_18F	GCF_044361425.1	claimed	NZ_CP129143.1	3178001	6	0.04838709677419355	CDS:sensor histidine kinase
+Bacteroides	EYCE18_18F	GCF_044361425.1	claimed	NZ_CP129143.1	1485001	4	0.03225806451612903	CDS:patatin-like phospholipase family protein
+Bacteroides	EYCE18_18F	GCF_044361425.1	claimed	NZ_CP129143.1	2911001	2	0.016129032258064516	CDS:NAD(+) synthase; CDS:transporter substrate-binding domain-containing protein
+Bacteroides	EYCE18_18F	GCF_044361425.1	claimed	NZ_CP129143.1	117001	2	0.016129032258064516	CDS:family 43 glycosylhydrolase; CDS:glycoside hydrolase family 88 protein
+Bacteroides	EYCE18_18F	GCF_044361425.1	claimed	NZ_CP129143.1	2833001	2	0.016129032258064516	CDS:DUF5686 and carboxypeptidase-like regulatory domain-containing protein
+Bacteroides	UGCE17_2102F	GCF_044361425.1	claimed	NZ_CP129143.1	1466001	2	0.018518518518518517	CDS:hybrid sensor histidine kinase/response regulator transcription factor
+Bacteroides	UGCE17_2102F	GCF_044361425.1	claimed	NZ_CP129143.1	1364001	2	0.018518518518518517	CDS:mnmG tRNA uridine-5-carboxymethylaminomethyl(34) synthesis enzyme MnmG
+Bacteroides	UGCE17_2102F	GCF_044361425.1	claimed	NZ_CP129143.1	2156001	2	0.018518518518518517	CDS:RagB/SusD family nutrient uptake outer membrane protein
+Bacteroides	UGCE17_2102F	GCF_044361425.1	claimed	NZ_CP129143.1	2009001	2	0.018518518518518517	CDS:sugar-binding domain-containing protein; CDS:biotin--[acetyl-CoA-carboxylase] ligase
+Bacteroides	UGCE17_2102F	GCF_044361425.1	claimed	NZ_CP129143.1	2380001	2	0.018518518518518517	CDS:glycoside hydrolase family 18; CDS:DUF1735 and LamG domain-containing protein
+Bacteroides	EYCE18_16F	GCF_044361425.1	claimed	NZ_CP129143.1	4089001	2	0.03389830508474576	CDS:glycosyltransferase family 4 protein
+Bacteroides	EYCE18_16F	GCF_044361425.1	claimed	NZ_CP129143.1	1032001	2	0.03389830508474576	CDS:hypothetical protein
+Bacteroides	EYCE18_16F	GCF_044361425.1	claimed	NZ_CP129143.1	1343001	2	0.03389830508474576	CDS:glycoside hydrolase family 3 C-terminal domain-containing protein
+Bacteroides	EYCE18_16F	GCF_044361425.1	claimed	NZ_CP129143.1	1891001	2	0.03389830508474576	CDS:type II toxin-antitoxin system RelE/ParE family toxin; CDS:hypothetical protein
+Bacteroides	EYCE18_16F	GCF_044361425.1	claimed	NZ_CP129143.1	4685001	2	0.03389830508474576	CDS:lysS lysine--tRNA ligase
+Bacteroides	PVCE17_1351H-wga	GCF_044361425.1	claimed	NZ_CP129143.1	2373001	6	0.014084507042253521	CDS:GH92 family glycosyl hydrolase
+Bacteroides	PVCE17_1351H-wga	GCF_044361425.1	claimed	NZ_CP129143.1	2603001	6	0.014084507042253521	CDS:purL phosphoribosylformylglycinamidine synthase; CDS:family 20 glycosylhydrolase
+Bacteroides	PVCE17_1351H-wga	GCF_044361425.1	claimed	NZ_CP129143.1	558001	4	0.009389671361502348	CDS:DUF4476 domain-containing protein; CDS:CvfB family protein
+Bacteroides	PVCE17_1351H-wga	GCF_044361425.1	claimed	NZ_CP129143.1	606001	4	0.009389671361502348	CDS:serine hydrolase
+Bacteroides	PVCE17_1351H-wga	GCF_044361425.1	claimed	NZ_CP129143.1	2726001	4	0.009389671361502348	CDS:DUF4595 domain-containing protein; CDS:S41 family peptidase

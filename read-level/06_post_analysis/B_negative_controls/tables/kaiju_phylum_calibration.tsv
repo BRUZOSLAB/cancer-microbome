@@ -1,0 +1,173 @@
+phylum	taxid	cpr_patescibacteria	kraken2_reads_cohort	kaiju_only_phylum	n_samples_ge10	escaped_rate_per_million	frags_called	sim_called	median_obs_over_floor	share_samples_at_or_below_floor	share_samples_gt10x	calibration_flag
+Bacillota	1239	False	128918	False	563	4.679e+04	95	1551	0.03318	1	0	kaiju_floor
+Candidatus Harrisoniibacteriota	1817905	True	0	True	5	0	0	0	0.2731	0.8	0	kaiju_unseen_in_control
+Candidatus Beckwithiibacteriota	1752726	True	0	True	5	0	0	0	0.2769	0.8	0.2	kaiju_unseen_in_control
+Candidatus Parvarchaeota	1462422	False	0	True	1	0	0	0	0.3278	1	0	kaiju_unseen_in_control
+Candidatus Handelsmaniibacteriota	1817806	False	0	True	5	0	0	0	0.3278	0.6	0.2	kaiju_unseen_in_control
+Coprothermobacterota	2138240	False	0	True	1	0	0	1	0.3799	1	0	kaiju_floor
+Candidatus Raymondiibacteriota	1817809	False	0	True	7	0	0	0	0.3799	0.5714	0	kaiju_unseen_in_control
+Candidatus Tagaibacteriota	1817918	True	0	True	3	0	0	0	0.386	1	0	kaiju_unseen_in_control
+Candidatus Macinerneyibacteriota	2703810	False	0	True	5	0	0	0	0.5815	0.6	0.2	kaiju_unseen_in_control
+Candidatus Brenneribacteriota	1817902	True	0	True	5	0	0	0	0.5867	0.6	0	kaiju_unseen_in_control
+Candidatus Niyogiibacteriota	1817912	True	0	True	4	0	0	0	0.6455	0.75	0.25	kaiju_unseen_in_control
+Candidatus Gribaldobacteria	2798536	False	0	True	4	0	0	0	0.6664	1	0	kaiju_unseen_in_control
+Candidatus Binatota	2528254	False	0	True	6	0	0	0	0.6737	0.6667	0.1667	kaiju_unseen_in_control
+Candidatus Collieribacteriota	1752725	True	0	True	3	0	0	0	0.7477	0.6667	0.3333	kaiju_unseen_in_control
+Candidatus Hinthialibacterota	3039652	False	0	True	7	0	0	0	0.7754	0.5714	0	kaiju_unseen_in_control
+Bacteroidota	976	False	3376677	False	563	2664	42	132	0.7911	0.5755	0.03552	kaiju_floor
+Candidatus Firestoneibacteriota	1817802	False	0	True	3	0	0	0	0.7921	0.6667	0	kaiju_unseen_in_control
+candidate division LCP-89	2576005	False	0	True	7	0	0	0	0.8584	0.5714	0	kaiju_unseen_in_control
+Candidatus Kryptoniota	1855361	False	0	True	7	0	1	1	0.8584	0.5714	0.1429	kaiju_floor
+Candidatus Hydrothermarchaeota	1935019	False	0	True	1	0	0	0	0.9415	1	0	kaiju_unseen_in_control
+Candidatus Odinarchaeota	1936271	False	0	True	2	0	0	0	0.9787	0.5	0	kaiju_unseen_in_control
+Candidatus Fischeribacteriota	1817803	False	0	True	11	0	0	0	1.05	0.4545	0	kaiju_unseen_in_control
+Candidatus Auribacterota	2093364	False	0	True	8	0	0	0	1.091	0.375	0	kaiju_unseen_in_control
+Candidatus Daviesiibacteriota	1752718	True	0	True	7	0	0	0	1.175	0.4286	0.1429	kaiju_unseen_in_control
+Candidatus Abawacaibacteriota	1817796	False	0	True	7	0	0	0	1.189	0.4286	0	kaiju_unseen_in_control
+Candidatus Adleribacteriota	1752736	True	0	True	7	0	0	0	1.246	0.4286	0	kaiju_unseen_in_control
+Candidatus Colwelliibacteriota	1817904	True	0	True	12	0	0	0	1.312	0.4167	0.08333	kaiju_unseen_in_control
+Candidatus Edwardsiibacteriota	1817800	False	0	True	8	0	0	0	1.439	0.375	0.125	kaiju_unseen_in_control
+Candidatus Fermentibacterota	1729712	False	0	True	10	0	0	0	1.59	0.3	0.1	kaiju_unseen_in_control
+Candidatus Lloydiibacteriota	1817910	True	0	True	9	0	0	0	1.702	0.2222	0.2222	kaiju_unseen_in_control
+Candidatus Joergenseniibacteriota	1752739	True	0	True	7	0	0	0	1.8	0.4286	0	kaiju_unseen_in_control
+Candidatus Yonathiibacteriota	1817924	True	0	True	5	0	0	0	1.885	0.2	0	kaiju_unseen_in_control
+Candidatus Dormiibacterota	2052312	False	0	True	8	0	0	0	2.053	0.125	0	kaiju_unseen_in_control
+Candidatus Abyssobacteria	2093358	False	0	True	8	0	0	0	2.352	0.125	0	kaiju_unseen_in_control
+Candidatus Shapironibacteriota	1752721	True	0	True	23	0	2	0	2.744	0.1739	0.1304	kaiju_floor_10x
+Abditibacteriota	2109258	False	0	True	8	0	0	0	2.938	0.25	0	kaiju_unseen_in_control
+Nitrospirota	40117	False	37	False	398	12.27	3	1	2.956	0.1709	0.2035	kaiju_floor_10x
+Candidatus Walliibacteriota	1817812	False	0	True	14	0	1	0	2.977	0.1429	0.07143	kaiju_floor_10x
+Candidatus Azamiibacteriota	1752741	True	0	True	8	0	0	0	2.989	0	0	kaiju_unseen_in_control
+Candidatus Kueneniibacteriota	1752740	True	0	True	15	0	0	0	2.989	0.2	0.2	kaiju_unseen_in_control
+Nanobdellota	192989	False	1	False	10	0	0	0	3.076	0.1	0.1	kaiju_unseen_in_control
+Candidatus Fraseribacteriota	1817804	False	0	True	8	0	0	0	3.078	0	0	kaiju_unseen_in_control
+Candidatus Curtissiibacteriota	1752717	True	0	True	9	0	0	1	3.21	0.4444	0.1111	kaiju_floor_10x
+Candidatus Wildermuthiibacteriota	1817923	True	0	True	2	0	0	0	3.239	0.5	0	kaiju_unseen_in_control
+Candidatus Staskawicziibacteriota	1817916	True	0	True	9	0	0	0	3.613	0.2222	0.1111	kaiju_unseen_in_control
+Pseudomonadota	1224	False	34613798	False	563	2536	645	886	3.668	0.1776	0.238	kaiju_floor_10x
+Cyanobacteriota	1117	False	5982	False	534	20.45	16	14	3.758	0.08801	0.2865	kaiju_floor_10x
+Candidatus Wolfeibacteriota	1752735	True	0	True	11	0	0	0	3.952	0.09091	0.09091	kaiju_unseen_in_control
+Candidatus Ryaniibacteriota	1817914	True	0	True	4	0	0	0	4.024	0.5	0	kaiju_unseen_in_control
+Candidatus Tayloriibacteriota	1817919	True	0	True	18	0	0	0	4.065	0.2778	0.1111	kaiju_unseen_in_control
+Candidatus Cryosericota	2498705	False	0	True	7	0	0	0	4.333	0	0	kaiju_unseen_in_control
+Kapaibacterium (SeqCode)	1662329	False	0	True	26	0	0	0	4.51	0.07692	0.07692	kaiju_unseen_in_control
+Candidatus Berkelbacteria	1618330	False	0	True	23	0	0	0	4.785	0.08696	0.1304	kaiju_unseen_in_control
+Candidatus Fervidibacterota	1383058	False	2	False	1	0	0	0	4.803	0	0	kaiju_unseen_in_control
+Candidatus Campbelliibacteriota	1752727	True	0	True	12	0	0	0	4.805	0.25	0.1667	kaiju_unseen_in_control
+candidate division CPR3	1618340	False	0	True	15	0	0	0	4.848	0	0.1333	kaiju_unseen_in_control
+candidate division CPR2	1618339	False	0	True	8	0	0	0	4.899	0	0	kaiju_unseen_in_control
+Candidatus Anderseniibacteriota	1817901	True	0	True	16	0	0	0	4.915	0.0625	0	kaiju_unseen_in_control
+Candidatus Gottesmaniibacteriota	1752720	True	0	True	18	0	0	1	5.009	0.1111	0.1667	kaiju_floor_10x
+Candidatus Thorarchaeota	1706441	False	0	True	20	0	0	0	5.017	0.1	0.2	kaiju_unseen_in_control
+Candidatus Levyibacteriota	1752719	True	0	True	27	0	0	0	5.683	0.2222	0.2222	kaiju_unseen_in_control
+Microcaldota	1801631	False	0	True	13	0	0	0	5.744	0.2308	0.1538	kaiju_unseen_in_control
+Candidatus Altarchaeota	2582935	False	0	True	15	0	0	0	5.808	0	0.2	kaiju_unseen_in_control
+Thermoproteota	28889	False	460	False	70	0	0	0	5.959	0.1714	0.2714	kaiju_unseen_in_control
+Minisyncoccota	1752724	True	0	True	24	0	0	0	6.008	0.2083	0.3333	kaiju_unseen_in_control
+Candidatus Liptoniibacteriota	1817909	True	0	True	13	0	0	0	6.019	0.2308	0.07692	kaiju_unseen_in_control
+Caldifarciminota	1703755	False	0	True	47	0	1	0	6.267	0.08511	0.1915	kaiju_floor_10x
+Candidatus Eiseniibacteriota	1817801	False	0	True	29	0	0	0	6.276	0.03448	0.2414	kaiju_unseen_in_control
+Candidatus Yanofskyibacteriota	1752733	True	0	True	20	0	0	0	6.387	0.05	0.25	kaiju_unseen_in_control
+Candidatus Microgenomatota	67820	True	0	True	24	0	0	0	6.556	0.1667	0.125	kaiju_unseen_in_control
+Dictyoglomota	68297	False	4	False	32	0	0	0	6.652	0.125	0.1875	kaiju_unseen_in_control
+Candidatus Chisholmiibacteriota	1817900	True	0	True	2	0	0	0	6.658	0	0.5	kaiju_unseen_in_control
+Candidatus Vogeliibacteriota	1817922	True	0	True	2	0	0	0	6.723	0.5	0.5	kaiju_unseen_in_control
+Candidatus Amesiibacteriota	1752730	True	0	True	6	0	0	0	6.861	0.1667	0.1667	kaiju_unseen_in_control
+Candidatus Latescibacterota	74015	False	0	True	50	0	0	1	6.915	0.04	0.38	kaiju_floor_10x
+Candidatus Goldiibacteriota	2013583	False	0	True	1	0	0	0	6.921	0	0	kaiju_unseen_in_control
+Candidatus Delongiibacteriota	1817798	False	0	True	34	0	0	0	7.06	0.02941	0.1176	kaiju_unseen_in_control
+Candidatus Rifleibacteriota	1817810	False	0	True	33	0	0	0	7.217	0.06061	0.3636	kaiju_unseen_in_control
+Candidatus Blackburniibacteriota	1817898	True	0	True	1	0	0	0	7.3	0	0	kaiju_unseen_in_control
+Candidatus Aerophobota	1052815	False	0	True	24	0	0	0	7.344	0.2083	0.2917	kaiju_unseen_in_control
+Candidatus Lindowiibacteriota	1817807	False	0	True	23	0	0	0	7.376	0.08696	0.2609	kaiju_unseen_in_control
+Candidatus Aenigmatarchaeota	743724	False	0	True	33	0	0	0	7.679	0.1212	0.2424	kaiju_unseen_in_control
+candidate division WWE3	422282	False	0	True	27	0	0	0	7.883	0.03704	0.3333	kaiju_unseen_in_control
+Viruses	10239	False	0	True	555	14.55	27	36	7.919	0.005405	0.4234	kaiju_floor_10x
+Candidatus Buchananiibacteriota	1817903	True	0	True	20	0	0	0	8.144	0	0.4	kaiju_unseen_in_control
+Candidatus Sumerlaeota	200295	False	0	True	38	0	0	1	8.473	0.05263	0.3684	kaiju_floor_10x
+Candidatus Schekmaniibacteriota	1817811	False	0	True	42	0	0	0	8.7	0.04762	0.4286	kaiju_unseen_in_control
+Candidatus Falkowiibacteriota	1752728	True	0	True	84	0	0	1	8.964	0.02381	0.4405	kaiju_floor_10x
+candidate division CPR1	1618338	False	0	True	17	0	0	0	9.078	0.05882	0.4706	kaiju_unseen_in_control
+Candidatus Komeiliibacteriota	1817908	True	0	True	44	0	0	0	9.183	0	0.4318	kaiju_unseen_in_control
+Candidatus Kaiseribacteriota	1752734	True	0	True	65	0	0	0	9.319	0.07692	0.4615	kaiju_unseen_in_control
+Candidatus Portnoyibacteriota	1817913	True	0	True	12	0	1	0	9.34	0	0.1667	kaiju_floor_10x
+Vulcanimicrobiota	1154676	False	0	True	7	0	0	0	9.464	0	0.4286	kaiju_unseen_in_control
+Candidatus Iainarchaeota	743725	False	0	True	17	0	0	0	9.533	0.1176	0.4706	kaiju_unseen_in_control
+Candidatus Bipolaricaulota	67810	False	0	True	33	0	0	0	9.546	0	0.4545	kaiju_unseen_in_control
+Chrysiogenota	200938	False	0	True	58	0	0	0	9.902	0.01724	0.4655	kaiju_unseen_in_control
+Candidatus Spechtiibacteriota	1817915	True	0	True	35	0	0	0	9.989	0.1429	0.4857	kaiju_unseen_in_control
+Candidatus Glassiibacteriota	1817805	False	0	True	9	0	0	0	10.11	0	0.5556	kaiju_unseen_in_control
+Thermomicrobiota	3027942	False	2	False	72	0	0	1	10.16	0.02778	0.5278	kaiju_above_floor
+Candidatus Absconditibacteriota	221235	False	0	True	49	0	0	0	10.2	0	0.5102	kaiju_unseen_in_control
+Candidatus Kerfeldiibacteriota	1817907	True	0	True	48	0	0	0	10.3	0.08333	0.5208	kaiju_unseen_in_control
+Actinomycetota	201174	False	294043	False	562	30.91	55	61	10.32	0.02135	0.5107	kaiju_above_floor
+Methylomirabilota (SeqCode)	640293	False	0	True	64	0	0	0	10.4	0.09375	0.5312	kaiju_unseen_in_control
+Candidatus Sungiibacteriota	1817917	True	0	True	38	0	0	0	10.89	0.1053	0.5789	kaiju_unseen_in_control
+Candidatus Nomuraibacteriota	1752729	True	0	True	93	0	0	0	10.98	0.06452	0.5484	kaiju_unseen_in_control
+Candidatus Woeseibacteriota	1752722	True	0	True	60	0	0	0	11.16	0.03333	0.55	kaiju_unseen_in_control
+Candidatus Melainabacteria	1798710	False	0	True	125	0	0	0	11.18	0.048	0.584	kaiju_unseen_in_control
+Candidatus Aminicenantota	67817	False	0	True	121	0	0	1	11.19	0.03306	0.6198	kaiju_above_floor
+Candidatus Parcubacteria	221216	True	0	True	113	0	0	1	11.26	0.0531	0.5841	kaiju_above_floor
+Thermoplasmatota	2283796	False	1	False	140	0	2	4	11.36	0.05714	0.6	kaiju_above_floor
+Atribacterota	67818	False	0	True	110	0	0	0	11.45	0.04545	0.6182	kaiju_unseen_in_control
+Candidatus Coatesiibacteriota	1817797	False	0	True	75	0	0	0	11.68	0.01333	0.64	kaiju_unseen_in_control
+Candidatus Doudnaibacteriota	1817799	False	0	True	54	0	0	0	11.71	0.03704	0.5556	kaiju_unseen_in_control
+Candidatus Woykeibacteriota	1817899	True	0	True	34	0	0	0	11.78	0.08824	0.5882	kaiju_unseen_in_control
+Candidatus Desantisiibacteriota	1819803	False	0	True	53	0	0	0	11.78	0.0566	0.6415	kaiju_unseen_in_control
+Candidatus Heimdallarchaeota	1936272	False	0	True	69	0	13	29	11.81	0.05797	0.5507	kaiju_above_floor
+Candidatus Zambryskiibacteriota	1817925	True	0	True	86	0	0	0	11.85	0.02326	0.6395	kaiju_unseen_in_control
+Candidatus Hydrogenedentota	142187	False	0	True	116	0	1	0	11.88	0.05172	0.6121	kaiju_above_floor
+Candidatus Blackallbacteria	2798537	False	0	True	67	0	0	0	12.09	0.01493	0.6269	kaiju_unseen_in_control
+Candidatus Roizmaniibacteriota	1752723	True	0	True	93	0	0	1	12.16	0.01075	0.6344	kaiju_above_floor
+Candidatus Bathyarchaeota	928852	False	0	True	112	0	1	0	12.32	0.02679	0.6071	kaiju_above_floor
+Candidatus Altimarinota	363464	True	0	True	100	0	0	0	12.84	0.03	0.67	kaiju_unseen_in_control
+Candidatus Rokuibacteriota	1752708	False	0	True	158	0	1	1	12.88	0.05063	0.6646	kaiju_above_floor
+Candidatus Dadabacteria	1752716	False	0	True	151	0	0	1	12.92	0.03974	0.6887	kaiju_above_floor
+Candidatus Poribacteria	265317	False	0	True	122	0	0	0	13	0.01639	0.6885	kaiju_unseen_in_control
+Rhodothermota	1853220	False	36	False	207	0	0	1	13.3	0.04348	0.686	kaiju_above_floor
+Synergistota	508458	False	8	False	214	0	1	0	13.49	0.04673	0.6402	kaiju_above_floor
+Candidatus Woesearchaeota	1801616	False	0	True	162	0	2	1	13.56	0.03704	0.6481	kaiju_above_floor
+Candidatus Uhriibacteriota	1752732	True	0	True	126	0	0	0	13.56	0.007937	0.6587	kaiju_unseen_in_control
+Candidatus Giovannoniibacteriota	1752738	True	0	True	71	0	0	0	13.62	0.07042	0.6479	kaiju_unseen_in_control
+Caldisericota	67814	False	1	False	77	0	1	0	13.76	0.02597	0.7013	kaiju_above_floor
+Promethearchaeota	3366641	False	2	False	132	0	1	1	13.89	0.03788	0.6742	kaiju_above_floor
+Candidatus Moraniibacteriota	1752737	True	0	True	137	0	1	1	14.13	0.0292	0.6642	kaiju_above_floor
+Armatimonadota	67819	False	0	True	199	0	0	0	14.44	0.02513	0.6985	kaiju_unseen_in_control
+Candidatus Zixiibacteriota	1379697	False	0	True	214	0	0	0	14.46	0.04206	0.6916	kaiju_unseen_in_control
+Candidatus Saccharimonadota	95818	False	37	False	131	0	0	0	14.55	0.0229	0.6489	kaiju_unseen_in_control
+Nitrospinota	1293497	False	1	False	239	0	0	0	15.43	0.01674	0.7155	kaiju_unseen_in_control
+Candidatus Cloacimonadota	456828	False	3	False	209	0	0	0	16	0.01914	0.6746	kaiju_unseen_in_control
+Kiritimatiellota	134625	False	7	False	250	0	0	0	16.09	0.016	0.712	kaiju_unseen_in_control
+Candidatus Nealsoniibacteriota	1817911	True	0	True	90	0	0	0	16.47	0.02222	0.6889	kaiju_unseen_in_control
+Thermotogota	200918	False	52	False	315	0	1	3	16.55	0.02222	0.7048	kaiju_above_floor
+Fusobacteriota	32066	False	14821	False	463	2.727	0	1	16.76	0.0216	0.6544	kaiju_above_floor
+Deferribacterota	200930	False	32	False	183	0	1	1	16.92	0.02732	0.7213	kaiju_above_floor
+Balneolota	1936987	False	1	False	331	0	1	1	17.03	0.02115	0.7492	kaiju_above_floor
+Thermodesulfobacteriota	200940	False	939	False	545	8.636	20	39	17.23	0.01284	0.6385	kaiju_above_floor
+Calditrichota	1930617	False	0	True	280	0	0	1	17.41	0.04286	0.7214	kaiju_above_floor
+Deinococcota	1297	False	7209	False	336	0	4	1	17.42	0.02976	0.75	kaiju_above_floor
+Candidatus Magasanikiibacteriota	1752731	True	0	True	172	0	1	1	17.78	0.02326	0.7326	kaiju_above_floor
+Candidatus Tectimicrobiota	1802339	False	0	True	165	0.9091	4	6	17.82	0.0303	0.7091	kaiju_above_floor
+Fidelibacterota	62680	False	0	True	282	1.364	1	2	17.98	0.02837	0.7128	kaiju_above_floor
+Chlorobiota	1090	False	486	False	299	0	1	2	18.04	0.01338	0.7258	kaiju_above_floor
+Fibrobacterota	65842	False	19	False	277	0	0	0	18.22	0.01083	0.7401	kaiju_unseen_in_control
+Lentisphaerota	256845	False	102	False	350	0	0	1	19.49	0.02857	0.7457	kaiju_above_floor
+Nitrososphaerota	651137	False	3102	False	263	0	0	0	19.78	0.02281	0.7643	kaiju_unseen_in_control
+Candidatus Peregrinibacteriota	1619053	False	0	True	299	0	0	1	20.39	0.0301	0.7659	kaiju_above_floor
+Gemmatimonadota	142182	False	23	False	374	0	2	1	21.47	0.02406	0.7834	kaiju_above_floor
+Candidatus Omnitrophota	67812	False	0	True	350	0	1	2	21.79	0.02857	0.76	kaiju_above_floor
+Planctomycetota	203682	False	2614	False	556	6.364	14	20	22.03	0.01079	0.7554	kaiju_above_floor
+Methanobacteriota	28890	False	370	False	429	0	3	5	22.7	0.01166	0.8159	kaiju_above_floor
+Chlamydiota	204428	False	3806	False	390	0	1	1	23.78	0.01538	0.7872	kaiju_above_floor
+Candidatus Margulisiibacteriota	1817808	False	0	True	263	0	0	0	23.84	0.03042	0.7681	kaiju_unseen_in_control
+Myxococcota	2818505	False	238	False	478	1.818	40	54	24.64	0.01046	0.7615	kaiju_above_floor
+Spirochaetota	203691	False	4339	False	556	12.27	24	45	35.96	0.02878	0.8022	kaiju_above_floor
+Chloroflexota	200795	False	123	False	538	2.273	11	22	36.65	0.001859	0.9033	kaiju_above_floor
+Aquificota	200783	False	14	False	226	0.4545	7	8	37.84	0.01327	0.8717	kaiju_above_floor
+Acidobacteriota	57723	False	165	False	498	1.364	7	12	42.87	0	0.9277	kaiju_above_floor
+Mycoplasmatota	544448	False	3601	False	493	0.9091	0	1	62.12	0.004057	0.9493	kaiju_above_floor
+Elusimicrobiota	74152	False	0	True	258	0.4545	1	2	64.25	0	0.9302	kaiju_above_floor
+Ignavibacteriota	1134404	False	19	False	424	0.4545	4	4	76.77	0	0.9528	kaiju_above_floor
+Verrucomicrobiota	74201	False	1463	False	548	1.364	5	4	79.45	0	0.9653	kaiju_above_floor
+Bdellovibrionota	3018035	False	193	False	436	0.4545	2	1	89.06	0	0.9633	kaiju_above_floor
+Campylobacterota	29547	False	417498	False	547	1.818	238	373	114.5	0	0.9634	kaiju_above_floor

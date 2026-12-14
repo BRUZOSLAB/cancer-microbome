@@ -1,0 +1,4 @@
+set	control_calls	rate_per_million	cohort_kaiju_reads	worstcase_expected	f_upper	samples_ge10
+frags	234	117	51158	168233	0.3041	362
+sim	371	185.5	51158	266730	0.1918	362
+escaped	2	0.9091	51158	1307	39.14	362

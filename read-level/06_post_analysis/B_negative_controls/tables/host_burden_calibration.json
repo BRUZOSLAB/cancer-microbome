@@ -1,0 +1,15 @@
+{
+  "marker_obs": {
+    "Obesumbacterium": 238,
+    "Pseudoxanthomonas": 255,
+    "Microbispora": 54,
+    "Methanosarcina": 7
+  },
+  "f_by_marker": {
+    "Pseudoxanthomonas": 0.004700671582990868,
+    "Obesumbacterium": 0.01916554519100136,
+    "Microbispora": 0.004860071519023085,
+    "Methanosarcina": 0.000823858277441235
+  },
+  "f_used": 0.01916554519100136
+}

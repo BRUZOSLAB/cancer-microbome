@@ -1,0 +1,2 @@
+group	contigs_total	asm_length	bin_contigs	bin_length	bin_n50	bin_max_contig	bin_gc	bin_median_depth	target_mates_input	target_mates_in_bin	share_target_mates_binned	target_mates_mapped
+endo605	5564	11766051	1	1832	1832	1832	0.3913755458515284	297.0524017467249	7087	1861	0.1513992840872112	12292

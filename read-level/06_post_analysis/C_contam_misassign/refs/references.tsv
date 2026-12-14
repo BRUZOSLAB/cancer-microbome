@@ -1,0 +1,44 @@
+set	role	label	query	accession	organism
+Renibacterium	claimed	Renibacterium salmoninarum ATCC 33209	GCF_000018885.1	GCF_000018885.1	Renibacterium salmoninarum ATCC 33209
+Renibacterium	neighbour	Arthrobacter globiformis NBRC 12137 (genus type)	GCF_000238915.1	GCF_000238915.1	Arthrobacter globiformis NBRC 12137
+Renibacterium	neighbour	Arthrobacter flavus	GCF_039526005.1	GCF_039526005.1	Arthrobacter flavus
+Renibacterium	neighbour	Arthrobacter glacialis	GCF_002909415.1	GCF_002909415.1	Arthrobacter glacialis
+Renibacterium	neighbour	Pseudarthrobacter woesei	GCF_055412745.1	GCF_055412745.1	Pseudarthrobacter woesei
+Renibacterium	neighbour	Glutamicibacter arilaitensis Re117 (marine/cheese)	GCF_000197735.1	GCF_000197735.1	Glutamicibacter arilaitensis Re117
+Renibacterium	neighbour	Nesterenkonia marinintestina (marine)	GCF_025420485.1	GCF_025420485.1	Nesterenkonia marinintestina
+Renibacterium	neighbour	Psychromicrobium ferritrahens	GCF_043789415.1	GCF_043789415.1	Psychromicrobium ferritrahens
+Renibacterium	neighbour	Micrococcus luteus NCTC 2665	GCF_900475555.1	GCF_900475555.1	Micrococcus luteus NCTC 2665
+Renibacterium	neighbour	Kocuria rhizophila	GCF_035990065.1	GCF_035990065.1	Kocuria rhizophila
+Leclercia	claimed	Leclercia adecarboxylata	GCF_020097395.1	GCF_020097395.1	Leclercia adecarboxylata
+Leclercia	congener	Leclercia tamurae	GCF_025566055.1	GCF_025566055.1	Leclercia tamurae
+Leclercia	congener	Leclercia barmai	GCF_049312895.1	GCF_049312895.1	Leclercia barmai
+Leclercia	neighbour	Huaxiibacter chinensis	GCF_022171985.1	GCF_022171985.1	Huaxiibacter chinensis
+Leclercia	neighbour	Kluyvera ascorbata	GCF_023195735.1	GCF_023195735.1	Kluyvera ascorbata
+Leclercia	neighbour	Lelliottia amnigena	GCF_019047465.1	GCF_019047465.1	Lelliottia amnigena
+Leclercia	neighbour	Enterobacter cloacae	taxon:550	GCF_905331265.2	Enterobacter cloacae
+Leclercia	neighbour	Klebsiella pneumoniae	taxon:573	GCF_000240185.1	Klebsiella pneumoniae subsp. pneumoniae HS11286
+Leclercia	neighbour	Citrobacter freundii	taxon:546	GCF_904859905.1	Citrobacter freundii
+Leclercia	neighbour	Escherichia coli	taxon:562	GCF_000005845.2	Escherichia coli str. K-12 substr. MG1655
+Endozoicomonas	claimed	Endozoicomonas atrinae	GCF_001647025.1	GCF_001647025.1	Endozoicomonas atrinae
+Endozoicomonas	congener	Endozoicomonas elysicola	GCF_000710775.1	GCF_000710775.1	Endozoicomonas elysicola
+Endozoicomonas	congener	Endozoicomonas acroporae	GCF_002864045.1	GCF_002864045.1	Endozoicomonas acroporae
+Endozoicomonas	congener	Endozoicomonas ascidiicola	GCF_001646945.1	GCF_001646945.1	Endozoicomonas ascidiicola
+Endozoicomonas	congener	Endozoicomonas montiporae CL-33	GCF_001583435.1	GCF_001583435.1	Endozoicomonas montiporae CL-33
+Endozoicomonas	neighbour	Kistimonas scapharcae (bivalve)	GCF_039540975.1	GCF_039540975.1	Kistimonas scapharcae
+Endozoicomonas	neighbour	Parendozoicomonas haliclonae	GCF_900174585.1	GCF_900174585.1	Parendozoicomonas haliclonae
+Endozoicomonas	neighbour	Candidatus Sororendozoicomonas aggregata	GCF_031528575.1	GCF_031528575.1	Candidatus Sororendozoicomonas aggregata
+Endozoicomonas	neighbour	Hahella chejuensis	taxon:158327	GCF_000012985.1	Hahella chejuensis KCTC 2396
+Cutibacterium	claimed	Cutibacterium acnes	taxon:1747	GCF_006739385.1	Cutibacterium acnes subsp. acnes
+Staphylococcus	claimed	Staphylococcus epidermidis	taxon:1282	GCF_006094375.1	Staphylococcus epidermidis
+Staphylococcus	congener	Staphylococcus warneri	taxon:1292	GCF_003571725.1	Staphylococcus warneri
+Staphylococcus	congener	Staphylococcus capitis	taxon:29388	GCF_040739365.1	Staphylococcus capitis subsp. urealyticus
+Staphylococcus	congener	Staphylococcus petrasii	taxon:1276936	GCF_900458665.1	Staphylococcus petrasii
+Corynebacterium	claimed	Corynebacterium tuberculostearicum	taxon:38304	GCF_016728365.1	Corynebacterium tuberculostearicum
+Streptococcus	claimed	Streptococcus agalactiae	taxon:1311	GCF_949788565.1	Streptococcus agalactiae
+Streptococcus	congener	Streptococcus gordonii	taxon:1302	GCF_019046945.1	Streptococcus gordonii
+Streptococcus	congener	Streptococcus mitis	taxon:28037	GCF_018603625.2	Streptococcus mitis
+Enterococcus	claimed	Enterococcus faecium	taxon:1352	GCF_009734005.1	Enterococcus faecium
+Micrococcus	claimed	Micrococcus luteus NCTC 2665	GCF_900475555.1	GCF_900475555.1	Micrococcus luteus NCTC 2665
+Kocuria	claimed	Kocuria rhizophila	GCF_035990065.1	GCF_035990065.1	Kocuria rhizophila
+Bacteroides	claimed	Bacteroides uniformis	taxon:820	GCF_044361425.1	Bacteroides uniformis
+Bacteroides	congener	Bacteroides fragilis	taxon:817	GCF_000025985.1	Bacteroides fragilis NCTC 9343

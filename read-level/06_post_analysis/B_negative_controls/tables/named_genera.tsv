@@ -1,0 +1,55 @@
+input	confidence	genus	kraken2_reads	kaiju_reads	kaiju_sources	kaiju_atlas_noise_genus
+frags	0.05	Leclercia	0	0.0		False
+frags	0.05	Renibacterium	0	0.0		False
+frags	0.05	Vibrio	0	14.0		True
+frags	0.05	Endozoicomonas	0	1.0		False
+frags	0.05	Staphylococcus	0	5.0		True
+frags	0.05	Cutibacterium	0	0.0		False
+frags	0.05	Corynebacterium	0	0.0		False
+frags	0.05	Streptococcus	0	17.0		True
+frags	0.05	Enterococcus	0	18.0		False
+frags	0.1	Leclercia	0			False
+frags	0.1	Renibacterium	0			False
+frags	0.1	Vibrio	0			True
+frags	0.1	Endozoicomonas	0			False
+frags	0.1	Staphylococcus	0			True
+frags	0.1	Cutibacterium	0			False
+frags	0.1	Corynebacterium	0			False
+frags	0.1	Streptococcus	0			True
+frags	0.1	Enterococcus	0			False
+escaped	0.05	Leclercia	0	0.0		False
+escaped	0.05	Renibacterium	0	0.0		False
+escaped	0.05	Vibrio	2	3439.0	MOCE18_1281:1228;NHCE17_1803F:1004;FRCE17_775F:850;ASCE17_1985:305;HSCE17_3096F:29;IWCE19_301F:13;PVCE17_1395F:5;EMCE18_276F:2;UGCE17_2333F:2;DVCE19_2009F:1	True
+escaped	0.05	Endozoicomonas	0	0.0		False
+escaped	0.05	Staphylococcus	0	11.0	PVCE17_1395F:2;DVCE19_2009F:2;ASCE17_1985:2;IWCE19_301F:1;RDCE17_CB11F:1;EMCE18_276F:1;HSCE17_3096F:1;UGCE17_2333F:1	True
+escaped	0.05	Cutibacterium	0	0.0		False
+escaped	0.05	Corynebacterium	0	0.0		False
+escaped	0.05	Streptococcus	0	102898.0	NHCE17_1803F:42477;FRCE17_775F:32525;MOCE18_1281:14524;ASCE17_1985:11889;HSCE17_3096F:812;IWCE19_301F:639;PVCE17_1395F:32	True
+escaped	0.05	Enterococcus	0	1.0	EMCE18_276F:1	False
+escaped	0.1	Leclercia	0			False
+escaped	0.1	Renibacterium	0			False
+escaped	0.1	Vibrio	0			True
+escaped	0.1	Endozoicomonas	0			False
+escaped	0.1	Staphylococcus	0			True
+escaped	0.1	Cutibacterium	0			False
+escaped	0.1	Corynebacterium	0			False
+escaped	0.1	Streptococcus	0			True
+escaped	0.1	Enterococcus	0			False
+sim	0.05	Leclercia	0	0.0		False
+sim	0.05	Renibacterium	0	0.0		False
+sim	0.05	Vibrio	0	34.0		True
+sim	0.05	Endozoicomonas	0	2.0		False
+sim	0.05	Staphylococcus	0	13.0		True
+sim	0.05	Cutibacterium	0	0.0		False
+sim	0.05	Corynebacterium	0	0.0		False
+sim	0.05	Streptococcus	0	1397.0		True
+sim	0.05	Enterococcus	0	28.0		False
+sim	0.1	Leclercia	0			False
+sim	0.1	Renibacterium	0			False
+sim	0.1	Vibrio	0			True
+sim	0.1	Endozoicomonas	0			False
+sim	0.1	Staphylococcus	0			True
+sim	0.1	Cutibacterium	0			False
+sim	0.1	Corynebacterium	0			False
+sim	0.1	Streptococcus	0			True
+sim	0.1	Enterococcus	0			False

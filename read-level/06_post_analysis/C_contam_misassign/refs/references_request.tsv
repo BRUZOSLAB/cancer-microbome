@@ -1,0 +1,44 @@
+set	role	label	query
+Renibacterium	claimed	Renibacterium salmoninarum ATCC 33209	GCF_000018885.1
+Renibacterium	neighbour	Arthrobacter globiformis NBRC 12137 (genus type)	GCF_000238915.1
+Renibacterium	neighbour	Arthrobacter flavus	GCF_039526005.1
+Renibacterium	neighbour	Arthrobacter glacialis	GCF_002909415.1
+Renibacterium	neighbour	Pseudarthrobacter woesei	GCF_055412745.1
+Renibacterium	neighbour	Glutamicibacter arilaitensis Re117 (marine/cheese)	GCF_000197735.1
+Renibacterium	neighbour	Nesterenkonia marinintestina (marine)	GCF_025420485.1
+Renibacterium	neighbour	Psychromicrobium ferritrahens	GCF_043789415.1
+Renibacterium	neighbour	Micrococcus luteus NCTC 2665	GCF_900475555.1
+Renibacterium	neighbour	Kocuria rhizophila	GCF_035990065.1
+Leclercia	claimed	Leclercia adecarboxylata	GCF_020097395.1
+Leclercia	congener	Leclercia tamurae	GCF_025566055.1
+Leclercia	congener	Leclercia barmai	GCF_049312895.1
+Leclercia	neighbour	Huaxiibacter chinensis	GCF_022171985.1
+Leclercia	neighbour	Kluyvera ascorbata	GCF_023195735.1
+Leclercia	neighbour	Lelliottia amnigena	GCF_019047465.1
+Leclercia	neighbour	Enterobacter cloacae	taxon:550
+Leclercia	neighbour	Klebsiella pneumoniae	taxon:573
+Leclercia	neighbour	Citrobacter freundii	taxon:546
+Leclercia	neighbour	Escherichia coli	taxon:562
+Endozoicomonas	claimed	Endozoicomonas atrinae	GCF_001647025.1
+Endozoicomonas	congener	Endozoicomonas elysicola	GCF_000710775.1
+Endozoicomonas	congener	Endozoicomonas acroporae	GCF_002864045.1
+Endozoicomonas	congener	Endozoicomonas ascidiicola	GCF_001646945.1
+Endozoicomonas	congener	Endozoicomonas montiporae CL-33	GCF_001583435.1
+Endozoicomonas	neighbour	Kistimonas scapharcae (bivalve)	GCF_039540975.1
+Endozoicomonas	neighbour	Parendozoicomonas haliclonae	GCF_900174585.1
+Endozoicomonas	neighbour	Candidatus Sororendozoicomonas aggregata	GCF_031528575.1
+Endozoicomonas	neighbour	Hahella chejuensis	taxon:158327
+Cutibacterium	claimed	Cutibacterium acnes	taxon:1747
+Staphylococcus	claimed	Staphylococcus epidermidis	taxon:1282
+Staphylococcus	congener	Staphylococcus warneri	taxon:1292
+Staphylococcus	congener	Staphylococcus capitis	taxon:29388
+Staphylococcus	congener	Staphylococcus petrasii	taxon:1276936
+Corynebacterium	claimed	Corynebacterium tuberculostearicum	taxon:38304
+Streptococcus	claimed	Streptococcus agalactiae	taxon:1311
+Streptococcus	congener	Streptococcus gordonii	taxon:1302
+Streptococcus	congener	Streptococcus mitis	taxon:28037
+Enterococcus	claimed	Enterococcus faecium	taxon:1352
+Micrococcus	claimed	Micrococcus luteus NCTC 2665	GCF_900475555.1
+Kocuria	claimed	Kocuria rhizophila	GCF_035990065.1
+Bacteroides	claimed	Bacteroides uniformis	taxon:820
+Bacteroides	congener	Bacteroides fragilis	taxon:817

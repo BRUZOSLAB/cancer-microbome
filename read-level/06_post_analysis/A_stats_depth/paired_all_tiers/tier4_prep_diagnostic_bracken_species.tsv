@@ -1,0 +1,3 @@
+taxon_id	taxon_name	n_tumourWGA_hostNative	n_tumourNative_hostWGA	mean_diff_tumourWGA_hostNative	mean_diff_tumourNative_hostWGA	tier4_pooled_mean_diff	balanced_disease_component	prep_component_WGA_minus_native	p_exact_prep_split	tiers12_mean_diff	tier3_mean_diff	verdict	q_prep_split	tier4_sign_agrees_tiers12
+1747	Cutibacterium acnes	9	7	-0.722423	0.766391	-0.0710668	0.0219841	-0.744407	0.266171	0.525034	-0.596046	sign follows prep (native side higher)	0.266171	False
+29497	Vibrio splendidus	9	7	0.722423	-0.766391	0.0710668	-0.0219841	0.744407	0.266171	-0.525034	0.596046	sign follows prep (WGA side higher)	0.266171	False

@@ -1,0 +1,106 @@
+
+## set=native
+decontam frequency method, native libraries, threshold p < 0.1
+genera tested (present in >= 10 samples): 3868
+called contaminant with load proxy: 708; with N proxy: 3354
+Vibrio: n_present=502 p_load=1 slope_load=0.16 p_N=1 slope_N=0.14
+Endozoicomonas: n_present=507 p_load=1 slope_load=-0.16 p_N=0.997 slope_N=-0.21
+Arcobacteraceae: n_present=508 p_load=1 slope_load=-0.09 p_N=1 slope_N=-0.05
+Pseudoalteromonas: n_present=506 p_load=1 slope_load=-0.03 p_N=1 slope_N=-0.01
+Psychrobacter: n_present=489 p_load=1 slope_load=-0.25 p_N=0.923 slope_N=-0.38
+Shewanella: n_present=505 p_load=1 slope_load=0.04 p_N=1 slope_N=0.07
+Brevundimonas: n_present=483 p_load=1 slope_load=-0.10 p_N=0.998 slope_N=-0.18
+Agrobacterium: n_present=353 p_load=0.999 slope_load=-0.27 p_N=0.865 slope_N=-0.38
+Leclercia: n_present=397 p_load=0.266 slope_load=-0.55 p_N=0.00749 slope_N=-0.78
+Renibacterium: n_present=205 p_load=0.273 slope_load=-0.59 p_N=0.116 slope_N=-0.80
+Cutibacterium: n_present=507 p_load=0.998 slope_load=-0.36 p_N=4.28e-05 slope_N=-0.70
+Staphylococcus: n_present=469 p_load=0.574 slope_load=-0.49 p_N=2.35e-12 slope_N=-0.81
+Corynebacterium: n_present=498 p_load=1 slope_load=-0.34 p_N=0.00115 slope_N=-0.60
+Micrococcus: n_present=389 p_load=0.984 slope_load=-0.40 p_N=7.87e-11 slope_N=-0.83
+Kocuria: n_present=336 p_load=0.672 slope_load=-0.48 p_N=1.77e-19 slope_N=-0.86
+Lawsonella: n_present=314 p_load=0.997 slope_load=-0.38 p_N=3.03e-12 slope_N=-0.80
+Dermacoccus: n_present=358 p_load=0.78 slope_load=-0.47 p_N=5.87e-16 slope_N=-0.88
+Anaerococcus: n_present=246 p_load=0.0924 slope_load=-0.56 p_N=6.17e-17 slope_N=-0.91
+Streptococcus: n_present=331 p_load=0.994 slope_load=-0.37 p_N=3.76e-10 slope_N=-0.84
+Neisseria: n_present=136 p_load=0.503 slope_load=-0.50 p_N=1.76e-15 slope_N=-0.98
+Rothia: n_present=215 p_load=0.995 slope_load=-0.35 p_N=7.5e-09 slope_N=-0.84
+Parvimonas: n_present=48 p_load=0.205 slope_load=-0.56 p_N=2.43e-08 slope_N=-0.96
+Lautropia: n_present=34 p_load=0.846 slope_load=-0.39 p_N=0.000182 slope_N=-0.92
+Gemella: n_present=268 p_load=0.989 slope_load=-0.41 p_N=9.78e-13 slope_N=-0.78
+Veillonella: n_present=323 p_load=0.994 slope_load=-0.40 p_N=0.00226 slope_N=-0.64
+Haemophilus: n_present=109 p_load=0.956 slope_load=-0.38 p_N=5.71e-07 slope_N=-0.89
+Actinomyces: n_present=141 p_load=1 slope_load=-0.23 p_N=3.42e-06 slope_N=-0.88
+Enterococcus: n_present=484 p_load=0.999 slope_load=-0.39 p_N=0.258 slope_N=-0.53
+Bacteroides: n_present=494 p_load=0.997 slope_load=-0.41 p_N=0.0822 slope_N=-0.55
+Phocaeicola: n_present=340 p_load=0.00186 slope_load=-0.62 p_N=2.03e-18 slope_N=-0.89
+Faecalibacterium: n_present=281 p_load=6.42e-06 slope_load=-0.78 p_N=6.15e-19 slope_N=-1.11
+Alistipes: n_present=450 p_load=0.567 slope_load=-0.49 p_N=1.5e-05 slope_N=-0.66
+Blautia: n_present=97 p_load=0.000158 slope_load=-0.81 p_N=5.02e-11 slope_N=-1.19
+Ruminococcus: n_present=364 p_load=0.0921 slope_load=-0.55 p_N=6.21e-12 slope_N=-0.77
+Bifidobacterium: n_present=432 p_load=0.421 slope_load=-0.51 p_N=4.73e-08 slope_N=-0.69
+Parabacteroides: n_present=445 p_load=0.983 slope_load=-0.44 p_N=8.02e-06 slope_N=-0.64
+Prevotella: n_present=473 p_load=1 slope_load=-0.37 p_N=0.0067 slope_N=-0.57
+Segatella: n_present=306 p_load=0.19 slope_load=-0.54 p_N=6.39e-18 slope_N=-0.85
+Akkermansia: n_present=340 p_load=0.998 slope_load=-0.38 p_N=0.0135 slope_N=-0.61
+Roseburia: n_present=350 p_load=0.0142 slope_load=-0.59 p_N=1.15e-09 slope_N=-0.77
+Agathobacter: n_present=127 p_load=1.42e-06 slope_load=-0.84 p_N=1.02e-15 slope_N=-1.08
+Lachnospira: n_present=225 p_load=0.000152 slope_load=-0.67 p_N=2.84e-13 slope_N=-0.88
+Coprococcus: n_present=98 p_load=1.29e-08 slope_load=-0.84 p_N=8e-24 slope_N=-1.09
+Simiaoa: n_present=37 p_load=3.76e-05 slope_load=-1.17 p_N=2.92e-08 slope_N=-1.18
+Escherichia: n_present=197 p_load=0.907 slope_load=-0.44 p_N=1.83e-07 slope_N=-0.78
+Klebsiella: n_present=103 p_load=0.974 slope_load=-0.33 p_N=0.00131 slope_N=-0.79
+Providencia: n_present=53 p_load=0.0622 slope_load=-0.64 p_N=8.83e-05 slope_N=-0.86
+Lactobacillus: n_present=410 p_load=0.857 slope_load=-0.47 p_N=3.02e-07 slope_N=-0.68
+Dialister: n_present=147 p_load=0.000206 slope_load=-0.70 p_N=7.58e-25 slope_N=-1.05
+Gardnerella: n_present=59 p_load=0.398 slope_load=-0.53 p_N=8.99e-05 slope_N=-0.95
+
+## set=native_ge5
+decontam frequency method, native libraries, threshold p < 0.1
+genera tested (present in >= 10 samples): 2162
+called contaminant with load proxy: 105; with N proxy: 1620
+Vibrio: n_present=459 p_load=1 slope_load=0.11 p_N=1 slope_N=0.06
+Endozoicomonas: n_present=478 p_load=0.999 slope_load=-0.24 p_N=0.947 slope_N=-0.33
+Arcobacteraceae: n_present=491 p_load=1 slope_load=-0.11 p_N=1 slope_N=-0.10
+Pseudoalteromonas: n_present=478 p_load=1 slope_load=-0.06 p_N=1 slope_N=-0.07
+Psychrobacter: n_present=421 p_load=0.99 slope_load=-0.35 p_N=0.0849 slope_N=-0.61
+Shewanella: n_present=473 p_load=1 slope_load=-0.01 p_N=1 slope_N=0.01
+Brevundimonas: n_present=337 p_load=0.996 slope_load=-0.24 p_N=0.812 slope_N=-0.37
+Agrobacterium: n_present=142 p_load=0.733 slope_load=-0.43 p_N=0.384 slope_N=-0.56
+Leclercia: n_present=275 p_load=0.33 slope_load=-0.53 p_N=0.000455 slope_N=-0.77
+Renibacterium: n_present=114 p_load=0.126 slope_load=-0.67 p_N=0.117 slope_N=-0.82
+Cutibacterium: n_present=473 p_load=0.997 slope_load=-0.37 p_N=1.8e-07 slope_N=-0.74
+Staphylococcus: n_present=310 p_load=0.571 slope_load=-0.49 p_N=4.29e-21 slope_N=-0.89
+Corynebacterium: n_present=371 p_load=1 slope_load=-0.36 p_N=1.82e-11 slope_N=-0.72
+Micrococcus: n_present=150 p_load=0.915 slope_load=-0.41 p_N=2.14e-13 slope_N=-0.97
+Kocuria: n_present=66 p_load=0.876 slope_load=-0.40 p_N=9.93e-10 slope_N=-1.10
+Lawsonella: n_present=82 p_load=0.996 slope_load=-0.25 p_N=2.02e-08 slope_N=-0.98
+Dermacoccus: n_present=83 p_load=0.792 slope_load=-0.42 p_N=3.52e-09 slope_N=-1.06
+Anaerococcus: n_present=66 p_load=0.0258 slope_load=-0.63 p_N=1.01e-16 slope_N=-0.98
+Streptococcus: n_present=102 p_load=1 slope_load=-0.16 p_N=0.00665 slope_N=-0.75
+Neisseria: n_present=26 p_load=0.968 slope_load=-0.35 p_N=0.0131 slope_N=-0.77
+Rothia: n_present=48 p_load=0.972 slope_load=-0.31 p_N=4.58e-05 slope_N=-0.88
+Gemella: n_present=48 p_load=1 slope_load=-0.14 p_N=0.041 slope_N=-0.64
+Veillonella: n_present=110 p_load=0.995 slope_load=-0.35 p_N=0.00293 slope_N=-0.68
+Haemophilus: n_present=21 p_load=0.99 slope_load=-0.24 p_N=0.356 slope_N=-0.56
+Actinomyces: n_present=25 p_load=0.945 slope_load=-0.21 p_N=0.0131 slope_N=-0.94
+Enterococcus: n_present=333 p_load=0.581 slope_load=-0.49 p_N=1.28e-07 slope_N=-0.75
+Bacteroides: n_present=423 p_load=0.957 slope_load=-0.45 p_N=6.79e-05 slope_N=-0.64
+Phocaeicola: n_present=104 p_load=4.36e-05 slope_load=-0.76 p_N=3.96e-20 slope_N=-1.05
+Faecalibacterium: n_present=72 p_load=0.000146 slope_load=-0.86 p_N=1.22e-12 slope_N=-1.15
+Alistipes: n_present=258 p_load=0.0189 slope_load=-0.57 p_N=3.2e-16 slope_N=-0.80
+Blautia: n_present=24 p_load=0.000545 slope_load=-0.80 p_N=9.91e-06 slope_N=-1.17
+Ruminococcus: n_present=114 p_load=0.00672 slope_load=-0.62 p_N=4.35e-18 slope_N=-0.91
+Bifidobacterium: n_present=204 p_load=0.0539 slope_load=-0.56 p_N=2.28e-14 slope_N=-0.81
+Parabacteroides: n_present=205 p_load=0.168 slope_load=-0.53 p_N=3.42e-17 slope_N=-0.80
+Prevotella: n_present=288 p_load=0.998 slope_load=-0.41 p_N=9.58e-11 slope_N=-0.69
+Segatella: n_present=81 p_load=0.00942 slope_load=-0.64 p_N=3.55e-17 slope_N=-0.95
+Akkermansia: n_present=120 p_load=0.935 slope_load=-0.41 p_N=0.00052 slope_N=-0.73
+Roseburia: n_present=126 p_load=0.0145 slope_load=-0.61 p_N=6.02e-11 slope_N=-0.80
+Agathobacter: n_present=26 p_load=7.12e-07 slope_load=-0.96 p_N=1.9e-09 slope_N=-1.08
+Lachnospira: n_present=42 p_load=0.0221 slope_load=-0.68 p_N=6.56e-06 slope_N=-1.03
+Coprococcus: n_present=12 p_load=0.00285 slope_load=-0.95 p_N=1.21e-05 slope_N=-1.03
+Escherichia: n_present=37 p_load=0.997 slope_load=-0.22 p_N=0.0833 slope_N=-0.71
+Klebsiella: n_present=14 p_load=0.807 slope_load=-0.37 p_N=0.756 slope_N=-0.35
+Providencia: n_present=15 p_load=0.0172 slope_load=-0.74 p_N=4.08e-05 slope_N=-1.06
+Lactobacillus: n_present=182 p_load=0.934 slope_load=-0.43 p_N=3.15e-10 slope_N=-0.79
+Dialister: n_present=19 p_load=0.000685 slope_load=-0.81 p_N=1.59e-08 slope_N=-0.95

@@ -1,0 +1,9 @@
+quantity	n_samples	n_taxa	median	p25	p75
+within-group CLR SD, healthy_foot_native	438	4	2.302	2.177	2.455
+within-group CLR SD, tumour_haemolymph_native	26	12	1.788	1.663	2.420
+within-group CLR SD, tumour_haemolymph_wga	35	6	2.575	2.418	2.819
+within-group CLR SD, healthy_mantle_native	17	25	2.196	1.454	2.666
+paired CLR difference SD, tiers12_n17	17	13	2.248	1.789	2.634
+paired CLR difference SD, all38	38	15	3.384	2.514	3.473
+paired CLR difference SD, tiers123_n22	22	15	2.892	2.112	3.113
+paired CLR difference SD, tier1_n9	9	13	2.254	2.029	2.702

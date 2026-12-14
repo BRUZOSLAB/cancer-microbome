@@ -1,0 +1,6 @@
+rule	target_name	N_target
+A_kraken2	P10_all563	295
+A_kraken2	P25_all563	669
+A_kraken2	rule_switch_1000	1000
+B_merged	P10_all563_merged	2072
+B_merged	rule_switch_1000	1000

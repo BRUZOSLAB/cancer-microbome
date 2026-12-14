@@ -1,0 +1,25 @@
+design	n	alpha	dist	mde_std	fold_at_measured_paired_sd	measured_paired_sd	fold_at_sd_1	fold_at_sd_2	power_at_fold_5.6_sd_2	fold_at_measured_within_sd	measured_within_sd
+paired sign-flip	9	0.05	normal	1.082	11.39	2.248	2.951	8.706	0.6098		
+paired sign-flip	9	0.05	empirical	1.031	10.16	2.248	2.805	7.866	0.6425		
+paired sign-flip	9	0.05/13	normal			2.248			0		
+paired sign-flip	9	0.05/13	empirical			2.248			0		
+paired sign-flip	17	0.05	normal	0.7344	5.212	2.248	2.084	4.344	0.9075		
+paired sign-flip	17	0.05	empirical	0.6914	4.732	2.248	1.997	3.986	0.9407		
+paired sign-flip	17	0.05/13	normal	1.074	11.19	2.248	2.928	8.571	0.5405		
+paired sign-flip	17	0.05/13	empirical	1.004	9.554	2.248	2.729	7.447	0.6255		
+paired sign-flip	22	0.05	normal	0.6211	4.04	2.248	1.861	3.463	0.9692		
+paired sign-flip	22	0.05	empirical	0.6094	3.935	2.248	1.839	3.383	0.9792		
+paired sign-flip	22	0.05/13	normal	0.8867	7.342	2.248	2.427	5.891	0.7625		
+paired sign-flip	22	0.05/13	empirical	0.8594	6.904	2.248	2.362	5.578	0.8045		
+paired sign-flip	38	0.05	normal	0.4688	2.869	2.248	1.598	2.554	0.999		
+paired sign-flip	38	0.05	empirical	0.4492	2.745	2.248	1.567	2.456	0.9995		
+paired sign-flip	38	0.05/13	normal	0.6523	4.335	2.248	1.92	3.687	0.979		
+paired sign-flip	38	0.05/13	empirical	0.6172	4.005	2.248	1.854	3.436	0.993		
+unpaired: 26 tumour haem native vs n_H healthy haem native	10	0.05	normal	1.074			2.928	8.571		6.827	1.788
+unpaired: 26 tumour haem native vs n_H healthy haem native	10	0.05/13	normal	1.492			4.447	19.77		14.42	1.788
+unpaired: 26 tumour haem native vs n_H healthy haem native	20	0.05	normal	0.8438			2.325	5.406		4.521	1.788
+unpaired: 26 tumour haem native vs n_H healthy haem native	20	0.05/13	normal	1.168			3.215	10.34		8.074	1.788
+unpaired: 26 tumour haem native vs n_H healthy haem native	30	0.05	normal	0.7617			2.142	4.588		3.905	1.788
+unpaired: 26 tumour haem native vs n_H healthy haem native	30	0.05/13	normal	1.043			2.838	8.052		6.456	1.788
+unpaired: 26 tumour haem native vs n_H healthy haem native	40	0.05	normal	0.707			2.028	4.113		3.541	1.788
+unpaired: 26 tumour haem native vs n_H healthy haem native	40	0.05/13	normal	0.9688			2.635	6.941		5.654	1.788

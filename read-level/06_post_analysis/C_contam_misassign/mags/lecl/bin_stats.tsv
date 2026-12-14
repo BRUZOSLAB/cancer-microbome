@@ -1,0 +1,2 @@
+group	contigs_total	asm_length	bin_contigs	bin_length	bin_n50	bin_max_contig	bin_gc	bin_median_depth	target_mates_input	target_mates_in_bin	share_target_mates_binned	target_mates_mapped
+lecl	5076	10631761	733	1552826	2224	26075	0.5511718634283558	5.261274158911954	49968	52971	0.9999433684448975	52974

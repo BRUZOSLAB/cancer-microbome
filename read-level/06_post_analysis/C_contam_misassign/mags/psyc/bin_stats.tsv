@@ -1,0 +1,2 @@
+group	contigs_total	asm_length	bin_contigs	bin_length	bin_n50	bin_max_contig	bin_gc	bin_median_depth	target_mates_input	target_mates_in_bin	share_target_mates_binned	target_mates_mapped
+psyc	4029	9721519	2475	4702798	1928	25347	0.43041015157359513	19.02475997978777	331910	478036	0.9333505150613466	512172

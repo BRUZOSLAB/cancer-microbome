@@ -1,0 +1,10 @@
+design	taxon_id	taxon_name	n_pairs	n_tumour_higher	mean_clr_diff	median_clr_diff	sd_clr_diff	p_permutation	p_wilcoxon	test_mode	permutations	p_floor	p_tier_stratified	tier1_n	tier1_mean_diff	tier1_n_tumour_higher	tier1_p_exact	tier2_n	tier2_mean_diff	tier2_n_tumour_higher	tier2_p_exact	tier3_n	tier3_mean_diff	tier3_n_tumour_higher	tier3_p_exact	tier4_n	tier4_mean_diff	tier4_n_tumour_higher	tier4_p_exact	q_bh	q_tier_stratified
+all38	1747	Cutibacterium acnes	38	20	0.126534	0.207823	2.46722	0.752816	0.796376	monte-carlo	200000	4.99998e-06	0.646992	9	0.531442	6	0.417969	8	0.517825	5	0.617188	5	-0.596046	2	0.625	16	-0.0710668	7	0.911591	0.752946	0.647312
+all38	29497	Vibrio splendidus	38	18	-0.126534	-0.207823	2.46722	0.752946	0.796376	monte-carlo	200000	4.99998e-06	0.647312	9	-0.531442	3	0.417969	8	-0.517825	3	0.617188	5	0.596046	3	0.625	16	0.0710668	9	0.911591	0.752946	0.647312
+tiers123_n22	1747	Cutibacterium acnes	22	13	0.703538	0.513947	1.9226	0.101194	0.155971	monte-carlo	200000	4.99998e-06	0.135259	9	0.166864	5		8	1.26342	5		5	0.773736	3						0.200016	0.405778
+tiers123_n22	2867010	Aliiroseovarius sp. M344	22	8	-0.86659	-0.720505	2.5882	0.133344	0.209928	monte-carlo	200000	4.99998e-06	0.338588	9	0.729156	5		8	-1.4912	2		5	-2.73956	1						0.200016	0.507882
+tiers123_n22	29497	Vibrio splendidus	22	11	0.163052	-0.0487506	3.38843	0.825131	0.848594	monte-carlo	200000	4.99998e-06	0.870276	9	-0.89602	3		8	0.227773	4		5	1.96583	4						0.825131	0.870276
+tiers12_n17	1747	Cutibacterium acnes	17	10	0.682892	0.468267	1.96106	0.173843	0.263321	exact	131072	7.62939e-06		9	0.166864	5		8	1.26342	5										0.52153	
+tiers12_n17	29497	Vibrio splendidus	17	7	-0.367176	-0.703811	2.9687	0.628662	0.328949	exact	131072	7.62939e-06		9	-0.89602	3		8	0.227773	4										0.63092	
+tiers12_n17	2867010	Aliiroseovarius sp. M344	17	7	-0.315715	-0.374005	2.37168	0.63092	0.781906	exact	131072	7.62939e-06		9	0.729156	5		8	-1.4912	2										0.63092	
+tier1_n9	1747	Cutibacterium acnes	9	0	0	0	0	1		degenerate	0	0.00195312		9	0	0														1	

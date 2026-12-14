@@ -1,0 +1,2 @@
+group	contigs_total	asm_length	bin_contigs	bin_length	bin_n50	bin_max_contig	bin_gc	bin_median_depth	target_mates_input	target_mates_in_bin	share_target_mates_binned	target_mates_mapped
+steno	4959	11733154	16	19660	1251	1613	0.6623092573753815	3.780880992545029	27512	480	0.9896907216494846	485

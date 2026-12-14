@@ -1,0 +1,21 @@
+method_rank	design	n_pairs	taxa_before	taxa_tested	n_q_lt_0.05	min_p	p_floor	n_q_strat_lt_0.05	spearman_prep_component_vs_tier4_pooled	spearman_disease_component_vs_tiers12	spearman_tier4_pooled_vs_tiers12	n_sign_follows_prep	n_same_sign_both_directions	n_prep_split_q_lt_0.05
+bracken_genus	all38	38	429	15	7	4.99998e-06	4.99998e-06	7						
+bracken_genus	tiers123_n22	22	295	15	7	2.99999e-05	4.99998e-06	8						
+bracken_genus	tiers12_n17	17	225	13	8	0.000183105	7.62939e-06							
+bracken_genus	tier1_n9	9	163	13	0	0.0117188	0.00195312							
+bracken_genus	tier4_diagnostic	16		15					-0.253571	0.721429	0.828571	10	5	7
+bracken_species	all38	38	1131	2	0	0.752816	4.99998e-06	0						
+bracken_species	tiers123_n22	22	696	3	0	0.101194	4.99998e-06	0						
+bracken_species	tiers12_n17	17	449	3	0	0.173843	7.62939e-06							
+bracken_species	tier1_n9	9	265	1	0	1	0.00195312							
+bracken_species	tier4_diagnostic	16		2					1	1	-1	2	0	0
+kaiju_phylum	all38	38	215	132	38	4.99998e-06	4.99998e-06	35						
+kaiju_phylum	tiers123_n22	22	213	127	10	0.000334998	4.99998e-06	9						
+kaiju_phylum	tiers12_n17	17	209	121	4	0.000274658	7.62939e-06							
+kaiju_phylum	tier1_n9	9	200	129	0	0.00390625	0.00195312							
+kaiju_phylum	tier4_diagnostic	16		132					-0.255754	0.715955	0.712715	69	63	1
+kaiju_species	all38	38	39064	2739	736	4.99998e-06	4.99998e-06	636						
+kaiju_species	tiers123_n22	22	34510	2558	214	4.99998e-06	4.99998e-06	145						
+kaiju_species	tiers12_n17	17	30789	2730	53	1.52588e-05	7.62939e-06							
+kaiju_species	tier1_n9	9	22332	2139	0	0.00390625	0.00195312							
+kaiju_species	tier4_diagnostic	16		2739					-0.175639	0.584283	0.652207	1599	1140	734

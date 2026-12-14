@@ -1,0 +1,133 @@
+taxon_id	taxon_name	n_tumourWGA_hostNative	n_tumourNative_hostWGA	mean_diff_tumourWGA_hostNative	mean_diff_tumourNative_hostWGA	tier4_pooled_mean_diff	balanced_disease_component	prep_component_WGA_minus_native	p_exact_prep_split	tiers12_mean_diff	tier3_mean_diff	verdict	q_prep_split	tier4_sign_agrees_tiers12
+976	Bacteria;Bacteroidota;	9	7	0.940496	-0.918135	0.127345	0.0111804	0.929316	0.0288462	0.196277	0.511943	sign follows prep (WGA side higher)	0.128412	True
+1090	Bacteria;Chlorobiota;	9	7	-0.186347	-1.79234	-0.888968	-0.989343	0.802995	0.0181818	-0.522523	-1.919	same sign in both prep directions (consistent with disease/tissue)	0.12	True
+1117	Bacteria;Cyanobacteriota;	9	7	0.762399	0.286836	0.55434	0.524618	0.237781	0.468706	0.482396	-2.66231	same sign in both prep directions (consistent with disease/tissue)	0.615651	True
+1224	Bacteria;Pseudomonadota;	9	7	2.49444	-0.458114	1.2027	1.01816	1.47628	0.0113636	0.0859349	-0.299597	sign follows prep (WGA side higher)	0.0929487	True
+1239	Bacteria;Bacillota;	9	7	0.735264	-0.270981	0.295032	0.232141	0.503122	0.205944	-0.530911	-0.223366	sign follows prep (WGA side higher)	0.36665	False
+1297	Bacteria;Deinococcota;	9	7	-0.801975	0.0425165	-0.43251	-0.379729	-0.422246	0.295542	0.0418077	-0.936209	sign follows prep (native side higher)	0.438332	False
+2763	Eukaryota;Rhodophyta;	9	7	-1.1231	0.569344	-0.382654	-0.276876	-0.84622	0.0711538	-0.151669	-0.68049	sign follows prep (native side higher)	0.208718	True
+2830	Eukaryota;Haptophyta;	9	7	-1.08285	0.678168	-0.312405	-0.202341	-0.880509	0.129545	0.13865	-2.07629	sign follows prep (native side higher)	0.282787	False
+2836	Eukaryota;Bacillariophyta;	9	7	1.6629	0.524357	1.16479	1.09363	0.569273	0.419056	0.526638	-2.58914	same sign in both prep directions (consistent with disease/tissue)	0.582267	True
+3041	Eukaryota;Chlorophyta;	9	7	-0.813826	0.750619	-0.129381	-0.0316032	-0.782223	0.0410839	0.234022	0.0973226	sign follows prep (native side higher)	0.154945	False
+4761	Eukaryota;Chytridiomycota;	9	7	-0.877609	1.03227	-0.0420389	0.0773282	-0.954937	0.0560315	0.174879	0.116411	sign follows prep (native side higher)	0.172004	False
+4762	Eukaryota;Oomycota;	9	7	-0.905759	0.00872368	-0.505673	-0.448518	-0.457241	0.28208	-0.340503	-0.879736	sign follows prep (native side higher)	0.438332	True
+4890	Eukaryota;Ascomycota;	9	7	0.620487	1.52731	1.01722	1.0739	-0.453411	0.206643	0.670866	0.978626	same sign in both prep directions (consistent with disease/tissue)	0.36665	True
+5204	Eukaryota;Basidiomycota;	9	7	0.353345	2.45177	1.27141	1.40256	-1.04921	0.0947552	0.848274	0.828928	same sign in both prep directions (consistent with disease/tissue)	0.230769	True
+5719	Eukaryota;Parabasalia;	9	7	0.0600054	2.28446	1.03321	1.17223	-1.11223	0.0343531	0.683503	1.59665	same sign in both prep directions (consistent with disease/tissue)	0.141707	True
+5752	Eukaryota;Heterolobosea;	9	7	-0.390997	1.80884	0.57143	0.70892	-1.09992	0.0839161	0.96714	-0.117745	sign follows prep (native side higher)	0.217678	True
+5794	Eukaryota;Apicomplexa;	9	7	-1.0813	0.474375	-0.400693	-0.303463	-0.777838	0.195542	0.0216418	-0.749988	sign follows prep (native side higher)	0.36665	False
+5878	Eukaryota;Ciliophora;	9	7	-1.63249	1.08273	-0.444584	-0.274882	-1.35761	0.0557692	0.171545	0.685424	sign follows prep (native side higher)	0.172004	False
+6029	Eukaryota;Microsporidia;	9	7	-0.208268	2.32829	0.901475	1.06001	-1.26828	0.0857517	0.0454489	0.341241	sign follows prep (native side higher)	0.217678	True
+10239	Viruses	9	7	7.59539	-5.64573	1.8024	0.97483	6.62056	8.74126e-05	0.919437	-1.70961	sign follows prep (WGA side higher)	0.0115385	True
+28889	Archaea;Thermoproteota;	9	7	-0.264016	-0.907185	-0.545402	-0.5856	0.321585	0.27229	0.454215	-0.00221734	same sign in both prep directions (consistent with disease/tissue)	0.43304	False
+28890	Archaea;Euryarchaeota;	9	7	-0.0645823	-1.29313	-0.602072	-0.678857	0.614274	0.0222902	-0.167059	-0.27967	same sign in both prep directions (consistent with disease/tissue)	0.127926	True
+29178	Eukaryota;Foraminifera;	9	7	-1.47394	1.82021	-0.0327531	0.173131	-1.64708	0.00743007	-1.06587	-0.863209	sign follows prep (native side higher)	0.0817308	True
+29547	Bacteria;Campylobacterota;	9	7	0.144141	-1.35155	-0.510225	-0.603706	0.747847	0.0941434	-0.485353	0.961079	sign follows prep (WGA side higher)	0.230769	True
+32066	Bacteria;Fusobacteriota;	9	7	-0.200997	-1.05888	-0.576321	-0.629938	0.428942	0.303671	-0.0588299	-0.538742	same sign in both prep directions (consistent with disease/tissue)	0.445385	True
+33682	Eukaryota;Euglenozoa;	9	7	0.230778	0.81042	0.484372	0.520599	-0.289821	0.544056	-0.27021	1.15471	same sign in both prep directions (consistent with disease/tissue)	0.693084	False
+40117	Bacteria;Nitrospirota;	9	7	-0.520191	-0.271904	-0.411565	-0.396047	-0.124143	0.725175	-0.343828	-0.0266305	same sign in both prep directions (consistent with disease/tissue)	0.797203	True
+57723	Bacteria;Acidobacteriota;	9	7	0.555735	0.243531	0.419146	0.399633	0.156102	0.673252	0.264081	0.482191	same sign in both prep directions (consistent with disease/tissue)	0.786453	True
+62680	Bacteria;Candidatus Marinimicrobia;	9	7	-0.790274	-0.831031	-0.808105	-0.810652	0.0203786	0.949126	-0.314046	-0.331897	same sign in both prep directions (consistent with disease/tissue)	0.959014	True
+65842	Bacteria;Fibrobacterota;	9	7	-0.960323	-2.18388	-1.49563	-1.5721	0.611779	0.0836538	-0.659986	0.0709867	same sign in both prep directions (consistent with disease/tissue)	0.217678	True
+67810	Bacteria;Candidatus Bipolaricaulota;	9	7	-0.19811	-1.31508	-0.686784	-0.756595	0.558485	0.166696	0.151614	-0.0545726	same sign in both prep directions (consistent with disease/tissue)	0.328416	False
+67812	Bacteria;Candidatus Omnitrophota;	9	7	-0.425734	-1.48581	-0.889516	-0.95577	0.530036	0.130682	-0.710116	-0.814522	same sign in both prep directions (consistent with disease/tissue)	0.282787	True
+67817	Bacteria;Candidatus Aminicenantes;	9	7	-0.244109	0.50083	0.0818022	0.128361	-0.372469	0.327273	0.152988	0.607006	sign follows prep (native side higher)	0.471572	True
+67818	Bacteria;Atribacterota;	9	7	-0.92357	-1.18642	-1.03857	-1.05499	0.131424	0.546066	-0.472231	-0.814065	same sign in both prep directions (consistent with disease/tissue)	0.693084	True
+67819	Bacteria;Armatimonadota;	9	7	-0.378436	0.0551943	-0.188723	-0.161621	-0.216815	0.426573	0.0239497	0.498925	sign follows prep (native side higher)	0.586538	False
+67820	Bacteria;Candidatus Microgenomates;	9	7	0.903882	1.40561	1.12339	1.15475	-0.250864	0.366608	0.237913	0.225981	same sign in both prep directions (consistent with disease/tissue)	0.514812	True
+74015	Bacteria;Candidatus Latescibacteria;	9	7	0.318253	0.584192	0.434601	0.451222	-0.13297	0.624913	0.559043	1.11355	same sign in both prep directions (consistent with disease/tissue)	0.746674	True
+74152	Bacteria;Elusimicrobiota;	9	7	-1.11742	-1.32462	-1.20807	-1.22102	0.103601	0.710664	-0.643673	0.194999	same sign in both prep directions (consistent with disease/tissue)	0.797203	True
+74201	Bacteria;Verrucomicrobiota;	9	7	2.82087	-1.49363	0.933279	0.663623	2.15725	0.00192308	0.51171	-1.06948	sign follows prep (WGA side higher)	0.0507692	True
+95818	Bacteria;Candidatus Saccharibacteria;	9	7	0.748728	0.811602	0.776236	0.780165	-0.031437	0.919668	0.378959	0.0108251	same sign in both prep directions (consistent with disease/tissue)	0.947317	True
+134625	Bacteria;Kiritimatiellota;	9	7	-0.356828	-0.917951	-0.602319	-0.63739	0.280562	0.100175	-0.112654	-0.555846	same sign in both prep directions (consistent with disease/tissue)	0.236032	True
+142182	Bacteria;Gemmatimonadota;	9	7	-0.902824	0.547048	-0.268505	-0.177888	-0.724936	0.0102273	0.298293	-0.232484	sign follows prep (native side higher)	0.0929487	False
+142187	Bacteria;Candidatus Hydrogenedentes;	9	7	-0.321262	0.104566	-0.134962	-0.108348	-0.212914	0.436713	-0.0704825	0.448055	sign follows prep (native side higher)	0.59429	True
+200295	Bacteria;Candidatus Sumerlaeota;	9	7	0.471161	1.57275	0.953105	1.02195	-0.550793	0.0748252	0.074226	0.814593	same sign in both prep directions (consistent with disease/tissue)	0.210147	True
+200783	Bacteria;Aquificota;	9	7	-0.868239	0.202738	-0.399686	-0.33275	-0.535489	0.138199	-0.631721	0.354281	sign follows prep (native side higher)	0.28956	True
+200795	Bacteria;Chloroflexota;	9	7	-0.211451	-0.233578	-0.221132	-0.222515	0.0110638	0.961713	0.228913	-0.869322	same sign in both prep directions (consistent with disease/tissue)	0.961713	False
+200918	Bacteria;Thermotogota;	9	7	-0.93918	-2.71721	-1.71707	-1.8282	0.889017	0.0361014	-1.09892	-0.283912	same sign in both prep directions (consistent with disease/tissue)	0.143552	True
+200930	Bacteria;Deferribacterota;	9	7	-0.944142	-1.1236	-1.02266	-1.03387	0.0897313	0.766259	-0.792554	-0.112242	same sign in both prep directions (consistent with disease/tissue)	0.826923	True
+200938	Bacteria;Chrysiogenota;	9	7	-0.0691882	-0.541416	-0.275788	-0.305302	0.236114	0.12264	0.0853044	0.156152	same sign in both prep directions (consistent with disease/tissue)	0.274381	False
+200940	Bacteria;Thermodesulfobacteriota;	9	7	0.0763255	-0.819279	-0.315502	-0.371477	0.447802	0.101923	-0.184775	-0.193739	sign follows prep (WGA side higher)	0.236032	True
+201174	Bacteria;Actinomycetota;	9	7	-0.380603	2.1906	0.744299	0.905	-1.2856	0.00148601	0.832923	1.14772	sign follows prep (native side higher)	0.0507692	True
+203682	Bacteria;Planctomycetota;	9	7	-0.301213	0.354744	-0.0142321	0.0267652	-0.327978	0.201136	0.304312	-0.0706558	sign follows prep (native side higher)	0.36665	False
+203691	Bacteria;Spirochaetota;	9	7	-0.791502	-3.67921	-2.05487	-2.23536	1.44385	0.00166084	-1.57912	-0.556022	same sign in both prep directions (consistent with disease/tissue)	0.0507692	True
+204428	Bacteria;Chlamydiota;	9	7	0.261066	-1.90264	-0.685554	-0.820785	1.08185	0.00375874	-0.959201	-0.283231	sign follows prep (WGA side higher)	0.0620192	True
+207245	Eukaryota;Fornicata;	9	7	0.748591	0.450305	0.618091	0.599448	0.149143	0.816346	0.0983819	0.61373	same sign in both prep directions (consistent with disease/tissue)	0.862062	True
+221216	Bacteria;Candidatus Parcubacteria;	9	7	0.098707	-0.527073	-0.175072	-0.214183	0.31289	0.29257	-0.439187	0.504579	sign follows prep (WGA side higher)	0.438332	True
+221235	Bacteria;Candidatus Absconditabacteria;	9	7	-0.758979	-0.721968	-0.742787	-0.740474	-0.0185059	0.951748	-0.122681	0.350509	same sign in both prep directions (consistent with disease/tissue)	0.959014	True
+256845	Bacteria;Lentisphaerota;	9	7	0.182746	-1.57892	-0.587983	-0.698087	0.880833	0.0126748	-0.208016	-0.306823	sign follows prep (WGA side higher)	0.0929487	True
+265317	Bacteria;Candidatus Poribacteria;	9	7	-0.456657	-0.169564	-0.331054	-0.31311	-0.143547	0.721766	0.0672552	0.0120513	same sign in both prep directions (consistent with disease/tissue)	0.797203	False
+363464	Bacteria;Candidatus Gracilibacteria;	9	7	-0.174068	-0.229542	-0.198338	-0.201805	0.0277367	0.925787	-0.157222	0.0621202	same sign in both prep directions (consistent with disease/tissue)	0.947317	True
+422282	Bacteria;candidate division WWE3;	9	7	0.817454	-0.38628	0.29082	0.215587	0.601867	0.0192308	0.398757	-0.262887	sign follows prep (WGA side higher)	0.120879	True
+451459	Eukaryota;Blastocladiomycota;	9	7	-0.341754	0.955319	0.225715	0.306782	-0.648537	0.210315	0.397489	-0.946534	sign follows prep (native side higher)	0.36665	True
+456828	Bacteria;Candidatus Cloacimonadota;	9	7	-0.689887	-1.02945	-0.838448	-0.85967	0.169783	0.586101	-0.498168	1.10473	same sign in both prep directions (consistent with disease/tissue)	0.723041	True
+508458	Bacteria;Synergistota;	9	7	0.0160557	-1.3173	-0.567289	-0.650624	0.666679	0.0435315	-0.616919	-0.758899	sign follows prep (WGA side higher)	0.155301	True
+544448	Bacteria;Mycoplasmatota;	9	7	-0.916397	-2.21768	-1.48571	-1.56704	0.650642	0.28951	-1.09709	-3.00033	same sign in both prep directions (consistent with disease/tissue)	0.438332	True
+555280	Eukaryota;Discosea;	9	7	-0.307011	1.15294	0.331716	0.422963	-0.729974	0.136276	0.27046	-0.50642	sign follows prep (native side higher)	0.28956	True
+640293	Bacteria;candidate division NC10;	9	7	-0.523699	0.93009	0.112333	0.203195	-0.726895	0.0109266	0.0992557	1.16957	sign follows prep (native side higher)	0.0929487	True
+651137	Archaea;Nitrososphaerota;	9	7	1.02202	-0.830078	0.211725	0.0959693	0.926047	0.0490385	-0.0800387	-0.537829	sign follows prep (WGA side higher)	0.15788	False
+743724	Archaea;Candidatus Aenigmarchaeota;	9	7	0.153211	1.34277	0.673643	0.74799	-0.594779	0.0465909	-0.00314705	1.77866	same sign in both prep directions (consistent with disease/tissue)	0.156923	False
+928852	Archaea;Candidatus Bathyarchaeota;	9	7	-0.298911	-0.0418358	-0.186441	-0.170373	-0.128538	0.653059	-0.0971164	0.719423	same sign in both prep directions (consistent with disease/tissue)	0.769677	True
+1031332	Eukaryota;Cryptomycota;	9	7	-0.368002	2.78078	1.00959	1.20639	-1.57439	0.0301573	0.174557	0.282901	sign follows prep (native side higher)	0.128412	True
+1052815	Bacteria;Candidatus Aerophobetes;	9	7	0.934804	-0.338229	0.377852	0.298287	0.636517	0.0269231	0.414042	0.00690048	sign follows prep (WGA side higher)	0.128412	True
+1134404	Bacteria;Ignavibacteriota;	9	7	-0.142096	-1.99846	-0.954255	-1.07028	0.928181	0.00428322	-0.31991	-0.999636	same sign in both prep directions (consistent with disease/tissue)	0.0628205	True
+1293497	Bacteria;Nitrospinota;	9	7	0.443498	-0.173566	0.173532	0.134966	0.308532	0.34021	-0.446554	0.745914	sign follows prep (WGA side higher)	0.482878	False
+1379697	Bacteria;candidate division Zixibacteria;	9	7	-0.845311	-0.969433	-0.899615	-0.907372	0.062061	0.830157	-0.191768	-0.163984	same sign in both prep directions (consistent with disease/tissue)	0.869689	True
+1618330	Bacteria;Candidatus Berkelbacteria;	9	7	0.510186	0.679964	0.584464	0.595075	-0.0848885	0.690822	0.578591	0.642793	same sign in both prep directions (consistent with disease/tissue)	0.792943	True
+1619053	Bacteria;Candidatus Peregrinibacteria;	9	7	0.0954994	-2.09711	-0.863767	-1.0008	1.0963	0.00629371	-1.01954	-0.73239	sign follows prep (WGA side higher)	0.0755245	True
+1655434	Archaea;Candidatus Lokiarchaeota;	9	7	-0.693166	-0.95723	-0.808694	-0.825198	0.132032	0.616171	-0.442807	-0.643278	same sign in both prep directions (consistent with disease/tissue)	0.746189	True
+1662329	Bacteria;Candidatus Kapabacteria;	9	7	-0.00759493	0.605915	0.260816	0.29916	-0.306755	0.255594	0.438849	0.632558	sign follows prep (native side higher)	0.416524	True
+1703755	Bacteria;candidate division WOR-3;	9	7	-0.136288	0.215528	0.0176312	0.0396197	-0.175908	0.559091	0.116423	0.861255	sign follows prep (native side higher)	0.702857	True
+1706441	Archaea;Candidatus Thorarchaeota;	9	7	1.08576	0.676765	0.906823	0.881261	0.204496	0.471066	0.797032	2.26638	same sign in both prep directions (consistent with disease/tissue)	0.615651	True
+1729712	Bacteria;Candidatus Fermentibacteria;	9	7	1.135	1.4212	1.26021	1.2781	-0.143097	0.725962	0.515751	2.05793	same sign in both prep directions (consistent with disease/tissue)	0.797203	True
+1752708	Bacteria;Candidatus Rokubacteria;	9	7	-0.998278	0.751204	-0.232879	-0.123537	-0.874741	0.00550699	0.324051	0.297514	sign follows prep (native side higher)	0.0726923	False
+1752716	Bacteria;Candidatus Dadabacteria;	9	7	-0.928986	-1.01551	-0.96684	-0.972248	0.0432613	0.846503	-0.331191	0.367798	same sign in both prep directions (consistent with disease/tissue)	0.87983	True
+1752719	Bacteria;Candidatus Levybacteria;	9	7	1.61595	0.197721	0.995475	0.906835	0.709114	0.0457168	0.345432	0.621378	same sign in both prep directions (consistent with disease/tissue)	0.156923	True
+1752720	Bacteria;Candidatus Gottesmanbacteria;	9	7	1.50096	0.690024	1.14618	1.09549	0.405468	0.229633	-0.0838721	0.719491	same sign in both prep directions (consistent with disease/tissue)	0.388609	False
+1752722	Bacteria;Candidatus Woesebacteria;	9	7	0.363268	0.101536	0.24876	0.232402	0.130866	0.681294	-0.0557725	0.143979	same sign in both prep directions (consistent with disease/tissue)	0.788866	False
+1752723	Bacteria;Candidatus Roizmanbacteria;	9	7	0.0827267	-0.185376	-0.0345681	-0.0513244	0.134051	0.709353	-0.14326	-2.13114	sign follows prep (WGA side higher)	0.797203	True
+1752724	Bacteria;Candidatus Pacebacteria;	9	7	1.81257	0.702549	1.32694	1.25756	0.555012	0.24222	0.738484	0.482221	same sign in both prep directions (consistent with disease/tissue)	0.399663	True
+1752727	Bacteria;Candidatus Campbellbacteria;	9	7	0.225924	2.21709	1.09706	1.22151	-0.995583	0.0236014	0.97932	2.00076	same sign in both prep directions (consistent with disease/tissue)	0.128412	True
+1752728	Bacteria;Candidatus Falkowbacteria;	9	7	-0.31413	-1.15433	-0.681716	-0.734228	0.420098	0.162675	-0.430319	-0.804369	same sign in both prep directions (consistent with disease/tissue)	0.328416	True
+1752729	Bacteria;Candidatus Nomurabacteria;	9	7	0.733518	-0.221747	0.315589	0.255885	0.477632	0.211101	0.769027	0.541535	sign follows prep (WGA side higher)	0.36665	True
+1752731	Bacteria;Candidatus Magasanikbacteria;	9	7	-0.547002	-1.15407	-0.812594	-0.850536	0.303534	0.464336	-0.909146	-0.231898	same sign in both prep directions (consistent with disease/tissue)	0.615651	True
+1752732	Bacteria;Candidatus Uhrbacteria;	9	7	0.419966	-0.495051	0.019646	-0.0375426	0.457509	0.265909	-0.084366	-0.893562	sign follows prep (WGA side higher)	0.428049	False
+1752733	Bacteria;Candidatus Yanofskybacteria;	9	7	0.532082	-0.548097	0.0595035	-0.00800765	0.540089	0.076486	0.618882	0.0244861	sign follows prep (WGA side higher)	0.210337	True
+1752734	Bacteria;Candidatus Kaiserbacteria;	9	7	1.22061	0.880264	1.07171	1.05044	0.170173	0.578584	1.03812	1.30536	same sign in both prep directions (consistent with disease/tissue)	0.720501	True
+1752735	Bacteria;Candidatus Wolfebacteria;	9	7	0.812141	0.255354	0.568547	0.533748	0.278393	0.289248	0.365408	0.347521	same sign in both prep directions (consistent with disease/tissue)	0.438332	True
+1752737	Bacteria;Candidatus Moranbacteria;	9	7	0.425066	-1.07568	-0.231511	-0.325307	0.750373	0.0138112	-0.458036	-0.464801	sign follows prep (WGA side higher)	0.0959514	True
+1752738	Bacteria;Candidatus Giovannonibacteria;	9	7	-0.0760909	1.96753	0.817992	0.945718	-1.02181	0.00935315	0.0048443	0.0259953	sign follows prep (native side higher)	0.0929487	True
+1798710	Bacteria;Candidatus Melainabacteria;	9	7	-0.0494971	-0.557898	-0.271923	-0.303698	0.2542	0.445542	0.0782101	-0.687462	same sign in both prep directions (consistent with disease/tissue)	0.600118	False
+1801616	Archaea;Candidatus Woesearchaeota;	9	7	0.38176	-0.0533911	0.191382	0.164185	0.217576	0.627885	-0.456148	-0.513229	sign follows prep (WGA side higher)	0.746674	False
+1802339	Bacteria;Candidatus Tectomicrobia;	9	7	-0.630042	0.836585	0.0116071	0.103271	-0.733313	0.0575175	-0.464286	1.1502	sign follows prep (native side higher)	0.172552	False
+1817797	Bacteria;Candidatus Coatesbacteria;	9	7	-0.918982	0.0508592	-0.494677	-0.434062	-0.484921	0.165822	-0.32856	0.248999	sign follows prep (native side higher)	0.328416	True
+1817799	Bacteria;Candidatus Doudnabacteria;	9	7	-0.445387	0.373055	-0.0873185	-0.0361659	-0.409221	0.234003	-0.197608	-0.500816	sign follows prep (native side higher)	0.390993	True
+1817801	Bacteria;Candidatus Eisenbacteria;	9	7	-0.305756	0.619151	0.0988907	0.156697	-0.462453	0.0428322	0.515771	0.849304	sign follows prep (native side higher)	0.155301	True
+1817808	Bacteria;Candidatus Margulisbacteria;	9	7	-1.91939	-1.10943	-1.56503	-1.51441	-0.404985	0.181469	-1.18878	-1.61677	same sign in both prep directions (consistent with disease/tissue)	0.352262	True
+1817810	Bacteria;Candidatus Riflebacteria;	9	7	-0.0327094	0.865561	0.360284	0.416426	-0.449135	0.0844406	0.123611	1.27803	sign follows prep (native side higher)	0.217678	True
+1817811	Bacteria;Candidatus Schekmanbacteria;	9	7	-0.139203	0.915407	0.322189	0.388102	-0.527305	0.0254371	0.0444785	0.893989	sign follows prep (native side higher)	0.128412	True
+1817903	Bacteria;Candidatus Buchananbacteria;	9	7	0.427287	-0.977237	-0.187192	-0.274975	0.702262	0.0961538	-0.0981097	0.379124	sign follows prep (WGA side higher)	0.230769	True
+1817907	Bacteria;Candidatus Kerfeldbacteria;	9	7	0.326693	1.14727	0.685695	0.736981	-0.410288	0.198601	-0.258647	0.553121	same sign in both prep directions (consistent with disease/tissue)	0.36665	False
+1817908	Bacteria;Candidatus Komeilibacteria;	9	7	0.370968	0.152866	0.275548	0.261917	0.109051	0.770542	0.0990451	0.375685	same sign in both prep directions (consistent with disease/tissue)	0.826923	True
+1817911	Bacteria;Candidatus Nealsonbacteria;	9	7	-0.581027	0.902709	0.0681078	0.160841	-0.741868	0.0475524	-0.431952	-0.15279	sign follows prep (native side higher)	0.156923	False
+1817917	Bacteria;Candidatus Sungbacteria;	9	7	-0.607723	2.02182	0.5427	0.707047	-1.31477	0.00375874	0.253194	0.364732	sign follows prep (native side higher)	0.0620192	True
+1817919	Bacteria;Candidatus Taylorbacteria;	9	7	1.26093	1.60167	1.41	1.4313	-0.170371	0.596941	0.812523	0.850784	same sign in both prep directions (consistent with disease/tissue)	0.729594	True
+1817925	Bacteria;Candidatus Zambryskibacteria;	9	7	-0.323503	-0.737902	-0.504803	-0.530703	0.2072	0.496066	-0.541979	-0.951634	same sign in both prep directions (consistent with disease/tissue)	0.641968	True
+1853220	Bacteria;Rhodothermota;	9	7	-0.321929	0.409486	-0.00193502	0.0437784	-0.365708	0.219056	-0.22308	-0.883185	sign follows prep (native side higher)	0.375524	True
+1913637	Eukaryota;Mucoromycota;	9	7	-0.961901	0.0863244	-0.503303	-0.437788	-0.524113	0.186364	-0.120777	-0.0146358	sign follows prep (native side higher)	0.356522	True
+1913638	Eukaryota;Zoopagomycota;	9	7	-1.06084	-0.0842776	-0.633596	-0.572561	-0.488283	0.290559	-0.178412	-0.562796	same sign in both prep directions (consistent with disease/tissue)	0.438332	True
+1930617	Bacteria;Calditrichota;	9	7	-0.641776	-0.49023	-0.575475	-0.566003	-0.0757734	0.778147	-0.0202831	0.93758	same sign in both prep directions (consistent with disease/tissue)	0.82835	True
+1936272	Archaea;Candidatus Heimdallarchaeota;	9	7	0.57971	-0.77287	-0.0120435	-0.0965798	0.67629	0.0204545	0.737882	-0.673999	sign follows prep (WGA side higher)	0.122727	False
+1936987	Bacteria;Balneolota;	9	7	-0.257167	-1.75023	-0.910381	-1.0037	0.74653	0.0369755	-0.143995	-1.22905	same sign in both prep directions (consistent with disease/tissue)	0.143552	True
+2283796	Archaea;Candidatus Thermoplasmatota;	9	7	0.94508	-0.904196	0.136022	0.0204425	0.924638	0.0277098	-0.388197	-0.738031	sign follows prep (WGA side higher)	0.128412	False
+2497438	Eukaryota;Perkinsozoa;	9	7	-0.817791	1.73635	0.299644	0.459277	-1.27707	0.0733392	0.456838	0.555052	sign follows prep (native side higher)	0.210147	True
+2528254	Bacteria;Candidatus Binatota;	9	7	1.02803	2.8206	1.81228	1.92431	-0.896287	0.0300699	1.0124	1.27874	same sign in both prep directions (consistent with disease/tissue)	0.128412	True
+2582935	Archaea;Candidatus Altiarchaeota;	9	7	0.0563625	-0.209931	-0.0601411	-0.0767845	0.133147	0.730769	0.299675	0.0747644	sign follows prep (WGA side higher)	0.797203	False
+2604748	Eukaryota;Endomyxa;	9	7	0.460638	2.55411	1.37653	1.50737	-1.04674	0.104545	0.702385	-0.0684043	same sign in both prep directions (consistent with disease/tissue)	0.237931	True
+2605435	Eukaryota;Evosea;	9	7	-0.756826	0.227719	-0.326087	-0.264553	-0.492273	0.328671	-0.214583	-0.468325	sign follows prep (native side higher)	0.471572	True
+2662611	Eukaryota;Preaxostyla;	9	7	-0.829553	1.48438	0.182793	0.327413	-1.15697	0.0246503	0.0902852	0.275458	sign follows prep (native side higher)	0.128412	True
+2798537	Bacteria;Candidatus Blackallbacteria;	9	7	0.602349	-0.580835	0.0847057	0.0107566	0.591592	0.15979	-0.242669	1.25636	sign follows prep (WGA side higher)	0.328416	False
+2818505	Bacteria;Myxococcota;	9	7	-1.29726	0.957939	-0.310608	-0.169658	-1.1276	0.00236014	0.262024	-0.16155	sign follows prep (native side higher)	0.0519231	False
+3018035	Bacteria;Bdellovibrionota;	9	7	0.622296	-1.19704	-0.173662	-0.28737	0.909667	0.00157343	0.164451	-0.247345	sign follows prep (WGA side higher)	0.0507692	False
+3027942	Bacteria;Thermomicrobiota;	9	7	-0.630856	0.789016	-0.00966208	0.07908	-0.709936	0.0124126	-0.0696729	0.241186	sign follows prep (native side higher)	0.0929487	True

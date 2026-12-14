@@ -1,0 +1,629 @@
+rank	taxid	name	phylum	cpr_patescibacteria	n_units	n_units_atlas_samples	n_atlas_kaiju_only_detections	escaped_rate_per_million	frags_called	sim_called	median_reads	median_obs_over_floor	share_units_at_or_below_floor	share_units_within_10x	median_obs_over_floor_v12escape	median_obs_over_floor_maxset	flag_if_maxset_floor	already_atlas_kaiju_noise	calibration_flag
+genus	1301	Streptococcus	Bacillota	False	254	245	0	4.677e+04	17	1397	2587	0.05001	1	1	0.01727	0.05001	kaiju_floor	True	kaiju_floor
+genus	662	Vibrio	Pseudomonadota	False	50	44	0	1563	14	34	99	0.07182	1	1	0.01684	0.07182	kaiju_floor	True	kaiju_floor
+genus	866673	Marinifilum	Bacteroidota	False	65	63	0	1730	0	29	534	0.1347	1	1	0.09139	0.1347	kaiju_floor	True	kaiju_floor
+genus	1970195	Ancylomarina	Bacteroidota	False	30	27	0	887.3	0	15	458.5	0.2045	0.8	1	0.1701	0.2045	kaiju_floor	True	kaiju_floor
+genus	286	Pseudomonas	Pseudomonadota	False	4	3	0	82.73	9	10	11	0.3318	0.75	0.75	0.07428	0.3318	kaiju_floor	True	kaiju_floor
+genus	469	Acinetobacter	Pseudomonadota	False	3	1	0	53.18	11	29	13	0.5013	0.6667	0.6667	0.1259	0.5013	kaiju_floor	True	kaiju_floor
+genus	283	Comamonas	Pseudomonadota	False	1	1	0	67.27	3	0	16	0.5236	1	1	0.1197	0.5236	kaiju_floor	True	kaiju_floor
+genus	547	Enterobacter	Pseudomonadota	False	3	2	0	241.4	13	12	3611	1.385	0	1	4.879	1.385	kaiju_floor_10x	True	kaiju_floor_10x
+genus	561	Escherichia	Pseudomonadota	False	7	3	0	115	9	16	692	2.392	0.4286	0.8571	1.327	2.392	kaiju_floor_10x	True	kaiju_floor_10x
+genus	29521	Brachyspira	Spirochaetota	False	5	5	0	6.818	19	34	11	2.613	0	1	0.5442	1.048	kaiju_floor_10x	True	kaiju_floor_10x
+genus	33882	Microbacterium	Actinomycetota	False	1	1	0	22.27	0	1	56	5.223	0	1	1.288	5.223	kaiju_floor_10x	True	kaiju_floor_10x
+genus	32008	Burkholderia	Pseudomonadota	False	6	5	0	4.545	4	10	21.5	9.231	0	0.5	2.163	8.391	kaiju_floor_10x	True	kaiju_floor_10x
+genus	2795605	Aureliella	Planctomycetota	False	1	0	0	0	0	0	11	9.8	0	1	2.462	9.8	kaiju_floor_10x	False	kaiju_unseen_in_control
+genus	82373	Anaerovibrio	Bacillota	False	1	1	0	0	0	1	12	11.56	0	0	2.468	11.56		True	kaiju_above_floor
+genus	132605	Limnothrix	Cyanobacteriota	False	1	0	0	0	1	0	12	12.02	0	0	2.827	12.02		False	kaiju_above_floor
+genus	1883	Streptomyces	Actinomycetota	False	7	7	0	2.727	7	5	21	12.11	0	0.2857	2.768	9.436	kaiju_floor_10x	True	kaiju_above_floor
+genus	657	Photobacterium	Pseudomonadota	False	6	3	0	63.18	0	2	4637	12.66	0	0.3333	33.67	12.66		True	kaiju_above_floor
+genus	170610	Halomicronema	Cyanobacteriota	False	1	0	0	0	0	0	15	13.36	0	0	3.357	13.36		False	kaiju_unseen_in_control
+genus	1382832	Telmatocola	Planctomycetota	False	1	1	1	0	1	0	11	13.4	0	0	2.656	13.4		False	kaiju_above_floor
+genus	2370	Xylella	Pseudomonadota	False	1	1	0	1.818	2	11	16	13.76	0	0	2.847	4.549	kaiju_floor_10x	True	kaiju_above_floor
+genus	1847	Pseudonocardia	Actinomycetota	False	1	1	1	0	1	1	17	14.06	0	0	3.297	14.06		False	kaiju_above_floor
+genus	363408	Nonlabens	Bacteroidota	False	4	3	3	0	1	4	18.5	15.79	0	0.25	3.277	10.77		False	kaiju_above_floor
+genus	570	Klebsiella	Pseudomonadota	False	8	4	0	14.55	12	27	267.5	16.78	0	0.25	6.018	16.78		True	kaiju_above_floor
+genus	80865	Delftia	Pseudomonadota	False	1	1	1	0	0	0	16	18.02	0	0	3.763	18.02		False	kaiju_unseen_in_control
+genus	1263	Ruminococcus	Bacillota	False	4	2	2	0	1	0	16	18.15	0	0	4.304	18.15		False	kaiju_above_floor
+genus	2053	Gordonia	Actinomycetota	False	1	1	1	0	1	2	16	19	0	0	3.958	19		False	kaiju_above_floor
+genus	89966	Hymenobacter	Bacteroidota	False	1	1	1	0	0	0	23	19.03	0	0	4.461	19.03		False	kaiju_unseen_in_control
+genus	3240234	Paractinoplanes	Actinomycetota	False	1	1	1	0	0	1	16	19.49	0	0	3.863	19.49		False	kaiju_above_floor
+genus	171	Leptospira	Spirochaetota	False	1	0	0	0	2	1	62	21.25	0	0	5.194	21.25		False	kaiju_above_floor
+genus	196079	Oceanobacter	Pseudomonadota	False	2	2	2	0	0	0	14.5	22.43	0	0	4.333	22.43		False	kaiju_unseen_in_control
+genus	1279	Staphylococcus	Bacillota	False	2	1	0	5	5	13	96.5	22.48	0	0.5	5.809	17.29		True	kaiju_above_floor
+genus	93681	Roseateles	Pseudomonadota	False	4	4	4	0	0	0	20	23.39	0	0.25	5.077	23.39		False	kaiju_unseen_in_control
+genus	239759	Alistipes	Bacteroidota	False	1	1	1	0	0	0	12	23.7	0	0	5.541	23.7		False	kaiju_unseen_in_control
+genus	227979	Jeotgalicoccus	Bacillota	False	1	1	1	0	0	0	13	23.71	0	0	5.563	23.71		False	kaiju_unseen_in_control
+genus	2767887	Ligilactobacillus	Bacillota	False	1	1	0	1.364	0	5	26	24.55	0	0	5.143	13.39		True	kaiju_above_floor
+genus	57494	Nesterenkonia	Actinomycetota	False	1	1	1	0	0	0	26	25.24	0	0	4.95	25.24		False	kaiju_unseen_in_control
+genus	33073	Zymobacter	Pseudomonadota	False	1	1	1	0	0	0	27	25.34	0	0	6.044	25.34		False	kaiju_unseen_in_control
+genus	311207	Gaetbulibacter	Bacteroidota	False	3	2	2	0	0	0	19	26.79	0	0	5.734	26.79		False	kaiju_unseen_in_control
+genus	165696	Novosphingobium	Pseudomonadota	False	3	3	3	0	2	1	25	28.67	0	0	5.932	28.67		False	kaiju_above_floor
+genus	2885743	Candidatus Anstonella	Microcaldota	False	1	0	0	0	0	0	14	29.44	0	0	6.878	29.44		False	kaiju_unseen_in_control
+genus	762641	Muriicola	Bacteroidota	False	1	0	0	0	0	0	14	29.44	0	0	6.878	29.44		False	kaiju_unseen_in_control
+genus	838	Prevotella	Bacteroidota	False	4	4	4	0	0	0	26	30.16	0	0	6.952	30.16		False	kaiju_unseen_in_control
+genus	1217416	Halioglobus	Pseudomonadota	False	2	2	2	0	0	0	26.5	30.98	0	0	6.594	30.98		False	kaiju_unseen_in_control
+genus	75	Caulobacter	Pseudomonadota	False	4	4	4	0	1	2	30.5	31.71	0	0	6.613	31.71		False	kaiju_above_floor
+genus	194	Campylobacter	Campylobacterota	False	1	1	1	0.9091	234	371	20	34.4	0	0	7.118	0.1686	kaiju_floor	False	kaiju_above_floor
+genus	136099	Knoellia	Actinomycetota	False	1	1	1	0	0	0	43	35.57	0	0	8.34	35.57		False	kaiju_unseen_in_control
+genus	444459	Flagellimonas	Bacteroidota	False	1	0	0	0	0	0	17	37.07	0	0	9.464	37.07		False	kaiju_unseen_in_control
+genus	209	Helicobacter	Campylobacterota	False	3	2	2	0.9091	3	1	22	37.84	0	0	7.83	22.94		False	kaiju_above_floor
+genus	551	Erwinia	Pseudomonadota	False	1	0	0	0	0	0	52	38.13	0	0	9.26	38.13		False	kaiju_unseen_in_control
+genus	2071	Saccharothrix	Actinomycetota	False	1	1	0	0	0	4	21	38.25	0	0	8.349	26.08		True	kaiju_above_floor
+genus	41275	Brevundimonas	Pseudomonadota	False	2	1	1	0	0	0	45	38.44	0	0	7.842	38.44		False	kaiju_unseen_in_control
+genus	2706948	Aureibaculum	Bacteroidota	False	3	3	3	0	0	0	26	38.7	0	0	8.282	38.7		False	kaiju_unseen_in_control
+genus	998014	Cocleimonas	Pseudomonadota	False	1	1	1	0	0	0	36	41.78	0	0	9.252	41.78		False	kaiju_unseen_in_control
+genus	106589	Cupriavidus	Pseudomonadota	False	2	1	1	0	0	0	27	47.65	0	0	9.314	47.65		False	kaiju_unseen_in_control
+genus	2004797	Luteitalea	Acidobacteriota	False	2	2	2	0	0	0	37.5	50.87	0	0	12.45	50.87		False	kaiju_unseen_in_control
+genus	724	Haemophilus	Pseudomonadota	False	2	0	0	0.9091	2	6	33.5	51.45	0	0	13.65	15.59		True	kaiju_above_floor
+genus	44249	Paenibacillus	Bacillota	False	9	7	7	0	8	13	39	52.83	0	0	11.53	11.08		False	kaiju_above_floor
+genus	2752546	Denitrobaculum	Pseudomonadota	False	2	2	2	0	2	0	70	52.93	0	0	13.49	52.93		False	kaiju_above_floor
+genus	214906	Histophilus	Pseudomonadota	False	2	2	2	0	0	0	47	52.93	0	0	11.01	52.93		False	kaiju_unseen_in_control
+genus	1769735	Mongoliibacter	Bacteroidota	False	1	1	1	0	0	0	55	53.88	0	0	10.91	53.88		False	kaiju_unseen_in_control
+genus	446680	Eudoraea	Bacteroidota	False	1	0	0	0	0	0	23	54.64	0	0	14.33	54.64		False	kaiju_unseen_in_control
+genus	2823232	Allosphingosinicella	Pseudomonadota	False	1	1	1	0	0	0	82	57.91	0	0	53.97	57.91		False	kaiju_unseen_in_control
+genus	863253	Marinicella	Pseudomonadota	False	5	3	3	0	0	0	75	59.39	0	0	16.07	59.39		False	kaiju_unseen_in_control
+genus	34093	Simkania	Chlamydiota	False	1	1	1	0	0	0	37	59.97	0	0	12.55	59.97		False	kaiju_unseen_in_control
+genus	1645	Renibacterium	Actinomycetota	False	1	1	1	0	0	0	60	60.9	0	0	14.13	60.9		False	kaiju_unseen_in_control
+genus	1485594	Methyloligella	Pseudomonadota	False	5	1	1	0	0	0	99	60.97	0	0	25.22	60.97		False	kaiju_unseen_in_control
+genus	2995234	Mycoplasmoides	Mycoplasmatota	False	1	0	0	0	0	0	1538	65.66	0	0	264.9	65.66		False	kaiju_unseen_in_control
+genus	252356	Maribacter	Bacteroidota	False	16	8	8	0	0	0	47.5	68.19	0	0	16.63	68.19		False	kaiju_unseen_in_control
+genus	1485	Clostridium	Bacillota	False	56	48	48	0	12	17	54.5	68.87	0	0	15.5	11.05		False	kaiju_above_floor
+genus	1658781	Aliiroseovarius	Pseudomonadota	False	11	8	8	0	0	1	40	69.68	0	0	15.85	69.68		False	kaiju_above_floor
+genus	2056696	Cysteiniphilum	Pseudomonadota	False	28	26	26	0	0	0	90	75.16	0	0	17.16	75.16		False	kaiju_unseen_in_control
+genus	1854	Frankia	Actinomycetota	False	1	0	0	0	0	0	91	76.07	0	0	19.95	76.07		False	kaiju_unseen_in_control
+genus	1988	Actinomadura	Actinomycetota	False	1	0	0	0	1	1	94	78.58	0	0	20.61	78.58		True	kaiju_above_floor
+genus	149698	Massilia	Pseudomonadota	False	4	2	2	0	2	0	72.5	80.33	0	0	15.22	80.33		False	kaiju_above_floor
+genus	1186	Calothrix	Cyanobacteriota	False	1	1	0	10.45	1	0	699	82.47	0	0	17.51	82.47		True	kaiju_above_floor
+genus	1716	Corynebacterium	Actinomycetota	False	1	0	0	0	0	0	99	82.75	0	0	21.71	82.75		False	kaiju_unseen_in_control
+genus	2603321	Candidatus Deianiraea	Pseudomonadota	False	1	1	1	0	1	0	91	83.97	0	0	23.02	83.97		False	kaiju_above_floor
+genus	60136	Sulfitobacter	Pseudomonadota	False	41	27	27	0	2	6	95	85.3	0	0.02439	19.31	38.77		False	kaiju_above_floor
+genus	1780190	Izhakiella	Pseudomonadota	False	1	0	0	0	0	0	119	87.26	0	0	21.19	87.26		False	kaiju_unseen_in_control
+genus	213485	Micavibrio	Bdellovibrionota	False	2	2	2	0	1	1	125	88.6	0	0	24.03	88.6		False	kaiju_above_floor
+genus	374	Bradyrhizobium	Pseudomonadota	False	5	3	3	0	3	3	68	88.88	0	0	18.53	80.8		False	kaiju_above_floor
+genus	265570	Sulfurovum	Campylobacterota	False	4	4	4	0	0	0	81.5	91.64	0	0	22.69	91.64		False	kaiju_unseen_in_control
+genus	57488	Thiorhodococcus	Pseudomonadota	False	1	1	1	0	0	0	100	93.22	0	0	18.8	93.22		False	kaiju_unseen_in_control
+genus	3115661	Candidatus Haliotispira	Spirochaetota	False	7	6	6	0	0	0	104	95.79	0	0	23.76	95.79		False	kaiju_unseen_in_control
+genus	53246	Pseudoalteromonas	Pseudomonadota	False	15	10	10	0	4	4	209	96.1	0	0	19.38	65.52		False	kaiju_above_floor
+genus	642	Aeromonas	Pseudomonadota	False	4	3	3	0.9091	1	5	119	98.32	0	0	34.58	35.75		False	kaiju_above_floor
+genus	132607	Planktothricoides	Cyanobacteriota	False	5	1	1	0	0	0	154	98.87	0	0	26.43	98.87		False	kaiju_unseen_in_control
+genus	198251	Candidatus Pelagibacter	Pseudomonadota	False	2	0	0	0	1	0	72	101.4	0	0	38.53	101.4		False	kaiju_above_floor
+genus	1870884	Clostridioides	Bacillota	False	9	8	0	0.4545	2	0	35	101.5	0	0	22.73	46.14		True	kaiju_above_floor
+genus	335927	Thalassovita	Pseudomonadota	False	1	1	1	0	0	0	119	104.6	0	0	23.87	104.6		False	kaiju_unseen_in_control
+genus	290174	Aquimarina	Bacteroidota	False	17	9	9	0	1	0	181	107	0	0	30.86	107		False	kaiju_above_floor
+genus	52959	Polaribacter	Bacteroidota	False	55	39	39	0	0	0	124	108.1	0	0.03636	26.96	108.1		False	kaiju_unseen_in_control
+genus	1154	Spirulina	Cyanobacteriota	False	5	1	1	0	0	0	284	111.9	0	0	24.54	111.9		False	kaiju_unseen_in_control
+genus	2024958	Alkalispirochaeta	Spirochaetota	False	7	5	5	0.9091	0	2	113	113.5	0	0	28.16	103.2		False	kaiju_above_floor
+genus	43668	Brachybacterium	Actinomycetota	False	1	0	0	0	0	0	144	114.1	0	0	23.16	114.1		False	kaiju_unseen_in_control
+genus	59732	Chryseobacterium	Bacteroidota	False	11	11	11	0	0	2	155	114.4	0	0	31.49	114.4		False	kaiju_above_floor
+genus	74032	Antarctobacter	Pseudomonadota	False	1	1	1	0	0	0	116	119	0	0	28.72	119		False	kaiju_unseen_in_control
+genus	943	Ehrlichia	Pseudomonadota	False	1	0	0	0	0	0	432	119.1	0	0	101.7	119.1		False	kaiju_unseen_in_control
+genus	643951	Pelagibius	Pseudomonadota	False	1	1	1	0	0	0	132	123.5	0	0	29.34	123.5		False	kaiju_unseen_in_control
+genus	2036025	Pontibacterium	Pseudomonadota	False	1	1	1	0	0	0	123	126.2	0	0	30.45	126.2		False	kaiju_unseen_in_control
+genus	2299	Desulfosarcina	Thermodesulfobacteriota	False	4	4	4	0	0	0	125	126.6	0	0	26.87	126.6		False	kaiju_unseen_in_control
+genus	3149250	Schauerella	Pseudomonadota	False	2	1	1	0	0	0	363.5	127.8	0	0	50.74	127.8		False	kaiju_unseen_in_control
+genus	449810	Lutimonas	Bacteroidota	False	2	1	1	0	0	0	82.5	128.4	0	0	32.3	128.4		False	kaiju_unseen_in_control
+genus	181086	Prymnesiovirus	Nucleocytoviricota	False	1	0	0	0	0	0	2378	128.5	0	0	2315	128.5		False	kaiju_unseen_in_control
+genus	286104	Winogradskyella	Bacteroidota	False	11	5	5	0	1	2	81	130.3	0	0	30.09	130.3		False	kaiju_above_floor
+genus	13687	Sphingomonas	Pseudomonadota	False	11	8	8	0	3	2	134	131.4	0	0	26.5	119.5		False	kaiju_above_floor
+genus	207599	Solirubrobacter	Actinomycetota	False	2	1	1	0	0	1	137.5	134.5	0	0	34.6	134.5		False	kaiju_above_floor
+genus	1931200	Marinibacterium	Pseudomonadota	False	1	1	1	0	0	0	135	138.5	0	0	33.42	138.5		False	kaiju_unseen_in_control
+genus	305899	Endozoicomonas	Pseudomonadota	False	73	59	59	0	1	2	146	143.7	0	0	33.22	143.7		False	kaiju_above_floor
+genus	104267	Tenacibaculum	Bacteroidota	False	24	16	16	0	0	0	152	145.5	0	0	29.86	145.5		False	kaiju_unseen_in_control
+genus	252301	Oceanicola	Pseudomonadota	False	2	0	0	0	0	0	3620	145.6	0	0	3500	145.6		False	kaiju_unseen_in_control
+genus	1195766	Planktotalea	Pseudomonadota	False	3	2	2	0	0	0	282	148.9	0	0	48.23	148.9		False	kaiju_unseen_in_control
+genus	332102	Fluviicola	Bacteroidota	False	3	3	3	0	0	0	165	151.2	0	0	38.04	151.2		False	kaiju_unseen_in_control
+genus	2211641	Yoonia	Pseudomonadota	False	1	0	0	0	0	0	201	151.5	0	0	38.39	151.5		False	kaiju_unseen_in_control
+genus	816	Bacteroides	Bacteroidota	False	2	2	2	0	1	1	148.5	151.6	0	0	37.14	151.6		False	kaiju_above_floor
+genus	84567	Pedobacter	Bacteroidota	False	1	1	1	0	2	0	345	154.8	0	0	156.3	154.8		False	kaiju_above_floor
+genus	682522	Ilumatobacter	Actinomycetota	False	17	6	6	0	0	0	185	157.7	0	0	32.73	157.7		False	kaiju_unseen_in_control
+genus	2975260	Parvicella	Bacteroidota	False	1	0	0	0	0	0	213	158.7	0	0	36.21	158.7		False	kaiju_unseen_in_control
+genus	358023	Lutibacter	Bacteroidota	False	32	29	29	0.4545	0	0	59	159.5	0	0	39.96	159.5		False	kaiju_above_floor
+genus	573012	Raphidovirus	Nucleocytoviricota	False	1	1	1	0	0	0	174	160.6	0	0	44.01	160.6		False	kaiju_unseen_in_control
+genus	2995702	Actinacidiphila	Actinomycetota	False	1	0	0	0	0	1	210	166.5	0	0	33.77	166.5		True	kaiju_above_floor
+genus	34008	Rhodovulum	Pseudomonadota	False	2	0	0	0	0	0	3424	167.5	0	0	3295	167.5		False	kaiju_unseen_in_control
+genus	620	Shigella	Pseudomonadota	False	2	0	0	0	0	0	217	173.7	0	0	30.95	173.7		False	kaiju_unseen_in_control
+genus	1847725	Lawsonella	Actinomycetota	False	2	1	1	0	0	0	199.5	176.5	0	0	38.38	176.5		False	kaiju_unseen_in_control
+genus	2808963	Arcobacteraceae	Campylobacterota	False	136	126	126	0	0	0	195	182	0	0	44.12	182		False	kaiju_unseen_in_control
+genus	222991	Alkanindiges	Pseudomonadota	False	1	1	1	0	0	0	566	186.8	0	0	108.3	186.8		False	kaiju_unseen_in_control
+genus	45247	Leucothrix	Pseudomonadota	False	13	7	7	0	0	0	408	190.9	0	0	47.39	190.9		False	kaiju_unseen_in_control
+genus	262	Francisella	Pseudomonadota	False	3	0	0	0	0	0	296	195	0	0	104.1	195		False	kaiju_unseen_in_control
+genus	379	Rhizobium	Pseudomonadota	False	7	6	6	0	1	3	250	198.3	0	0	54.42	180.3		False	kaiju_above_floor
+genus	1839	Nocardioides	Actinomycetota	False	3	2	2	0.4545	3	3	55	204.9	0	0	40.03	62.08		False	kaiju_above_floor
+genus	40323	Stenotrophomonas	Pseudomonadota	False	2	2	2	0.4545	2	4	107	211.4	0	0	52.74	48.04		False	kaiju_above_floor
+genus	810	Chlamydia	Chlamydiota	False	1	1	1	0	0	1	286	211.9	0	0	57.52	211.9		False	kaiju_above_floor
+genus	907197	Psychrosphaera	Pseudomonadota	False	2	1	1	0	0	1	239.5	218.3	0	0	45.37	218.3		False	kaiju_above_floor
+genus	33926	Candidatus Phytoplasma	Mycoplasmatota	False	1	0	0	0	0	0	4091	221.1	0	0	3983	221.1		False	kaiju_unseen_in_control
+genus	1298	Deinococcus	Deinococcota	False	2	1	1	0	2	0	222.5	223	0	0	45.3	223		False	kaiju_above_floor
+genus	221065	Kordia	Bacteroidota	False	34	22	22	0	0	0	308.5	225.7	0	0	60.84	225.7		False	kaiju_unseen_in_control
+genus	1518149	Thalassotalea	Pseudomonadota	False	1	1	1	0	1	1	219	226.2	0	0	55.47	226.2		False	kaiju_above_floor
+genus	947567	Litoreibacter	Pseudomonadota	False	4	3	3	0	0	0	186	230.8	0	0	58.18	230.8		False	kaiju_unseen_in_control
+genus	1775694	Ichthyenterobacterium	Bacteroidota	False	1	0	0	0	0	0	742	232.4	0	0	328.5	232.4		False	kaiju_unseen_in_control
+genus	2975549	Candidatus Izemoplasma	Mycoplasmatota	False	1	0	0	0	0	0	413	235.6	0	0	80.16	235.6		False	kaiju_unseen_in_control
+genus	2663134	Pseudogemmobacter	Pseudomonadota	False	1	0	0	0	0	0	211	238.6	0	0	83.79	238.6		False	kaiju_unseen_in_control
+genus	2078575	Psychromicrobium	Actinomycetota	False	13	13	13	0	0	0	359	244.1	0	0	58.2	244.1		False	kaiju_unseen_in_control
+genus	97050	Ruegeria	Pseudomonadota	False	12	5	5	0	0	0	311.5	244.4	0	0	61.34	244.4		False	kaiju_unseen_in_control
+genus	1983104	Lusitaniella	Cyanobacteriota	False	14	0	0	0	0	0	292.5	245.1	0	0	53.2	245.1		False	kaiju_unseen_in_control
+genus	1078830	Acidicapsa	Acidobacteriota	False	1	0	0	0	0	0	284	249.4	0	0	59.94	249.4		False	kaiju_unseen_in_control
+genus	74030	Roseovarius	Pseudomonadota	False	43	25	25	0	0	0	292	252.3	0	0	54.17	252.3		False	kaiju_unseen_in_control
+genus	1802983	Candidatus Fokinia	Pseudomonadota	False	1	1	1	0	0	0	280	258.4	0	0	70.82	258.4		False	kaiju_unseen_in_control
+genus	780	Rickettsia	Pseudomonadota	False	1	0	0	1.364	0	0	318	259	0	0	82.39	259		True	kaiju_above_floor
+genus	157	Treponema	Spirochaetota	False	64	59	59	0.4545	1	0	107	260.3	0	0	64.1	236.6		False	kaiju_above_floor
+genus	459520	Neptuniibacter	Pseudomonadota	False	2	1	1	0	0	0	423	262.9	0	0	53.89	262.9		False	kaiju_unseen_in_control
+genus	1649466	Marinicauda	Pseudomonadota	False	1	0	0	0	0	0	335	268.6	0	0	46.8	268.6		False	kaiju_unseen_in_control
+genus	590	Salmonella	Pseudomonadota	False	3	3	3	0	1	0	550	269.3	0	0	86.25	269.3		False	kaiju_above_floor
+genus	623276	Maritalea	Pseudomonadota	False	1	0	0	0	0	0	275	277.4	0	0	49.77	277.4		False	kaiju_unseen_in_control
+genus	1616789	Salinispira	Spirochaetota	False	4	2	2	0	0	1	1170	279.4	0	0.25	197.4	279.4		False	kaiju_above_floor
+genus	146	Spirochaeta	Spirochaetota	False	80	72	72	0.4545	0	0	113.5	279.8	0	0	66.11	279.8		False	kaiju_above_floor
+genus	361050	Rubritalea	Verrucomicrobiota	False	14	9	9	0	0	0	257	283	0	0	76.14	283		False	kaiju_unseen_in_control
+genus	1775424	Nioella	Pseudomonadota	False	1	0	0	0	0	0	251	283.9	0	0	99.68	283.9		False	kaiju_unseen_in_control
+genus	2895509	Metamycoplasma	Mycoplasmatota	False	2	1	1	0	0	0	411.5	287.5	0	0	76.1	287.5		False	kaiju_unseen_in_control
+genus	1866885	Mycolicibacterium	Actinomycetota	False	2	2	2	0	1	1	683.5	288.7	0	0	102.3	288.7		False	kaiju_above_floor
+genus	299261	Tateyamaria	Pseudomonadota	False	8	8	8	0	0	0	309.5	295.2	0	0	67.18	295.2		False	kaiju_unseen_in_control
+genus	202746	Sulfurimonas	Campylobacterota	False	14	13	13	0	0	0	490.5	295.5	0	0	93.2	295.5		False	kaiju_unseen_in_control
+genus	497	Psychrobacter	Pseudomonadota	False	2	0	0	0	0	0	537	299.5	0	0	103.4	299.5		False	kaiju_unseen_in_control
+genus	2662189	Dulcicalothrix	Cyanobacteriota	False	1	1	1	0	0	0	332	300.3	0	0	63.76	300.3		False	kaiju_unseen_in_control
+genus	2093	Mycoplasma	Mycoplasmatota	False	23	16	16	0	0	0	357	302.3	0	0	81.02	302.3		False	kaiju_unseen_in_control
+genus	22	Shewanella	Pseudomonadota	False	40	30	30	0	0	3	416.5	304	0	0	96.07	276.4		False	kaiju_above_floor
+genus	1663	Arthrobacter	Actinomycetota	False	16	16	16	0	0	0	398.5	307.3	0	0	80.36	307.3		False	kaiju_unseen_in_control
+genus	2169608	Diatodnavirus	Cressdnaviricota	False	1	0	0	0	0	0	3.682e+04	316.5	0	0	3.62e+04	316.5		False	kaiju_unseen_in_control
+genus	49277	Psychroserpens	Bacteroidota	False	8	1	1	0	0	0	336.5	316.6	0	0	83.66	316.6		False	kaiju_unseen_in_control
+genus	1335745	Spiribacter	Pseudomonadota	False	2	2	2	0	0	0	452	316.6	0	0	196.6	316.6		False	kaiju_unseen_in_control
+genus	28228	Colwellia	Pseudomonadota	False	48	37	37	0	0	0	368	317	0	0	69.29	317		False	kaiju_unseen_in_control
+genus	1679449	Pseudooceanicola	Pseudomonadota	False	1	0	0	0	0	0	282	318.9	0	0	112	318.9		False	kaiju_unseen_in_control
+genus	2848171	Cognaticolwellia	Pseudomonadota	False	21	21	21	0	0	0	823	323.2	0	0	194.4	323.2		False	kaiju_unseen_in_control
+genus	188143	Enterovibrio	Pseudomonadota	False	5	0	0	0	0	0	1197	339.8	0	0	267.7	339.8		False	kaiju_unseen_in_control
+genus	58050	Moritella	Pseudomonadota	False	4	4	4	0	0	0	958.5	339.9	0	0	196.3	339.9		False	kaiju_unseen_in_control
+genus	375673	Paraferrimonas	Pseudomonadota	False	1	0	0	0	0	0	1088	340.8	0	0	481.6	340.8		False	kaiju_unseen_in_control
+genus	1125	Microcystis	Cyanobacteriota	False	3	3	0	0.9091	0	0	272	343.4	0	0	85.61	343.4		True	kaiju_above_floor
+genus	3137766	Vreelandella	Pseudomonadota	False	1	0	0	0	0	0	392	344.3	0	0	82.74	344.3		False	kaiju_unseen_in_control
+genus	237	Flavobacterium	Bacteroidota	False	99	91	91	0.4545	4	13	116	356.5	0	0	82.19	24.93		False	kaiju_above_floor
+genus	327159	Candidatus Accumulibacter	Pseudomonadota	False	3	3	3	0	0	0	353	356.7	0	0	102.9	356.7		False	kaiju_unseen_in_control
+genus	68287	Mesorhizobium	Pseudomonadota	False	2	1	1	0.4545	4	2	139	371.1	0	0	88.49	84.34		False	kaiju_above_floor
+genus	2066475	Parendozoicomonas	Pseudomonadota	False	6	5	5	0	0	0	356.5	371.4	0	0	93.39	371.4		False	kaiju_unseen_in_control
+genus	2948815	Maltschvirus	Uroviricota	False	5	4	4	0	0	0	405	373.7	0	0	102.4	373.7		False	kaiju_unseen_in_control
+genus	2923352	Mesomycoplasma	Mycoplasmatota	False	2	1	1	0	0	0	540	386.5	0	0	102.4	386.5		False	kaiju_unseen_in_control
+genus	67572	Psychromonas	Pseudomonadota	False	20	17	17	0	0	0	656.5	393.2	0	0	123.1	393.2		False	kaiju_unseen_in_control
+genus	623282	Psychrilyobacter	Fusobacteriota	False	9	7	7	0	0	0	1757	393.4	0	0	231.4	393.4		False	kaiju_unseen_in_control
+genus	2795426	Novipirellula	Planctomycetota	False	3	3	3	0	1	0	508	400.1	0	0	107.9	400.1		False	kaiju_above_floor
+genus	2767358	Mycoplasmopsis	Mycoplasmatota	False	4	1	1	0	0	0	1123	405.8	0	0	208.9	405.8		False	kaiju_unseen_in_control
+genus	177399	Anaerophaga	Bacteroidota	False	1	1	1	0	0	3	729	409.7	0	0	326.1	372.4		False	kaiju_above_floor
+genus	429	Methylobacter	Pseudomonadota	False	3	3	3	0	0	0	402	427.8	0	0	123.4	427.8		False	kaiju_unseen_in_control
+genus	265488	Rhodopirellula	Planctomycetota	False	1	1	1	0	0	0	563	443.4	0	0	119.6	443.4		False	kaiju_unseen_in_control
+genus	548688	Percavirus	Peploviricota	False	1	0	0	0	0	0	8306	448.9	0	0	8087	448.9		False	kaiju_unseen_in_control
+genus	511678	Aliivibrio	Pseudomonadota	False	3	1	1	0	0	0	3893	452	0	0	1293	452		False	kaiju_unseen_in_control
+genus	776	Coxiella	Pseudomonadota	False	2	2	2	0	0	0	671.5	453.9	0	0	293.5	453.9		False	kaiju_unseen_in_control
+genus	28253	Marinomonas	Pseudomonadota	False	10	8	8	0	0	1	1780	474	0	0	204.7	474		False	kaiju_above_floor
+genus	423349	Mucilaginibacter	Bacteroidota	False	3	1	1	0	3	0	1332	478.7	0	0	192.5	435.2		False	kaiju_above_floor
+genus	454159	Kiloniella	Pseudomonadota	False	5	1	1	0	0	0	636	491.1	0	0	219.6	491.1		False	kaiju_unseen_in_control
+genus	153232	Oceanicaulis	Pseudomonadota	False	1	0	0	0	0	0	619	496.3	0	0	86.47	496.3		False	kaiju_unseen_in_control
+genus	48075	Marinobacterium	Pseudomonadota	False	5	4	4	0	0	0	750	497.5	0	0	179.3	497.5		False	kaiju_unseen_in_control
+genus	573139	Shimia	Pseudomonadota	False	5	4	4	0	0	1	590	499.8	0	0	160	499.8		False	kaiju_above_floor
+genus	635	Edwardsiella	Pseudomonadota	False	2	2	2	0	0	0	1192	502.9	0	0	178.2	502.9		False	kaiju_unseen_in_control
+genus	1579315	Halocynthiibacter	Pseudomonadota	False	2	2	2	0	0	0	643.5	505.1	0	0	185.4	505.1		False	kaiju_unseen_in_control
+genus	50056	Marinosulfonomonas	Pseudomonadota	False	1	1	1	0	0	0	603	510.8	0	0	163.5	510.8		False	kaiju_unseen_in_control
+genus	3143699	Allomesorhizobium	Pseudomonadota	False	1	0	0	0	0	0	3.311e+04	511.1	0	0	9854	511.1		False	kaiju_unseen_in_control
+genus	745153	Umboniibacter	Pseudomonadota	False	3	1	1	0	0	0	1375	531.1	0	0	113.1	531.1		False	kaiju_unseen_in_control
+genus	2901164	Stutzerimonas	Pseudomonadota	False	2	2	2	0	0	0	1273	535.3	0	0	190.2	535.3		False	kaiju_unseen_in_control
+genus	338191	Nitrosopumilus	Nitrososphaerota	False	1	0	0	0	0	0	831	547.6	0	0	292.3	547.6		False	kaiju_unseen_in_control
+genus	848	Fusobacterium	Fusobacteriota	False	1	0	0	1.818	0	0	790	570.9	0	0	155.6	570.9		True	kaiju_above_floor
+genus	256319	Chlorobaculum	Chlorobiota	False	1	0	0	0	0	0	3.769e+04	581.9	0	0	1.122e+04	581.9		False	kaiju_unseen_in_control
+genus	1858563	Alkalimarinus	Pseudomonadota	False	2	1	1	0	0	0	639.5	595.1	0	0	151.5	595.1		False	kaiju_unseen_in_control
+genus	188907	Oleispira	Pseudomonadota	False	14	6	6	0	0	0	797.5	607.6	0	0	155.6	607.6		False	kaiju_unseen_in_control
+genus	33993	Neorickettsia	Pseudomonadota	False	2	1	1	0	0	0	3.654e+04	618.5	0	0	1.085e+04	618.5		False	kaiju_unseen_in_control
+genus	416	Methylomonas	Pseudomonadota	False	3	3	3	0	0	0	596	630.5	0	0	181.9	630.5		False	kaiju_unseen_in_control
+genus	133	Methylocystis	Pseudomonadota	False	4	4	4	0	1	0	1148	637.9	0	0	212.3	637.9		False	kaiju_above_floor
+genus	3152668	Rapidusivirus	Cressdnaviricota	False	1	0	0	0	0	0	9585	652.8	0	0	3976	652.8		False	kaiju_unseen_in_control
+genus	1434014	Lentibacter	Pseudomonadota	False	2	0	0	0	0	0	1.951e+04	666.4	0	0	5905	666.4		False	kaiju_unseen_in_control
+genus	246873	Crocinitomix	Bacteroidota	False	1	1	1	0	0	0	954	681.7	0	0	228.1	681.7		False	kaiju_unseen_in_control
+genus	39725	Circovirus	Cressdnaviricota	False	10	0	0	0	0	0	9365	687.6	0	0	3520	687.6		False	kaiju_unseen_in_control
+genus	10842	Microvirus	Phixviricota	False	4	0	0	0	0	0	4446	701.4	0	0	1454	701.4		False	kaiju_unseen_in_control
+genus	2772525	Putridiphycobacter	Bacteroidota	False	1	1	1	0	0	1	999	713.9	0	0	238.8	713.9		False	kaiju_above_floor
+genus	2433	Roseobacter	Pseudomonadota	False	7	1	1	0	0	0	1109	735.5	0	0	232.3	735.5		False	kaiju_unseen_in_control
+genus	146784	Bacteriovorax	Bdellovibrionota	False	1	0	0	0	0	0	784	755.4	0	0	205.9	755.4		False	kaiju_unseen_in_control
+genus	2038635	Hyphococcus	Pseudomonadota	False	3	0	0	0	0	0	5851	771.3	0	0	2590	771.3		False	kaiju_unseen_in_control
+genus	265	Paracoccus	Pseudomonadota	False	7	5	5	0	0	0	918	788.5	0	0	180.7	788.5		False	kaiju_unseen_in_control
+genus	3153026	Aretevirus	Cressdnaviricota	False	1	0	0	0	0	0	5.39e+04	791.6	0	0	9376	791.6		False	kaiju_unseen_in_control
+genus	407	Methylobacterium	Pseudomonadota	False	9	9	9	0	0	0	1052	804.4	0	0	226.1	804.4		False	kaiju_unseen_in_control
+genus	273135	Candidatus Cardinium	Bacteroidota	False	1	1	1	0	0	1	591	839.4	0	0	231.1	839.4		False	kaiju_above_floor
+genus	1036132	Kistimonas	Pseudomonadota	False	50	40	40	0	0	0	984.5	850.5	0	0	223	850.5		False	kaiju_unseen_in_control
+genus	365032	Aureispira	Bacteroidota	False	4	3	3	0	0	1	1161	855.1	0	0	292.4	855.1		False	kaiju_above_floor
+genus	10487	Iridovirus	Nucleocytoviricota	False	1	0	0	0	0	1	1.584e+04	856.1	0	0	1.542e+04	856.1		False	kaiju_above_floor
+genus	2967963	Teretinema	Spirochaetota	False	1	0	0	0	0	0	2511	861.5	0	0	730.3	861.5		False	kaiju_unseen_in_control
+genus	2901886	Cochlodiniinecator	Pseudomonadota	False	3	1	1	0	0	0	3.12e+04	872.2	0	0	1.292e+04	872.2		False	kaiju_unseen_in_control
+genus	2745	Halomonas	Pseudomonadota	False	2	0	0	0	2	1	1976	895.7	0	0	610.1	895.7		False	kaiju_above_floor
+genus	417293	Lentimonas	Verrucomicrobiota	False	16	3	3	0	0	0	3294	927.9	0	0	797.1	927.9		False	kaiju_unseen_in_control
+genus	1977639	Klosneuvirus	Nucleocytoviricota	False	1	0	0	0	0	0	1.718e+04	928.3	0	0	1.672e+04	928.3		False	kaiju_unseen_in_control
+genus	75687	Neptunomonas	Pseudomonadota	False	7	6	6	0	0	0	1185	959.2	0	0	226.9	959.2		False	kaiju_unseen_in_control
+genus	1579505	Rubripirellula	Planctomycetota	False	2	2	2	0	0	0	1272	969.1	0	0	257.6	969.1		False	kaiju_unseen_in_control
+genus	98443	Richelia	Cyanobacteriota	False	1	0	0	0	0	0	436	1016	0	0	444.3	1016		False	kaiju_unseen_in_control
+genus	10492	Ranavirus	Nucleocytoviricota	False	1	0	0	0	0	0	1.92e+04	1038	0	0	1.869e+04	1038		False	kaiju_unseen_in_control
+genus	3153032	Gorgovirus	Cressdnaviricota	False	1	0	0	0	0	0	461	1075	0	0	469.8	1075		False	kaiju_unseen_in_control
+genus	445	Legionella	Pseudomonadota	False	4	3	3	0	2	3	1040	1079	0	0	291.1	980.7		False	kaiju_above_floor
+genus	2750657	Pontiella	Kiritimatiellota	False	2	2	2	0	0	0	1491	1100	0	0	335.5	1100		False	kaiju_unseen_in_control
+genus	1911565	Marispirochaeta	Spirochaetota	False	1	0	0	0	0	0	3241	1112	0	0	942.6	1112		False	kaiju_unseen_in_control
+genus	2792240	Thiospirochaeta	Spirochaetota	False	1	0	0	0	0	0	3333	1144	0	0	969.4	1144		False	kaiju_unseen_in_control
+genus	1648492	Ascidiaceihabitans	Pseudomonadota	False	3	2	2	0	0	0	1689	1149	0	0	298.5	1149		False	kaiju_unseen_in_control
+genus	59753	Alcanivorax	Pseudomonadota	False	21	20	20	0.4545	18	20	1186	1184	0	0	1167	53.8		False	kaiju_above_floor
+genus	291183	Lacinutrix	Bacteroidota	False	4	2	2	0	0	0	1402	1222	0	0	372.1	1222		False	kaiju_unseen_in_control
+genus	85	Hyphomonas	Pseudomonadota	False	1	0	0	0	0	0	1184	1232	0	0	408.9	1232		False	kaiju_unseen_in_control
+genus	518755	Roseibacillus	Verrucomicrobiota	False	1	1	1	0	0	0	1775	1272	0	0	398.1	1272		False	kaiju_unseen_in_control
+genus	3152926	Ninurtavirus	Cressdnaviricota	False	1	0	0	0	0	0	8978	1297	0	0	2099	1297		False	kaiju_unseen_in_control
+genus	141450	Oleiphilus	Pseudomonadota	False	3	1	1	0	0	0	1488	1306	0	0	473.9	1306		False	kaiju_unseen_in_control
+genus	53945	Octadecabacter	Pseudomonadota	False	7	2	2	0	0	0	1777	1341	0	0	398.6	1341		False	kaiju_unseen_in_control
+genus	504481	Sediminibacterium	Bacteroidota	False	3	0	0	0	0	2	1603	1408	0	0	338.3	1408		True	kaiju_above_floor
+genus	1350	Enterococcus	Bacillota	False	2	2	2	0.4545	18	28	1198	1523	0	0	538.4	49.43		False	kaiju_above_floor
+genus	1237	Piscirickettsia	Pseudomonadota	False	5	4	4	0.4545	0	0	458	1568	0	0	390.9	1568		False	kaiju_above_floor
+genus	2948715	Galvornvirus	Cressdnaviricota	False	36	4	4	0	0	0	5516	1572	0	0	1700	1572		False	kaiju_unseen_in_control
+genus	3018276	Aliamphritea	Pseudomonadota	False	2	1	1	0	0	0	6810	1632	0	0	1296	1632		False	kaiju_unseen_in_control
+genus	10491	Chloriridovirus	Nucleocytoviricota	False	1	0	0	0	0	0	3.104e+04	1678	0	0	3.022e+04	1678		False	kaiju_unseen_in_control
+genus	1652133	Halobacteriovorax	Bdellovibrionota	False	2	1	1	0.4545	0	0	606.5	1742	0	0	473.1	1742		False	kaiju_above_floor
+genus	1911556	Sediminispirochaeta	Spirochaetota	False	1	0	0	0	0	0	5100	1750	0	0	1483	1750		False	kaiju_unseen_in_control
+genus	914	Nitrosomonas	Pseudomonadota	False	7	7	7	0.4545	0	0	604	1757	0	0	496.6	1757		False	kaiju_above_floor
+genus	1129	Synechococcus	Cyanobacteriota	False	4	1	1	0	1	2	1.171e+04	2090	0	0	3069	2090		False	kaiju_above_floor
+genus	659428	Marivita	Pseudomonadota	False	1	0	0	0	1	0	2661	2212	0	0	547.3	2212		False	kaiju_above_floor
+genus	2035349	Oceanispirochaeta	Spirochaetota	False	2	0	0	0.4545	0	1	2222	2293	0	0	1859	2084		False	kaiju_above_floor
+genus	1573826	Psychrobium	Pseudomonadota	False	1	1	1	0	0	0	1.038e+04	2410	0	0	2032	2410		False	kaiju_unseen_in_control
+genus	336276	Olleya	Bacteroidota	False	2	0	0	0	0	0	3308	2498	0	0	1842	2498		False	kaiju_unseen_in_control
+genus	3163645	Candidatus Bodocaedibacter	Pseudomonadota	False	1	0	0	0	0	0	3380	2753	0	0	875.7	2753		False	kaiju_unseen_in_control
+genus	2083206	Tritonibacter	Pseudomonadota	False	6	0	0	0	0	0	6.15e+04	2809	0	0	1.86e+04	2809		False	kaiju_unseen_in_control
+genus	1407056	Litorilituus	Pseudomonadota	False	1	1	1	0	0	0	1.243e+04	2888	0	0	2435	2888		False	kaiju_unseen_in_control
+genus	3153039	Mantiovirus	Cressdnaviricota	False	1	0	0	0	0	0	2.249e+05	3303	0	0	3.912e+04	3303		False	kaiju_unseen_in_control
+genus	2738399	Parasedimentitalea	Pseudomonadota	False	3	0	0	0	0	0	1.84e+05	5027	0	0	4.184e+04	5027		False	kaiju_unseen_in_control
+genus	1386	Bacillus	Bacillota	False	3	0	0	0.4545	4	7	1.298e+05	7828	0	0	1.16e+05	1017		False	kaiju_above_floor
+species	1334	Streptococcus dysgalactiae	Bacillota	False	255	245		4.677e+04	16	1395	2692	0.05116	1	1	0.01736	0.05116	kaiju_floor	True	kaiju_floor
+species	2302434	Vibrio sinensis	Pseudomonadota	False	2	2		848.2	0	10	203	0.06564	1	1	0.08655	0.06564	kaiju_floor	True	kaiju_floor
+species	2184082	Marinifilum breve	Bacteroidota	False	47	45		1572	0	26	471	0.128	1	1	0.07931	0.128	kaiju_floor	True	kaiju_floor
+species	2487017	Ancylomarina longa	Bacteroidota	False	19	18		887.3	0	15	454	0.1509	1	1	0.1642	0.1509	kaiju_floor	True	kaiju_floor
+species	2302941	Marinifilum sp. JC120	Bacteroidota	False	8	7		158.2	0	3	397.5	0.3883	1	1	0.7003	0.3883	kaiju_floor	True	kaiju_floor
+species	2511993	Enterobacter cloacae complex sp. 2DZ2F20B	Pseudomonadota	False	2	2		240.9	8	9	2710	1.356	0	1	4.292	1.356	kaiju_floor_10x	True	kaiju_floor_10x
+species	287	Pseudomonas aeruginosa	Pseudomonadota	False	2	2		78.18	6	5	4624	1.745	0	1	26.17	1.745	kaiju_floor_10x	True	kaiju_floor_10x
+species	2485123	Photobacterium chitinilyticum	Pseudomonadota	False	2	2		62.73	0	2	4620	2.26	0	1	32.04	2.26	kaiju_floor_10x	True	kaiju_floor_10x
+species	29522	Brachyspira aalborgi	Spirochaetota	False	3	3		5.909	17	33	11	3.015	0	1	0.6279	1.08	kaiju_floor_10x	True	kaiju_floor_10x
+species	562	Escherichia coli	Pseudomonadota	False	9	3		115	9	16	687	6.457	0.3333	0.7778	1.545	6.457	kaiju_floor_10x	True	kaiju_floor_10x
+species	2608253	Nonlabens sp. Ci31	Bacteroidota	False	3	2		0	0	1	20	9.637	0	0.6667	2.057	9.637	kaiju_floor_10x	False	kaiju_floor_10x
+species	1262952	Ruminococcus sp. CAG:177	Bacillota	False	1	0		0	0	0	11	9.8	0	1	2.462	9.8	kaiju_floor_10x	False	kaiju_unseen_in_control
+species	2527968	Aureliella helgolandensis	Planctomycetota	False	1	0		0	0	0	11	9.8	0	1	2.462	9.8	kaiju_floor_10x	False	kaiju_unseen_in_control
+species	1773	Mycobacterium tuberculosis	Actinomycetota	False	1	0		0	0	0	30	10.28	0	0	2.513	10.28		False	kaiju_unseen_in_control
+species	650	Aeromonas jandaei	Pseudomonadota	False	1	1		0	0	2	10	11.34	0	0	2.356	11.34		False	kaiju_above_floor
+species	1240085	Anaerovibrio sp. JC8	Bacillota	False	1	1		0	0	1	12	11.56	0	0	2.468	11.56		True	kaiju_above_floor
+species	756892	Acinetobacter indicus	Pseudomonadota	False	1	1		0	0	0	10	11.88	0	0	2.473	11.88		True	kaiju_unseen_in_control
+species	1890733	Limnothrix sp. CACIAM 69d	Cyanobacteriota	False	1	0		0	0	0	12	12.02	0	0	2.827	12.02		False	kaiju_unseen_in_control
+species	2861285	Brevundimonas sp. PAMC22021	Pseudomonadota	False	1	1		0	0	0	11	13.06	0	0	2.721	13.06		False	kaiju_unseen_in_control
+species	2767773	Halomicronema sp. CCY15110	Cyanobacteriota	False	1	0		0	0	0	15	13.36	0	0	3.357	13.36		False	kaiju_unseen_in_control
+species	1123043	Telmatocola sphagniphila	Planctomycetota	False	1	1		0	1	0	11	13.4	0	0	2.656	13.4		False	kaiju_above_floor
+species	2371	Xylella fastidiosa	Pseudomonadota	False	1	1		1.818	2	11	16	13.76	0	0	2.847	4.549	kaiju_floor_10x	True	kaiju_above_floor
+species	573	Klebsiella pneumoniae	Pseudomonadota	False	8	4		14.09	11	22	243.5	14.37	0	0.25	5.885	14.37		True	kaiju_above_floor
+species	40214	Acinetobacter johnsonii	Pseudomonadota	False	1	0		0	0	0	20	15.11	0	0	4.166	15.11		True	kaiju_unseen_in_control
+species	1368430	Rhizobium rosettiformans	Pseudomonadota	False	1	1		0	0	0	13	15.44	0	0	3.215	15.44		False	kaiju_unseen_in_control
+species	2720084	Gaetbulibacter sp. S0825	Bacteroidota	False	1	1		0	0	0	18	16.58	0	0	3.751	16.58		False	kaiju_unseen_in_control
+species	754397	Polaribacter sp. SA4-10	Bacteroidota	False	5	4		0	0	0	14	16.63	0	0	3.463	16.63		False	kaiju_unseen_in_control
+species	1567107	Paenibacillus wulumuqiensis	Bacillota	False	1	1		0	0	0	11	16.78	0	0	4.112	16.78		False	kaiju_unseen_in_control
+species	80866	Delftia acidovorans	Pseudomonadota	False	1	1		0	0	0	16	18.02	0	0	3.763	18.02		False	kaiju_unseen_in_control
+species	1036182	Paractinoplanes atraurantiacus	Actinomycetota	False	1	1		0	0	0	15	18.27	0	0	3.622	18.27		False	kaiju_unseen_in_control
+species	1353941	Acinetobacter harbinensis	Pseudomonadota	False	1	0		0	0	0	25	18.88	0	0	5.208	18.88		True	kaiju_unseen_in_control
+species	2935861	Gordonia sp. PP30	Actinomycetota	False	1	1		0	0	0	16	19	0	0	3.958	19		False	kaiju_unseen_in_control
+species	28450	Burkholderia pseudomallei	Pseudomonadota	False	4	3		2.273	0	1	23	19.03	0	0	4.086	19.03		True	kaiju_above_floor
+species	442954	Knoellia aerolata	Actinomycetota	False	1	1		0	0	0	23	19.03	0	0	4.461	19.03		False	kaiju_unseen_in_control
+species	60550	Burkholderia pyrrocinia	Pseudomonadota	False	1	1		0	0	0	13	19.35	0	0	4.141	19.35		True	kaiju_unseen_in_control
+species	28182	Leptospira noguchii	Spirochaetota	False	1	0		0	0	0	58	19.88	0	0	4.859	19.88		False	kaiju_unseen_in_control
+species	43657	Pseudoalteromonas luteoviolacea	Pseudomonadota	False	1	1		0	0	1	21	21.46	0	0	4.907	21.46		False	kaiju_above_floor
+species	64972	Oceanobacter kriegii	Pseudomonadota	False	2	2		0	0	0	14.5	22.43	0	0	4.333	22.43		False	kaiju_unseen_in_control
+species	1624	Ligilactobacillus salivarius	Bacillota	False	1	1		1.364	0	5	26	24.55	0	0	5.143	13.39		True	kaiju_above_floor
+species	644	Aeromonas hydrophila	Pseudomonadota	False	1	0		0.4545	0	0	24	24.68	0	0	6.032	24.68		False	kaiju_above_floor
+species	33074	Zymobacter palmae	Pseudomonadota	False	1	1		0	0	0	27	25.34	0	0	6.044	25.34		False	kaiju_unseen_in_control
+species	28199	Arcobacter nitrofigilis	Campylobacterota	False	1	1		0	0	0	23	28.42	0	0	5.518	28.42		False	kaiju_unseen_in_control
+species	2885744	Candidatus Anstonella stagnisolia	Microcaldota	False	1	0		0	0	0	14	29.44	0	0	6.878	29.44		False	kaiju_unseen_in_control
+species	729	Haemophilus parainfluenzae	Pseudomonadota	False	2	0		0	0	0	30.5	30.84	0	0	8.191	30.84		True	kaiju_unseen_in_control
+species	155892	Caulobacter vibrioides	Pseudomonadota	False	4	4		0	0	0	28.5	33.13	0	0	6.873	33.13		False	kaiju_unseen_in_control
+species	313603	Maribacter sp. HTCC2170	Bacteroidota	False	1	1		0	0	0	23	34.24	0	0	7.326	34.24		False	kaiju_unseen_in_control
+species	470	Acinetobacter baumannii	Pseudomonadota	False	1	0		51.82	9	23	1567	34.47	0	0	9.042	34.47		True	kaiju_above_floor
+species	2219059	Cysteiniphilum halobium	Pseudomonadota	False	1	1		0	0	0	19	37.83	0	0	8.604	37.83		False	kaiju_unseen_in_control
+species	2593674	Saccharothrix deserti	Actinomycetota	False	1	1		0	0	4	21	38.25	0	0	8.349	26.08		True	kaiju_above_floor
+species	2044511	Arcobacter sp. F2176	Campylobacterota	False	1	1		0	0	0	31	38.31	0	0	7.438	38.31		False	kaiju_unseen_in_control
+species	634765	Cocleimonas flava	Pseudomonadota	False	1	1		0	0	0	36	41.78	0	0	9.252	41.78		False	kaiju_unseen_in_control
+species	219301	Brachybacterium muris	Actinomycetota	False	1	0		0	0	0	53	42.01	0	0	8.522	42.01		False	kaiju_unseen_in_control
+species	2058152	Klebsiella grimontii	Pseudomonadota	False	1	0		0	0	0	987	42.13	0	0	170	42.13		True	kaiju_unseen_in_control
+species	154108	Psychrobacter submarinus	Pseudomonadota	False	1	0		0	0	0	1113	47.51	0	0	191.7	47.51		False	kaiju_unseen_in_control
+species	2591009	Denitrobaculum tricleocarpae	Pseudomonadota	False	2	2		0	2	0	70	52.93	0	0	13.49	52.93		False	kaiju_above_floor
+species	731	Histophilus somni	Pseudomonadota	False	2	2		0	0	0	47	52.93	0	0	11.01	52.93		False	kaiju_unseen_in_control
+species	1750599	Mongoliibacter ruber	Bacteroidota	False	1	1		0	0	0	55	53.88	0	0	10.91	53.88		False	kaiju_unseen_in_control
+species	2912245	Acinetobacter sp. AG3	Pseudomonadota	False	2	2		0	0	0	26	54.39	0	0	11.65	54.39		True	kaiju_unseen_in_control
+species	2996016	Marinicella marina	Pseudomonadota	False	1	0		0	0	0	23	54.64	0	0	14.33	54.64		False	kaiju_unseen_in_control
+species	420403	Shimia litoralis	Pseudomonadota	False	1	1		0	0	0	78	55.85	0	0	13.54	55.85		False	kaiju_unseen_in_control
+species	1633495	Endozoicomonas arenosclerae	Pseudomonadota	False	2	1		0	0	0	61	56.39	0	0	10.78	56.39		False	kaiju_unseen_in_control
+species	29495	Vibrio navarrensis	Pseudomonadota	False	1	0		0	0	0	26	56.7	0	0	14.47	56.7		True	kaiju_unseen_in_control
+species	2771430	Allosphingosinicella flava	Pseudomonadota	False	1	1		0	0	0	82	57.91	0	0	53.97	57.91		False	kaiju_unseen_in_control
+species	2686014	Neorickettsia findlayensis	Pseudomonadota	False	1	0		0	0	0	213	58.71	0	0	50.13	58.71		False	kaiju_unseen_in_control
+species	83561	Simkania negevensis	Chlamydiota	False	1	1		0	0	0	37	59.97	0	0	12.55	59.97		False	kaiju_unseen_in_control
+species	1646	Renibacterium salmoninarum	Actinomycetota	False	1	1		0	0	0	60	60.9	0	0	14.13	60.9		False	kaiju_unseen_in_control
+species	2033133	Methyloligella sp.	Pseudomonadota	False	5	1		0	0	0	99	60.96	0	0	25.22	60.96		False	kaiju_unseen_in_control
+species	270636	Spirulina major	Cyanobacteriota	False	2	1		0	0	0	161.5	62.49	0	0	13.77	62.49		False	kaiju_unseen_in_control
+species	1714371	Neorickettsia sp. 179522	Pseudomonadota	False	1	0		0	0	0	229	63.12	0	0	53.9	63.12		False	kaiju_unseen_in_control
+species	2104	Mycoplasmoides pneumoniae	Mycoplasmatota	False	1	0		0	0	0	1484	63.35	0	0	255.6	63.35		False	kaiju_unseen_in_control
+species	328415	Tateyamaria pelophila	Pseudomonadota	False	5	5		0	0	0	54	63.61	0	0	12.98	63.61		False	kaiju_unseen_in_control
+species	1926881	Izhakiella australiensis	Pseudomonadota	False	1	0		0	0	0	89	65.26	0	0	15.85	65.26		False	kaiju_unseen_in_control
+species	1891921	Piscirickettsia litoralis	Pseudomonadota	False	1	1		0	0	0	80	69.66	0	0	15.45	69.66		False	kaiju_unseen_in_control
+species	1855912	Luteitalea pratensis	Acidobacteriota	False	1	1		0	0	0	46	70.08	0	0	17.27	70.08		False	kaiju_unseen_in_control
+species	2965072	Microbacterium sp. Marseille-Q6965	Actinomycetota	False	1	0		0	0	0	92	72.93	0	0	14.79	72.93		True	kaiju_unseen_in_control
+species	1520813	Paracoccus sp. SM22M-07	Pseudomonadota	False	1	1		0	0	0	45	77.26	0	0	16.76	77.26		False	kaiju_unseen_in_control
+species	1991	Actinomadura cremea	Actinomycetota	False	1	0		0	0	0	94	78.58	0	0	20.61	78.58		True	kaiju_unseen_in_control
+species	555083	Psychrosphaera haliotis	Pseudomonadota	False	1	0		0	0	0	82	80.41	0	0	16.22	80.41		False	kaiju_unseen_in_control
+species	467093	Ilumatobacter nonamiensis	Actinomycetota	False	2	2		0	0	0	74.5	81.01	0	0	17.64	81.01		False	kaiju_unseen_in_control
+species	1651774	Candidatus Neptunichlamydia vexilliferae	Chlamydiota	False	1	1		0	0	0	50	81.04	0	0	16.96	81.04		False	kaiju_unseen_in_control
+species	2163644	Candidatus Deianiraea vastatrix	Pseudomonadota	False	1	1		0	1	0	91	83.97	0	0	23.02	83.97		False	kaiju_above_floor
+species	2491866	Paracoccus haematequi	Pseudomonadota	False	1	0		0	0	0	106	84.03	0	0	17.04	84.03		False	kaiju_unseen_in_control
+species	349221	Micavibrio aeruginosavorus	Bdellovibrionota	False	2	2		0	1	1	122	86.74	0	0	23.53	86.74		False	kaiju_above_floor
+species	1480694	Spirochaeta lutea	Spirochaetota	False	9	6		0	0	0	180	87.77	0	0	37.42	87.77		False	kaiju_unseen_in_control
+species	2072845	Endozoicomonas sp. OPT23	Pseudomonadota	False	3	2		0	0	0	98	89.84	0	0	16.75	89.84		False	kaiju_unseen_in_control
+species	3034016	Candidatus Haliotispira prima	Spirochaetota	False	7	6		0	0	0	104	95.79	0	0	23.76	95.79		False	kaiju_unseen_in_control
+species	2267621	Candidatus Colwellia aromaticivorans	Pseudomonadota	False	1	0		0	0	0	384	96.35	0	0	19.43	96.35		False	kaiju_unseen_in_control
+species	2495580	Sphingomonas sp. TF3	Pseudomonadota	False	1	1		0	0	0	222	99.63	0	0	100.6	99.63		False	kaiju_unseen_in_control
+species	2872754	Endozoicomonas sp. 4G	Pseudomonadota	False	1	1		0	0	0	109	99.93	0	0	18.62	99.93		False	kaiju_unseen_in_control
+species	2815212	Leifsonia sp. TF02-11	Actinomycetota	False	1	1		0	0	0	226	101.4	0	0	102.4	101.4		False	kaiju_unseen_in_control
+species	1496	Clostridioides difficile	Bacillota	False	9	8		0.4545	2	0	35	101.5	0	0	22.73	46.14		True	kaiju_above_floor
+species	3429984	Iridovirus armadillidium1	Nucleocytoviricota	False	1	0		0	0	1	1948	105.3	0	0	1897	105.3		False	kaiju_above_floor
+species	2926414	Aliiroseovarius sp. F20344	Pseudomonadota	False	2	1		0	0	0	133.5	109.1	0	0	26.96	109.1		False	kaiju_unseen_in_control
+species	1137799	Endozoicomonas numazuensis	Pseudomonadota	False	16	12		0	0	0	78.5	109.1	0	0	23.43	109.1		False	kaiju_unseen_in_control
+species	1872629	Arcobacter sp.	Campylobacterota	False	8	8		0	0	0	82.5	110.3	0	0	25.22	110.3		False	kaiju_unseen_in_control
+species	951	Ehrlichia sennetsu	Pseudomonadota	False	1	0		0	0	0	428	118	0	0	100.7	118		False	kaiju_unseen_in_control
+species	3427926	Chloriridovirus wiseana1	Nucleocytoviricota	False	1	0		0	0	0	2263	122.3	0	0	2203	122.3		False	kaiju_unseen_in_control
+species	2781979	Pontibacterium sinense	Pseudomonadota	False	1	1		0	0	0	123	126.2	0	0	30.45	126.2		False	kaiju_unseen_in_control
+species	3427923	Chloriridovirus aedes1	Nucleocytoviricota	False	1	0		0	0	0	2338	126.3	0	0	2276	126.3		False	kaiju_unseen_in_control
+species	1241337	Pedobacter nutrimenti	Bacteroidota	False	1	1		0	0	0	284	127.5	0	0	128.7	127.5		False	kaiju_unseen_in_control
+species	2511204	Schauerella aestuarii	Pseudomonadota	False	2	1		0	0	0	363.5	127.8	0	0	50.74	127.8		False	kaiju_unseen_in_control
+species	483016	Lutimonas saemankumensis	Bacteroidota	False	2	1		0	0	0	82.5	128.4	0	0	32.3	128.4		False	kaiju_unseen_in_control
+species	2656746	Stenotrophomonas nematodicola	Pseudomonadota	False	13	10		0	0	0	259	129	0	0	40.59	129		False	kaiju_unseen_in_control
+species	950	Neorickettsia risticii	Pseudomonadota	False	1	0		0	0	0	481	132.6	0	0	113.2	132.6		False	kaiju_unseen_in_control
+species	1247513	Leucothrix pacifica	Pseudomonadota	False	9	5		0	0	0	207	137.7	0	0	35.93	137.7		False	kaiju_unseen_in_control
+species	1679460	Marinibacterium profundimaris	Pseudomonadota	False	1	1		0	0	0	135	138.5	0	0	33.42	138.5		False	kaiju_unseen_in_control
+species	624	Shigella sonnei	Pseudomonadota	False	2	0		0	0	0	174.5	139.7	0	0	24.98	139.7		False	kaiju_unseen_in_control
+species	2488993	Flavobacterium macacae	Bacteroidota	False	1	0		0	0	0	473	141.5	0	0	32.2	141.5		False	kaiju_unseen_in_control
+species	1907941	Alkanindiges hydrocarboniclasticus	Pseudomonadota	False	1	1		0	0	0	433	142.9	0	0	82.83	142.9		False	kaiju_unseen_in_control
+species	2610891	Cysteiniphilum sp. JM-1	Pseudomonadota	False	1	1		0	0	0	98	145.6	0	0	41.06	145.6		False	kaiju_unseen_in_control
+species	1042378	Oceanicola sp. S124	Pseudomonadota	False	2	0		0	0	0	3620	145.6	0	0	3500	145.6		False	kaiju_unseen_in_control
+species	1925666	Lutibacter sp.	Bacteroidota	False	21	20		0.4545	0	0	53	146.9	0	0	37.73	146.9		False	kaiju_above_floor
+species	326537	Colwellia polaris	Pseudomonadota	False	1	0		0	0	0	152	149.1	0	0	30.06	149.1		False	kaiju_unseen_in_control
+species	2282700	Shewanella litoralis	Pseudomonadota	False	1	1		0	0	0	136	150	0	0	33.4	150		False	kaiju_unseen_in_control
+species	1470066	Nitrosopumilus cobalaminigenes	Nitrososphaerota	False	1	0		0	0	0	228	150.2	0	0	80.21	150.2		False	kaiju_unseen_in_control
+species	2815913	Shewanella sp. c952	Pseudomonadota	False	2	1		0	0	0	358	151.2	0	0	32.65	151.2		False	kaiju_unseen_in_control
+species	1234143	Endozoicomonas euniceicola	Pseudomonadota	False	2	2		0	0	2	190	151.9	0	0	36.29	151.9		False	kaiju_above_floor
+species	1027273	Endozoicomonas montiporae	Pseudomonadota	False	15	13		0	0	0	190	153.5	0	0	39.13	153.5		False	kaiju_unseen_in_control
+species	2918516	Endozoicomonas sp. SCSIO W0465	Pseudomonadota	False	27	21		0	0	0	190	154	0	0	38.02	154		False	kaiju_unseen_in_control
+species	83555	Chlamydia abortus	Chlamydiota	False	1	1		0	0	0	208	154.1	0	0	41.83	154.1		False	kaiju_unseen_in_control
+species	2829795	Parvicella tangerina	Bacteroidota	False	1	0		0	0	0	213	158.7	0	0	36.21	158.7		False	kaiju_unseen_in_control
+species	3432138	Raphidovirus japonicum	Nucleocytoviricota	False	1	1		0	0	0	174	160.6	0	0	44.01	160.6		False	kaiju_unseen_in_control
+species	1280	Staphylococcus aureus	Bacillota	False	2	0		5	2	5	888	163.7	0	0	82.13	163.7		True	kaiju_above_floor
+species	887465	Actinacidiphila cocklensis	Actinomycetota	False	1	0		0	0	0	210	166.5	0	0	33.77	166.5		True	kaiju_unseen_in_control
+species	265294	Ranavirus ambystoma1	Nucleocytoviricota	False	1	0		0	0	0	3133	169.3	0	0	3050	169.3		False	kaiju_unseen_in_control
+species	1314	Streptococcus pyogenes	Bacillota	False	1	0		0	0	0	206	172.2	0	0	45.17	172.2		True	kaiju_unseen_in_control
+species	1528099	Lawsonella clevelandensis	Actinomycetota	False	2	1		0	0	0	199.5	176.5	0	0	38.38	176.5		False	kaiju_unseen_in_control
+species	930805	Halioglobus japonicus	Pseudomonadota	False	2	2		0	0	0	166.5	180.6	0	0	39.41	180.6		False	kaiju_unseen_in_control
+species	2282478	Solirubrobacter deserti	Actinomycetota	False	1	0		0	0	0	218	182.2	0	0	47.8	182.2		False	kaiju_unseen_in_control
+species	2927804	Marinobacterium sedimentorum	Pseudomonadota	False	1	0		0	0	0	4292	183.2	0	0	739.2	183.2		False	kaiju_unseen_in_control
+species	173362	Brachybacterium paraconglomeratum	Actinomycetota	False	1	0		0	0	0	227	185.5	0	0	41.76	185.5		False	kaiju_unseen_in_control
+species	2760936	Shewanella sp. SR44-3	Pseudomonadota	False	1	1		0	0	0	225	186.3	0	0	43.28	186.3		False	kaiju_unseen_in_control
+species	2610888	Francisella sp. SYW-9	Pseudomonadota	False	1	0		0	0	0	283	186.5	0	0	99.56	186.5		False	kaiju_unseen_in_control
+species	1965332	Kordia sp.	Bacteroidota	False	6	5		0	0	0	273.5	186.5	0	0	50.49	186.5		False	kaiju_unseen_in_control
+species	1868284	Endozoicomonas sp. (ex Bugula neritina AB1)	Pseudomonadota	False	22	17		0	0	0	246.5	186.7	0	0	46.85	186.7		False	kaiju_unseen_in_control
+species	361055	Rubritalea marina	Verrucomicrobiota	False	1	1		0	0	0	293	187	0	0	55.66	187		False	kaiju_unseen_in_control
+species	1283	Staphylococcus haemolyticus	Bacillota	False	1	0		0	0	0	284	187.1	0	0	99.91	187.1		True	kaiju_unseen_in_control
+species	2804141	Staphylococcus sp. GDY8P90P	Bacillota	False	1	0		0	0	0	284	187.1	0	0	99.91	187.1		True	kaiju_unseen_in_control
+species	2530203	Kordia sp. TARA_039_SRF	Bacteroidota	False	1	1		0	0	0	187	191.9	0	0	46.3	191.9		False	kaiju_unseen_in_control
+species	384	Rhizobium leguminosarum	Pseudomonadota	False	1	0		0	0	0	296	195	0	0	104.1	195		False	kaiju_unseen_in_control
+species	1639690	Aliiroseovarius pelagivivens	Pseudomonadota	False	1	0		0	0	0	264	198.9	0	0	50.42	198.9		False	kaiju_unseen_in_control
+species	271099	Shewanella atlantica	Pseudomonadota	False	1	1		0	0	0	218	203.5	0	0	47.57	203.5		False	kaiju_unseen_in_control
+species	88364	Psychromonas marina	Pseudomonadota	False	1	0		0	0	0	545	210.5	0	0	44.84	210.5		False	kaiju_unseen_in_control
+species	666563	Aquimarina macrocephali	Bacteroidota	False	1	0		0	0	0	204	214.3	0	0	41.98	214.3		False	kaiju_unseen_in_control
+species	1855875	Spiribacter roseus	Pseudomonadota	False	1	1		0	0	0	163	214.6	0	0	61.89	214.6		False	kaiju_unseen_in_control
+species	3428502	Enterovirus betacoxsackie	Pisuviricota	False	1	1		0	0	0	127	215.1	0	0	55.62	215.1		False	kaiju_unseen_in_control
+species	3047561	Circovirus parrot	Cressdnaviricota	False	7	0		0	0	0	410	217.3	0	0	201.4	217.3		False	kaiju_unseen_in_control
+species	1234144	Endozoicomonas gorgoniicola	Pseudomonadota	False	12	9		0	1	0	280.5	219	0	0	51.8	219		False	kaiju_above_floor
+species	262668	Acinetobacter beijerinckii	Pseudomonadota	False	21	19		0	0	0	293	220.2	0	0	60.26	220.2		True	kaiju_unseen_in_control
+species	1848402	Candidatus Phytoplasma meliae	Mycoplasmatota	False	1	0		0	0	0	4086	220.8	0	0	3978	220.8		False	kaiju_unseen_in_control
+species	179010	Psychrobacter jeotgali	Pseudomonadota	False	1	0		0	0	0	95	221.5	0	0	96.81	221.5		False	kaiju_unseen_in_control
+species	314267	Sulfitobacter sp. NAS-14.1	Pseudomonadota	False	1	0		0	0	0	718	224.9	0	0	317.8	224.9		False	kaiju_unseen_in_control
+species	1290	Staphylococcus hominis	Bacillota	False	1	0		0	0	0	342	225.4	0	0	120.3	225.4		True	kaiju_unseen_in_control
+species	2080764	Pseudomonas sp. FEMGT703P	Pseudomonadota	False	1	1		0	0	0	1032	227.8	0	0	121.9	227.8		True	kaiju_unseen_in_control
+species	1387275	Chryseobacterium profundimaris	Bacteroidota	False	36	29		0	0	0	304.5	231	0	0	61.39	231		False	kaiju_unseen_in_control
+species	1230530	Ichthyenterobacterium magnum	Bacteroidota	False	1	0		0	0	0	742	232.4	0	0	328.5	232.4		False	kaiju_unseen_in_control
+species	2024899	Candidatus Izimoplasma sp. ZiA1	Mycoplasmatota	False	1	0		0	0	0	408	232.7	0	0	79.18	232.7		False	kaiju_unseen_in_control
+species	1698521	Endozoicomonas ascidiicola	Pseudomonadota	False	56	51		0	0	0	249	234.1	0	0	47.42	234.1		False	kaiju_unseen_in_control
+species	28198	Aliarcobacter cryaerophilus	Campylobacterota	False	1	1		0	0	0	328	236.7	0	0	63.42	236.7		False	kaiju_unseen_in_control
+species	33994	Neorickettsia helminthoeca	Pseudomonadota	False	1	0		0	0	0	871	240.1	0	0	205	240.1		False	kaiju_unseen_in_control
+species	2912573	Ancylomarina sp. DW003	Bacteroidota	False	6	5		0	0	0	242.5	242.5	0	0	60.81	242.5		True	kaiju_unseen_in_control
+species	46355	Spirochaeta africana	Spirochaetota	False	3	2		0.4545	0	0	79	245	0	0	56.33	245		False	kaiju_above_floor
+species	1983105	Lusitaniella coriacea	Cyanobacteriota	False	14	0		0	0	0	292.5	245.1	0	0	53.2	245.1		False	kaiju_unseen_in_control
+species	80852	Aliivibrio wodanis	Pseudomonadota	False	1	1		0	0	0	3050	245.7	0	0	195.8	245.7		False	kaiju_unseen_in_control
+species	2759037	Kordia aestuariivivens	Bacteroidota	False	8	8		0	0	0	287.5	253	0	0	59.88	253		False	kaiju_unseen_in_control
+species	45248	Leucothrix mucor	Pseudomonadota	False	2	1		0	0	0	270	254.7	0	0	55.64	254.7		False	kaiju_unseen_in_control
+species	294	Pseudomonas fluorescens	Pseudomonadota	False	1	1		0	0	1	247	257.4	0	0	56.56	257.4		True	kaiju_above_floor
+species	1802984	Candidatus Fokinia solitaria	Pseudomonadota	False	1	1		0	0	0	280	258.4	0	0	70.82	258.4		False	kaiju_unseen_in_control
+species	880732	Maritalea porphyrae	Pseudomonadota	False	1	0		0	0	0	261	263.3	0	0	47.24	263.3		False	kaiju_unseen_in_control
+species	2952223	Shewanella septentrionalis	Pseudomonadota	False	2	0		0	0	0	723	272.1	0	0	160.3	272.1		False	kaiju_unseen_in_control
+species	308754	Rhodovulum sp. MB263	Pseudomonadota	False	1	0		0	0	0	245	277.1	0	0	97.29	277.1		False	kaiju_unseen_in_control
+species	1307761	Salinispira pacifica	Spirochaetota	False	4	2		0	0	1	1170	279.4	0	0.25	197.4	279.4		False	kaiju_above_floor
+species	2499681	Ancylomarina sp. 16SWW S1-10-2	Bacteroidota	False	1	1		0	0	0	534	282.7	0	0	166.3	282.7		True	kaiju_unseen_in_control
+species	1287720	Nioella nitratireducens	Pseudomonadota	False	1	0		0	0	0	251	283.9	0	0	99.68	283.9		False	kaiju_unseen_in_control
+species	2860311	Mycolicibacterium cyprinidarum	Actinomycetota	False	2	2		0	0	0	681.5	287.8	0	0	102	287.8		False	kaiju_unseen_in_control
+species	670	Vibrio parahaemolyticus	Pseudomonadota	False	7	1		2.727	7	11	882	289.1	0	0	122.6	143.3		True	kaiju_above_floor
+species	1701104	Endozoicomonas acroporae	Pseudomonadota	False	50	48		0	0	0	332.5	289.2	0	0	72.32	289.2		False	kaiju_unseen_in_control
+species	1645614	Psychromicrobium silvestre	Actinomycetota	False	3	3		0	0	0	348	291.6	0	0	66.52	291.6		False	kaiju_unseen_in_control
+species	1658618	Rubritalea profundi	Verrucomicrobiota	False	5	4		0	0	0	426	294.9	0	0	87.77	294.9		False	kaiju_unseen_in_control
+species	1137096	Calothrix sp. HK-06	Cyanobacteriota	False	1	1		0	0	0	327	295.8	0	0	62.8	295.8		True	kaiju_unseen_in_control
+species	2283627	Ancylomarina euxina	Bacteroidota	False	2	2		0	0	0	497	300.2	0	0	150	300.2		True	kaiju_unseen_in_control
+species	32056	Dulcicalothrix desertica	Cyanobacteriota	False	1	1		0	0	0	332	300.3	0	0	63.76	300.3		False	kaiju_unseen_in_control
+species	2804090	Staphylococcus sp. GDK8D30P	Bacillota	False	1	0		0	0	0	477	314.3	0	0	167.8	314.3		True	kaiju_unseen_in_control
+species	3052182	Diatodnavirus chaese	Cressdnaviricota	False	1	0		0	0	0	3.682e+04	316.5	0	0	3.62e+04	316.5		False	kaiju_unseen_in_control
+species	2058326	Psychromonas sp. Urea-02u-13	Pseudomonadota	False	1	0		0	0	0	821	317.1	0	0	67.54	317.1		False	kaiju_unseen_in_control
+species	2058089	Psychromonas sp. psych-6C06	Pseudomonadota	False	1	0		0	0	0	824	318.3	0	0	67.79	318.3		False	kaiju_unseen_in_control
+species	396013	Pseudooceanicola marinus	Pseudomonadota	False	1	0		0	0	0	282	318.9	0	0	112	318.9		False	kaiju_unseen_in_control
+species	2761955	Halocynthiibacter styelae	Pseudomonadota	False	2	2		0	0	0	479	319	0	0	128.7	319		False	kaiju_unseen_in_control
+species	2665583	Salmonella sp. S090_02723	Pseudomonadota	False	2	2		0	0	0	790	332.5	0	0	118.1	332.5		False	kaiju_unseen_in_control
+species	2662263	Paraferrimonas sp. SM1919	Pseudomonadota	False	1	0		0	0	0	1088	340.8	0	0	481.6	340.8		False	kaiju_unseen_in_control
+species	2911888	Brachybacterium atlanticum	Actinomycetota	False	1	0		0	0	0	418	341.6	0	0	76.9	341.6		False	kaiju_unseen_in_control
+species	1660266	Enterovibrio sp. FF_113	Pseudomonadota	False	4	0		0	0	0	1556	342.4	0	0	459.7	342.4		False	kaiju_unseen_in_control
+species	2956182	Maltschvirus maltsch	Uroviricota	False	5	4		0	0	0	405	373.7	0	0	102.4	373.7		False	kaiju_unseen_in_control
+species	1618207	Psychromicrobium lacuslunae	Actinomycetota	False	6	6		0	0	0	448	374	0	0	90	374		False	kaiju_unseen_in_control
+species	407226	Rubritalea squalenifaciens	Verrucomicrobiota	False	7	6		0	0	0	600	382.9	0	0	114	382.9		False	kaiju_unseen_in_control
+species	3017782	Paracoccus sp. SCSIO 75233	Pseudomonadota	False	1	0		0	0	0	1850	391.5	0	0	674.3	391.5		False	kaiju_unseen_in_control
+species	177400	Anaerophaga thermohalophila	Bacteroidota	False	1	1		0	0	3	729	409.7	0	0	326.1	372.4		False	kaiju_above_floor
+species	2283626	Paracoccus sp. JM45	Pseudomonadota	False	1	1		0	0	0	495	425.2	0	0	97.45	425.2		False	kaiju_unseen_in_control
+species	40324	Stenotrophomonas maltophilia	Pseudomonadota	False	7	7		0.4545	1	2	117	426.1	0	0	82.27	193.7		False	kaiju_above_floor
+species	659	Photobacterium phosphoreum	Pseudomonadota	False	1	0		0	0	0	2.676e+04	451.3	0	0	1.644e+04	451.3		True	kaiju_unseen_in_control
+species	2497749	Candidatus Methylobacter oryzae	Pseudomonadota	False	1	1		0	0	0	807	453.5	0	0	361	453.5		False	kaiju_unseen_in_control
+species	2828741	Endozoicomonas sp. ONNA2	Pseudomonadota	False	26	25		0	0	0	568.5	461.3	0	0	117.1	461.3		False	kaiju_unseen_in_control
+species	701175	Vibrio caribbeanicus	Pseudomonadota	False	3	0		0	0	0	2614	466.6	0	0	584.5	466.6		True	kaiju_unseen_in_control
+species	1937191	Mycoplasma todarodis	Mycoplasmatota	False	3	1		0	0	0	1072	466.6	0	0	167.2	466.6		False	kaiju_unseen_in_control
+species	2851016	Marinobacterium weihaiense	Pseudomonadota	False	3	3		0	0	0	492	475.2	0	0	137.1	475.2		False	kaiju_unseen_in_control
+species	1313421	Aureispira sp. CCB-QB1	Bacteroidota	False	2	1		0	0	0	523	475.9	0	0	162.8	475.9		False	kaiju_unseen_in_control
+species	1888913	Cognaticolwellia mytili	Pseudomonadota	False	18	18		0	0	0	793	476.7	0	0	183	476.7		False	kaiju_unseen_in_control
+species	1937190	Mycoplasma marinum	Mycoplasmatota	False	3	1		0	0	0	930	485.3	0	0	145.1	485.3		False	kaiju_unseen_in_control
+species	1126	Microcystis aeruginosa	Cyanobacteriota	False	2	2		0.9091	0	0	512.5	489.1	0	0	295.4	489.1		True	kaiju_above_floor
+species	1265734	Novipirellula maiorica	Planctomycetota	False	1	1		0	0	0	888	499.1	0	0	397.3	499.1		False	kaiju_unseen_in_control
+species	2653164	Pseudomonas sp. 8BK	Pseudomonadota	False	3	3		0	0	0	2276	502.3	0	0	268.9	502.3		True	kaiju_unseen_in_control
+species	636	Edwardsiella tarda	Pseudomonadota	False	2	2		0	0	0	1192	502.9	0	0	178.2	502.9		False	kaiju_unseen_in_control
+species	3033804	Pseudomonas sp. 1928-m	Pseudomonadota	False	3	3		0	0	0	2288	505	0	0	270.3	505		True	kaiju_unseen_in_control
+species	475067	Allomesorhizobium alhagi	Pseudomonadota	False	1	0		0	0	0	3.31e+04	511.1	0	0	9853	511.1		False	kaiju_unseen_in_control
+species	2828742	Endozoicomonas sp. SESOKO1	Pseudomonadota	False	37	36		0	0	0	705	518.1	0	0	129.4	518.1		False	kaiju_unseen_in_control
+species	569599	Umboniibacter marinipuniceus	Pseudomonadota	False	3	1		0	0	0	1375	531.1	0	0	113.1	531.1		False	kaiju_unseen_in_control
+species	1486246	Halomonas sp.	Pseudomonadota	False	1	0		0	0	0	2517	532.6	0	0	917.5	532.6		False	kaiju_unseen_in_control
+species	316	Stutzerimonas stutzeri	Pseudomonadota	False	2	2		0	0	0	1272	535.1	0	0	190.2	535.1		False	kaiju_unseen_in_control
+species	1230476	Bradyrhizobium sp. DFCI-1	Pseudomonadota	False	1	1		0	0	0	840	537.6	0	0	97.47	537.6		False	kaiju_unseen_in_control
+species	2494550	Roseovarius faecimaris	Pseudomonadota	False	1	1		0	0	0	562	550.1	0	0	113	550.1		False	kaiju_unseen_in_control
+species	2841561	Colwellia sp. E2M01	Pseudomonadota	False	1	0		0	0	0	2.672e+04	556.7	0	0	8921	556.7		False	kaiju_unseen_in_control
+species	425504	Pseudomonas guineae	Pseudomonadota	False	3	3		0	0	0	2535	559.5	0	0	299.5	559.5		True	kaiju_unseen_in_control
+species	3040943	Methylomonas sp. UP202	Pseudomonadota	False	3	3		0	0	0	536	568.6	0	0	164	568.6		False	kaiju_unseen_in_control
+species	2100726	Polaribacter aquimarinus	Bacteroidota	False	1	1		0	0	0	408	579.5	0	0	159.5	579.5		False	kaiju_unseen_in_control
+species	274537	Chlorobaculum limnaeum	Chlorobiota	False	1	0		0	0	0	3.768e+04	581.8	0	0	1.122e+04	581.8		False	kaiju_unseen_in_control
+species	1465751	Chloriridovirus anopheles1	Nucleocytoviricota	False	1	0		0	0	0	1.086e+04	586.6	0	0	1.057e+04	586.6		False	kaiju_unseen_in_control
+species	2663795	Brevundimonas sp. SPF441	Pseudomonadota	False	7	7		0	0	0	646	591.5	0	0	183.1	591.5		False	kaiju_unseen_in_control
+species	188908	Oleispira antarctica	Pseudomonadota	False	14	6		0	0	0	797.5	607.6	0	0	155.6	607.6		False	kaiju_unseen_in_control
+species	2654282	Methylocystis sp. MJC1	Pseudomonadota	False	4	4		0	0	0	1148	637.6	0	0	212.2	637.6		False	kaiju_unseen_in_control
+species	29497	Vibrio splendidus	Pseudomonadota	False	16	0		0	0	0	1644	644.5	0	0	487.3	644.5		True	kaiju_unseen_in_control
+species	1904463	Poseidonibacter lekithochrous	Campylobacterota	False	2	2		0	0	0	1563	645.3	0	0	273.7	645.3		False	kaiju_unseen_in_control
+species	293	Brevundimonas diminuta	Pseudomonadota	False	3	3		0	0	0	761	649.5	0	0	151	649.5		False	kaiju_unseen_in_control
+species	3432139	Rapidusivirus mimentis	Cressdnaviricota	False	1	0		0	0	0	9585	652.8	0	0	3976	652.8		False	kaiju_unseen_in_control
+species	576131	Lentibacter algarum	Pseudomonadota	False	2	0		0	0	0	1.95e+04	665.9	0	0	5900	665.9		False	kaiju_unseen_in_control
+species	74315	Brevundimonas intermedia	Pseudomonadota	False	6	6		0	0	0	768	667.6	0	0	148	667.6		False	kaiju_unseen_in_control
+species	2665157	Fusobacterium sp. IOR10	Fusobacteriota	False	1	0		0	0	0	711	685.1	0	0	186.7	685.1		True	kaiju_unseen_in_control
+species	1350776	Brevundimonas sp. G8	Pseudomonadota	False	3	3		0	0	0	805	687.1	0	0	159.7	687.1		False	kaiju_unseen_in_control
+species	723172	Vibrio genomosp. F6	Pseudomonadota	False	1	1		0	0	0	2877	693.5	0	0	568.6	693.5		True	kaiju_unseen_in_control
+species	271091	Psychrilyobacter atlanticus	Fusobacteriota	False	6	4		0	0	0	1747	694.4	0	0	370.4	694.4		False	kaiju_unseen_in_control
+species	2497945	Shimia sediminis	Pseudomonadota	False	1	0		0	0	1	2222	696	0	0	983.6	696		False	kaiju_above_floor
+species	1973111	Rubripirellula sp.	Planctomycetota	False	2	2		0	0	0	925	708	0	0	188.6	708		False	kaiju_unseen_in_control
+species	1776740	Acinetobacter modestus	Pseudomonadota	False	1	0		0	0	0	3.416e+04	711.8	0	0	1.141e+04	711.8		True	kaiju_unseen_in_control
+species	2219161	Putridiphycobacter roseus	Bacteroidota	False	1	1		0	0	1	999	713.9	0	0	238.8	713.9		False	kaiju_above_floor
+species	2976979	Pseudomonas sp. MIL19	Pseudomonadota	False	3	3		0	0	0	3262	719.9	0	0	385.4	719.9		True	kaiju_unseen_in_control
+species	172043	Brevundimonas nasdae	Pseudomonadota	False	7	7		0	0	0	813	722.5	0	0	173.4	722.5		False	kaiju_unseen_in_control
+species	2714892	Mucilaginibacter inviolabilis	Bacteroidota	False	3	0		0	0	0	753	725.5	0	0	196.3	725.5		False	kaiju_unseen_in_control
+species	158836	Enterobacter hormaechei	Pseudomonadota	False	1	0		0.4545	2	2	5763	738.1	0	0	2978	335.5		True	kaiju_above_floor
+species	2016457	Giant panda circovirus 2	Cressdnaviricota	False	1	0		0	0	0	5.07e+04	744.6	0	0	8819	744.6		False	kaiju_unseen_in_control
+species	345203	Invertebrate iridescent virus 16	Nucleocytoviricota	False	1	0		0	0	0	1.381e+04	746.3	0	0	1.344e+04	746.3		False	kaiju_unseen_in_control
+species	305900	Endozoicomonas elysicola	Pseudomonadota	False	85	79		0	0	0	954	755.5	0	0	214.9	755.5		False	kaiju_unseen_in_control
+species	693153	Vibrio atlanticus	Pseudomonadota	False	1	1		0	0	0	3159	761.5	0	0	624.3	761.5		True	kaiju_unseen_in_control
+species	2576452	Blackfly microvirus SF02	Phixviricota	False	3	0		0	0	0	8085	766.1	0	0	2685	766.1		False	kaiju_unseen_in_control
+species	2038636	Hyphococcus sp.	Pseudomonadota	False	3	0		0	0	0	5851	770.7	0	0	2590	770.7		False	kaiju_unseen_in_control
+species	417574	Neptunomonas japonica	Pseudomonadota	False	4	3		0	0	0	1938	780.1	0	0	199.7	780.1		False	kaiju_unseen_in_control
+species	619304	Neptunomonas antarctica	Pseudomonadota	False	1	0		0	0	0	2678	780.5	0	0	200.2	780.5		False	kaiju_unseen_in_control
+species	2675333	Sulfitobacter sp. M220	Pseudomonadota	False	2	0		0	0	0	2.276e+04	787.1	0	0	6890	787.1		False	kaiju_unseen_in_control
+species	454162	Kiloniella laminariae	Pseudomonadota	False	1	0		0	0	0	2711	790.2	0	0	202.7	790.2		False	kaiju_unseen_in_control
+species	3426445	Aretevirus swances	Cressdnaviricota	False	1	0		0	0	0	5.39e+04	791.6	0	0	9376	791.6		False	kaiju_unseen_in_control
+species	1333660	Endozoicomonas atrinae	Pseudomonadota	False	90	84		0	0	0	908.5	807.3	0	0	240.4	807.3		False	kaiju_unseen_in_control
+species	2864201	Aureispira anguillae	Bacteroidota	False	1	1		0	0	0	730	822.1	0	0	188.3	822.1		False	kaiju_unseen_in_control
+species	67573	Psychromonas antarctica	Pseudomonadota	False	2	1		0	0	0	1694	824.1	0	0	372.2	824.1		False	kaiju_unseen_in_control
+species	55601	Vibrio anguillarum	Pseudomonadota	False	8	0		0	0	0	3973	824.4	0	0	1230	824.4		True	kaiju_unseen_in_control
+species	517724	Kistimonas asteriae	Pseudomonadota	False	50	40		0	0	0	984.5	850.5	0	0	223	850.5		False	kaiju_unseen_in_control
+species	288426	Paracoccus marinus	Pseudomonadota	False	1	0		0	0	0	2722	852.7	0	0	1205	852.7		False	kaiju_unseen_in_control
+species	156	Teretinema zuelzerae	Spirochaetota	False	1	0		0	0	0	2511	861.5	0	0	730.3	861.5		False	kaiju_unseen_in_control
+species	680	Vibrio campbellii	Pseudomonadota	False	1	0		0	0	0	3047	864.9	0	0	681.4	864.9		True	kaiju_unseen_in_control
+species	2715756	Cochlodiniinecator piscidefendens	Pseudomonadota	False	3	1		0	0	0	3.12e+04	872.2	0	0	1.292e+04	872.2		False	kaiju_unseen_in_control
+species	1977640	Klosneuvirus KNV1	Nucleocytoviricota	False	1	0		0	0	0	1.718e+04	928.3	0	0	1.672e+04	928.3		False	kaiju_unseen_in_control
+species	1164990	Richelia intracellularis	Cyanobacteriota	False	1	0		0	0	0	436	1016	0	0	444.3	1016		False	kaiju_unseen_in_control
+species	2993714	Vibrio misgurnus	Pseudomonadota	False	1	0		0	0	0	1245	1049	0	0	346	1049		True	kaiju_unseen_in_control
+species	3429086	Gorgovirus cisneis	Cressdnaviricota	False	1	0		0	0	0	461	1075	0	0	469.8	1075		False	kaiju_unseen_in_control
+species	256839	Shewanella decolorationis	Pseudomonadota	False	1	0		0	0	0	1865	1083	0	0	677.9	1083		False	kaiju_unseen_in_control
+species	2676100	Lentimonas sp. CC6	Verrucomicrobiota	False	13	0		0	0	0	4587	1096	0	0	1667	1096		False	kaiju_unseen_in_control
+species	2213016	Acinetobacter sp. WCHAc060042	Pseudomonadota	False	2	0		0	0	0	5.982e+04	1096	0	0	1.896e+04	1096		True	kaiju_unseen_in_control
+species	55206	Sediminispirochaeta smaragdinae	Spirochaetota	False	1	0		0	0	0	3207	1100	0	0	932.7	1100		False	kaiju_unseen_in_control
+species	1510460	Ascidiaceihabitans donghaensis	Pseudomonadota	False	3	2		0	0	0	1631	1110	0	0	288.2	1110		False	kaiju_unseen_in_control
+species	1963862	Marispirochaeta aestuarii	Spirochaetota	False	1	0		0	0	0	3241	1112	0	0	942.6	1112		False	kaiju_unseen_in_control
+species	2555642	Psychromonas algicola	Pseudomonadota	False	2	2		0	0	0	1420	1124	0	0	313.4	1124		False	kaiju_unseen_in_control
+species	421000	Sulfitobacter donghicola	Pseudomonadota	False	2	0		0	0	0	3.192e+04	1132	0	0	9673	1132		False	kaiju_unseen_in_control
+species	252967	Thiospirochaeta perfilievii	Spirochaetota	False	1	0		0	0	0	3333	1144	0	0	969.4	1144		False	kaiju_unseen_in_control
+species	1510457	Litoreibacter ponti	Pseudomonadota	False	2	2		0	0	0	866	1151	0	0	387.6	1151		False	kaiju_unseen_in_control
+species	2759527	Tenacibaculum pelagium	Bacteroidota	False	2	0		0	0	0	4.192e+04	1151	0	0	9530	1151		False	kaiju_unseen_in_control
+species	345167	Brevundimonas sp. SH203	Pseudomonadota	False	23	23		0	0	0	2244	1157	0	0	434.5	1157		False	kaiju_unseen_in_control
+species	279356	Aquimarina muelleri	Bacteroidota	False	3	0		0	0	0	1113	1158	0	0	384.4	1158		False	kaiju_unseen_in_control
+species	2942213	Parendozoicomonas callyspongiae	Pseudomonadota	False	1	1		0	0	0	3164	1165	0	0	579.5	1165		False	kaiju_unseen_in_control
+species	676	Vibrio fluvialis	Pseudomonadota	False	1	1		0	0	0	891	1167	0	0	401.4	1167		True	kaiju_unseen_in_control
+species	221066	Kordia algicida	Bacteroidota	False	3	2		0	0	0	1733	1179	0	0	306.3	1179		False	kaiju_unseen_in_control
+species	2338368	Alcanivorax profundi	Pseudomonadota	False	21	20		0.4545	18	20	1185	1184	0	0	1159	53.8		False	kaiju_above_floor
+species	52443	Vibrio tapetis	Pseudomonadota	False	6	6		0	0	0	2092	1201	0	0	378.9	1201		True	kaiju_unseen_in_control
+species	2808900	Polaribacter batillariae	Bacteroidota	False	1	1		0	0	0	865	1229	0	0	338.2	1229		False	kaiju_unseen_in_control
+species	373040	Massilia aurea	Pseudomonadota	False	1	1		0	0	0	1664	1233	0	0	327.1	1233		False	kaiju_unseen_in_control
+species	136468	Vibrio lentus	Pseudomonadota	False	7	2		0	0	0	2364	1253	0	0	652.5	1253		True	kaiju_unseen_in_control
+species	3431156	Ninurtavirus wagopi	Cressdnaviricota	False	1	0		0	0	0	8944	1292	0	0	2091	1292		False	kaiju_unseen_in_control
+species	2760973	Vibrio sp. SG41-7	Pseudomonadota	False	1	1		0	0	0	1876	1299	0	0	371.6	1299		True	kaiju_unseen_in_control
+species	170673	Vibrio kanaloae	Pseudomonadota	False	4	0		0	0	0	737	1303	0	0	481.5	1303		True	kaiju_unseen_in_control
+species	669455	Sediminibacterium magnilacihabitans	Bacteroidota	False	3	0		0	0	0	1357	1308	0	0	326.9	1308		True	kaiju_unseen_in_control
+species	170679	Vibrio chagasii	Pseudomonadota	False	5	2		0	0	0	2322	1348	0	0	844	1348		True	kaiju_unseen_in_control
+species	1352	Enterococcus faecium	Bacillota	False	2	2		0.4545	15	21	1104	1403	0	0	496.1	60.75		False	kaiju_above_floor
+species	246167	Vibrio crassostreae	Pseudomonadota	False	12	1		0	0	0	2551	1430	0	0	1096	1430		True	kaiju_unseen_in_control
+species	1822257	Sulfitobacter sp. HI0082	Pseudomonadota	False	2	0		0	0	0	3.746e+04	1442	0	0	1.139e+04	1442		False	kaiju_unseen_in_control
+species	1549748	Kiloniella litopenaei	Pseudomonadota	False	2	0		0	0	0	2362	1445	0	0	449.8	1445		False	kaiju_unseen_in_control
+species	2996015	Sulfitobacter gelatinilyticus	Pseudomonadota	False	1	1		0	0	0	1109	1453	0	0	499.6	1453		False	kaiju_unseen_in_control
+species	23	Shewanella colwelliana	Pseudomonadota	False	16	12		0	0	1	3195	1506	0	0	600.6	1506		False	kaiju_above_floor
+species	2955925	Galvornvirus isengard	Cressdnaviricota	False	36	4		0	0	0	5516	1572	0	0	1700	1572		False	kaiju_unseen_in_control
+species	1280847	Shimia haliotis	Pseudomonadota	False	2	2		0	0	0	1190	1574	0	0	533.7	1574		False	kaiju_unseen_in_control
+species	1491	Clostridium botulinum	Bacillota	False	2	0		0	0	0	2018	1590	0	0	434.8	1590		False	kaiju_unseen_in_control
+species	2766981	Sulfitobacter aestuariivivens	Pseudomonadota	False	2	0		0	0	0	4.809e+04	1595	0	0	1.454e+04	1595		False	kaiju_unseen_in_control
+species	2555643	Psychromonas algarum	Pseudomonadota	False	2	2		0	0	0	2032	1599	0	0	448.9	1599		False	kaiju_unseen_in_control
+species	1238	Piscirickettsia salmonis	Pseudomonadota	False	4	3		0.4545	0	0	516	1612	0	0	435.4	1612		False	kaiju_above_floor
+species	391593	Roseobacter sp. CCS2	Pseudomonadota	False	2	0		0	0	0	4.873e+04	1631	0	0	1.474e+04	1631		False	kaiju_unseen_in_control
+species	150	Spirochaeta isovalerica	Spirochaetota	False	1	0		0	0	0	4795	1645	0	0	1395	1645		False	kaiju_unseen_in_control
+species	2126672	Roseovarius sp. EL26	Pseudomonadota	False	1	1		0	0	0	1163	1652	0	0	454.7	1652		False	kaiju_unseen_in_control
+species	1396	Bacillus cereus	Bacillota	False	4	0		0	0	0	9.111e+04	1689	0	0	2.388e+04	1689		False	kaiju_unseen_in_control
+species	1173709	Labidocera aestiva circovirus	Cressdnaviricota	False	2	0		0	0	0	6.571e+04	1705	0	0	1.904e+04	1705		False	kaiju_unseen_in_control
+species	1774273	Polaribacter vadi	Bacteroidota	False	1	0		0	0	0	2671	1748	0	0	568	1748		False	kaiju_unseen_in_control
+species	1938558	Kiloniella majae	Pseudomonadota	False	2	0		0	0	0	3088	1833	0	0	568	1833		False	kaiju_unseen_in_control
+species	2927125	Polaribacter sp. Z022	Bacteroidota	False	1	0		0	0	0	2806	1837	0	0	596.7	1837		False	kaiju_unseen_in_control
+species	1250005	Polaribacter sp. Hel1_85	Bacteroidota	False	1	0		0	0	0	3023	1979	0	0	642.8	1979		False	kaiju_unseen_in_control
+species	666	Vibrio cholerae	Pseudomonadota	False	4	0		0.4545	0	0	3175	2011	0	0	3000	2011		True	kaiju_above_floor
+species	1874112	Aquimarina sp. AU58	Bacteroidota	False	1	0		0	0	0	2619	2022	0	0	904.4	2022		False	kaiju_unseen_in_control
+species	2977725	Synechococcus sp. AH-603-L18	Cyanobacteriota	False	4	1		0	0	0	1.163e+04	2065	0	0	3038	2065		False	kaiju_unseen_in_control
+species	1806667	Marinomonas gallaica	Pseudomonadota	False	2	2		0	0	0	6330	2095	0	0	1230	2095		False	kaiju_unseen_in_control
+species	2738844	Polaribacter pectinis	Bacteroidota	False	1	0		0	0	0	3216	2105	0	0	683.9	2105		False	kaiju_unseen_in_control
+species	212663	Vibrio tasmaniensis	Pseudomonadota	False	40	7		0	0	0	4676	2122	0	0	1526	2122		True	kaiju_unseen_in_control
+species	672	Vibrio vulnificus	Pseudomonadota	False	3	0		0	0	0	7.432e+04	2138	0	0	1.69e+04	2138		True	kaiju_unseen_in_control
+species	180282	Delftia tsuruhatensis	Pseudomonadota	False	1	0		0	0	0	926	2159	0	0	943.7	2159		False	kaiju_unseen_in_control
+species	1045558	Neptunomonas qingdaonensis	Pseudomonadota	False	4	3		0	0	0	3494	2227	0	0	581.8	2227		False	kaiju_unseen_in_control
+species	28171	Vibrio aestuarianus	Pseudomonadota	False	11	1		0	0	0	4170	2316	0	0	1478	2316		True	kaiju_unseen_in_control
+species	504483	Spirochaeta cellobiosiphila	Spirochaetota	False	1	0		0	0	0	6758	2319	0	0	1965	2319		False	kaiju_unseen_in_control
+species	329993	Cognaticolwellia aestuarii	Pseudomonadota	False	1	1		0	0	0	1.004e+04	2330	0	0	1965	2330		False	kaiju_unseen_in_control
+species	2518645	Oceanispirochaeta crateris	Spirochaetota	False	1	0		0.4545	0	1	2284	2351	0	0	1993	2137		False	kaiju_above_floor
+species	2304626	Polaribacter aestuariivivens	Bacteroidota	False	1	0		0	0	0	3597	2355	0	0	764.9	2355		False	kaiju_unseen_in_control
+species	1194427	Vibrio toranzoniae	Pseudomonadota	False	2	0		0	0	0	9.184e+04	2373	0	0	7714	2373		True	kaiju_unseen_in_control
+species	531	Polaribacter irgensii	Bacteroidota	False	1	0		0	0	0	3637	2381	0	0	773.4	2381		False	kaiju_unseen_in_control
+species	2917758	Psychrobium sp. MM17-31	Pseudomonadota	False	1	1		0	0	0	1.038e+04	2410	0	0	2032	2410		False	kaiju_unseen_in_control
+species	53946	Octadecabacter arcticus	Pseudomonadota	False	2	0		0	0	0	7.502e+04	2642	0	0	2.273e+04	2642		False	kaiju_unseen_in_control
+species	2058137	Polaribacter sp. ALD11	Bacteroidota	False	3	0		0	0	0	1.319e+04	2737	0	0	2805	2737		False	kaiju_unseen_in_control
+species	2741701	Candidatus Bodocaedibacter vickermanii	Pseudomonadota	False	1	0		0	0	0	3380	2753	0	0	875.7	2753		False	kaiju_unseen_in_control
+species	379347	Tritonibacter mobilis	Pseudomonadota	False	6	0		0	0	0	6.149e+04	2809	0	0	1.859e+04	2809		False	kaiju_unseen_in_control
+species	59779	Paracoccus marcusii	Pseudomonadota	False	2	0		0	0	0	9.945e+04	3001	0	0	2.996e+04	3001		False	kaiju_unseen_in_control
+species	1312072	Polaribacter sp. SA4-12	Bacteroidota	False	1	0		0	0	0	4706	3081	0	0	1001	3081		False	kaiju_unseen_in_control
+species	2998833	Vibrio sp. RW	Pseudomonadota	False	3	2		0	0	0	3541	3107	0	0	1584	3107		True	kaiju_unseen_in_control
+species	1871086	Brevundimonas sp.	Pseudomonadota	False	26	26		0	0	0	5852	3132	0	0	1040	3132		False	kaiju_unseen_in_control
+species	3430656	Mantiovirus ealaes	Cressdnaviricota	False	1	0		0	0	0	2.249e+05	3303	0	0	3.912e+04	3303		False	kaiju_unseen_in_control
+species	2841565	Pseudoalteromonas sp. C2R02	Pseudomonadota	False	1	0		0	0	0	1.614e+04	3581	0	0	2992	3581		False	kaiju_unseen_in_control
+species	2607608	Vibrio sp. 070316B	Pseudomonadota	False	3	0		0	0	0	1.998e+05	4162	0	0	2.197e+04	4162		True	kaiju_unseen_in_control
+species	2070776	Vibrio sp. F12	Pseudomonadota	False	2	0		0	0	0	5.058e+04	4198	0	0	3.493e+04	4198		True	kaiju_unseen_in_control
+species	1652835	Vibrio sp. FF_371	Pseudomonadota	False	2	0		0	0	0	1.631e+05	4505	0	0	1.323e+04	4505		True	kaiju_unseen_in_control
+species	2483033	Parasedimentitalea marina	Pseudomonadota	False	3	0		0	0	0	1.835e+05	5011	0	0	4.171e+04	5011		False	kaiju_unseen_in_control
+species	2781243	Tenacibaculum finnmarkense	Bacteroidota	False	1	1		0	0	0	2.97e+04	5148	0	0	5060	5148		False	kaiju_unseen_in_control
+species	171383	Vibrio hepatarius	Pseudomonadota	False	1	1		0	0	0	7710	5200	0	0	2015	5200		True	kaiju_unseen_in_control
+species	2853455	Brevundimonas sp. EYE_349	Pseudomonadota	False	26	26		0	0	0	1.006e+04	5361	0	0	1812	5361		False	kaiju_unseen_in_control
+species	2508540	Polaribacter sp. IC073	Bacteroidota	False	1	0		0	0	0	1.001e+04	6554	0	0	2129	6554		False	kaiju_unseen_in_control
+species	107327	Pseudoalteromonas ulvae	Pseudomonadota	False	1	1		0	0	0	2.836e+04	6587	0	0	5555	6587		False	kaiju_unseen_in_control
+species	1348245	Kordia jejudonensis	Bacteroidota	False	2	2		0	0	0	3.775e+04	6670	0	0	2.25e+04	6670		False	kaiju_unseen_in_control
+species	2058306	Tenacibaculum sp. Bg11-29	Bacteroidota	False	2	2		0	0	0	5.436e+04	7046	0	0	1.043e+04	7046		False	kaiju_unseen_in_control
+species	2023261	Paracoccus hibiscisoli	Pseudomonadota	False	2	0		0	0	0	2.432e+05	7351	0	0	7.325e+04	7351		False	kaiju_unseen_in_control

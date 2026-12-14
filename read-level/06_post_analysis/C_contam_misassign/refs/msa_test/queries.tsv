@@ -1,0 +1,12 @@
+id	kind	length_aa
+ctrl_dnaA	control	467
+ctrl_gyrB	control	702
+ctrl_recA	control	351
+ctrl_atpD	control	484
+ctrl_dnaK	control	623
+ctrl_tuf	control	396
+ctrl_rpoB	control	1170
+msa_CAA78165.1	msa	557
+msa_AAX85452.1	msa	552
+msa_AAX85451.1	msa	558
+msa_prf__1904211A	msa	557

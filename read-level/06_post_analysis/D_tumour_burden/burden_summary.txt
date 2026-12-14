@@ -1,0 +1,32 @@
+floor (healthy native foot, LOO):
+         median     std     min     max  count
+panel                                         
+CedBTN1  0.0138  0.0036  0.0074  0.0243     33
+CedBTN2  0.0107  0.0027  0.0068  0.0164     33
+healthy WGA haemolymph raw f:
+         median     min     max  count
+panel                                 
+CedBTN1  0.0131  0.0121  0.0158      6
+CedBTN2  0.0134  0.0109  0.0148      6
+detection threshold per panel (max corrected F among healthy native): {'CedBTN1': 0.0106, 'CedBTN2': 0.0058}
+calibration k[all] = 0.630 (95% CI 0.414-0.959), n=31, SD(logit diff)=1.19
+calibration k[native] = 0.546 (95% CI 0.249-1.197), n=10, SD(logit diff)=1.26
+calibration k[wga] = 0.674 (95% CI 0.407-1.118), n=21, SD(logit diff)=1.18
+Pearson r (WGS DNA fraction vs published cytology purity), n=31: 0.698
+Tumour burden_estimate (primary): n=61 median=0.646 IQR=0.336-0.952 range=0.045-1.000
+  tumour native: n=26 median=0.899 IQR=0.743-1.000 range=0.256-1.000
+  tumour wga: n=35 median=0.410 IQR=0.282-0.630 range=0.045-1.000
+Tumour WGS DNA fraction: n=61 median=0.556 IQR=0.225-0.859 range=0.029-1.000
+Host tissue cancer DNA fraction: n=40 median=0.071 IQR=0.019-0.226 range=0.000-0.755
+  host ('adductor muscle', 'native'): n=10 median=0.355 IQR=0.095-0.466 range=0.000-0.755
+  host ('adductor muscle', 'wga'): n=1 median=0.038 IQR=0.038-0.038 range=0.038-0.038
+  host ('foot', 'native'): n=16 median=0.095 IQR=0.032-0.197 range=0.003-0.366
+  host ('foot', 'wga'): n=4 median=0.094 IQR=0.030-0.186 range=0.006-0.294
+  host ('mantle', 'native'): n=2 median=0.029 IQR=0.016-0.042 range=0.003-0.055
+  host ('mantle', 'wga'): n=7 median=0.026 IQR=0.015-0.055 range=0.008-0.070
+Host tissue > detection threshold (lineage detected): 30 of 40
+Panel vs paired host-allele check, n=38: r=0.890, median diff(panel-check)=-0.020
+Lineage concordance WGS vs published (n=51): 51/51; discordant: 
+Histotype (A->CedBTN1, B->CedBTN2) vs WGS lineage, n=61: 61 concordant; discordant: 
+WGS lineage for tumours without published lineage: EACE20_259H=CedBTN2, EMCE18_244H=CedBTN2, EPCE18_840H-wga=CedBTN2, FRCE17_763H-wga=CedBTN1, ICCE19_388H=CedBTN1, IWCE19_223H-wga=CedBTN2, IWCE19_234H-wga=CedBTN2, IWCE19_301H-wga=CedBTN2, IXCE19_575H-wga=CedBTN2, PACE17_390H-wga=CedBTN1
+Estimator disagreement (>0.15) in tumours: ENCE17_4511H-wga, FRCE17_840H, PVCE17_1395H-wga, UGCE17_2401H

@@ -1,0 +1,4 @@
+atlas_genus.tsv rows: 433; rebuilt rows: 433; rows differing in n_detected: 0
+Empty DataFrame
+Columns: [tissue, taxon_id, n_detected_atlas, n_detected_rebuilt]
+Index: []

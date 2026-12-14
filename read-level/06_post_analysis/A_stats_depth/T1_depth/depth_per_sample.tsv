@@ -1,0 +1,564 @@
+sample_code	individual	disease_status	tissue_name	dna_prep	country_name	location_name	sampling_year	nonhost_pairs	tissue	N	N_merged	group	atlas_tissue	min_detectable_RA	min_detectable_RA_merged
+ASCE17_1909F	ASCE17_1909	healthy	foot	native	Germany	Sylt	2017	537720	foot	1493	8277	foot|healthy|native	foot	0.01	0.01
+ASCE17_1910F	ASCE17_1910	healthy	foot	native	Germany	Sylt	2017	481351	foot	2121	4797	foot|healthy|native	foot	0.01	0.01
+ASCE17_1911F	ASCE17_1911	healthy	foot	native	Germany	Sylt	2017	514885	foot	810	3009	foot|healthy|native	foot	0.0123457	0.01
+ASCE17_1912F	ASCE17_1912	healthy	foot	native	Germany	Sylt	2017	1051342	foot	968	4753	foot|healthy|native	foot	0.0103306	0.01
+ASCE17_1913F	ASCE17_1913	healthy	foot	native	Germany	Sylt	2017	998636	foot	818	5329	foot|healthy|native	foot	0.0122249	0.01
+ASCE17_1914F	ASCE17_1914	healthy	foot	native	Germany	Sylt	2017	1040351	foot	1443	2766	foot|healthy|native	foot	0.01	0.01
+ASCE17_1915F	ASCE17_1915	healthy	foot	native	Germany	Sylt	2017	592765	foot	5638	16870	foot|healthy|native	foot	0.01	0.01
+ASCE17_1940F	ASCE17_1940	healthy	foot	native	Germany	Sylt	2017	676458	foot	851	7094	foot|healthy|native	foot	0.0117509	0.01
+ASCE17_1942F	ASCE17_1942	healthy	foot	native	Germany	Sylt	2017	787324	foot	4868	19162	foot|healthy|native	foot	0.01	0.01
+ASCE17_1948F	ASCE17_1948	healthy	foot	native	Germany	Sylt	2017	744206	foot	1568	3229	foot|healthy|native	foot	0.01	0.01
+ASCE17_1983	ASCE17_1983	healthy	foot	native	Germany	Sylt	2017	4126672	foot	2966840	2996761	foot|healthy|native	foot	0.01	0.01
+ASCE17_1984	ASCE17_1984	healthy	foot	native	Germany	Sylt	2017	2032352	foot	1643	7787	foot|healthy|native	foot	0.01	0.01
+ASCE17_1985	ASCE17_1985	healthy	foot	native	Germany	Sylt	2017	2222481	foot	846	30806	foot|healthy|native	foot	0.0118203	0.01
+ASCE17_1986F	ASCE17_1986	healthy	foot	native	Germany	Sylt	2017	1116646	foot	15475	35045	foot|healthy|native	foot	0.01	0.01
+ASCE17_1987	ASCE17_1987	healthy	foot	native	Germany	Sylt	2017	1100292	foot	3804	32744	foot|healthy|native	foot	0.01	0.01
+ASCE17_1988	ASCE17_1988	healthy	foot	native	Germany	Sylt	2017	1024154	foot	1183	4632	foot|healthy|native	foot	0.01	0.01
+ASCE17_1989	ASCE17_1989	healthy	foot	native	Germany	Sylt	2017	1408542	foot	2498	5894	foot|healthy|native	foot	0.01	0.01
+ASCE17_1990	ASCE17_1990	healthy	foot	native	Germany	Sylt	2017	1126336	foot	2553	4248	foot|healthy|native	foot	0.01	0.01
+DNCE17_3620F	DNCE17_3620	healthy	foot	native	Denmark	Nykobing Mors	2017	368331	foot	351	1614	foot|healthy|native	foot	0.02849	0.01
+DNCE17_3637F	DNCE17_3637	healthy	foot	native	Denmark	Nykobing Mors	2017	719387	foot	554	2873	foot|healthy|native	foot	0.0180505	0.01
+DNCE17_3646F	DNCE17_3646	healthy	foot	native	Denmark	Nykobing Mors	2017	834460	foot	694	16247	foot|healthy|native	foot	0.0144092	0.01
+DNCE17_3647F	DNCE17_3647	healthy	foot	native	Denmark	Nykobing Mors	2017	822683	foot	6380	34997	foot|healthy|native	foot	0.01	0.01
+DNCE17_3648F	DNCE17_3648	healthy	foot	native	Denmark	Nykobing Mors	2017	976683	foot	12084	141028	foot|healthy|native	foot	0.01	0.01
+DNCE17_3649F	DNCE17_3649	healthy	foot	native	Denmark	Nykobing Mors	2017	790742	foot	5224	58599	foot|healthy|native	foot	0.01	0.01
+DNCE17_3650F	DNCE17_3650	healthy	foot	native	Denmark	Nykobing Mors	2017	782660	foot	8348	31336	foot|healthy|native	foot	0.01	0.01
+DNCE17_3651F	DNCE17_3651	healthy	foot	native	Denmark	Nykobing Mors	2017	788279	foot	9776	76820	foot|healthy|native	foot	0.01	0.01
+DNCE17_3652F	DNCE17_3652	healthy	foot	native	Denmark	Nykobing Mors	2017	754695	foot	4084	37850	foot|healthy|native	foot	0.01	0.01
+DNCE17_3656F	DNCE17_3656	healthy	foot	native	Denmark	Nykobing Mors	2017	704110	foot	4873	49928	foot|healthy|native	foot	0.01	0.01
+DNCE17_3657F	DNCE17_3657	healthy	foot	native	Denmark	Nykobing Mors	2017	989593	foot	45621	159648	foot|healthy|native	foot	0.01	0.01
+DNCE17_3658F	DNCE17_3658	healthy	foot	native	Denmark	Nykobing Mors	2017	3248722	foot	6777	45914	foot|healthy|native	foot	0.01	0.01
+DNCE17_3666F	DNCE17_3666	healthy	foot	native	Denmark	Nykobing Mors	2017	1054935	foot	7904	114624	foot|healthy|native	foot	0.01	0.01
+DNCE19_2031F	DNCE19_2031	healthy	foot	native	Denmark	Nykobing Mors	2019	710099	foot	1269	20341	foot|healthy|native	foot	0.01	0.01
+DNCE19_2032F	DNCE19_2032	healthy	foot	native	Denmark	Nykobing Mors	2019	557134	foot	471	14229	foot|healthy|native	foot	0.0212314	0.01
+DNCE19_2033F	DNCE19_2033	healthy	foot	native	Denmark	Nykobing Mors	2019	629915	foot	167	1036	foot|healthy|native	foot	0.0598802	0.01
+DNCE19_2034F	DNCE19_2034	healthy	foot	native	Denmark	Nykobing Mors	2019	682344	foot	629	8316	foot|healthy|native	foot	0.0158983	0.01
+DNCE19_2036F	DNCE19_2036	healthy	foot	native	Denmark	Nykobing Mors	2019	769063	foot	378	2987	foot|healthy|native	foot	0.026455	0.01
+DNCE19_2037F	DNCE19_2037	healthy	foot	native	Denmark	Nykobing Mors	2019	680547	foot	588	6189	foot|healthy|native	foot	0.0170068	0.01
+DNCE19_2038F	DNCE19_2038	healthy	foot	native	Denmark	Nykobing Mors	2019	1304865	foot	1001	63222	foot|healthy|native	foot	0.01	0.01
+DNCE19_2039F	DNCE19_2039	healthy	foot	native	Denmark	Nykobing Mors	2019	827080	foot	1563	20022	foot|healthy|native	foot	0.01	0.01
+DNCE19_2040F	DNCE19_2040	healthy	foot	native	Denmark	Nykobing Mors	2019	871192	foot	1107	24520	foot|healthy|native	foot	0.01	0.01
+DNCE19_2041F	DNCE19_2041	healthy	foot	native	Denmark	Nykobing Mors	2019	399949	foot	324	3947	foot|healthy|native	foot	0.0308642	0.01
+DVCE19_2001F	DVCE19_2001	healthy	foot	native	Denmark	Veno Limfjorden	2019	860765	foot	7642	59013	foot|healthy|native	foot	0.01	0.01
+DVCE19_2002F	DVCE19_2002	healthy	foot	native	Denmark	Veno Limfjorden	2019	535956	foot	615	10010	foot|healthy|native	foot	0.0162602	0.01
+DVCE19_2003F	DVCE19_2003	healthy	foot	native	Denmark	Veno Limfjorden	2019	627082	foot	821	29702	foot|healthy|native	foot	0.0121803	0.01
+DVCE19_2004F	DVCE19_2004	healthy	foot	native	Denmark	Veno Limfjorden	2019	839436	foot	3350	46336	foot|healthy|native	foot	0.01	0.01
+DVCE19_2005F	DVCE19_2005	healthy	foot	native	Denmark	Veno Limfjorden	2019	808166	foot	4973	62496	foot|healthy|native	foot	0.01	0.01
+DVCE19_2006F	DVCE19_2006	healthy	foot	native	Denmark	Veno Limfjorden	2019	924204	foot	6421	82306	foot|healthy|native	foot	0.01	0.01
+DVCE19_2008F	DVCE19_2008	healthy	foot	native	Denmark	Veno Limfjorden	2019	1159106	foot	922	25174	foot|healthy|native	foot	0.010846	0.01
+DVCE19_2009F	DVCE19_2009	healthy	foot	native	Denmark	Veno Limfjorden	2019	1030652	foot	484	6817	foot|healthy|native	foot	0.0206612	0.01
+DVCE19_2010F	DVCE19_2010	healthy	foot	native	Denmark	Veno Limfjorden	2019	882278	foot	694	12161	foot|healthy|native	foot	0.0144092	0.01
+DVCE19_2011F	DVCE19_2011	healthy	foot	native	Denmark	Veno Limfjorden	2019	652770	foot	184	2423	foot|healthy|native	foot	0.0543478	0.01
+EACE18_303F	EACE18_303	healthy	foot	native	Spain	Combarro	2018	1031213	foot	1327	2481	foot|healthy|native	foot	0.01	0.01
+EACE18_305F	EACE18_305	healthy	foot	native	Spain	Combarro	2018	1523251	foot	1817	3860	foot|healthy|native	foot	0.01	0.01
+EACE18_307F	EACE18_307	healthy	foot	native	Spain	Combarro	2018	1373934	foot	927	3181	foot|healthy|native	foot	0.0107875	0.01
+EACE18_308F	EACE18_308	healthy	foot	native	Spain	Combarro	2018	1098763	foot	3192	8648	foot|healthy|native	foot	0.01	0.01
+EACE18_309F	EACE18_309	healthy	foot	native	Spain	Combarro	2018	1330638	foot	1347	14269	foot|healthy|native	foot	0.01	0.01
+EACE18_311F	EACE18_311	healthy	foot	native	Spain	Combarro	2018	1681300	foot	25623	57966	foot|healthy|native	foot	0.01	0.01
+EACE20_259H	EACE20_259	tumor	haemolymph	native	Spain	Combarro	2020	2139226	haemolymph	524	1877	haemolymph|tumor|native		0.019084	0.01
+EBCE17_4569F	EBCE17_4569	healthy	foot	native	Spain	Pais Vasco	2017	703579	foot	21906	25049	foot|healthy|native	foot	0.01	0.01
+EBCE17_4570F	EBCE17_4570	healthy	foot	native	Spain	Pais Vasco	2017	728013	foot	3424	8053	foot|healthy|native	foot	0.01	0.01
+EBCE17_4571F	EBCE17_4571	healthy	foot	native	Spain	Pais Vasco	2017	21081059	foot	1533	5507	foot|healthy|native	foot	0.01	0.01
+EBCE17_4572F	EBCE17_4572	healthy	foot	native	Spain	Pais Vasco	2017	807721	foot	6922	8832	foot|healthy|native	foot	0.01	0.01
+EBCE17_4573F	EBCE17_4573	healthy	foot	native	Spain	Pais Vasco	2017	830105	foot	1552	73449	foot|healthy|native	foot	0.01	0.01
+EBCE17_4574F	EBCE17_4574	healthy	foot	native	Spain	Pais Vasco	2017	1158576	foot	4118	7290	foot|healthy|native	foot	0.01	0.01
+EBCE17_4575F	EBCE17_4575	healthy	foot	native	Spain	Pais Vasco	2017	927971	foot	758	2627	foot|healthy|native	foot	0.0131926	0.01
+EBCE17_4576F	EBCE17_4576	healthy	foot	native	Spain	Pais Vasco	2017	945718	foot	411	1521	foot|healthy|native	foot	0.0243309	0.01
+EBCE17_4577F	EBCE17_4577	healthy	foot	native	Spain	Pais Vasco	2017	42746400	foot	5868	15083	foot|healthy|native	foot	0.01	0.01
+ECCE18_73F	ECCE18_73	healthy	foot	native	Spain	Carril	2018	738799	foot	598	4030	foot|healthy|native	foot	0.0167224	0.01
+ECCE18_74M	ECCE18_74	healthy	mantle	native	Spain	Carril	2018	861001	mantle	4707	16818	mantle|healthy|native	mantle	0.01	0.01
+ECCE18_75M	ECCE18_75	healthy	mantle	native	Spain	Carril	2018	800953	mantle	19358	53718	mantle|healthy|native	mantle	0.01	0.01
+ECCE18_80M	ECCE18_80	healthy	mantle	native	Spain	Carril	2018	756352	mantle	24142	52190	mantle|healthy|native	mantle	0.01	0.01
+ECCE18_96H-wga	ECCE18_96	healthy	haemolymph	wga	Spain	Carril	2018	455839	haemolymph	980	6535	haemolymph|healthy|wga	haemolymph	0.0102041	0.01
+ECCE18_99H-wga	ECCE18_99	healthy	haemolymph	wga	Spain	Carril	2018	1305942	haemolymph	9655	97037	haemolymph|healthy|wga	haemolymph	0.01	0.01
+EECE18_919F	EECE18_919	healthy	foot	native	Spain	Espasante	2018	1090442	foot	3206	6426	foot|healthy|native	foot	0.01	0.01
+EECE18_920F	EECE18_920	healthy	foot	native	Spain	Espasante	2018	1893060	foot	3782	8409	foot|healthy|native	foot	0.01	0.01
+EECE18_921F	EECE18_921	healthy	foot	native	Spain	Espasante	2018	1044102	foot	3534	10699	foot|healthy|native	foot	0.01	0.01
+EECE18_922F	EECE18_922	healthy	foot	native	Spain	Espasante	2018	1552534	foot	8635	16596	foot|healthy|native	foot	0.01	0.01
+EECE18_924M	EECE18_924	healthy	mantle	native	Spain	Espasante	2018	959060	mantle	29187	103584	mantle|healthy|native	mantle	0.01	0.01
+EECE18_925F	EECE18_925	healthy	foot	native	Spain	Espasante	2018	1035427	foot	3821	6786	foot|healthy|native	foot	0.01	0.01
+EECE18_926M	EECE18_926	healthy	mantle	native	Spain	Espasante	2018	1077753	mantle	26546	128750	mantle|healthy|native	mantle	0.01	0.01
+EECE18_947A	EECE18_947	matched host	adductor muscle	native	Spain	Espasante	2018	791078	adductor muscle	13906	81542	adductor muscle|matched host|native		0.01	0.01
+EECE18_947H	EECE18_947	tumor	haemolymph	native	Spain	Espasante	2018	905960	haemolymph	10331	79418	haemolymph|tumor|native		0.01	0.01
+EECE18_949A	EECE18_949	matched host	adductor muscle	native	Spain	Espasante	2018	2516048	adductor muscle	27391	202521	adductor muscle|matched host|native		0.01	0.01
+EECE18_949H-wga	EECE18_949	tumor	haemolymph	wga	Spain	Espasante	2018	43482971	haemolymph	419129	540265	haemolymph|tumor|wga		0.01	0.01
+EGCE18_971F	EGCE18_971	healthy	foot	native	Spain	Grove	2018	1722990	foot	2482	6790	foot|healthy|native	foot	0.01	0.01
+EGCE18_973F	EGCE18_973	healthy	foot	native	Spain	Grove	2018	2267959	foot	3113	6967	foot|healthy|native	foot	0.01	0.01
+EGCE18_974F	EGCE18_974	healthy	foot	native	Spain	Grove	2018	2412006	foot	4273	9566	foot|healthy|native	foot	0.01	0.01
+EGCE18_975F	EGCE18_975	healthy	foot	native	Spain	Grove	2018	1491494	foot	4383	7993	foot|healthy|native	foot	0.01	0.01
+EGCE18_976F	EGCE18_976	healthy	foot	native	Spain	Grove	2018	960285	foot	4811	8303	foot|healthy|native	foot	0.01	0.01
+EGCE18_977F	EGCE18_977	healthy	foot	native	Spain	Grove	2018	5217583	foot	3822	13379	foot|healthy|native	foot	0.01	0.01
+EGCE18_978F	EGCE18_978	healthy	foot	native	Spain	Grove	2018	2019035	foot	16062	21691	foot|healthy|native	foot	0.01	0.01
+EGCE18_979F	EGCE18_979	healthy	foot	native	Spain	Grove	2018	1563059	foot	2043	6991	foot|healthy|native	foot	0.01	0.01
+EGCE18_980F	EGCE18_980	healthy	foot	native	Spain	Grove	2018	1916693	foot	6263	20648	foot|healthy|native	foot	0.01	0.01
+EGCE18_981F	EGCE18_981	healthy	foot	native	Spain	Grove	2018	2345375	foot	2117	4520	foot|healthy|native	foot	0.01	0.01
+EGCE18_982F	EGCE18_982	healthy	foot	native	Spain	Grove	2018	977040	foot	53994	130903	foot|healthy|native	foot	0.01	0.01
+EGCE18_983F	EGCE18_983	healthy	foot	native	Spain	Grove	2018	1417081	foot	22540	53775	foot|healthy|native	foot	0.01	0.01
+EICE18_865F	EICE18_865	healthy	foot	native	Spain	Camarinas	2018	592997	foot	2963	12201	foot|healthy|native	foot	0.01	0.01
+EICE18_866F	EICE18_866	healthy	foot	native	Spain	Camarinas	2018	681042	foot	1905	2946	foot|healthy|native	foot	0.01	0.01
+EICE18_868F	EICE18_868	healthy	foot	native	Spain	Camarinas	2018	736829	foot	867	7709	foot|healthy|native	foot	0.011534	0.01
+EICE18_869F	EICE18_869	healthy	foot	native	Spain	Camarinas	2018	2221724	foot	10325	23348	foot|healthy|native	foot	0.01	0.01
+EICE18_872F	EICE18_872	healthy	foot	native	Spain	Camarinas	2018	846748	foot	2507	22833	foot|healthy|native	foot	0.01	0.01
+EICE18_873M	EICE18_873	healthy	mantle	native	Spain	Camarinas	2018	954793	mantle	59862	138501	mantle|healthy|native	mantle	0.01	0.01
+EICE18_877M	EICE18_877	healthy	mantle	native	Spain	Camarinas	2018	651168	mantle	13504	39497	mantle|healthy|native	mantle	0.01	0.01
+EICE18_878M	EICE18_878	healthy	mantle	native	Spain	Camarinas	2018	707480	mantle	12396	67733	mantle|healthy|native	mantle	0.01	0.01
+EICE18_882F	EICE18_882	healthy	foot	native	Spain	Camarinas	2018	727160	foot	1356	4258	foot|healthy|native	foot	0.01	0.01
+EICE18_883F	EICE18_883	healthy	foot	native	Spain	Camarinas	2018	690399	foot	1124	3484	foot|healthy|native	foot	0.01	0.01
+EICE18_884F	EICE18_884	healthy	foot	native	Spain	Camarinas	2018	749830	foot	1033	4691	foot|healthy|native	foot	0.01	0.01
+EICE18_887A	EICE18_887	matched host	adductor muscle	native	Spain	Camarinas	2018	882331	adductor muscle	80151	156759	adductor muscle|matched host|native		0.01	0.01
+EICE18_887H	EICE18_887	tumor	haemolymph	native	Spain	Camarinas	2018	630401	haemolymph	6035	17957	haemolymph|tumor|native		0.01	0.01
+EICE18_889F	EICE18_889	matched host	foot	native	Spain	Camarinas	2018	1308833	foot	23368	145080	foot|matched host|native		0.01	0.01
+EICE18_889H	EICE18_889	tumor	haemolymph	native	Spain	Camarinas	2018	986692	haemolymph	1192	4140	haemolymph|tumor|native		0.01	0.01
+EICE18_900H-wga	EICE18_900	tumor	haemolymph	wga	Spain	Camarinas	2018	485563	haemolymph	6709	9815	haemolymph|tumor|wga		0.01	0.01
+EICE18_906H-wga	EICE18_906	tumor	haemolymph	wga	Spain	Camarinas	2018	302848	haemolymph	168	1116	haemolymph|tumor|wga		0.0595238	0.01
+EICE18_910A	EICE18_910	matched host	adductor muscle	native	Spain	Camarinas	2018	1237725	adductor muscle	6025	25413	adductor muscle|matched host|native		0.01	0.01
+EICE18_910H-wga	EICE18_910	tumor	haemolymph	wga	Spain	Camarinas	2018	6316182	haemolymph	87350	134492	haemolymph|tumor|wga		0.01	0.01
+EICE18_972F	EICE18_972	healthy	foot	native	Spain	Camarinas	2018	825630	foot	10951	22164	foot|healthy|native	foot	0.01	0.01
+ELCE18_208M	ELCE18_208	healthy	mantle	native	Spain	Placeres	2018	825157	mantle	25107	62351	mantle|healthy|native	mantle	0.01	0.01
+ELCE18_214M	ELCE18_214	healthy	mantle	native	Spain	Placeres	2018	774595	mantle	9866	24446	mantle|healthy|native	mantle	0.01	0.01
+ELCE18_215M	ELCE18_215	healthy	mantle	native	Spain	Placeres	2018	1137605	mantle	41419	134061	mantle|healthy|native	mantle	0.01	0.01
+ELCE18_228F	ELCE18_228	healthy	foot	native	Spain	Placeres	2018	847479	foot	651	15448	foot|healthy|native	foot	0.015361	0.01
+ELCE18_230F	ELCE18_230	healthy	foot	native	Spain	Placeres	2018	858200	foot	1605	21426	foot|healthy|native	foot	0.01	0.01
+ELCE18_233F	ELCE18_233	healthy	foot	native	Spain	Placeres	2018	723078	foot	1482	9794	foot|healthy|native	foot	0.01	0.01
+ELCE18_234F	ELCE18_234	healthy	foot	native	Spain	Placeres	2018	705444	foot	1012	5037	foot|healthy|native	foot	0.01	0.01
+ELCE18_238H-wga	ELCE18_238	healthy	haemolymph	wga	Spain	Placeres	2018	6452387	haemolymph	600587	1665886	haemolymph|healthy|wga	haemolymph	0.01	0.01
+ELCE18_239F	ELCE18_239	healthy	foot	native	Spain	Placeres	2018	1050528	foot	6284	55801	foot|healthy|native	foot	0.01	0.01
+ELCE18_240H-wga	ELCE18_240	healthy	haemolymph	wga	Spain	Placeres	2018	559882	haemolymph	13039	47407	haemolymph|healthy|wga	haemolymph	0.01	0.01
+ELCE18_241H-wga	ELCE18_241	healthy	haemolymph	wga	Spain	Placeres	2018	516312	haemolymph	1864	26523	haemolymph|healthy|wga	haemolymph	0.01	0.01
+ELCE18_242H-wga	ELCE18_242	healthy	haemolymph	wga	Spain	Placeres	2018	1038377	haemolymph	899	2928	haemolymph|healthy|wga	haemolymph	0.0111235	0.01
+EMCE18_243F	EMCE18_243	healthy	foot	native	Spain	Moana	2018	809261	foot	934	17349	foot|healthy|native	foot	0.0107066	0.01
+EMCE18_244F-wga	EMCE18_244	matched host	foot	wga	Spain	Moana	2018	5077348	foot	11884	774540	foot|matched host|wga		0.01	0.01
+EMCE18_244H	EMCE18_244	tumor	haemolymph	native	Spain	Moana	2018	732180	haemolymph	147	789	haemolymph|tumor|native		0.0680272	0.0126743
+EMCE18_245F	EMCE18_245	healthy	foot	native	Spain	Moana	2018	693191	foot	813	11836	foot|healthy|native	foot	0.0123001	0.01
+EMCE18_246F	EMCE18_246	healthy	foot	native	Spain	Moana	2018	1210088	foot	519	3309	foot|healthy|native	foot	0.0192678	0.01
+EMCE18_248F	EMCE18_248	healthy	foot	native	Spain	Moana	2018	694602	foot	1486	4077	foot|healthy|native	foot	0.01	0.01
+EMCE18_249F	EMCE18_249	healthy	foot	native	Spain	Moana	2018	719664	foot	9982	16852	foot|healthy|native	foot	0.01	0.01
+EMCE18_259F	EMCE18_259	healthy	foot	native	Spain	Moana	2018	872122	foot	6031	9522	foot|healthy|native	foot	0.01	0.01
+EMCE18_260F	EMCE18_260	healthy	foot	native	Spain	Moana	2018	1137256	foot	14648	21599	foot|healthy|native	foot	0.01	0.01
+EMCE18_266F	EMCE18_266	healthy	foot	native	Spain	Moana	2018	1633988	foot	3636	17757	foot|healthy|native	foot	0.01	0.01
+EMCE18_268F	EMCE18_268	healthy	foot	native	Spain	Moana	2018	371319	foot	339	847	foot|healthy|native	foot	0.0294985	0.0118064
+EMCE18_276F	EMCE18_276	matched host	foot	native	Spain	Moana	2018	1926623	foot	13237	23265	foot|matched host|native		0.01	0.01
+EMCE18_276H-wga	EMCE18_276	tumor	haemolymph	wga	Spain	Moana	2018	797644	haemolymph	18902	42797	haemolymph|tumor|wga		0.01	0.01
+ENCE16_BNg14	ENCE16_BNg14	healthy	none	native	Spain	Noia	2016	1145915	unassigned	40679	74384	unassigned|healthy|native	unassigned	0.01	0.01
+ENCE17_302F	ENCE17_302	healthy	foot	native	Spain	Noia	2017	886418	foot	348	1511	foot|healthy|native	foot	0.0287356	0.01
+ENCE17_303F	ENCE17_303	healthy	foot	native	Spain	Noia	2017	1072324	foot	376	2433	foot|healthy|native	foot	0.0265957	0.01
+ENCE17_304F	ENCE17_304	healthy	foot	native	Spain	Noia	2017	764271	foot	231	2220	foot|healthy|native	foot	0.04329	0.01
+ENCE17_306F	ENCE17_306	healthy	foot	native	Spain	Noia	2017	894403	foot	361	5565	foot|healthy|native	foot	0.0277008	0.01
+ENCE17_308F	ENCE17_308	healthy	foot	native	Spain	Noia	2017	492641	foot	237	1300	foot|healthy|native	foot	0.0421941	0.01
+ENCE17_321H-gp	ENCE17_321	tumor	haemolymph	native	Spain	Noia	2017	761093	haemolymph	20236	51822	haemolymph|tumor|native		0.01	0.01
+ENCE17_3569F	ENCE17_3569	healthy	foot	native	Spain	Noia	2017	759978	foot	12068	29368	foot|healthy|native	foot	0.01	0.01
+ENCE17_3570F	ENCE17_3570	healthy	foot	native	Spain	Noia	2017	778577	foot	427	11835	foot|healthy|native	foot	0.0234192	0.01
+ENCE17_3571F	ENCE17_3571	healthy	foot	native	Spain	Noia	2017	608124	foot	877	8367	foot|healthy|native	foot	0.0114025	0.01
+ENCE17_3574F	ENCE17_3574	healthy	foot	native	Spain	Noia	2017	700681	foot	223	6511	foot|healthy|native	foot	0.044843	0.01
+ENCE17_3575F	ENCE17_3575	healthy	foot	native	Spain	Noia	2017	693399	foot	1075	11110	foot|healthy|native	foot	0.01	0.01
+ENCE17_3576F	ENCE17_3576	healthy	foot	native	Spain	Noia	2017	860234	foot	2245	14309	foot|healthy|native	foot	0.01	0.01
+ENCE17_3577F	ENCE17_3577	healthy	foot	native	Spain	Noia	2017	609392	foot	263	2782	foot|healthy|native	foot	0.0380228	0.01
+ENCE17_3578F	ENCE17_3578	healthy	foot	native	Spain	Noia	2017	664857	foot	719	3487	foot|healthy|native	foot	0.0139082	0.01
+ENCE17_3579F	ENCE17_3579	healthy	foot	native	Spain	Noia	2017	662052	foot	308	2700	foot|healthy|native	foot	0.0324675	0.01
+ENCE17_3581F	ENCE17_3581	healthy	foot	native	Spain	Noia	2017	715213	foot	565	7338	foot|healthy|native	foot	0.0176991	0.01
+ENCE17_4511H-wga	ENCE17_4511	tumor	haemolymph	wga	Spain	Noia	2017	648378	haemolymph	2812	14400	haemolymph|tumor|wga		0.01	0.01
+ENCE17_4511M-wga	ENCE17_4511	matched host	mantle	wga	Spain	Noia	2017	48257648	mantle	1268140	18859663	mantle|matched host|wga		0.01	0.01
+ENCE17_4528A	ENCE17_4528	matched host	adductor muscle	native	Spain	Noia	2017	698195	adductor muscle	1875	16133	adductor muscle|matched host|native		0.01	0.01
+ENCE17_4528H	ENCE17_4528	tumor	haemolymph	native	Spain	Noia	2017	914610	haemolymph	5810	26195	haemolymph|tumor|native		0.01	0.01
+ENCE17_4531H-wga	ENCE17_4531	tumor	haemolymph	wga	Spain	Noia	2017	835692	haemolymph	17068	56254	haemolymph|tumor|wga		0.01	0.01
+EOCE18_469F	EOCE18_469	matched host	foot	native	Spain	Barallobre	2018	1848358	foot	4096	6825	foot|matched host|native		0.01	0.01
+EOCE18_469H	EOCE18_469	tumor	haemolymph	native	Spain	Barallobre	2018	747807	haemolymph	2371	7029	haemolymph|tumor|native		0.01	0.01
+EOCE18_471A	EOCE18_471	unmatched host	adductor muscle	native	Spain	Barallobre	2018	2242856	adductor muscle	19268	32997	adductor muscle|unmatched host|native		0.01	0.01
+EOCE18_483M	EOCE18_483	unmatched host	mantle	native	Spain	Barallobre	2018	4028403	mantle	37839	58768	mantle|unmatched host|native		0.01	0.01
+EOCE18_484H-wga	EOCE18_484	tumor	haemolymph	wga	Spain	Barallobre	2018	581192	haemolymph	2304	6395	haemolymph|tumor|wga		0.01	0.01
+EPCE18_456F	EPCE18_456	healthy	foot	native	Spain	Rio Anllons	2018	2626569	foot	257	5835	foot|healthy|native	foot	0.0389105	0.01
+EPCE18_457F	EPCE18_457	healthy	foot	native	Spain	Rio Anllons	2018	1541845	foot	2294	8099	foot|healthy|native	foot	0.01	0.01
+EPCE18_458F	EPCE18_458	healthy	foot	native	Spain	Rio Anllons	2018	1814864	foot	6754	13207	foot|healthy|native	foot	0.01	0.01
+EPCE18_461F	EPCE18_461	healthy	foot	native	Spain	Rio Anllons	2018	964492	foot	1430	6831	foot|healthy|native	foot	0.01	0.01
+EPCE18_492F	EPCE18_492	healthy	foot	native	Spain	Rio Anllons	2018	673999	foot	4410	15776	foot|healthy|native	foot	0.01	0.01
+EPCE18_495F	EPCE18_495	healthy	foot	native	Spain	Rio Anllons	2018	531789	foot	4958	9409	foot|healthy|native	foot	0.01	0.01
+EPCE18_499F	EPCE18_499	healthy	foot	native	Spain	Rio Anllons	2018	502317	foot	499	2228	foot|healthy|native	foot	0.0200401	0.01
+EPCE18_820F	EPCE18_820	healthy	foot	native	Spain	Rio Anllons	2018	480767	foot	555	1058	foot|healthy|native	foot	0.018018	0.01
+EPCE18_822F	EPCE18_822	healthy	foot	native	Spain	Rio Anllons	2018	476239	foot	4199	10391	foot|healthy|native	foot	0.01	0.01
+EPCE18_824F	EPCE18_824	healthy	foot	native	Spain	Rio Anllons	2018	1557595	foot	4669	9777	foot|healthy|native	foot	0.01	0.01
+EPCE18_827H-wga	EPCE18_827	tumor	haemolymph	wga	Spain	Rio Anllons	2018	9001342	haemolymph	2218119	2431838	haemolymph|tumor|wga		0.01	0.01
+EPCE18_828F	EPCE18_828	healthy	foot	native	Spain	Rio Anllons	2018	1078724	foot	1950	4422	foot|healthy|native	foot	0.01	0.01
+EPCE18_829F	EPCE18_829	healthy	foot	native	Spain	Rio Anllons	2018	887197	foot	7455	12529	foot|healthy|native	foot	0.01	0.01
+EPCE18_830F	EPCE18_830	healthy	foot	native	Spain	Rio Anllons	2018	703741	foot	12132	27929	foot|healthy|native	foot	0.01	0.01
+EPCE18_831F	EPCE18_831	healthy	foot	native	Spain	Rio Anllons	2018	885651	foot	8944	13557	foot|healthy|native	foot	0.01	0.01
+EPCE18_832F	EPCE18_832	healthy	foot	native	Spain	Rio Anllons	2018	787312	foot	5910	14385	foot|healthy|native	foot	0.01	0.01
+EPCE18_840H-wga	EPCE18_840	tumor	haemolymph	wga	Spain	Rio Anllons	2018	314554	haemolymph	2753	6505	haemolymph|tumor|wga		0.01	0.01
+EPCE18_848A	EPCE18_848	matched host	adductor muscle	native	Spain	Rio Anllons	2018	781571	adductor muscle	6646	22612	adductor muscle|matched host|native		0.01	0.01
+EPCE18_848H	EPCE18_848	tumor	haemolymph	native	Spain	Rio Anllons	2018	3304734	haemolymph	423559	862284	haemolymph|tumor|native		0.01	0.01
+EPCE18_849H-wga	EPCE18_849	tumor	haemolymph	wga	Spain	Rio Anllons	2018	721903	haemolymph	114894	190021	haemolymph|tumor|wga		0.01	0.01
+EPCE18_851H	EPCE18_851	tumor	haemolymph	native	Spain	Rio Anllons	2018	2103763	haemolymph	52026	109454	haemolymph|tumor|native		0.01	0.01
+EPCE18_851M	EPCE18_851	matched host	mantle	native	Spain	Rio Anllons	2018	671913	mantle	5959	26683	mantle|matched host|native		0.01	0.01
+EPCE18_853H-wga	EPCE18_853	tumor	haemolymph	wga	Spain	Rio Anllons	2018	545311	haemolymph	3316	15428	haemolymph|tumor|wga		0.01	0.01
+EUCE18_1003F	EUCE18_1003	healthy	foot	native	Spain	Muros	2018	522189	foot	3448	11579	foot|healthy|native	foot	0.01	0.01
+EUCE18_1006F	EUCE18_1006	healthy	foot	native	Spain	Muros	2018	722521	foot	2666	4552	foot|healthy|native	foot	0.01	0.01
+EUCE18_1008F	EUCE18_1008	healthy	foot	native	Spain	Muros	2018	427137	foot	2376	4156	foot|healthy|native	foot	0.01	0.01
+EUCE18_1014F	EUCE18_1014	healthy	foot	native	Spain	Muros	2018	501094	foot	1977	8017	foot|healthy|native	foot	0.01	0.01
+EUCE18_1015H-wga	EUCE18_1015	tumor	haemolymph	wga	Spain	Muros	2018	336277	haemolymph	227	1318	haemolymph|tumor|wga		0.0440529	0.01
+EUCE18_1018A	EUCE18_1018	matched host	adductor muscle	native	Spain	Muros	2018	727047	adductor muscle	4323	14674	adductor muscle|matched host|native		0.01	0.01
+EUCE18_1018H	EUCE18_1018	tumor	haemolymph	native	Spain	Muros	2018	1898587	haemolymph	19792	51325	haemolymph|tumor|native		0.01	0.01
+EUCE18_1024A	EUCE18_1024	matched host	adductor muscle	native	Spain	Muros	2018	786042	adductor muscle	11790	23989	adductor muscle|matched host|native		0.01	0.01
+EUCE18_1024H	EUCE18_1024	tumor	haemolymph	native	Spain	Muros	2018	446608	haemolymph	651	1701	haemolymph|tumor|native		0.015361	0.01
+EUCE18_1027H-wga	EUCE18_1027	tumor	haemolymph	wga	Spain	Muros	2018	13569832	haemolymph	404	174739	haemolymph|tumor|wga		0.0247525	0.01
+EUCE18_1031H-wga	EUCE18_1031	tumor	haemolymph	wga	Spain	Muros	2018	348790	haemolymph	90	1159	haemolymph|tumor|wga		0.111111	0.01
+EUCE18_1032F	EUCE18_1032	matched host	foot	native	Spain	Muros	2018	760003	foot	3981	14230	foot|matched host|native		0.01	0.01
+EUCE18_1032H	EUCE18_1032	tumor	haemolymph	native	Spain	Muros	2018	1120268	haemolymph	22745	244598	haemolymph|tumor|native		0.01	0.01
+EUCE18_985F	EUCE18_985	healthy	foot	native	Spain	Muros	2018	766920	foot	9385	15761	foot|healthy|native	foot	0.01	0.01
+EUCE18_986F	EUCE18_986	healthy	foot	native	Spain	Muros	2018	853727	foot	13097	22533	foot|healthy|native	foot	0.01	0.01
+EUCE18_987F	EUCE18_987	healthy	foot	native	Spain	Muros	2018	532380	foot	2164	4406	foot|healthy|native	foot	0.01	0.01
+EUCE18_988F	EUCE18_988	healthy	foot	native	Spain	Muros	2018	761537	foot	19051	34567	foot|healthy|native	foot	0.01	0.01
+EUCE18_989F	EUCE18_989	healthy	foot	native	Spain	Muros	2018	897024	foot	2861	26429	foot|healthy|native	foot	0.01	0.01
+EUCE18_990F	EUCE18_990	healthy	foot	native	Spain	Muros	2018	753303	foot	25102	49739	foot|healthy|native	foot	0.01	0.01
+EUCE18_991F	EUCE18_991	healthy	foot	native	Spain	Muros	2018	582233	foot	3840	7192	foot|healthy|native	foot	0.01	0.01
+EUCE18_992F	EUCE18_992	healthy	foot	native	Spain	Muros	2018	826972	foot	693	13632	foot|healthy|native	foot	0.01443	0.01
+EUCE18_993F	EUCE18_993	healthy	foot	native	Spain	Muros	2018	632523	foot	2951	5259	foot|healthy|native	foot	0.01	0.01
+EUCE18_994F	EUCE18_994	matched host	foot	native	Spain	Muros	2018	704753	foot	14960	103922	foot|matched host|native		0.01	0.01
+EUCE18_994H-wga	EUCE18_994	tumor	haemolymph	wga	Spain	Muros	2018	949700	haemolymph	1108	55416	haemolymph|tumor|wga		0.01	0.01
+EUCE18_999F	EUCE18_999	healthy	foot	native	Spain	Muros	2018	401760	foot	8262	13364	foot|healthy|native	foot	0.01	0.01
+EYCE18_14F	EYCE18_14	healthy	foot	native	Spain	Baiona	2018	24116819	foot	5242	35777	foot|healthy|native	foot	0.01	0.01
+EYCE18_15M	EYCE18_15	healthy	mantle	native	Spain	Baiona	2018	493675	mantle	704	6775	mantle|healthy|native	mantle	0.0142045	0.01
+EYCE18_16F	EYCE18_16	healthy	foot	native	Spain	Baiona	2018	717547	foot	813	1651	foot|healthy|native	foot	0.0123001	0.01
+EYCE18_17H-wga	EYCE18_17	tumor	haemolymph	wga	Spain	Baiona	2018	308706	haemolymph	436	2097	haemolymph|tumor|wga		0.0229358	0.01
+EYCE18_18F	EYCE18_18	healthy	foot	native	Spain	Baiona	2018	758492	foot	1162	2209	foot|healthy|native	foot	0.01	0.01
+EYCE18_20F	EYCE18_20	healthy	foot	native	Spain	Baiona	2018	689876	foot	625	1291	foot|healthy|native	foot	0.016	0.01
+EYCE18_21F	EYCE18_21	healthy	foot	native	Spain	Baiona	2018	402118	foot	331	723	foot|healthy|native	foot	0.0302115	0.0138313
+EYCE18_9F	EYCE18_9	matched host	foot	native	Spain	Baiona	2018	1037949	foot	1820	36525	foot|matched host|native		0.01	0.01
+EYCE18_9H	EYCE18_9	tumor	haemolymph	native	Spain	Baiona	2018	759110	haemolymph	3316	8277	haemolymph|tumor|native		0.01	0.01
+FACE17_1504F	FACE17_1504	healthy	foot	native	France	Arcachon	2017	714657	foot	2579	10188	foot|healthy|native	foot	0.01	0.01
+FACE17_1505F	FACE17_1505	healthy	foot	native	France	Arcachon	2017	958281	foot	5027	12997	foot|healthy|native	foot	0.01	0.01
+FACE17_1507F	FACE17_1507	healthy	foot	native	France	Arcachon	2017	833922	foot	2299	8073	foot|healthy|native	foot	0.01	0.01
+FACE17_1508F	FACE17_1508	healthy	foot	native	France	Arcachon	2017	492761	foot	224	1846	foot|healthy|native	foot	0.0446429	0.01
+FACE17_1509F	FACE17_1509	healthy	foot	native	France	Arcachon	2017	456506	foot	1436	13318	foot|healthy|native	foot	0.01	0.01
+FACE17_1510F	FACE17_1510	healthy	foot	native	France	Arcachon	2017	538424	foot	170	14568	foot|healthy|native	foot	0.0588235	0.01
+FACE17_1511F	FACE17_1511	healthy	foot	native	France	Arcachon	2017	458045	foot	231	2343	foot|healthy|native	foot	0.04329	0.01
+FACE17_1575	FACE17_1575	healthy	foot	native	France	Arcachon	2017	681944	foot	1431	5895	foot|healthy|native	foot	0.01	0.01
+FACE17_1576	FACE17_1576	healthy	foot	native	France	Arcachon	2017	882922	foot	826	27958	foot|healthy|native	foot	0.0121065	0.01
+FACE17_1577	FACE17_1577	healthy	foot	native	France	Arcachon	2017	1359337	foot	489	58119	foot|healthy|native	foot	0.0204499	0.01
+FACE17_1578	FACE17_1578	healthy	foot	native	France	Arcachon	2017	849173	foot	669	20001	foot|healthy|native	foot	0.0149477	0.01
+FACE17_1602	FACE17_1602	healthy	foot	native	France	Arcachon	2017	892128	foot	3422	21247	foot|healthy|native	foot	0.01	0.01
+FACE17_1603	FACE17_1603	healthy	foot	native	France	Arcachon	2017	715098	foot	34600	40579	foot|healthy|native	foot	0.01	0.01
+FACE17_1604	FACE17_1604	healthy	foot	native	France	Arcachon	2017	700765	foot	2110	4490	foot|healthy|native	foot	0.01	0.01
+FACE17_1606	FACE17_1606	healthy	foot	native	France	Arcachon	2017	783718	foot	7843	13227	foot|healthy|native	foot	0.01	0.01
+FACE17_1625F	FACE17_1625	healthy	foot	native	France	Arcachon	2017	397613	foot	135	559	foot|healthy|native	foot	0.0740741	0.0178891
+FACE17_1630F	FACE17_1630	healthy	foot	native	France	Arcachon	2017	775122	foot	1817	2804	foot|healthy|native	foot	0.01	0.01
+FACE17_1657F	FACE17_1657	healthy	foot	native	France	Arcachon	2017	781268	foot	216	769	foot|healthy|native	foot	0.0462963	0.0130039
+FRCE17_701H	FRCE17_701	tumor	haemolymph	native	France	Roscoff	2017	2660348	haemolymph	1764	9434	haemolymph|tumor|native		0.01	0.01
+FRCE17_701M-wga	FRCE17_701	matched host	mantle	wga	France	Roscoff	2017	47499040	mantle	517850	2726061	mantle|matched host|wga		0.01	0.01
+FRCE17_710F	FRCE17_710	healthy	foot	native	France	Roscoff	2017	2790650	foot	7700	17750	foot|healthy|native	foot	0.01	0.01
+FRCE17_711F	FRCE17_711	healthy	foot	native	France	Roscoff	2017	1047649	foot	4595	20064	foot|healthy|native	foot	0.01	0.01
+FRCE17_712F	FRCE17_712	healthy	foot	native	France	Roscoff	2017	1076634	foot	7683	12732	foot|healthy|native	foot	0.01	0.01
+FRCE17_713F	FRCE17_713	healthy	foot	native	France	Roscoff	2017	5381942	foot	5036	15296	foot|healthy|native	foot	0.01	0.01
+FRCE17_715F	FRCE17_715	healthy	foot	native	France	Roscoff	2017	1433713	foot	2563	11949	foot|healthy|native	foot	0.01	0.01
+FRCE17_717F	FRCE17_717	healthy	foot	native	France	Roscoff	2017	2733453	foot	4893	35235	foot|healthy|native	foot	0.01	0.01
+FRCE17_718F	FRCE17_718	healthy	foot	native	France	Roscoff	2017	1968258	foot	7525	21616	foot|healthy|native	foot	0.01	0.01
+FRCE17_719F	FRCE17_719	healthy	foot	native	France	Roscoff	2017	3331342	foot	10008	24408	foot|healthy|native	foot	0.01	0.01
+FRCE17_720F	FRCE17_720	healthy	foot	native	France	Roscoff	2017	6205959	foot	6125	10896	foot|healthy|native	foot	0.01	0.01
+FRCE17_721F	FRCE17_721	healthy	foot	native	France	Roscoff	2017	2118334	foot	4937	10248	foot|healthy|native	foot	0.01	0.01
+FRCE17_722F	FRCE17_722	healthy	foot	native	France	Roscoff	2017	4003943	foot	2268	8242	foot|healthy|native	foot	0.01	0.01
+FRCE17_723F	FRCE17_723	healthy	foot	native	France	Roscoff	2017	5089327	foot	1638	14190	foot|healthy|native	foot	0.01	0.01
+FRCE17_726F	FRCE17_726	healthy	foot	native	France	Roscoff	2017	1967896	foot	1937	9487	foot|healthy|native	foot	0.01	0.01
+FRCE17_730F	FRCE17_730	healthy	foot	native	France	Roscoff	2017	1254164	foot	7665	10151	foot|healthy|native	foot	0.01	0.01
+FRCE17_763H-wga	FRCE17_763	tumor	haemolymph	wga	France	Roscoff	2017	1263039	haemolymph	77952	104691	haemolymph|tumor|wga		0.01	0.01
+FRCE17_772F	FRCE17_772	healthy	foot	native	France	Roscoff	2017	1388999	foot	9487	17718	foot|healthy|native	foot	0.01	0.01
+FRCE17_773F	FRCE17_773	healthy	foot	native	France	Roscoff	2017	3115377	foot	6454	20023	foot|healthy|native	foot	0.01	0.01
+FRCE17_774F	FRCE17_774	healthy	foot	native	France	Roscoff	2017	1940992	foot	7434	10791	foot|healthy|native	foot	0.01	0.01
+FRCE17_775F	FRCE17_775	healthy	foot	native	France	Roscoff	2017	13025898	foot	4513	9887	foot|healthy|native	foot	0.01	0.01
+FRCE17_776F	FRCE17_776	healthy	foot	native	France	Roscoff	2017	1817115	foot	3946	11855	foot|healthy|native	foot	0.01	0.01
+FRCE17_778F	FRCE17_778	healthy	foot	native	France	Roscoff	2017	9511727	foot	1211	12343	foot|healthy|native	foot	0.01	0.01
+FRCE17_779F	FRCE17_779	healthy	foot	native	France	Roscoff	2017	1161395	foot	2441	14313	foot|healthy|native	foot	0.01	0.01
+FRCE17_780F	FRCE17_780	healthy	foot	native	France	Roscoff	2017	1384993	foot	9337	17660	foot|healthy|native	foot	0.01	0.01
+FRCE17_840F-wga	FRCE17_840	matched host	foot	wga	France	Roscoff	2017	17662833	foot	1458060	4516486	foot|matched host|wga		0.01	0.01
+FRCE17_840H	FRCE17_840	tumor	haemolymph	native	France	Roscoff	2017	1210278	haemolymph	103678	229200	haemolymph|tumor|native		0.01	0.01
+HSCE17_1532F	HSCE17_1532	healthy	foot	native	Netherlands	Slikken van Viane	2017	753583	foot	1494	7749	foot|healthy|native	foot	0.01	0.01
+HSCE17_3073F	HSCE17_3073	healthy	foot	native	Netherlands	Slikken van Viane	2017	683921	foot	158	1631	foot|healthy|native	foot	0.0632911	0.01
+HSCE17_3077F	HSCE17_3077	healthy	foot	native	Netherlands	Slikken van Viane	2017	398778	foot	489	770	foot|healthy|native	foot	0.0204499	0.012987
+HSCE17_3083F	HSCE17_3083	healthy	foot	native	Netherlands	Slikken van Viane	2017	680687	foot	393	1051	foot|healthy|native	foot	0.0254453	0.01
+HSCE17_3092F	HSCE17_3092	healthy	foot	native	Netherlands	Slikken van Viane	2017	884347	foot	425	1536	foot|healthy|native	foot	0.0235294	0.01
+HSCE17_3093F	HSCE17_3093	healthy	foot	native	Netherlands	Slikken van Viane	2017	1596481	foot	702	2645	foot|healthy|native	foot	0.014245	0.01
+HSCE17_3094F	HSCE17_3094	healthy	foot	native	Netherlands	Slikken van Viane	2017	1153608	foot	304	2982	foot|healthy|native	foot	0.0328947	0.01
+HSCE17_3095F	HSCE17_3095	healthy	foot	native	Netherlands	Slikken van Viane	2017	1091396	foot	177	3117	foot|healthy|native	foot	0.0564972	0.01
+HSCE17_3096F	HSCE17_3096	healthy	foot	native	Netherlands	Slikken van Viane	2017	958260	foot	445	1917	foot|healthy|native	foot	0.0224719	0.01
+HSCE17_3098F	HSCE17_3098	healthy	foot	native	Netherlands	Slikken van Viane	2017	536511	foot	137	1466	foot|healthy|native	foot	0.0729927	0.01
+HSCE17_3099F	HSCE17_3099	healthy	foot	native	Netherlands	Slikken van Viane	2017	525979	foot	162	1394	foot|healthy|native	foot	0.0617284	0.01
+HSCE17_3100F	HSCE17_3100	healthy	foot	native	Netherlands	Slikken van Viane	2017	1058886	foot	221	7268	foot|healthy|native	foot	0.0452489	0.01
+HSCE17_3146	HSCE17_3146	healthy	foot	native	Netherlands	Slikken van Viane	2017	1362638	foot	778	13613	foot|healthy|native	foot	0.0128535	0.01
+HSCE17_3147	HSCE17_3147	healthy	foot	native	Netherlands	Slikken van Viane	2017	18439994	foot	1735	29417	foot|healthy|native	foot	0.01	0.01
+HSCE17_3148	HSCE17_3148	healthy	foot	native	Netherlands	Slikken van Viane	2017	1138007	foot	418	6945	foot|healthy|native	foot	0.0239234	0.01
+HSCE17_3149	HSCE17_3149	healthy	foot	native	Netherlands	Slikken van Viane	2017	640078	foot	967	2640	foot|healthy|native	foot	0.0103413	0.01
+HSCE17_3150	HSCE17_3150	healthy	foot	native	Netherlands	Slikken van Viane	2017	1106254	foot	1563	4598	foot|healthy|native	foot	0.01	0.01
+HSCE17_3151	HSCE17_3151	healthy	foot	native	Netherlands	Slikken van Viane	2017	1584705	foot	3204	5311	foot|healthy|native	foot	0.01	0.01
+ICCE19_357F	ICCE19_357	healthy	foot	native	Ireland	Cork	2019	450723	foot	136	482	foot|healthy|native	foot	0.0735294	0.0207469
+ICCE19_358F	ICCE19_358	healthy	foot	native	Ireland	Cork	2019	776677	foot	445	972	foot|healthy|native	foot	0.0224719	0.0102881
+ICCE19_359F_HC	ICCE19_359	healthy	foot	native	Ireland	Cork	2019	3141011	foot	73345	294388	foot|healthy|native	foot	0.01	0.01
+ICCE19_360F_HC	ICCE19_360	healthy	foot	native	Ireland	Cork	2019	1648640	foot	911	17549	foot|healthy|native	foot	0.0109769	0.01
+ICCE19_361F	ICCE19_361	healthy	foot	native	Ireland	Cork	2019	748575	foot	390	4412	foot|healthy|native	foot	0.025641	0.01
+ICCE19_362F	ICCE19_362	healthy	foot	native	Ireland	Cork	2019	593390	foot	192	2066	foot|healthy|native	foot	0.0520833	0.01
+ICCE19_363F_HC	ICCE19_363	healthy	foot	native	Ireland	Cork	2019	1727428	foot	24095	65023	foot|healthy|native	foot	0.01	0.01
+ICCE19_364F	ICCE19_364	healthy	foot	native	Ireland	Cork	2019	1162732	foot	247	3695	foot|healthy|native	foot	0.0404858	0.01
+ICCE19_365F	ICCE19_365	healthy	foot	native	Ireland	Cork	2019	749139	foot	1325	31313	foot|healthy|native	foot	0.01	0.01
+ICCE19_366F_HC	ICCE19_366	healthy	foot	native	Ireland	Cork	2019	1714329	foot	493	10141	foot|healthy|native	foot	0.020284	0.01
+ICCE19_367F	ICCE19_367	healthy	foot	native	Ireland	Cork	2019	745529	foot	295	2841	foot|healthy|native	foot	0.0338983	0.01
+ICCE19_368F_HC	ICCE19_368	healthy	foot	native	Ireland	Cork	2019	2035559	foot	693	58911	foot|healthy|native	foot	0.01443	0.01
+ICCE19_369F	ICCE19_369	healthy	foot	native	Ireland	Cork	2019	850425	foot	1520	16543	foot|healthy|native	foot	0.01	0.01
+ICCE19_388F	ICCE19_388	matched host	foot	native	Ireland	Cork	2019	36482966	foot	52300	3081918	foot|matched host|native		0.01	0.01
+ICCE19_388H	ICCE19_388	tumor	haemolymph	native	Ireland	Cork	2019	3465339	haemolymph	14548	172263	haemolymph|tumor|native		0.01	0.01
+ICCE19_431F	ICCE19_431	matched host	foot	native	Ireland	Cork	2019	1303441	foot	2977	72588	foot|matched host|native		0.01	0.01
+ICCE19_431H-wga	ICCE19_431	tumor	haemolymph	wga	Ireland	Cork	2019	26262351	haemolymph	205760	2049218	haemolymph|tumor|wga		0.01	0.01
+ICCE19_469F	ICCE19_469	healthy	foot	native	Ireland	Cork	2019	865633	foot	1991	51099	foot|healthy|native	foot	0.01	0.01
+ICCE19_471F	ICCE19_471	healthy	foot	native	Ireland	Cork	2019	810746	foot	3542	14702	foot|healthy|native	foot	0.01	0.01
+IDCE19_600F	IDCE19_600	healthy	foot	native	Ireland	Dublin	2019	884668	foot	2312	36446	foot|healthy|native	foot	0.01	0.01
+IDCE19_602F	IDCE19_602	healthy	foot	native	Ireland	Dublin	2019	880934	foot	884	8822	foot|healthy|native	foot	0.0113122	0.01
+IDCE19_605F	IDCE19_605	healthy	foot	native	Ireland	Dublin	2019	1992345	foot	10034	235086	foot|healthy|native	foot	0.01	0.01
+IDCE19_607F	IDCE19_607	healthy	foot	native	Ireland	Dublin	2019	2495668	foot	505253	637934	foot|healthy|native	foot	0.01	0.01
+IDCE19_609F	IDCE19_609	healthy	foot	native	Ireland	Dublin	2019	1105664	foot	2898	47215	foot|healthy|native	foot	0.01	0.01
+IDCE19_610F	IDCE19_610	healthy	foot	native	Ireland	Dublin	2019	861190	foot	255	15220	foot|healthy|native	foot	0.0392157	0.01
+IDCE19_611F	IDCE19_611	healthy	foot	native	Ireland	Dublin	2019	964135	foot	270	7610	foot|healthy|native	foot	0.037037	0.01
+IDCE19_612F	IDCE19_612	healthy	foot	native	Ireland	Dublin	2019	808814	foot	403	6151	foot|healthy|native	foot	0.0248139	0.01
+IDCE19_620F	IDCE19_620	healthy	foot	native	Ireland	Dublin	2019	1042893	foot	487	7914	foot|healthy|native	foot	0.0205339	0.01
+IDCE19_621F	IDCE19_621	healthy	foot	native	Ireland	Dublin	2019	1025585	foot	1241	19280	foot|healthy|native	foot	0.01	0.01
+IDCE19_622F	IDCE19_622	healthy	foot	native	Ireland	Dublin	2019	1026446	foot	2816	33127	foot|healthy|native	foot	0.01	0.01
+IDCE19_623F	IDCE19_623	healthy	foot	native	Ireland	Dublin	2019	990765	foot	8674	96972	foot|healthy|native	foot	0.01	0.01
+IDCE19_624F	IDCE19_624	healthy	foot	native	Ireland	Dublin	2019	1150342	foot	820	30594	foot|healthy|native	foot	0.0121951	0.01
+IDCE19_636F-wga	IDCE19_636	matched host	foot	wga	Ireland	Dublin	2019	49933088	foot	29944	2462599	foot|matched host|wga		0.01	0.01
+IDCE19_636H-wga	IDCE19_636	tumor	haemolymph	wga	Ireland	Dublin	2019	2137454	haemolymph	2659	196143	haemolymph|tumor|wga		0.01	0.01
+IDCE19_643F	IDCE19_643	healthy	foot	native	Ireland	Dublin	2019	455784	foot	1919	8184	foot|healthy|native	foot	0.01	0.01
+IDCE19_644F	IDCE19_644	healthy	foot	native	Ireland	Dublin	2019	1094779	foot	532	8666	foot|healthy|native	foot	0.018797	0.01
+IDCE19_645F	IDCE19_645	healthy	foot	native	Ireland	Dublin	2019	1113811	foot	1906	21120	foot|healthy|native	foot	0.01	0.01
+ITCE19_478F	ITCE19_478	healthy	foot	native	Ireland	Inc Beach	2019	884074	foot	3456	8182	foot|healthy|native	foot	0.01	0.01
+ITCE19_479F	ITCE19_479	healthy	foot	native	Ireland	Inc Beach	2019	3042226	foot	82655	181693	foot|healthy|native	foot	0.01	0.01
+ITCE19_481F	ITCE19_481	healthy	foot	native	Ireland	Inc Beach	2019	1045857	foot	1041	6742	foot|healthy|native	foot	0.01	0.01
+ITCE19_483F	ITCE19_483	healthy	foot	native	Ireland	Inc Beach	2019	1335188	foot	6208	74542	foot|healthy|native	foot	0.01	0.01
+ITCE19_484F	ITCE19_484	healthy	foot	native	Ireland	Inc Beach	2019	6340170	foot	26680	50270	foot|healthy|native	foot	0.01	0.01
+ITCE19_485F	ITCE19_485	healthy	foot	native	Ireland	Inc Beach	2019	1477458	foot	3896	41024	foot|healthy|native	foot	0.01	0.01
+ITCE19_486F	ITCE19_486	healthy	foot	native	Ireland	Inc Beach	2019	1454756	foot	3627	15364	foot|healthy|native	foot	0.01	0.01
+ITCE19_488F	ITCE19_488	healthy	foot	native	Ireland	Inc Beach	2019	7162520	foot	2564893	3594176	foot|healthy|native	foot	0.01	0.01
+ITCE19_489F	ITCE19_489	healthy	foot	native	Ireland	Inc Beach	2019	1478787	foot	681	59965	foot|healthy|native	foot	0.0146843	0.01
+ITCE19_490F	ITCE19_490	healthy	foot	native	Ireland	Inc Beach	2019	2388012	foot	9661	129149	foot|healthy|native	foot	0.01	0.01
+ITCE19_491F	ITCE19_491	healthy	foot	native	Ireland	Inc Beach	2019	1949254	foot	4482	117798	foot|healthy|native	foot	0.01	0.01
+ITCE19_492F	ITCE19_492	healthy	foot	native	Ireland	Inc Beach	2019	3322696	foot	35412	45583	foot|healthy|native	foot	0.01	0.01
+ITCE19_520F	ITCE19_520	healthy	foot	native	Ireland	Inc Beach	2019	1857100	foot	37653	125258	foot|healthy|native	foot	0.01	0.01
+IWCE19_209F	IWCE19_209	healthy	foot	native	Ireland	Westport	2019	786682	foot	415	6983	foot|healthy|native	foot	0.0240964	0.01
+IWCE19_210F	IWCE19_210	healthy	foot	native	Ireland	Westport	2019	671928	foot	281	2613	foot|healthy|native	foot	0.0355872	0.01
+IWCE19_211F	IWCE19_211	healthy	foot	native	Ireland	Westport	2019	750125	foot	2302	8666	foot|healthy|native	foot	0.01	0.01
+IWCE19_212F	IWCE19_212	healthy	foot	native	Ireland	Westport	2019	757359	foot	312	7515	foot|healthy|native	foot	0.0320513	0.01
+IWCE19_214F	IWCE19_214	healthy	foot	native	Ireland	Westport	2019	870139	foot	3314	41419	foot|healthy|native	foot	0.01	0.01
+IWCE19_215F	IWCE19_215	healthy	foot	native	Ireland	Westport	2019	1026274	foot	5953	36178	foot|healthy|native	foot	0.01	0.01
+IWCE19_216F	IWCE19_216	healthy	foot	native	Ireland	Westport	2019	1018075	foot	1580	36746	foot|healthy|native	foot	0.01	0.01
+IWCE19_217F	IWCE19_217	healthy	foot	native	Ireland	Westport	2019	743481	foot	628	6590	foot|healthy|native	foot	0.0159236	0.01
+IWCE19_219F	IWCE19_219	healthy	foot	native	Ireland	Westport	2019	994674	foot	219	7919	foot|healthy|native	foot	0.0456621	0.01
+IWCE19_220F	IWCE19_220	healthy	foot	native	Ireland	Westport	2019	1081285	foot	196	3223	foot|healthy|native	foot	0.0510204	0.01
+IWCE19_221F	IWCE19_221	healthy	foot	native	Ireland	Westport	2019	842157	foot	456	4859	foot|healthy|native	foot	0.0219298	0.01
+IWCE19_223H-wga	IWCE19_223	tumor	haemolymph	wga	Ireland	Westport	2019	10767028	haemolymph	3854897	4141113	haemolymph|tumor|wga		0.01	0.01
+IWCE19_225F	IWCE19_225	healthy	foot	native	Ireland	Westport	2019	805156	foot	791	16703	foot|healthy|native	foot	0.0126422	0.01
+IWCE19_234H-wga	IWCE19_234	tumor	haemolymph	wga	Ireland	Westport	2019	6086786	haemolymph	3378472	3420072	haemolymph|tumor|wga		0.01	0.01
+IWCE19_243F	IWCE19_243	healthy	foot	native	Ireland	Westport	2019	950281	foot	611	8821	foot|healthy|native	foot	0.0163666	0.01
+IWCE19_244F	IWCE19_244	healthy	foot	native	Ireland	Westport	2019	1070324	foot	345	7489	foot|healthy|native	foot	0.0289855	0.01
+IWCE19_245F	IWCE19_245	healthy	foot	native	Ireland	Westport	2019	1203185	foot	445	8587	foot|healthy|native	foot	0.0224719	0.01
+IWCE19_246F	IWCE19_246	healthy	foot	native	Ireland	Westport	2019	1220372	foot	669	33119	foot|healthy|native	foot	0.0149477	0.01
+IWCE19_247F	IWCE19_247	healthy	foot	native	Ireland	Westport	2019	1113960	foot	388	4673	foot|healthy|native	foot	0.0257732	0.01
+IWCE19_301F	IWCE19_301	matched host	foot	native	Ireland	Westport	2019	2096446	foot	613	10334	foot|matched host|native		0.0163132	0.01
+IWCE19_301H-wga	IWCE19_301	tumor	haemolymph	wga	Ireland	Westport	2019	48345767	haemolymph	446230	460142	haemolymph|tumor|wga		0.01	0.01
+IXCE19_528F	IXCE19_528	healthy	foot	native	Ireland	Wexford	2019	3173345	foot	835	4933	foot|healthy|native	foot	0.011976	0.01
+IXCE19_529F	IXCE19_529	healthy	foot	native	Ireland	Wexford	2019	1016170	foot	117	25985	foot|healthy|native	foot	0.0854701	0.01
+IXCE19_530F	IXCE19_530	healthy	foot	native	Ireland	Wexford	2019	931253	foot	270	35952	foot|healthy|native	foot	0.037037	0.01
+IXCE19_531F	IXCE19_531	healthy	foot	native	Ireland	Wexford	2019	750031	foot	218	5229	foot|healthy|native	foot	0.0458716	0.01
+IXCE19_532F	IXCE19_532	healthy	foot	native	Ireland	Wexford	2019	1078879	foot	131	27403	foot|healthy|native	foot	0.0763359	0.01
+IXCE19_535F	IXCE19_535	healthy	foot	native	Ireland	Wexford	2019	824674	foot	244	3811	foot|healthy|native	foot	0.0409836	0.01
+IXCE19_536F	IXCE19_536	healthy	foot	native	Ireland	Wexford	2019	788597	foot	120	1833	foot|healthy|native	foot	0.0833333	0.01
+IXCE19_537F	IXCE19_537	healthy	foot	native	Ireland	Wexford	2019	889750	foot	155	13830	foot|healthy|native	foot	0.0645161	0.01
+IXCE19_538F	IXCE19_538	healthy	foot	native	Ireland	Wexford	2019	1287246	foot	10280	66084	foot|healthy|native	foot	0.01	0.01
+IXCE19_539F	IXCE19_539	healthy	foot	native	Ireland	Wexford	2019	3842981	foot	192	68049	foot|healthy|native	foot	0.0520833	0.01
+IXCE19_554F	IXCE19_554	healthy	foot	native	Ireland	Wexford	2019	864323	foot	745	12850	foot|healthy|native	foot	0.0134228	0.01
+IXCE19_575F	IXCE19_575	matched host	foot	native	Ireland	Wexford	2019	7310700	foot	6949	805686	foot|matched host|native		0.01	0.01
+IXCE19_575H-wga	IXCE19_575	tumor	haemolymph	wga	Ireland	Wexford	2019	2583598	haemolymph	51640	66260	haemolymph|tumor|wga		0.01	0.01
+IXCE19_586F	IXCE19_586	healthy	foot	native	Ireland	Wexford	2019	402576	foot	249	1852	foot|healthy|native	foot	0.0401606	0.01
+IXCE19_587F	IXCE19_587	healthy	foot	native	Ireland	Wexford	2019	367147	foot	134	860	foot|healthy|native	foot	0.0746269	0.0116279
+IXCE19_588F	IXCE19_588	healthy	foot	native	Ireland	Wexford	2019	734570	foot	242	32147	foot|healthy|native	foot	0.0413223	0.01
+IXCE19_589F	IXCE19_589	healthy	foot	native	Ireland	Wexford	2019	473771	foot	411	6391	foot|healthy|native	foot	0.0243309	0.01
+IXCE19_590F	IXCE19_590	healthy	foot	native	Ireland	Wexford	2019	1437403	foot	412	44383	foot|healthy|native	foot	0.0242718	0.01
+IXCE19_591F	IXCE19_591	healthy	foot	native	Ireland	Wexford	2019	1237867	foot	436	19790	foot|healthy|native	foot	0.0229358	0.01
+IXCE19_593F	IXCE19_593	healthy	foot	native	Ireland	Wexford	2019	796271	foot	343	1712	foot|healthy|native	foot	0.0291545	0.01
+IXCE19_750F	IXCE19_750	matched host	foot	native	Ireland	Wexford	2019	2038684	foot	1792	21356	foot|matched host|native		0.01	0.01
+IXCE19_750H	IXCE19_750	tumor	haemolymph	native	Ireland	Wexford	2019	1857331	haemolymph	2053	25671	haemolymph|tumor|native		0.01	0.01
+IXCE19_759F	IXCE19_759	matched host	foot	native	Ireland	Wexford	2019	2755097	foot	6824	129054	foot|matched host|native		0.01	0.01
+IXCE19_759H	IXCE19_759	tumor	haemolymph	native	Ireland	Wexford	2019	590594	haemolymph	1642	4272	haemolymph|tumor|native		0.01	0.01
+MOCE18_1061F	MOCE18_1061	healthy	foot	native	Morocco	Oualidia	2018	3277781	foot	2887	13639	foot|healthy|native	foot	0.01	0.01
+MOCE18_1062F	MOCE18_1062	healthy	foot	native	Morocco	Oualidia	2018	4674460	foot	876	17603	foot|healthy|native	foot	0.0114155	0.01
+MOCE18_1063F	MOCE18_1063	healthy	foot	native	Morocco	Oualidia	2018	5524872	foot	4121	9955	foot|healthy|native	foot	0.01	0.01
+MOCE18_1065F	MOCE18_1065	healthy	foot	native	Morocco	Oualidia	2018	6410714	foot	14800	25276	foot|healthy|native	foot	0.01	0.01
+MOCE18_1066F	MOCE18_1066	healthy	foot	native	Morocco	Oualidia	2018	1029576	foot	968	9923	foot|healthy|native	foot	0.0103306	0.01
+MOCE18_1068F	MOCE18_1068	healthy	foot	native	Morocco	Oualidia	2018	6378603	foot	3243	11258	foot|healthy|native	foot	0.01	0.01
+MOCE18_1069F	MOCE18_1069	healthy	foot	native	Morocco	Oualidia	2018	1939397	foot	1059	5372	foot|healthy|native	foot	0.01	0.01
+MOCE18_1070F	MOCE18_1070	healthy	foot	native	Morocco	Oualidia	2018	2156249	foot	7864	23637	foot|healthy|native	foot	0.01	0.01
+MOCE18_1071F	MOCE18_1071	healthy	foot	native	Morocco	Oualidia	2018	11154350	foot	750	6296	foot|healthy|native	foot	0.0133333	0.01
+MOCE18_1072F	MOCE18_1072	healthy	foot	native	Morocco	Oualidia	2018	1932356	foot	1674	3869	foot|healthy|native	foot	0.01	0.01
+MOCE18_1280F	MOCE18_1280	healthy	foot	native	Morocco	Oualidia	2018	4167319	foot	10121	26879	foot|healthy|native	foot	0.01	0.01
+MOCE18_1281	MOCE18_1281	healthy	foot	native	Morocco	Oualidia	2018	12412498	foot	36103	68117	foot|healthy|native	foot	0.01	0.01
+MOCE18_1282	MOCE18_1282	healthy	foot	native	Morocco	Oualidia	2018	4499013	foot	963	5970	foot|healthy|native	foot	0.0103842	0.01
+MOCE18_1283	MOCE18_1283	healthy	foot	native	Morocco	Oualidia	2018	3157815	foot	659181	1022947	foot|healthy|native	foot	0.01	0.01
+MOCE18_1284	MOCE18_1284	healthy	foot	native	Morocco	Oualidia	2018	1689943	foot	1906	7414	foot|healthy|native	foot	0.01	0.01
+MOCE18_1285	MOCE18_1285	healthy	foot	native	Morocco	Oualidia	2018	8446028	foot	3926	15132	foot|healthy|native	foot	0.01	0.01
+MOCE18_1286	MOCE18_1286	healthy	foot	native	Morocco	Oualidia	2018	2041302	foot	33063	45408	foot|healthy|native	foot	0.01	0.01
+MOCE18_1287	MOCE18_1287	healthy	foot	native	Morocco	Oualidia	2018	3737219	foot	593	5207	foot|healthy|native	foot	0.0168634	0.01
+NBCE19_4010F	NBCE19_4010	healthy	foot	native	Norway	Bodo	2019	874509	foot	379	13152	foot|healthy|native	foot	0.0263852	0.01
+NBCE19_4011F	NBCE19_4011	healthy	foot	native	Norway	Bodo	2019	825678	foot	805	5200	foot|healthy|native	foot	0.0124224	0.01
+NBCE19_4012F	NBCE19_4012	healthy	foot	native	Norway	Bodo	2019	1025707	foot	8078	29932	foot|healthy|native	foot	0.01	0.01
+NHCE17_1766F	NHCE17_1766	healthy	foot	native	Norway	Hjeltefjorden	2017	813501	foot	2252	6736	foot|healthy|native	foot	0.01	0.01
+NHCE17_1801F	NHCE17_1801	healthy	foot	native	Norway	Hjeltefjorden	2017	3650975	foot	15392	26506	foot|healthy|native	foot	0.01	0.01
+NHCE17_1802F	NHCE17_1802	healthy	foot	native	Norway	Hjeltefjorden	2017	1251536	foot	31096	43390	foot|healthy|native	foot	0.01	0.01
+NHCE17_1803F	NHCE17_1803	healthy	foot	native	Norway	Hjeltefjorden	2017	23479227	foot	1074357	1088239	foot|healthy|native	foot	0.01	0.01
+NHCE17_1804F	NHCE17_1804	healthy	foot	native	Norway	Hjeltefjorden	2017	1839349	foot	4898	13058	foot|healthy|native	foot	0.01	0.01
+NHCE17_1805F	NHCE17_1805	healthy	foot	native	Norway	Hjeltefjorden	2017	1978236	foot	95392	153557	foot|healthy|native	foot	0.01	0.01
+NHCE17_1806F	NHCE17_1806	healthy	foot	native	Norway	Hjeltefjorden	2017	9101582	foot	58883	93420	foot|healthy|native	foot	0.01	0.01
+NHCE17_1822M	NHCE17_1822	healthy	mantle	native	Norway	Hjeltefjorden	2017	2169588	mantle	831390	1161260	mantle|healthy|native	mantle	0.01	0.01
+NHCE17_1823M	NHCE17_1823	healthy	mantle	native	Norway	Hjeltefjorden	2017	1073746	mantle	108158	230550	mantle|healthy|native	mantle	0.01	0.01
+NHCE19_3000F	NHCE19_3000	healthy	foot	native	Norway	Hjeltefjorden	2019	1099311	foot	671	19101	foot|healthy|native	foot	0.0149031	0.01
+NHCE19_3001F	NHCE19_3001	healthy	foot	native	Norway	Hjeltefjorden	2019	1497684	foot	288	8714	foot|healthy|native	foot	0.0347222	0.01
+NHCE19_3002F	NHCE19_3002	healthy	foot	native	Norway	Hjeltefjorden	2019	1790125	foot	374	26523	foot|healthy|native	foot	0.026738	0.01
+NHCE19_3003F	NHCE19_3003	healthy	foot	native	Norway	Hjeltefjorden	2019	1078386	foot	4983	30262	foot|healthy|native	foot	0.01	0.01
+NHCE19_3004F	NHCE19_3004	healthy	foot	native	Norway	Hjeltefjorden	2019	594675	foot	191	2648	foot|healthy|native	foot	0.052356	0.01
+NHCE19_3005F	NHCE19_3005	healthy	foot	native	Norway	Hjeltefjorden	2019	829428	foot	1276	9589	foot|healthy|native	foot	0.01	0.01
+NHCE19_3006F	NHCE19_3006	healthy	foot	native	Norway	Hjeltefjorden	2019	695681	foot	147	2252	foot|healthy|native	foot	0.0680272	0.01
+NHCE19_3007F	NHCE19_3007	healthy	foot	native	Norway	Hjeltefjorden	2019	896399	foot	183	4799	foot|healthy|native	foot	0.0546448	0.01
+NHCE19_3008F	NHCE19_3008	healthy	foot	native	Norway	Hjeltefjorden	2019	441463	foot	458	3616	foot|healthy|native	foot	0.0218341	0.01
+NHCE19_3010F	NHCE19_3010	healthy	foot	native	Norway	Hjeltefjorden	2019	1061874	foot	298	7550	foot|healthy|native	foot	0.033557	0.01
+NHCE19_3013F	NHCE19_3013	healthy	foot	native	Norway	Hjeltefjorden	2019	1149007	foot	2417	16205	foot|healthy|native	foot	0.01	0.01
+NHCE19_3014F	NHCE19_3014	healthy	foot	native	Norway	Hjeltefjorden	2019	931198	foot	1559	39522	foot|healthy|native	foot	0.01	0.01
+PACE17_390H-wga	PACE17_390	tumor	haemolymph	wga	Portugal	Ria Formosa (Algarve)	2017	895380	haemolymph	789	916	haemolymph|tumor|wga		0.0126743	0.010917
+PACE17_398F	PACE17_398	matched host	foot	native	Portugal	Ria Formosa (Algarve)	2017	661782	foot	5497	36038	foot|matched host|native		0.01	0.01
+PACE17_398H	PACE17_398	tumor	haemolymph	native	Portugal	Ria Formosa (Algarve)	2017	1000887	haemolymph	459	1648	haemolymph|tumor|native		0.0217865	0.01
+PACE17_421H1	PACE17_421	tumor	haemolymph	native	Portugal	Ria Formosa (Algarve)	2017	613663	haemolymph	2437	4713	haemolymph|tumor|native		0.01	0.01
+PACE17_421M-wga	PACE17_421	matched host	mantle	wga	Portugal	Ria Formosa (Algarve)	2017	1285742	mantle	1199	32150	mantle|matched host|wga		0.01	0.01
+PACE17_425F	PACE17_425	healthy	foot	native	Portugal	Ria Formosa (Algarve)	2017	1184563	foot	776	9733	foot|healthy|native	foot	0.0128866	0.01
+PACE17_426F	PACE17_426	healthy	foot	native	Portugal	Ria Formosa (Algarve)	2017	1292470	foot	329	34860	foot|healthy|native	foot	0.0303951	0.01
+PACE17_427F	PACE17_427	healthy	foot	native	Portugal	Ria Formosa (Algarve)	2017	162029	foot	118	595	foot|healthy|native	foot	0.0847458	0.0168067
+PACE17_428F	PACE17_428	healthy	foot	native	Portugal	Ria Formosa (Algarve)	2017	145367	foot	28	841	foot|healthy|native	foot	0.357143	0.0118906
+PACE17_433H	PACE17_433	tumor	haemolymph	native	Portugal	Ria Formosa (Algarve)	2017	925121	haemolymph	3620	5248	haemolymph|tumor|native		0.01	0.01
+PACE17_433M-wga	PACE17_433	matched host	mantle	wga	Portugal	Ria Formosa (Algarve)	2017	26847855	mantle	2106978	5291614	mantle|matched host|wga		0.01	0.01
+PACE17_456F	PACE17_456	healthy	foot	native	Portugal	Ria Formosa (Algarve)	2017	132966	foot	153	1617	foot|healthy|native	foot	0.0653595	0.01
+PACE17_458F	PACE17_458	healthy	foot	native	Portugal	Ria Formosa (Algarve)	2017	180988	foot	45	5766	foot|healthy|native	foot	0.222222	0.01
+PACE17_461F	PACE17_461	healthy	foot	native	Portugal	Ria Formosa (Algarve)	2017	1067968	foot	1760	5477	foot|healthy|native	foot	0.01	0.01
+PACE17_480F	PACE17_480	healthy	foot	native	Portugal	Ria Formosa (Algarve)	2017	737623	foot	3282	6168	foot|healthy|native	foot	0.01	0.01
+PACE17_481F	PACE17_481	healthy	foot	native	Portugal	Ria Formosa (Algarve)	2017	838018	foot	501	3738	foot|healthy|native	foot	0.0199601	0.01
+PACE17_482M	PACE17_482	healthy	mantle	native	Portugal	Ria Formosa (Algarve)	2017	933485	mantle	22143	53235	mantle|healthy|native	mantle	0.01	0.01
+PACE17_486M	PACE17_486	healthy	mantle	native	Portugal	Ria Formosa (Algarve)	2017	797786	mantle	17695	71188	mantle|healthy|native	mantle	0.01	0.01
+PACE17_488F	PACE17_488	healthy	foot	native	Portugal	Ria Formosa (Algarve)	2017	664969	foot	2614	4802	foot|healthy|native	foot	0.01	0.01
+PACE17_490F	PACE17_490	healthy	foot	native	Portugal	Ria Formosa (Algarve)	2017	738295	foot	2097	8471	foot|healthy|native	foot	0.01	0.01
+PACE17_491F	PACE17_491	healthy	foot	native	Portugal	Ria Formosa (Algarve)	2017	766275	foot	1122	4086	foot|healthy|native	foot	0.01	0.01
+PACE17_492F	PACE17_492	healthy	foot	native	Portugal	Ria Formosa (Algarve)	2017	779187	foot	2174	10532	foot|healthy|native	foot	0.01	0.01
+PACE17_493F	PACE17_493	healthy	foot	native	Portugal	Ria Formosa (Algarve)	2017	898698	foot	682	14016	foot|healthy|native	foot	0.0146628	0.01
+PACE17_495F	PACE17_495	healthy	foot	native	Portugal	Ria Formosa (Algarve)	2017	823950	foot	432	2481	foot|healthy|native	foot	0.0231481	0.01
+PACE17_496F	PACE17_496	healthy	foot	native	Portugal	Ria Formosa (Algarve)	2017	858234	foot	533	2174	foot|healthy|native	foot	0.0187617	0.01
+PACE17_498F	PACE17_498	healthy	foot	native	Portugal	Ria Formosa (Algarve)	2017	755559	foot	295	2170	foot|healthy|native	foot	0.0338983	0.01
+PACE17_499F	PACE17_499	healthy	foot	native	Portugal	Ria Formosa (Algarve)	2017	799913	foot	703	8454	foot|healthy|native	foot	0.0142248	0.01
+PACE17_569H-wga	PACE17_569	tumor	haemolymph	wga	Portugal	Ria Formosa (Algarve)	2017	823134	haemolymph	245	1033	haemolymph|tumor|wga		0.0408163	0.01
+PACE17_668F	PACE17_668	matched host	foot	native	Portugal	Ria Formosa (Algarve)	2017	1216674	foot	14567	24885	foot|matched host|native		0.01	0.01
+PACE17_668H-wga	PACE17_668	tumor	haemolymph	wga	Portugal	Ria Formosa (Algarve)	2017	30400563	haemolymph	10794538	11197311	haemolymph|tumor|wga		0.01	0.01
+PACE17_670H-wga	PACE17_670	tumor	haemolymph	wga	Portugal	Ria Formosa (Algarve)	2017	834936	haemolymph	12584	24907	haemolymph|tumor|wga		0.01	0.01
+PACE17_670M-wga	PACE17_670	matched host	mantle	wga	Portugal	Ria Formosa (Algarve)	2017	26482098	mantle	135163	2493056	mantle|matched host|wga		0.01	0.01
+PACE17_685F	PACE17_685	healthy	foot	native	Portugal	Ria Formosa (Algarve)	2017	999058	foot	116	1965	foot|healthy|native	foot	0.0862069	0.01
+PACE17_686F	PACE17_686	healthy	foot	native	Portugal	Ria Formosa (Algarve)	2017	1178115	foot	2268	22646	foot|healthy|native	foot	0.01	0.01
+PACE17_688F	PACE17_688	healthy	foot	native	Portugal	Ria Formosa (Algarve)	2017	180581	foot	53	337	foot|healthy|native	foot	0.188679	0.0296736
+PACE17_947H-wga	PACE17_947	tumor	haemolymph	wga	Portugal	Ria Formosa (Algarve)	2017	758111	haemolymph	1849	7182	haemolymph|tumor|wga		0.01	0.01
+PACE17_959H-wga	PACE17_959	tumor	haemolymph	wga	Portugal	Ria Formosa (Algarve)	2017	375109	haemolymph	315	562	haemolymph|tumor|wga		0.031746	0.0177936
+PACE17_970A-wga	PACE17_970	matched host	adductor muscle	wga	Portugal	Ria Formosa (Algarve)	2017	2341020	adductor muscle	2027	64369	adductor muscle|matched host|wga		0.01	0.01
+PACE17_970H-wga	PACE17_970	tumor	haemolymph	wga	Portugal	Ria Formosa (Algarve)	2017	970826	haemolymph	612	1749	haemolymph|tumor|wga		0.0163399	0.01
+PACE17_976H-wga	PACE17_976	tumor	haemolymph	wga	Portugal	Ria Formosa (Algarve)	2017	870283	haemolymph	9260	23620	haemolymph|tumor|wga		0.01	0.01
+PVCE17_1247A	PVCE17_1247	matched host	adductor muscle	native	Portugal	Aveiro	2017	900459	adductor muscle	3217	25051	adductor muscle|matched host|native		0.01	0.01
+PVCE17_1247H	PVCE17_1247	tumor	haemolymph	native	Portugal	Aveiro	2017	984027	haemolymph	5423	18461	haemolymph|tumor|native		0.01	0.01
+PVCE17_1258F	PVCE17_1258	healthy	foot	native	Portugal	Aveiro	2017	1208448	foot	2504	10119	foot|healthy|native	foot	0.01	0.01
+PVCE17_1259F	PVCE17_1259	healthy	foot	native	Portugal	Aveiro	2017	4317271	foot	3043	19012	foot|healthy|native	foot	0.01	0.01
+PVCE17_1260F	PVCE17_1260	healthy	foot	native	Portugal	Aveiro	2017	758055	foot	1956	10388	foot|healthy|native	foot	0.01	0.01
+PVCE17_1261F	PVCE17_1261	healthy	foot	native	Portugal	Aveiro	2017	939409	foot	2272	4684	foot|healthy|native	foot	0.01	0.01
+PVCE17_1263F	PVCE17_1263	healthy	foot	native	Portugal	Aveiro	2017	757057	foot	5103	7690	foot|healthy|native	foot	0.01	0.01
+PVCE17_1264F	PVCE17_1264	healthy	foot	native	Portugal	Aveiro	2017	660616	foot	1176	2149	foot|healthy|native	foot	0.01	0.01
+PVCE17_1265M	PVCE17_1265	healthy	mantle	native	Portugal	Aveiro	2017	840893	mantle	23736	69123	mantle|healthy|native	mantle	0.01	0.01
+PVCE17_1266F	PVCE17_1266	healthy	foot	native	Portugal	Aveiro	2017	772531	foot	2143	6466	foot|healthy|native	foot	0.01	0.01
+PVCE17_1267F	PVCE17_1267	healthy	foot	native	Portugal	Aveiro	2017	734602	foot	2788	7967	foot|healthy|native	foot	0.01	0.01
+PVCE17_1268F	PVCE17_1268	healthy	foot	native	Portugal	Aveiro	2017	771619	foot	165	1949	foot|healthy|native	foot	0.0606061	0.01
+PVCE17_1269F	PVCE17_1269	healthy	foot	native	Portugal	Aveiro	2017	784361	foot	6321	9384	foot|healthy|native	foot	0.01	0.01
+PVCE17_1270F	PVCE17_1270	healthy	foot	native	Portugal	Aveiro	2017	646931	foot	5050	7896	foot|healthy|native	foot	0.01	0.01
+PVCE17_1271F	PVCE17_1271	healthy	foot	native	Portugal	Aveiro	2017	780832	foot	2765	5409	foot|healthy|native	foot	0.01	0.01
+PVCE17_1272F	PVCE17_1272	healthy	foot	native	Portugal	Aveiro	2017	824819	foot	13094	15261	foot|healthy|native	foot	0.01	0.01
+PVCE17_1280F	PVCE17_1280	healthy	foot	native	Portugal	Aveiro	2017	432974	foot	598	1566	foot|healthy|native	foot	0.0167224	0.01
+PVCE17_1282F	PVCE17_1282	healthy	foot	native	Portugal	Aveiro	2017	378997	foot	749	1381	foot|healthy|native	foot	0.0133511	0.01
+PVCE17_1296F	PVCE17_1296	healthy	foot	native	Portugal	Aveiro	2017	1052912	foot	1504	4626	foot|healthy|native	foot	0.01	0.01
+PVCE17_1297F	PVCE17_1297	healthy	foot	native	Portugal	Aveiro	2017	1344479	foot	2249	22486	foot|healthy|native	foot	0.01	0.01
+PVCE17_1300F	PVCE17_1300	healthy	foot	native	Portugal	Aveiro	2017	896797	foot	2377	5139	foot|healthy|native	foot	0.01	0.01
+PVCE17_1302F	PVCE17_1302	healthy	foot	native	Portugal	Aveiro	2017	1172169	foot	37590	58756	foot|healthy|native	foot	0.01	0.01
+PVCE17_1304F	PVCE17_1304	healthy	foot	native	Portugal	Aveiro	2017	1718107	foot	4229	10588	foot|healthy|native	foot	0.01	0.01
+PVCE17_1305F	PVCE17_1305	healthy	foot	native	Portugal	Aveiro	2017	503943	foot	2022	9620	foot|healthy|native	foot	0.01	0.01
+PVCE17_1306F	PVCE17_1306	healthy	foot	native	Portugal	Aveiro	2017	332231	foot	1161	2028	foot|healthy|native	foot	0.01	0.01
+PVCE17_1323F	PVCE17_1323	healthy	foot	native	Portugal	Aveiro	2017	452458	foot	999	2903	foot|healthy|native	foot	0.01001	0.01
+PVCE17_1351H-wga	PVCE17_1351	tumor	haemolymph	wga	Portugal	Aveiro	2017	877290	haemolymph	1863	5002	haemolymph|tumor|wga		0.01	0.01
+PVCE17_1395F	PVCE17_1395	matched host	foot	native	Portugal	Aveiro	2017	2922649	foot	10289	34276	foot|matched host|native		0.01	0.01
+PVCE17_1395H-wga	PVCE17_1395	tumor	haemolymph	wga	Portugal	Aveiro	2017	2040456	haemolymph	31747	51788	haemolymph|tumor|wga		0.01	0.01
+PVCE17_1402H	PVCE17_1402	tumor	haemolymph	native	Portugal	Aveiro	2017	973125	haemolymph	2258	14520	haemolymph|tumor|native		0.01	0.01
+PVCE17_1402M-wga	PVCE17_1402	matched host	mantle	wga	Portugal	Aveiro	2017	35198920	mantle	401127	1296640	mantle|matched host|wga		0.01	0.01
+RDCE17_CB08F	RDCE17_CB08	healthy	foot	native	Russia	Dalnye Zelentsy	2017	702967	foot	451	3045	foot|healthy|native	foot	0.0221729	0.01
+RDCE17_CB11F	RDCE17_CB11	healthy	foot	native	Russia	Dalnye Zelentsy	2017	760937	foot	323	1039	foot|healthy|native	foot	0.0309598	0.01
+RDCE17_CB12F	RDCE17_CB12	healthy	foot	native	Russia	Dalnye Zelentsy	2017	680791	foot	759	12415	foot|healthy|native	foot	0.0131752	0.01
+RDCE17_CB13F	RDCE17_CB13	healthy	foot	native	Russia	Dalnye Zelentsy	2017	617454	foot	306	846	foot|healthy|native	foot	0.0326797	0.0118203
+RDCE17_CB14F	RDCE17_CB14	healthy	foot	native	Russia	Dalnye Zelentsy	2017	651078	foot	154	547	foot|healthy|native	foot	0.0649351	0.0182815
+RDCE17_CB16F	RDCE17_CB16	healthy	foot	native	Russia	Dalnye Zelentsy	2017	622550	foot	168	1412	foot|healthy|native	foot	0.0595238	0.01
+RDCE17_CB17F	RDCE17_CB17	healthy	foot	native	Russia	Dalnye Zelentsy	2017	602147	foot	332	1121	foot|healthy|native	foot	0.0301205	0.01
+RDCE17_CB18F	RDCE17_CB18	healthy	foot	native	Russia	Dalnye Zelentsy	2017	646814	foot	123	627	foot|healthy|native	foot	0.0813008	0.015949
+RDCE17_CB22F	RDCE17_CB22	healthy	foot	native	Russia	Dalnye Zelentsy	2017	790733	foot	17416	52473	foot|healthy|native	foot	0.01	0.01
+RDCE17_CB24F	RDCE17_CB24	healthy	foot	native	Russia	Dalnye Zelentsy	2017	631855	foot	379	2647	foot|healthy|native	foot	0.0263852	0.01
+RDCE17_CB25F	RDCE17_CB25	healthy	foot	native	Russia	Dalnye Zelentsy	2017	639472	foot	247	1108	foot|healthy|native	foot	0.0404858	0.01
+RDCE17_CB27F	RDCE17_CB27	healthy	foot	native	Russia	Dalnye Zelentsy	2017	1023242	foot	22880	148610	foot|healthy|native	foot	0.01	0.01
+UDCE17_1011F	UDCE17_1011	healthy	foot	native	United Kingdom	Plymouth	2017	5369756	foot	1924	8705	foot|healthy|native	foot	0.01	0.01
+UDCE17_1013F	UDCE17_1013	healthy	foot	native	United Kingdom	Plymouth	2017	1412679	foot	213319	329762	foot|healthy|native	foot	0.01	0.01
+UDCE17_1014F	UDCE17_1014	healthy	foot	native	United Kingdom	Plymouth	2017	1228875	foot	6004	11611	foot|healthy|native	foot	0.01	0.01
+UDCE17_1015F	UDCE17_1015	healthy	foot	native	United Kingdom	Plymouth	2017	785424	foot	13456	20296	foot|healthy|native	foot	0.01	0.01
+UDCE17_1016F	UDCE17_1016	healthy	foot	native	United Kingdom	Plymouth	2017	981436	foot	8491	15131	foot|healthy|native	foot	0.01	0.01
+UDCE17_1020F	UDCE17_1020	healthy	foot	native	United Kingdom	Plymouth	2017	327494	foot	459	1050	foot|healthy|native	foot	0.0217865	0.01
+UDCE17_1022F	UDCE17_1022	healthy	foot	native	United Kingdom	Plymouth	2017	614966	foot	529	1556	foot|healthy|native	foot	0.0189036	0.01
+UDCE17_1058F	UDCE17_1058	healthy	foot	native	United Kingdom	Plymouth	2017	1066315	foot	11404	20309	foot|healthy|native	foot	0.01	0.01
+UDCE17_1059F	UDCE17_1059	healthy	foot	native	United Kingdom	Plymouth	2017	1157096	foot	5161	12490	foot|healthy|native	foot	0.01	0.01
+UDCE17_1060F	UDCE17_1060	healthy	foot	native	United Kingdom	Plymouth	2017	657356	foot	8438	12925	foot|healthy|native	foot	0.01	0.01
+UDCE17_1061F	UDCE17_1061	healthy	foot	native	United Kingdom	Plymouth	2017	819175	foot	4950	9567	foot|healthy|native	foot	0.01	0.01
+UDCE17_1080F	UDCE17_1080	healthy	foot	native	United Kingdom	Plymouth	2017	561566	foot	28556	50655	foot|healthy|native	foot	0.01	0.01
+UDCE17_1081F	UDCE17_1081	healthy	foot	native	United Kingdom	Plymouth	2017	418412	foot	16636	20832	foot|healthy|native	foot	0.01	0.01
+UDCE17_1089F	UDCE17_1089	healthy	foot	native	United Kingdom	Plymouth	2017	370040	foot	1102	3169	foot|healthy|native	foot	0.01	0.01
+UDCE17_1095F	UDCE17_1095	healthy	foot	native	United Kingdom	Plymouth	2017	800513	foot	12373	19923	foot|healthy|native	foot	0.01	0.01
+UDCE17_1096F	UDCE17_1096	healthy	foot	native	United Kingdom	Plymouth	2017	8631364	foot	9299	29968	foot|healthy|native	foot	0.01	0.01
+UDCE17_1097F	UDCE17_1097	healthy	foot	native	United Kingdom	Plymouth	2017	856574	foot	9024	19480	foot|healthy|native	foot	0.01	0.01
+UDCE17_1098F	UDCE17_1098	healthy	foot	native	United Kingdom	Plymouth	2017	4231144	foot	1543996	2155582	foot|healthy|native	foot	0.01	0.01
+UDCE17_1100F	UDCE17_1100	healthy	foot	native	United Kingdom	Plymouth	2017	1026251	foot	29534	65461	foot|healthy|native	foot	0.01	0.01
+UGCE17_2102F	UGCE17_2102	healthy	foot	native	United Kingdom	Wales	2017	334413	foot	873	2933	foot|healthy|native	foot	0.0114548	0.01
+UGCE17_2106F-wga	UGCE17_2106	matched host	foot	wga	United Kingdom	Wales	2017	17178425	foot	21138	82883	foot|matched host|wga		0.01	0.01
+UGCE17_2106H-wga	UGCE17_2106	tumor	haemolymph	wga	United Kingdom	Wales	2017	1112926	haemolymph	12811	19935	haemolymph|tumor|wga		0.01	0.01
+UGCE17_2112F	UGCE17_2112	healthy	foot	native	United Kingdom	Wales	2017	359767	foot	521	3315	foot|healthy|native	foot	0.0191939	0.01
+UGCE17_2118F	UGCE17_2118	healthy	foot	native	United Kingdom	Wales	2017	670742	foot	2408	9152	foot|healthy|native	foot	0.01	0.01
+UGCE17_2119F	UGCE17_2119	healthy	foot	native	United Kingdom	Wales	2017	866052	foot	647	15904	foot|healthy|native	foot	0.015456	0.01
+UGCE17_2120F	UGCE17_2120	healthy	foot	native	United Kingdom	Wales	2017	776247	foot	316	3530	foot|healthy|native	foot	0.0316456	0.01
+UGCE17_2121F	UGCE17_2121	healthy	foot	native	United Kingdom	Wales	2017	1059437	foot	164303	173160	foot|healthy|native	foot	0.01	0.01
+UGCE17_2122F	UGCE17_2122	healthy	foot	native	United Kingdom	Wales	2017	748728	foot	650	8681	foot|healthy|native	foot	0.0153846	0.01
+UGCE17_2123F	UGCE17_2123	healthy	foot	native	United Kingdom	Wales	2017	767353	foot	340	3887	foot|healthy|native	foot	0.0294118	0.01
+UGCE17_2135F	UGCE17_2135	healthy	foot	native	United Kingdom	Wales	2017	787306	foot	642	3677	foot|healthy|native	foot	0.0155763	0.01
+UGCE17_2136F	UGCE17_2136	healthy	foot	native	United Kingdom	Wales	2017	989696	foot	4092	9490	foot|healthy|native	foot	0.01	0.01
+UGCE17_2137F	UGCE17_2137	healthy	foot	native	United Kingdom	Wales	2017	388904	foot	2199	3900	foot|healthy|native	foot	0.01	0.01
+UGCE17_2138F	UGCE17_2138	healthy	foot	native	United Kingdom	Wales	2017	736606	foot	519	2915	foot|healthy|native	foot	0.0192678	0.01
+UGCE17_2139F	UGCE17_2139	healthy	foot	native	United Kingdom	Wales	2017	454195	foot	829	1584	foot|healthy|native	foot	0.0120627	0.01
+UGCE17_2142F	UGCE17_2142	healthy	foot	native	United Kingdom	Wales	2017	824114	foot	1412	11883	foot|healthy|native	foot	0.01	0.01
+UGCE17_2144F	UGCE17_2144	healthy	foot	native	United Kingdom	Wales	2017	907734	foot	765	16313	foot|healthy|native	foot	0.0130719	0.01
+UGCE17_2151F	UGCE17_2151	healthy	foot	native	United Kingdom	Wales	2017	978145	foot	30084	204712	foot|healthy|native	foot	0.01	0.01
+UGCE17_2152F	UGCE17_2152	healthy	foot	native	United Kingdom	Wales	2017	774429	foot	823	3168	foot|healthy|native	foot	0.0121507	0.01
+UGCE17_2153F	UGCE17_2153	healthy	foot	native	United Kingdom	Wales	2017	682913	foot	935	3736	foot|healthy|native	foot	0.0106952	0.01
+UGCE17_2154F	UGCE17_2154	healthy	foot	native	United Kingdom	Wales	2017	749875	foot	470	3077	foot|healthy|native	foot	0.0212766	0.01
+UGCE17_2155F	UGCE17_2155	healthy	foot	native	United Kingdom	Wales	2017	733672	foot	1373	5673	foot|healthy|native	foot	0.01	0.01
+UGCE17_2156F	UGCE17_2156	healthy	foot	native	United Kingdom	Wales	2017	859175	foot	31229	72891	foot|healthy|native	foot	0.01	0.01
+UGCE17_2158F	UGCE17_2158	healthy	foot	native	United Kingdom	Wales	2017	846937	foot	44824	93137	foot|healthy|native	foot	0.01	0.01
+UGCE17_2159F	UGCE17_2159	healthy	foot	native	United Kingdom	Wales	2017	808298	foot	1750	51451	foot|healthy|native	foot	0.01	0.01
+UGCE17_2333F	UGCE17_2333	matched host	foot	native	United Kingdom	Wales	2017	2451011	foot	30390	45867	foot|matched host|native		0.01	0.01
+UGCE17_2333H	UGCE17_2333	tumor	haemolymph	native	United Kingdom	Wales	2017	897290	haemolymph	13171	20986	haemolymph|tumor|native		0.01	0.01
+UGCE17_2401H	UGCE17_2401	tumor	haemolymph	native	United Kingdom	Wales	2017	1000079	haemolymph	3694	5621	haemolymph|tumor|native		0.01	0.01
+UGCE17_2401M-wga	UGCE17_2401	matched host	mantle	wga	United Kingdom	Wales	2017	85308784	mantle	38840	466496	mantle|matched host|wga		0.01	0.01
+ULCE20_6004F	ULCE20_6004	healthy	foot	native	United Kingdom	Loc Gair	2020	1425986	foot	3603	15844	foot|healthy|native	foot	0.01	0.01
+ULCE20_6009F	ULCE20_6009	healthy	foot	native	United Kingdom	Loc Gair	2020	794767	foot	1807	6357	foot|healthy|native	foot	0.01	0.01
+USCE20_6068F	USCE20_6068	healthy	foot	native	United Kingdom	Strollamus	2020	1306154	foot	1514	9421	foot|healthy|native	foot	0.01	0.01
+USCE20_6069F	USCE20_6069	healthy	foot	native	United Kingdom	Strollamus	2020	864685	foot	12583	25136	foot|healthy|native	foot	0.01	0.01
+USCE20_6078F	USCE20_6078	healthy	foot	native	United Kingdom	Strollamus	2020	1087277	foot	156054	184729	foot|healthy|native	foot	0.01	0.01
+UTCE20_6021F	UTCE20_6021	healthy	foot	native	United Kingdom	Trag Mor	2020	1174567	foot	680	42606	foot|healthy|native	foot	0.0147059	0.01
+UTCE20_6043F	UTCE20_6043	healthy	foot	native	United Kingdom	Trag Mor	2020	633650	foot	1658	13039	foot|healthy|native	foot	0.01	0.01

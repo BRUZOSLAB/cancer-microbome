@@ -1,0 +1,79 @@
+rule	target	N_target	group	n_samples	n_retained	reference	n_genera_compared	spearman	kendall_tau_b	top10_overlap	top20_overlap	n_genera_ge5pct_full	n_genera_ge5pct_matched	n_genera_lost_entirely
+A_kraken2	P10_all563	295	healthy_foot	438	387	full_all	190	0.8473	0.7183	9	18	32	22	24
+A_kraken2	P10_all563	295	healthy_foot	438	387	full_retained	185	0.8473	0.7183	9	18	33	22	19
+A_kraken2	P10_all563	295	healthy_mantle	17	17	full_all	29	0.8530	0.7449	9	15	29	13	1
+A_kraken2	P10_all563	295	healthy_mantle	17	17	full_retained	29	0.8530	0.7449	9	15	29	13	1
+A_kraken2	P10_all563	295	healthy_haemolymph	6	6	full_all	41	0.4403	0.3678	6	11	41	17	5
+A_kraken2	P10_all563	295	healthy_haemolymph	6	6	full_retained	41	0.4403	0.3678	6	11	41	17	5
+A_kraken2	P10_all563	295	adductor muscle|matched host|native	9	9	full_all	33	0.8336	0.7183	8	17	32	20	1
+A_kraken2	P10_all563	295	adductor muscle|matched host|native	9	9	full_retained	33	0.8336	0.7183	8	17	32	20	1
+A_kraken2	P10_all563	295	foot|matched host|native	16	16	full_all	55	0.6275	0.5132	8	12	53	24	3
+A_kraken2	P10_all563	295	foot|matched host|native	16	16	full_retained	55	0.6275	0.5132	8	12	53	24	3
+A_kraken2	P10_all563	295	haemolymph|tumor|native	26	25	full_all	84	0.6824	0.5653	8	17	35	19	11
+A_kraken2	P10_all563	295	haemolymph|tumor|native	26	25	full_retained	84	0.7062	0.5880	8	17	34	19	11
+A_kraken2	P10_all563	295	haemolymph|tumor|wga	35	31	full_all	77	0.7379	0.6209	8	14	28	15	10
+A_kraken2	P10_all563	295	haemolymph|tumor|wga	35	31	full_retained	73	0.7511	0.6356	8	14	27	15	6
+A_kraken2	P10_all563	295	mantle|matched host|wga	7	7	full_all	25	0.6334	0.5359	8	17	24	11	3
+A_kraken2	P10_all563	295	mantle|matched host|wga	7	7	full_retained	25	0.6334	0.5359	8	17	24	11	3
+A_kraken2	P25_all563	669	healthy_foot	438	311	full_all	217	0.9044	0.7843	9	16	32	26	17
+A_kraken2	P25_all563	669	healthy_foot	438	311	full_retained	200	0.9717	0.9016	9	19	30	26	0
+A_kraken2	P25_all563	669	healthy_mantle	17	17	full_all	41	0.9706	0.9013	9	18	29	24	0
+A_kraken2	P25_all563	669	healthy_mantle	17	17	full_retained	41	0.9706	0.9013	9	18	29	24	0
+A_kraken2	P25_all563	669	healthy_haemolymph	6	6	full_all	47	0.7221	0.6251	8	12	41	39	0
+A_kraken2	P25_all563	669	healthy_haemolymph	6	6	full_retained	47	0.7221	0.6251	8	12	41	39	0
+A_kraken2	P25_all563	669	adductor muscle|matched host|native	9	9	full_all	42	0.9426	0.8564	9	17	32	30	0
+A_kraken2	P25_all563	669	adductor muscle|matched host|native	9	9	full_retained	42	0.9426	0.8564	9	17	32	30	0
+A_kraken2	P25_all563	669	foot|matched host|native	16	15	full_all	74	0.9102	0.8081	9	17	53	43	2
+A_kraken2	P25_all563	669	foot|matched host|native	16	15	full_retained	72	0.9440	0.8481	9	18	51	43	0
+A_kraken2	P25_all563	669	haemolymph|tumor|native	26	22	full_all	102	0.8518	0.7436	9	19	35	29	5
+A_kraken2	P25_all563	669	haemolymph|tumor|native	26	22	full_retained	97	0.9171	0.8201	9	19	32	29	0
+A_kraken2	P25_all563	669	haemolymph|tumor|wga	35	27	full_all	94	0.7742	0.6637	7	16	28	17	6
+A_kraken2	P25_all563	669	haemolymph|tumor|wga	35	27	full_retained	88	0.9046	0.8041	9	17	17	17	0
+A_kraken2	P25_all563	669	mantle|matched host|wga	7	7	full_all	29	0.7695	0.6629	8	17	24	22	0
+A_kraken2	P25_all563	669	mantle|matched host|wga	7	7	full_retained	29	0.7695	0.6629	8	17	24	22	0
+A_kraken2	rule_switch_1000	1000	healthy_foot	438	261	full_all	234	0.7943	0.6485	9	16	32	28	35
+A_kraken2	rule_switch_1000	1000	healthy_foot	438	261	full_retained	199	0.9670	0.8943	10	20	26	28	0
+A_kraken2	rule_switch_1000	1000	healthy_mantle	17	16	full_all	46	0.9195	0.8227	10	16	29	25	1
+A_kraken2	rule_switch_1000	1000	healthy_mantle	17	16	full_retained	45	0.9566	0.8713	10	17	27	25	0
+A_kraken2	rule_switch_1000	1000	adductor muscle|matched host|native	9	9	full_all	48	0.9630	0.8833	9	18	32	34	0
+A_kraken2	rule_switch_1000	1000	adductor muscle|matched host|native	9	9	full_retained	48	0.9630	0.8833	9	18	32	34	0
+A_kraken2	rule_switch_1000	1000	foot|matched host|native	16	15	full_all	91	0.9011	0.8059	9	17	53	47	2
+A_kraken2	rule_switch_1000	1000	foot|matched host|native	16	15	full_retained	89	0.9441	0.8542	9	18	51	47	0
+A_kraken2	rule_switch_1000	1000	haemolymph|tumor|native	26	22	full_all	120	0.8721	0.7699	10	19	35	35	5
+A_kraken2	rule_switch_1000	1000	haemolymph|tumor|native	26	22	full_retained	115	0.9462	0.8574	10	20	32	35	0
+A_kraken2	rule_switch_1000	1000	haemolymph|tumor|wga	35	26	full_all	98	0.7409	0.6275	8	14	28	20	7
+A_kraken2	rule_switch_1000	1000	haemolymph|tumor|wga	35	26	full_retained	91	0.9163	0.8198	9	17	16	20	0
+A_kraken2	rule_switch_1000	1000	mantle|matched host|wga	7	7	full_all	34	0.9407	0.8501	10	18	24	27	0
+A_kraken2	rule_switch_1000	1000	mantle|matched host|wga	7	7	full_retained	34	0.9407	0.8501	10	18	24	27	0
+B_merged	P10_all563_merged	2072	healthy_foot	438	392	full_all	368	0.8704	0.7542	9	20	35	36	15
+B_merged	P10_all563_merged	2072	healthy_foot	438	392	full_retained	353	0.9538	0.8721	10	20	34	36	0
+B_merged	P10_all563_merged	2072	healthy_mantle	17	17	full_all	75	0.9219	0.8300	9	20	37	35	0
+B_merged	P10_all563_merged	2072	healthy_mantle	17	17	full_retained	75	0.9219	0.8300	9	20	37	35	0
+B_merged	P10_all563_merged	2072	healthy_haemolymph	6	6	full_all	70	0.9348	0.8379	8	19	37	42	0
+B_merged	P10_all563_merged	2072	healthy_haemolymph	6	6	full_retained	70	0.9348	0.8379	8	19	37	42	0
+B_merged	P10_all563_merged	2072	adductor muscle|matched host|native	9	9	full_all	82	0.9498	0.8629	9	17	47	47	0
+B_merged	P10_all563_merged	2072	adductor muscle|matched host|native	9	9	full_retained	82	0.9498	0.8629	9	17	47	47	0
+B_merged	P10_all563_merged	2072	foot|matched host|native	16	16	full_all	109	0.9241	0.8177	9	19	64	57	0
+B_merged	P10_all563_merged	2072	foot|matched host|native	16	16	full_retained	109	0.9241	0.8177	9	19	64	57	0
+B_merged	P10_all563_merged	2072	haemolymph|tumor|native	26	22	full_all	168	0.8600	0.7499	9	16	48	51	8
+B_merged	P10_all563_merged	2072	haemolymph|tumor|native	26	22	full_retained	160	0.9492	0.8557	10	16	44	51	0
+B_merged	P10_all563_merged	2072	haemolymph|tumor|wga	35	28	full_all	190	0.7700	0.6607	9	14	48	41	13
+B_merged	P10_all563_merged	2072	haemolymph|tumor|wga	35	28	full_retained	177	0.9270	0.8260	8	20	37	41	0
+B_merged	P10_all563_merged	2072	mantle|matched host|wga	7	7	full_all	65	0.9202	0.8063	9	14	36	40	0
+B_merged	P10_all563_merged	2072	mantle|matched host|wga	7	7	full_retained	65	0.9202	0.8063	9	14	36	40	0
+B_merged	rule_switch_1000	1000	healthy_foot	438	424	full_all	527	0.8815	0.7748	9	20	35	40	3
+B_merged	rule_switch_1000	1000	healthy_foot	438	424	full_retained	524	0.8966	0.7940	8	20	34	40	0
+B_merged	rule_switch_1000	1000	healthy_mantle	17	17	full_all	98	0.8605	0.7572	9	19	37	36	0
+B_merged	rule_switch_1000	1000	healthy_mantle	17	17	full_retained	98	0.8605	0.7572	9	19	37	36	0
+B_merged	rule_switch_1000	1000	healthy_haemolymph	6	6	full_all	109	0.8405	0.7316	8	19	37	44	0
+B_merged	rule_switch_1000	1000	healthy_haemolymph	6	6	full_retained	109	0.8405	0.7316	8	19	37	44	0
+B_merged	rule_switch_1000	1000	adductor muscle|matched host|native	9	9	full_all	116	0.8848	0.7837	9	17	47	50	0
+B_merged	rule_switch_1000	1000	adductor muscle|matched host|native	9	9	full_retained	116	0.8848	0.7837	9	17	47	50	0
+B_merged	rule_switch_1000	1000	foot|matched host|native	16	16	full_all	173	0.8381	0.7246	9	18	64	60	0
+B_merged	rule_switch_1000	1000	foot|matched host|native	16	16	full_retained	173	0.8381	0.7246	9	18	64	60	0
+B_merged	rule_switch_1000	1000	haemolymph|tumor|native	26	25	full_all	235	0.8895	0.7815	9	17	48	56	1
+B_merged	rule_switch_1000	1000	haemolymph|tumor|native	26	25	full_retained	234	0.9011	0.7931	9	17	48	56	0
+B_merged	rule_switch_1000	1000	haemolymph|tumor|wga	35	33	full_all	257	0.9024	0.7897	9	17	48	48	2
+B_merged	rule_switch_1000	1000	haemolymph|tumor|wga	35	33	full_retained	255	0.9231	0.8114	9	19	46	48	0
+B_merged	rule_switch_1000	1000	mantle|matched host|wga	7	7	full_all	89	0.8724	0.7517	9	13	36	42	0
+B_merged	rule_switch_1000	1000	mantle|matched host|wga	7	7	full_retained	89	0.8724	0.7517	9	13	36	42	0

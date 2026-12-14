@@ -1,0 +1,2 @@
+group	contigs_total	asm_length	bin_contigs	bin_length	bin_n50	bin_max_contig	bin_gc	bin_median_depth	target_mates_input	target_mates_in_bin	share_target_mates_binned	target_mates_mapped
+reni	7764	17880463	272	2652049	14493	81990	0.5618674466422	16.66045934202359	120153	233229	0.9733570382241364	239613

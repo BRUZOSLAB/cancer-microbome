@@ -1,0 +1,2 @@
+group	contigs_total	asm_length	bin_contigs	bin_length	bin_n50	bin_max_contig	bin_gc	bin_median_depth	target_mates_input	target_mates_in_bin	share_target_mates_binned	target_mates_mapped
+endo_wga	1496	10253199	372	4112443	29163	170072	0.47452183531783904	117.47803956982186	1127751	1610123	0.7212113095211433	2232526

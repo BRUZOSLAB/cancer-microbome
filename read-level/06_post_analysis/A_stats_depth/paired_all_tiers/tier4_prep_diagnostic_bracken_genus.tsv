@@ -1,0 +1,16 @@
+taxon_id	taxon_name	n_tumourWGA_hostNative	n_tumourNative_hostWGA	mean_diff_tumourWGA_hostNative	mean_diff_tumourNative_hostWGA	tier4_pooled_mean_diff	balanced_disease_component	prep_component_WGA_minus_native	p_exact_prep_split	tiers12_mean_diff	tier3_mean_diff	verdict	q_prep_split	tier4_sign_agrees_tiers12
+22	Shewanella	9	7	3.53137	-2.78717	0.767009	0.3721	3.15927	0.00113636	1.33426	-0.552408	sign follows prep (WGA side higher)	0.00458916	True
+286	Pseudomonas	9	7	-2.07071	3.05046	0.169805	0.489879	-2.56059	0.00506993	-2.22441	1.10515	sign follows prep (native side higher)	0.0126748	False
+469	Acinetobacter	9	7	-1.70889	-2.52753	-2.06704	-2.11821	0.409321	0.632605	-2.41304	-2.31716	same sign in both prep directions (consistent with disease/tissue)	0.729929	True
+497	Psychrobacter	9	7	-2.61366	-2.01817	-2.35314	-2.31592	-0.297744	0.75201	-2.16025	-3.21067	same sign in both prep directions (consistent with disease/tissue)	0.805726	True
+662	Vibrio	9	7	3.46304	-3.0977	0.592716	0.182671	3.28037	0.000262238	0.601317	2.56918	sign follows prep (WGA side higher)	0.00393357	True
+1279	Staphylococcus	9	7	1.951	4.28105	2.9704	3.11602	-1.16503	0.174388	2.87852	0.664617	same sign in both prep directions (consistent with disease/tissue)	0.237802	True
+1301	Streptococcus	9	7	1.57571	3.58829	2.45621	2.582	-1.00629	0.299213	1.13458	0.255354	same sign in both prep directions (consistent with disease/tissue)	0.374017	True
+1716	Corynebacterium	9	7	-1.83264	4.78835	1.06405	1.47786	-3.3105	0.000961538	1.9355	2.69112	sign follows prep (native side higher)	0.00458916	True
+40323	Stenotrophomonas	9	7	-3.82539	0.511668	-1.92793	-1.65686	-2.16853	0.0382867	-3.26085	-1.68218	sign follows prep (native side higher)	0.0717876	True
+52959	Polaribacter	9	7	1.66683	-4.65466	-1.09882	-1.49392	3.16074	0.00122378	0.0155007	-0.710215	sign follows prep (WGA side higher)	0.00458916	False
+53246	Pseudoalteromonas	9	7	1.30584	-0.960459	0.314334	0.172691	1.13315	0.05	0.262543	1.30844	sign follows prep (WGA side higher)	0.0833333	True
+60136	Sulfitobacter	9	7	-0.594557	-0.651168	-0.619325	-0.622863	0.0283052	0.963199	-0.0966358	-3.25214	same sign in both prep directions (consistent with disease/tissue)	0.963199	True
+104267	Tenacibaculum	9	7	0.372888	-4.14088	-1.60188	-1.88399	2.25688	0.0180944	0.605911	0.801851	sign follows prep (WGA side higher)	0.0387737	False
+1658781	Aliiroseovarius	9	7	-0.802936	1.12465	0.0403837	0.160858	-0.963794	0.10708	0.211871	-0.573962	sign follows prep (native side higher)	0.160621	True
+1912216	Cutibacterium	9	7	-0.417889	3.49325	1.29324	1.53768	-1.95557	0.00236014	1.17517	2.90301	sign follows prep (native side higher)	0.00708042	True

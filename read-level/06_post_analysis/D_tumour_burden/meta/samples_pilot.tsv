@@ -1,0 +1,31 @@
+sample_code	run_accession	disease_status	tissue_name	dna_prep	country_name	location_name	role	bam_gb	url
+EICE18_887H	ERR10681535	tumor	haemolymph	native	Spain	Camarinas	golden	63.446397397	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10681535/EICE18_887H.bam
+EICE18_889F	ERR10682105	matched host	foot	native	Spain	Camarinas	case	43.352150439	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10682105/EICE18_889F.bam
+EICE18_889H	ERR10681536	tumor	haemolymph	native	Spain	Camarinas	golden	58.612984981	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10681536/EICE18_889H.bam
+EOCE18_469F	ERR10682274	matched host	foot	native	Spain	Barallobre	case	46.421027394	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10682274/EOCE18_469F.bam
+EOCE18_469H	ERR10681539	tumor	haemolymph	native	Spain	Barallobre	case	54.019409797	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10681539/EOCE18_469H.bam
+EPCE18_848H	ERR10681545	tumor	haemolymph	native	Spain	Rio Anllons	golden	55.526631819	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10681545/EPCE18_848H.bam
+EUCE18_1024H	ERR10681654	tumor	haemolymph	native	Spain	Muros	golden	53.577931041	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10681654/EUCE18_1024H.bam
+EUCE18_1032F	ERR10682265	matched host	foot	native	Spain	Muros	case	53.595693966	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10682265/EUCE18_1032F.bam
+EUCE18_1032H	ERR10681652	tumor	haemolymph	native	Spain	Muros	case	54.016149693	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10681652/EUCE18_1032H.bam
+FRCE17_701H	ERR10681648	tumor	haemolymph	native	France	Roscoff	golden	49.753288857	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10681648/FRCE17_701H.bam
+PACE17_421H1	ERR10681677	tumor	haemolymph	native	Portugal	Ria Formosa (Algarve)	golden	58.798399211	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10681677/PACE17_421H1.bam
+PACE17_433H	ERR10681682	tumor	haemolymph	native	Portugal	Ria Formosa (Algarve)	golden	73.003187288	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10681682/PACE17_433H.bam
+PVCE17_1247H	ERR10681681	tumor	haemolymph	native	Portugal	Aveiro	golden	72.066559461	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10681681/PVCE17_1247H.bam
+PVCE17_1402H	ERR10681679	tumor	haemolymph	native	Portugal	Aveiro	golden	63.309062031	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10681679/PVCE17_1402H.bam
+UGCE17_2333F	ERR10683986	matched host	foot	native	United Kingdom	Wales	case	44.726744425	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10683986/UGCE17_2333F.bam
+UGCE17_2333H	ERR10681676	tumor	haemolymph	native	United Kingdom	Wales	case	56.270942352	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10681676/UGCE17_2333H.bam
+UGCE17_2401H	ERR10681684	tumor	haemolymph	native	United Kingdom	Wales	golden	53.014033924	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10681684/UGCE17_2401H.bam
+ASCE17_1912F	ERR10682348	healthy	foot	native	Germany	Sylt	healthy	13.340318631	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10682348/ASCE17_1912F.bam
+DNCE19_2032F	ERR10694271	healthy	foot	native	Denmark	Nykobing Mors	healthy	9.149886301	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10694271/DNCE19_2032F.bam
+ECCE18_96H-wga	ERR10694272	healthy	haemolymph	wga	Spain	Carril	healthy	8.90076802	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10694272/ECCE18_96H-wga.bam
+ECCE18_99H-wga	ERR10694295	healthy	haemolymph	wga	Spain	Carril	healthy	8.856618359	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10694295/ECCE18_99H-wga.bam
+EICE18_868F	ERR10684061	healthy	foot	native	Spain	Camarinas	healthy	16.638036072	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10684061/EICE18_868F.bam
+FACE17_1507F	ERR10687153	healthy	foot	native	France	Arcachon	healthy	15.001246856	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10687153/FACE17_1507F.bam
+HSCE17_3083F	ERR10694327	healthy	foot	native	Netherlands	Slikken van Viane	healthy	6.998166715	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10694327/HSCE17_3083F.bam
+IDCE19_624F	ERR10687770	healthy	foot	native	Ireland	Dublin	healthy	14.659546473	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10687770/IDCE19_624F.bam
+MOCE18_1065F	ERR10694342	healthy	foot	native	Morocco	Oualidia	healthy	7.44394076	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10694342/MOCE18_1065F.bam
+NBCE19_4012F	ERR10692049	healthy	foot	native	Norway	Bodo	healthy	15.401518065	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10692049/NBCE19_4012F.bam
+PACE17_428F	ERR10694384	healthy	foot	native	Portugal	Ria Formosa (Algarve)	healthy	3.096738144	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10694384/PACE17_428F.bam
+RDCE17_CB12F	ERR10692550	healthy	foot	native	Russia	Dalnye Zelentsy	healthy	14.562981151	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10692550/RDCE17_CB12F.bam
+UDCE17_1014F	ERR10692698	healthy	foot	native	United Kingdom	Plymouth	healthy	14.47795311	https://ftp.sra.ebi.ac.uk/vol1/run/ERR106/ERR10692698/UDCE17_1014F.bam

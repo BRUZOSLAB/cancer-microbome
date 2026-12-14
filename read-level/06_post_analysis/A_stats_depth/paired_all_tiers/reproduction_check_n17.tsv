@@ -1,0 +1,5 @@
+method_rank	ref_taxa	new_taxa	taxa_in_both	max_abs_diff_mean_clr	max_abs_diff_p	max_abs_diff_q	max_abs_diff_p_wilcoxon	n_tumour_higher_mismatch	q<0.05_ref	q<0.05_new
+bracken_genus	13	13	13	4.44e-16	0	6.64e-17	0	0	8	8
+bracken_species	3	3	3	5.55e-17	0	0	0	0	0	0
+kaiju_phylum	121	121	121	2.64e-16	1.11e-16	1.11e-16	0	0	4	4
+kaiju_species	2730	2730	2730	1.78e-15	1.11e-16	2.22e-16	0	0	53	53
