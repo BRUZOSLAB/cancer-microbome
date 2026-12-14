@@ -35,7 +35,7 @@ for _v in COCKLE_ROOT WORK_ROOT READ_LEVEL_DIR RESULTS_DIR ATLAS_DIR ANALYSIS_DI
   if [ -n "${!_v:-}" ]; then export "$_v=$(_here "${!_v}")"; fi
 done
 SCRATCH_DIR="${SCRATCH_DIR:-/scratch/ahakimzadeh}"
-export PATH=$HOME/miniforge3/envs/cancer/bin:$PATH
+export PATH=${CONDA_BASE:-$HOME/miniforge3}/envs/${CONDA_ENV:-cancer}/bin:$PATH
 W=${SCRATCH_DIR}/J_skin_all; cd $W
 mkdir -p ref/g
 tail -n +2 ref/genomes.tsv | cut -f1,4 | xargs -P 64 -L 1 sh -c \

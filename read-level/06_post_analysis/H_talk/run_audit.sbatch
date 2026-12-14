@@ -1,9 +1,9 @@
 #!/bin/bash
 # ------------------------------------------------------------------------------
 # run_audit.sbatch
-# Purpose: see the description below
-# Inputs:  see the description below
-# Outputs: see the description below
+# Purpose: Slurm wrapper for audit_numbers.py.
+# Inputs:  those of audit_numbers.py
+# Outputs: those of audit_numbers.py
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/H_talk" && sbatch run_audit.sbatch
 #          #SBATCH --chdir/--output below are the original locations;
 #          override them on the sbatch command line.
@@ -29,4 +29,4 @@ for _v in COCKLE_ROOT WORK_ROOT READ_LEVEL_DIR RESULTS_DIR ATLAS_DIR ANALYSIS_DI
   if [ -n "${!_v:-}" ]; then export "$_v=$(_here "${!_v}")"; fi
 done
 COCKLE_ROOT="$(_here "${COCKLE_ROOT:-/scratch/ahakimzadeh/Alicia_nature_data}")"
-~/miniforge3/envs/cancer/bin/python ${COCKLE_ROOT}/analysis_20261016/H_talk/audit_numbers.py
+${CONDA_BASE:-$HOME/miniforge3}/envs/${CONDA_ENV:-cancer}/bin/python ${COCKLE_ROOT}/analysis_20261016/H_talk/audit_numbers.py

@@ -5,7 +5,9 @@
 #          tumor-bearing animals as its own test. Check 3: same tissue,
 #          different disease. Native foot of tumor-bearing animals (n=16) vs
 #          healthy native foot (n=438), detection by the atlas v5 rule
-#          (C_contam_misassi
+#          (C_contam_misassign genus_counts_long 'detected') and, as a second
+#          rule, Bracken >= 10 reads and >= 1% of Bracken genus reads. Fisher
+#          exact.
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/H_talk" && python sick_tissue_checks.py

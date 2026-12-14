@@ -10,7 +10,7 @@
 # stage_to_node.sh <node> — copy one shard's inputs from the archive (slurm-406)
 # to <node>:/scratch/ahakimzadeh/cockle_refine, via this dispatch node's /mnt mounts.
 # Integrity is checked on the node itself (gzip -t per input inside 02_refine),
-# because NFS writes can produce right-size, wrong-content files (trap 2).
+# because NFS writes can produce right-size, wrong-content files.
 set -euo pipefail
 # Paths: from read-level/config/paths.env (source it before running; sbatch
 # passes the environment on). The defaults are the original locations.

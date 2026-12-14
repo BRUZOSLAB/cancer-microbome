@@ -32,7 +32,7 @@ for _v in COCKLE_ROOT WORK_ROOT READ_LEVEL_DIR RESULTS_DIR ATLAS_DIR ANALYSIS_DI
   if [ -n "${!_v:-}" ]; then export "$_v=$(_here "${!_v}")"; fi
 done
 SCRATCH_DIR="${SCRATCH_DIR:-/scratch/ahakimzadeh}"
-export PATH=$HOME/miniforge3/envs/cancer/bin:$PATH
+export PATH=${CONDA_BASE:-$HOME/miniforge3}/envs/${CONDA_ENV:-cancer}/bin:$PATH
 W=${SCRATCH_DIR}/I_batch_strain
 grep -q ALL_DONE $W/logs/bs_map_*.out
 python $W/02_strain.py $W

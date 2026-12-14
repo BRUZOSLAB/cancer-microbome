@@ -19,9 +19,9 @@
 # -----------------------------------------------------------------------------
 # Combines three C. edule assemblies (V1.2 used by the pipeline, plus the Darwin
 # Tree of Life xbCerEdul1.1 primary and alternate haplotype, a different animal)
-# so polymorphic host reads that miss V1.2 are still caught (project_log trap 37+).
+# so polymorphic host reads that miss V1.2 are still caught.
 #
-# Before indexing, every assembly is checked for microbial sequence (trap 24):
+# Before indexing, every assembly is checked for microbial sequence:
 # 5 kb windows are classified with Kraken2 at confidence 0.5, and windows
 # assigned inside Bacteria, Archaea or Viruses are hard-masked with N. A
 # contaminated host reference would silently delete real microbial reads.

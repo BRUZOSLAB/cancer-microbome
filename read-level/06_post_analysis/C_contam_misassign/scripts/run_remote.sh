@@ -2,9 +2,7 @@
 # ------------------------------------------------------------------------------
 # run_remote.sh
 # Purpose: run a light Python step of this folder on a slurm node other than
-#          slurm-406 (used while slurm-406 was fully allocated). Compute nodes
-#          cannot see /mnt/slurm-406, so a mirror of the needed files (same
-#          relative layout under ROOT: this fo
+#          slurm-406 (used while slurm-406 was fully allocated).
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/C_contam_misassign" && bash scripts/run_remote.sh

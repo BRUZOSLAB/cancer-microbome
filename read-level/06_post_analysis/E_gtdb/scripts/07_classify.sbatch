@@ -4,7 +4,9 @@
 # Purpose: T8(c) GTDB R226 Kraken2 classification of the refined reads (the
 #          std16 input), one DB load per task via --memory-mapping (hash stays
 #          in page cache between samples). Confidence 0.05 = the atlas setting.
-#          Per-read output keeps classified pairs only. Task 0 also r
+#          Per-read output keeps classified pairs only. Task 0 also runs the
+#          negative control (2 M pure-cockle fragments). Sample list:
+#          lists/batch_<TASK>.txt (written by 07_make_batches.py).
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/E_gtdb" && sbatch scripts/07_classify.sbatch
@@ -38,7 +40,7 @@ for _v in COCKLE_ROOT WORK_ROOT READ_LEVEL_DIR RESULTS_DIR ATLAS_DIR ANALYSIS_DI
   if [ -n "${!_v:-}" ]; then export "$_v=$(_here "${!_v}")"; fi
 done
 COCKLE_ROOT="$(_here "${COCKLE_ROOT:-/scratch/ahakimzadeh/Alicia_nature_data}")"
-export PATH=$HOME/miniforge3/envs/cancer/bin:$PATH
+export PATH=${CONDA_BASE:-$HOME/miniforge3}/envs/${CONDA_ENV:-cancer}/bin:$PATH
 A=${COCKLE_ROOT}
 E=$A/analysis_20261016/E_gtdb
 DB=$E/db/k2_gtdb_r226_20250609

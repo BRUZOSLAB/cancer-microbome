@@ -13,7 +13,7 @@
 # =============================================================================
 # 01_noise_floor.sbatch — how many "bacteria" does pure cockle DNA produce?
 # -----------------------------------------------------------------------------
-# The August calibration (nextflow.config, trap 22) measured this only for
+# The August calibration (nextflow.config) measured this only for
 # standard-16 at confidence 0 and 0.1, on one pilot sample, before the adapter
 # fix and the second host screen. results uses confidence 0.05, which was
 # never measured. This job measures it on two kinds of certain-host reads:

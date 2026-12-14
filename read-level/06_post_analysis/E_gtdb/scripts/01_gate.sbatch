@@ -31,4 +31,4 @@ done
 COCKLE_ROOT="$(_here "${COCKLE_ROOT:-/scratch/ahakimzadeh/Alicia_nature_data}")"
 export PYTHONDONTWRITEBYTECODE=1
 export ROOT=${COCKLE_ROOT}
-~/miniforge3/envs/cancer/bin/python -I $ROOT/analysis_20261016/E_gtdb/scripts/01_gate.py
+${CONDA_BASE:-$HOME/miniforge3}/envs/${CONDA_ENV:-cancer}/bin/python -I $ROOT/analysis_20261016/E_gtdb/scripts/01_gate.py

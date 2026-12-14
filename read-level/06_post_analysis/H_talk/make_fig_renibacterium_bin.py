@@ -4,7 +4,10 @@
 # Purpose: GC and coverage of the Kraken-free assembly of the six Renibacterium
 #          samples (slide 3). All refined reads were assembled with no
 #          taxonomic selection. Contigs >= 2.5 kb; the highlighted bin comes
-#          from clustering depth across samp
+#          from clustering depth across samples and GC only, so neither Kraken2
+#          nor the reference made it. Inputs:
+#          C_contam_misassign/mags/stress_test/work_b/full_contigs.tsv,
+#          unbiased_cluster_0.fa.
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/H_talk" && python make_fig_renibacterium_bin.py

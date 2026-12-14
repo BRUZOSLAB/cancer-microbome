@@ -5,7 +5,7 @@
 #          <regions.tsv> <setname> Range-fetches the region reads of each
 #          sample's ENA-submitted BAM (aligned to cockle V1.2), runs samtools
 #          mpileup (MAPQ>=20, BQ>=20, no BAQ) and stores A/C/G/T counts per
-#          position
+#          position.
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/D_tumour_burden" && bash scripts/fetch_count.sh
@@ -35,7 +35,7 @@ for _v in COCKLE_ROOT WORK_ROOT READ_LEVEL_DIR RESULTS_DIR ATLAS_DIR ANALYSIS_DI
 done
 COCKLE_ROOT="$(_here "${COCKLE_ROOT:-/scratch/ahakimzadeh/Alicia_nature_data}")"
 P=${COCKLE_ROOT}/analysis_20261016/D_tumour_burden
-E=~/miniforge3/envs/cancer/bin
+E=${CONDA_BASE:-$HOME/miniforge3}/envs/${CONDA_ENV:-cancer}/bin
 SAMP=$1; REG=$2; SET=$3
 line=$(awk -v n=$((SLURM_ARRAY_TASK_ID+1)) 'NR==n' "$SAMP")
 S=$(echo "$line" | cut -f1); U=$(echo "$line" | cut -f10)

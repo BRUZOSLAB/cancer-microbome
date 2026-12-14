@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 # ------------------------------------------------------------------------------
 # origin_checks2.sbatch
-# Purpose: see the description below
-# Inputs:  see the description below
-# Outputs: see the description below
+# Purpose: Slurm wrapper for origin_checks2.py.
+# Inputs:  those of origin_checks2.py
+# Outputs: those of origin_checks2.py
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/H_talk" && sbatch origin_checks2.sbatch
 #          #SBATCH --chdir/--output below are the original locations;
 #          override them on the sbatch command line.

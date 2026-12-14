@@ -4,7 +4,10 @@
 # Purpose: J_skin_species step 2. Reads kept: MAPQ >= 10 (in 01), aligned >= 80
 #          bp, identity >= 0.90. Per sample: reads per genome, median identity,
 #          share of the genus. Pooled over samples: reads, median identity, and
-#          breadth of coverage against the breadth expected if t
+#          breadth of coverage against the breadth expected if the same reads
+#          were spread evenly (1 - exp(-depth)). A ratio near 1 means reads
+#          cover the whole genome (a real genome); far below 1 means they pile
+#          on a few conserved regions.
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/J_skin_species" && python scripts/02_species.py

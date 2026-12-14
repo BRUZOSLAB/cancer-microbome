@@ -4,7 +4,8 @@
 # Purpose: pilot query set: 5 random detections per genus (seed 11), all reads
 #          of each unit. Detections are drawn among those with BLAST reads; a
 #          detection keeps both its Kraken2 and Kaiju-only units. Outputs:
-#          pilot/queries.tsv, pilot/chunks/pilot_NNN.fa (
+#          pilot/queries.tsv, pilot/chunks/pilot_NNN.fa (200 reads each),
+#          pilot/chunks.txt
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/K_blastn_task" && python scripts/01b_pilot.py

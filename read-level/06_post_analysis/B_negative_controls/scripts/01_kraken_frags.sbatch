@@ -4,7 +4,12 @@
 # Purpose: per-read Kraken2 standard-16 calls on the 2,000,000 pure-cockle
 #          assembly fragments (calibration/false_positive_floor/frags.fa.gz).
 #          The August run kept only reports (--output /dev/null);
-#          pseudo-samples need the per-read calls. Same flag
+#          pseudo-samples need the per-read calls. Same flags as
+#          10_false_positive_floor.sbatch (single-end, memory-mapping),
+#          confidence 0.05 (atlas) and 0.1 (robustness). (--output - suppresses
+#          output in kraken2, so /dev/stdout is used.) Keeps classified reads
+#          only (read id, taxid). Reports are compared with the August reports
+#          afterwards.
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/B_negative_controls" && sbatch scripts/01_kraken_frags.sbatch

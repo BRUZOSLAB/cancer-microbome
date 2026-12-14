@@ -4,7 +4,8 @@
 # Purpose: second check of contamination_categories.tsv and the final dilution
 #          axis. Standard library only. Flags and BLAST counts come from
 #          atlas/tables/atlas_genus.tsv (not the file the table was built
-#          from), human-strain tags from t4_verdicts.ts
+#          from), human-strain tags from t4_verdicts.tsv, decontam from
+#          decontam_all_genera.tsv, rho from raw counts.
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/H_talk" && python audit_figures/verify_categories.py

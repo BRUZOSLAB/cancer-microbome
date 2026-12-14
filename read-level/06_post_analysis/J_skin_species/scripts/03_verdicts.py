@@ -4,7 +4,11 @@
 # Purpose: Per-sample verdicts, thresholds fixed before the run (2026-11-05),
 #          the same as the 25-sample test: reads kept: MAPQ >= 10 (in the
 #          sbatch), aligned >= 80 bp, identity >= 90%. A sample is CONFIRMED
-#          for species X of a genus when all hold: (a) >= 10 reads of the g
+#          for species X of a genus when all hold: (a) >= 10 reads of the genus
+#          map; (b) X has the most reads of that genus among all 111 genomes;
+#          (c) median identity of X's reads >= 99%; (d) breadth ratio of X >=
+#          0.75 (bases covered / bases expected if X's reads were spread
+#          evenly, 1 - exp(-depth)).
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/J_skin_species" && python scripts/03_verdicts.py

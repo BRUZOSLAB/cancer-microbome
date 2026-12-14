@@ -4,7 +4,9 @@
 # Purpose: Download hash.k2d of the prebuilt GTDB r226 Kraken2 index (Langmead
 #          AWS collection, k2_gtdb_genome_reps_20250609) as 80 byte ranges.
 #          Each range goes to a part file, is size-checked, then written into
-#          hash.k2d at its offset; the part is deleted. The institute p
+#          hash.k2d at its offset; the part is deleted. The institute proxy
+#          limits each stream to ~2.1-2.5 MB/s, hence an array (%16).
+#          Whole-file md5 is checked afterwards (05_md5.sbatch).
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/E_gtdb" && sbatch scripts/04_dl_hash.sbatch

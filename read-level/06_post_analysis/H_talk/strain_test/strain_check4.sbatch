@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 # ------------------------------------------------------------------------------
 # strain_check4.sbatch
-# Purpose: see the description below
-# Inputs:  see the description below
-# Outputs: see the description below
+# Purpose: Slurm wrapper for strain_check4.py.
+# Inputs:  those of strain_check4.py
+# Outputs: those of strain_check4.py
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/H_talk" && sbatch strain_test/strain_check4.sbatch
 #          #SBATCH --chdir/--output below are the original locations;
 #          override them on the sbatch command line.

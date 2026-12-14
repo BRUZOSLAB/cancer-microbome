@@ -18,7 +18,7 @@ Three expectations of msa reads if the organism were R. salmoninarum (msa presen
             compared with the observed mates in the msa loci and in 2-kb flanks on each side
   E_prot    protein (tblastn): the rate of reads hitting the 7 housekeeping controls per aa
             x msa length (558 aa) x 2 copies; observed = reads hitting any msa/p57 record
-P(0) = exp(-E) (Poisson). the study plan's decisive threshold: E_plan >= 3 <=> assigned >= 5,568.
+P(0) = exp(-E) (Poisson). The study plan's decisive threshold: E_plan >= 3 <=> assigned >= 5,568.
 Output: tables/renibacterium_msa.tsv
 """
 import sys

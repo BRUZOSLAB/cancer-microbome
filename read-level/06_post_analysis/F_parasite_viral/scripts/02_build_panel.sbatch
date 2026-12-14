@@ -33,7 +33,7 @@ COCKLE_ROOT="$(_here "${COCKLE_ROOT:-/scratch/ahakimzadeh/Alicia_nature_data}")"
 export ROOT=${COCKLE_ROOT} F=${COCKLE_ROOT}/analysis_20261016/F_parasite_viral
 F=${COCKLE_ROOT}/analysis_20261016/F_parasite_viral
 ROOT=${COCKLE_ROOT}
-B=$HOME/miniforge3/envs/cancer/bin
+B=${CONDA_BASE:-$HOME/miniforge3}/envs/${CONDA_ENV:-cancer}/bin
 cd $F/refs
 $B/python -I $F/scripts/02_build_panel.py
 $B/seqkit stats -a panel.fa > panel.stats.tsv

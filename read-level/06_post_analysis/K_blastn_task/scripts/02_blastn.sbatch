@@ -4,7 +4,10 @@
 # Purpose: blastn -task blastn of one query chunk against nt; same db and
 #          settings as verification_v3/scripts/05_blast.sbatch except the task
 #          (megablast -> blastn, word size 28 -> 11). Runs on node-local
-#          scratch (staged copy). SET: folder with chunks.t
+#          scratch (staged copy). SET: folder with chunks.txt and chunks/
+#          (pilot or .). Output: $W/$SET/blastn_out/<chunk>.{tsv.gz,done,err}
+#          USE: sbatch -w slurm-104 --array=1-N%K --export=ALL,SET=pilot
+#          02_blastn.sbatch
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/K_blastn_task" && sbatch scripts/02_blastn.sbatch

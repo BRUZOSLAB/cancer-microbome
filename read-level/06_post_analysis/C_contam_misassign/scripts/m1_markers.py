@@ -4,7 +4,9 @@
 # Purpose: marker proteins and rRNA genes of one reference genome
 #          (refs/genomes/<ACC>/genome.fna + RefSeq GFF), for MAG quality checks
 #          by tblastn/blastn. Markers: ribosomal proteins (rpl*/rps*/rpm*) and
-#          rpoB rpoC gyrB recA dnaK infB, first C
+#          rpoB rpoC gyrB recA dnaK infB, first CDS per gene name (single-copy
+#          in bacteria). rRNA: one 16S and one 23S sequence. Writes
+#          OUTPREFIX.markers.faa and OUTPREFIX.rrna.fna. Standard library only.
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/C_contam_misassign" && python scripts/m1_markers.py

@@ -1,9 +1,12 @@
 #!/usr/bin/env bash
 # ------------------------------------------------------------------------------
 # strain_test.sbatch
-# Purpose: see the description below
-# Inputs:  see the description below
-# Outputs: see the description below
+# Purpose: Builds the reference set (two GTDB r226 genomes and the
+#          Renibacterium bin from C_contam_misassign), maps the refined reads
+#          of the samples in samples.tsv competitively to it (minimap2), and
+#          runs strain_compare.py.
+# Inputs:  those of strain_compare.py
+# Outputs: those of strain_compare.py
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/H_talk" && sbatch strain_test/strain_test.sbatch
 #          #SBATCH --chdir/--output below are the original locations;
 #          override them on the sbatch command line.

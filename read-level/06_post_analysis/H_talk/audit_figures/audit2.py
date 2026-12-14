@@ -4,7 +4,8 @@
 # Purpose: follow-ups from figure_audit.py: (a) why the mean abundance differs
 #          from the atlas, (b) is tumour haemolymph really lower in microbial
 #          DNA than matched host tissue, on clean measures, (c) skin genera per
-#          sequenced pair in the pairs, (d) dilution in
+#          sequenced pair in the pairs, (d) dilution in healthy foot alone
+#          against the low-count null, (e) paired results within Spain.
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/H_talk" && python audit_figures/audit2.py

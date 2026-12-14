@@ -4,7 +4,10 @@
 # Purpose: skani sketch of the GTDB r226 species representatives of the
 #          families/order that hold the target genera (Micrococcaceae,
 #          Enterobacteriaceae, Xanthomonadaceae, order Pseudomonadales incl.
-#          Moraxellaceae and Endozoicomonadaceae): 6,072 genomes
+#          Moraxellaceae and Endozoicomonadaceae): 6,072 genomes listed in
+#          mags/gtdb_subset_paths.txt (from bac120_taxonomy_r226_reps.tsv). No
+#          prebuilt sketch exists in
+#          /slurm-databases/GTDB_tk/r226/release226/skani (only genome FASTAs).
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/C_contam_misassign" && sbatch scripts/m0_sketch.sbatch

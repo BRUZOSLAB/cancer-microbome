@@ -34,7 +34,7 @@ COCKLE_ROOT="$(_here "${COCKLE_ROOT:-/scratch/ahakimzadeh/Alicia_nature_data}")"
 export ROOT=${COCKLE_ROOT} F=${COCKLE_ROOT}/analysis_20261016/F_parasite_viral
 F=${COCKLE_ROOT}/analysis_20261016/F_parasite_viral
 D=${COCKLE_ROOT}/results/04_dedup
-B=$HOME/miniforge3/envs/cancer/bin
+B=${CONDA_BASE:-$HOME/miniforge3}/envs/${CONDA_ENV:-cancer}/bin
 CHUNK=${CHUNK:-10}
 mkdir -p $F/maps
 start=$(( SLURM_ARRAY_TASK_ID * CHUNK + 1 ))

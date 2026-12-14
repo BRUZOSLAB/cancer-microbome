@@ -4,7 +4,10 @@
 # Purpose: one array task per row of work/tasks.tsv (set, taxid, sample). 1.
 #          clade_reads.py: read ids Kraken2 (std-16, conf 0.05) placed in the
 #          genus clade, from verification_v3/kaiju_draw/<S>.k2calls.tsv.gz;
-#          gate = report clade count. Cap 50,000 p
+#          gate = report clade count. Cap 50,000 pairs. 2. seqkit grep the
+#          pairs from results/04_refined (the reads Kraken2 classified;
+#          04_dedup is their parent, before the adapter/poly-G re-trim and
+#          second host screen).
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/C_contam_misassign" && sbatch scripts/04b_readlevel.sbatch

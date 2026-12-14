@@ -4,7 +4,8 @@
 # Purpose: second, independent check of the slide figures. Standard library
 #          only: no pandas, no numpy and no import from any earlier script.
 #          Sample metadata comes from results/09_tables/ sample_metadata.tsv,
-#          Kraken2 counts from the raw reports, healthy
+#          Kraken2 counts from the raw reports, healthy detections from
+#          atlas/tables/.
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/H_talk" && python audit_figures/verify_slides.py

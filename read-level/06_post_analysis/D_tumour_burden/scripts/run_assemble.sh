@@ -29,4 +29,4 @@ done
 COCKLE_ROOT="$(_here "${COCKLE_ROOT:-/scratch/ahakimzadeh/Alicia_nature_data}")"
 P=${COCKLE_ROOT}/analysis_20261016/D_tumour_burden
 sed "s#/mnt/slurm-406/#/scratch/#g" $P/scripts/04_assemble.py > $P/work/tmp_04_assemble.py
-~/miniforge3/envs/cancer/bin/python -I $P/work/tmp_04_assemble.py "$@"
+${CONDA_BASE:-$HOME/miniforge3}/envs/${CONDA_ENV:-cancer}/bin/python -I $P/work/tmp_04_assemble.py "$@"

@@ -5,7 +5,8 @@
 #          of the report (same rule and seeds as
 #          H_talk/make_fig_foot_status.py), written to
 #          table3_rho_precision.tsv. Also recomputes the six Table 10 Fisher
-#          tests with NumPy (two-sided, SciPy's defini
+#          tests with NumPy (two-sided, SciPy's definition) to show they match
+#          SciPy 1.10.1.
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/report_checks" && python table3_rho_precision.py

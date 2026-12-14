@@ -5,7 +5,8 @@
 #          150-bp fragments (step 50) and align them to the cockle host
 #          reference used for host removal (host_v2, 3 assemblies). Panel
 #          positions whose fragments align to host (>=90% identity over >=50%
-#          of
+#          of the fragment) are masked in 05_aggregate.py, together with
+#          positions hit by the 2,000,000 pure-cockle fragments.
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/F_parasite_viral" && sbatch scripts/11_hostmask.sbatch
@@ -38,7 +39,7 @@ for _v in COCKLE_ROOT WORK_ROOT READ_LEVEL_DIR RESULTS_DIR ATLAS_DIR ANALYSIS_DI
 done
 COCKLE_ROOT="$(_here "${COCKLE_ROOT:-/scratch/ahakimzadeh/Alicia_nature_data}")"
 export ROOT=${COCKLE_ROOT} F=${COCKLE_ROOT}/analysis_20261016/F_parasite_viral
-B=$HOME/miniforge3/envs/cancer/bin
+B=${CONDA_BASE:-$HOME/miniforge3}/envs/${CONDA_ENV:-cancer}/bin
 cd $F/refs
 $B/seqkit grep -r -v -p "^decoy_host__" panel.fa | $B/seqkit sliding -s 50 -W 150 > panel_tiles.fa
 $B/minimap2 -t ${SLURM_CPUS_PER_TASK} -x sr -a --sam-hit-only -N 5 $ROOT/reference/host_v2/host_v2.sr.mmi panel_tiles.fa \

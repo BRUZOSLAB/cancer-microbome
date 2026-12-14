@@ -4,7 +4,7 @@
 # Purpose: same contamination tests for the reagent-list genera with marine
 #          records. Native samples: rho at >= 5 reads against the low-count
 #          null (as make_fig_dilution_slide.py), share of detections on the top
-#          flowcell, and healthy-foot prevalenc
+#          flowcell, and healthy-foot prevalence by flowcell and by country.
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/H_talk" && python acinetobacter_check.py

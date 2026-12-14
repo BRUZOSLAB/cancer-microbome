@@ -33,7 +33,7 @@ done
 COCKLE_ROOT="$(_here "${COCKLE_ROOT:-/scratch/ahakimzadeh/Alicia_nature_data}")"
 DB_DIR="${DB_DIR:-/slurm-databases}"
 export ROOT=${COCKLE_ROOT} F=${COCKLE_ROOT}/analysis_20261016/F_parasite_viral
-B=$HOME/miniforge3/envs/cancer/bin
+B=${CONDA_BASE:-$HOME/miniforge3}/envs/${CONDA_ENV:-cancer}/bin
 mkdir -p $F/blast
 export BLASTDB=${DB_DIR}/Blast_nt
 $B/blastn -task megablast -db ${DB_DIR}/Blast_nt/nt -query $F/passing_mates.fa \

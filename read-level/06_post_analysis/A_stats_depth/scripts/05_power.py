@@ -50,7 +50,7 @@ def say(*a):
     out_lines.append(s)
 
 
-# ------------------------------------------------------------------ 1. the study plan's CLR SD
+# ------------------------------------------------------------------ 1. The study plan's CLR SD
 ra = pd.read_csv(ROOT / "atlas" / "tables" / "rel_abundance_genus_per_sample.tsv", sep="\t", index_col=0)
 smp = pd.read_csv(ROOT / "atlas" / "tables" / "samples.tsv", sep="\t").set_index("sample_code")
 foot = ra.loc[smp.index[smp.tissue == "foot"]]

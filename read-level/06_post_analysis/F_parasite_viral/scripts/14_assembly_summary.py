@@ -4,7 +4,8 @@
 # Purpose: Summarise MEGAHIT contigs vs the BiIV1 reference (PQ846775.1,
 #          179,695 bp). Writes biiv1_assembly_check.tsv. geNomad/CheckV were
 #          not available: completeness = reference breadth covered by contigs
-#          (union of aligned reference intervals), identity = length-weighte
+#          (union of aligned reference intervals), identity = length-weighted
+#          pident.
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/F_parasite_viral" && python scripts/14_assembly_summary.py

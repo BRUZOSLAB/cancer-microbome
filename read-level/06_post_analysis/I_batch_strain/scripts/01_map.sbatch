@@ -5,7 +5,9 @@
 #          batch-lane, 23 non-batch with the most Brevundimonas/Agrobacterium
 #          reads, 4 non-batch with none) to 614 GTDB R226 species
 #          representatives (Brevundimonas, Agrobacterium, Rhizobium, Brucella,
-#          Methylobact
+#          Methylobacterium). Keeps mapped primary reads only. Runs on
+#          slurm-104 (node used in the original run); inputs staged from the
+#          login node, md5-verified.
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/I_batch_strain" && sbatch scripts/01_map.sbatch
@@ -38,7 +40,7 @@ for _v in COCKLE_ROOT WORK_ROOT READ_LEVEL_DIR RESULTS_DIR ATLAS_DIR ANALYSIS_DI
   if [ -n "${!_v:-}" ]; then export "$_v=$(_here "${!_v}")"; fi
 done
 SCRATCH_DIR="${SCRATCH_DIR:-/scratch/ahakimzadeh}"
-export PATH=$HOME/miniforge3/envs/cancer/bin:$PATH
+export PATH=${CONDA_BASE:-$HOME/miniforge3}/envs/${CONDA_ENV:-cancer}/bin:$PATH
 W=${SCRATCH_DIR}/I_batch_strain
 T=$SLURM_CPUS_PER_TASK
 cd $W

@@ -5,6 +5,8 @@
 #          refs/references_request.tsv from the NCBI Datasets v2 API into
 #          refs/genomes/<accession>/. A "taxon:<id>" query is resolved to that
 #          species' RefSeq reference genome (reference_only=true). Writes
+#          refs/references.tsv (resolved accession per row). Downloads only; no
+#          installs.
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/C_contam_misassign" && bash scripts/02_fetch_refs.sh

@@ -32,4 +32,4 @@ done
 COCKLE_ROOT="$(_here "${COCKLE_ROOT:-/scratch/ahakimzadeh/Alicia_nature_data}")"
 # slurm-406 sees the project as /scratch/... (the login node sees it as /mnt/slurm-406/...)
 D=${COCKLE_ROOT}/analysis_20261016/G_headline_figures
-~/miniforge3/envs/cancer/bin/python "$D/make_headline_figures.py"
+${CONDA_BASE:-$HOME/miniforge3}/envs/${CONDA_ENV:-cancer}/bin/python "$D/make_headline_figures.py"

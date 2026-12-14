@@ -23,7 +23,7 @@
 #   1. fastp with the TruSeq adapters given explicitly, poly-G trimming, a 50 bp
 #      length floor and the low-complexity filter. Run 1 gave fastp no adapter,
 #      so 10-30 bp inserts kept their adapter read-through and became the
-#      "Xanthomonas euvesicatoria" / "Mycobacterium canetti" signal (trap 38).
+#      "Xanthomonas euvesicatoria" / "Mycobacterium canetti" signal.
 #   2. Host screen again, against V1.2 + xbCerEdul1.1 primary + alternate
 #      haplotype (reference/host_v2, microbial windows masked), with the same
 #      rule as the pipeline (bin/keep_nonhost.sh: cov >= 0.50, div <= 0.10).

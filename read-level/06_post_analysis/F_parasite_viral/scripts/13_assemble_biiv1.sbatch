@@ -5,7 +5,10 @@
 #          are checked by BLAST against the BiIV1 reference and against nt
 #          instead). Task 0 : unbiased full MEGAHIT assembly of
 #          EUCE18_1027H-wga (all non-host reads). Task 1..N : recruited
-#          assembly
+#          assembly: read pairs with any loose (>=90% id, >=50% cover) BiIV1
+#          hit, pulled from the non-host reads and assembled with MEGAHIT
+#          (reference-recruited, so biased towards BiIV1-like sequence; used
+#          for identity/breadth only).
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/F_parasite_viral" && sbatch scripts/13_assemble_biiv1.sbatch
@@ -40,7 +43,7 @@ for _v in COCKLE_ROOT WORK_ROOT READ_LEVEL_DIR RESULTS_DIR ATLAS_DIR ANALYSIS_DI
 done
 COCKLE_ROOT="$(_here "${COCKLE_ROOT:-/scratch/ahakimzadeh/Alicia_nature_data}")"
 export ROOT=${COCKLE_ROOT} F=${COCKLE_ROOT}/analysis_20261016/F_parasite_viral
-B=$HOME/miniforge3/envs/cancer/bin
+B=${CONDA_BASE:-$HOME/miniforge3}/envs/${CONDA_ENV:-cancer}/bin
 D=$ROOT/results/04_dedup
 s=$(sed -n "$((SLURM_ARRAY_TASK_ID+1))p" $F/assembly/samples_biiv1.txt)
 O=$F/assembly/$s

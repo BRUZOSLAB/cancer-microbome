@@ -5,6 +5,7 @@
 #          Countries from results/09_tables/sample_metadata.tsv, flowcells from
 #          samples_all.tsv, detection and shares from
 #          C_contam_misassign/tables/genus_counts_long.tsv (not the atlas table
+#          the maps were built from).
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/H_talk" && python audit_figures/verify_bubbles.py

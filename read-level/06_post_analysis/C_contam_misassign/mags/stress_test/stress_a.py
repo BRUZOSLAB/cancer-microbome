@@ -4,7 +4,8 @@
 # Purpose: independent purity checks of one read-label bin. Per contig:
 #          alignment to the reference (PAF), GC, canonical 4-mer composition
 #          (robust distance in PCA space), sample-of-origin profile of the
-#          mapped mates (robust Aitchison distanc
+#          mapped mates (robust Aitchison distance). None of the composition or
+#          profile tests uses Kraken labels or the reference.
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/C_contam_misassign" && python mags/stress_test/stress_a.py

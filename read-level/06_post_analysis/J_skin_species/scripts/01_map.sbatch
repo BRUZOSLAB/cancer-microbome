@@ -4,7 +4,9 @@
 # Purpose: J_skin_species: which Cutibacterium / Staphylococcus species are in
 #          healthy foot? 25 healthy native foot libraries (most Cutibacterium
 #          or Staphylococcus reads, batch flowcells excluded) mapped to 111
-#          GTDB R226 species representatives (all Cutibacterium, Staphy
+#          GTDB R226 species representatives (all Cutibacterium,
+#          Staphylococcus, Mammaliicoccus, Propionibacterium,
+#          Acidipropionibacterium).
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/J_skin_species" && sbatch scripts/01_map.sbatch
@@ -36,7 +38,7 @@ for _v in COCKLE_ROOT WORK_ROOT READ_LEVEL_DIR RESULTS_DIR ATLAS_DIR ANALYSIS_DI
   if [ -n "${!_v:-}" ]; then export "$_v=$(_here "${!_v}")"; fi
 done
 SCRATCH_DIR="${SCRATCH_DIR:-/scratch/ahakimzadeh}"
-export PATH=$HOME/miniforge3/envs/cancer/bin:$PATH
+export PATH=${CONDA_BASE:-$HOME/miniforge3}/envs/${CONDA_ENV:-cancer}/bin:$PATH
 W=${SCRATCH_DIR}/J_skin_species; T=$SLURM_CPUS_PER_TASK; cd $W
 mkdir -p ref/g
 tail -n +2 ref/genomes.tsv | cut -f1,4 | xargs -P 64 -L 1 sh -c \

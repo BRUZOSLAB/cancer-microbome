@@ -1,9 +1,10 @@
 #!/usr/bin/env bash
 # ------------------------------------------------------------------------------
 # regen_slides2.sbatch
-# Purpose: see the description below
-# Inputs:  see the description below
-# Outputs: see the description below
+# Purpose: Redraws the bubble, foot-claims and batch-signal figures, then
+#          reruns verify_origin.py and verify_bubbles.py in audit_figures/.
+# Inputs:  those of the scripts it runs
+# Outputs: those of the scripts it runs
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/H_talk" && sbatch regen_slides2.sbatch
 #          #SBATCH --chdir/--output below are the original locations;
 #          override them on the sbatch command line.

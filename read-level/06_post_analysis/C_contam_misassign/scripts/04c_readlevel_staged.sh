@@ -4,7 +4,11 @@
 # Purpose: run 04b_readlevel.sbatch for every task on another slurm node while
 #          slurm-406 is fully allocated. The inputs (Kraken2 reports, per-read
 #          calls, refined FASTQ of the 48 task samples, references, scripts,
-#          tasks.tsv) are streamed fro
+#          tasks.tsv) are streamed from the login node's /mnt/slurm-406 view
+#          into node-local /scratch through srun's stdin, in the same relative
+#          layout; 04b runs per task with A_ROOT pointing at the mirror;
+#          readlevel/ (alignment tables, ids, mate FASTA) is streamed back. The
+#          mirror is deleted afterwards. Partition: slurm only.
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/C_contam_misassign" && bash scripts/04c_readlevel_staged.sh

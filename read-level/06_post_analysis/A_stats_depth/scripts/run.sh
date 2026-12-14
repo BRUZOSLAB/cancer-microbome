@@ -29,4 +29,4 @@ done
 COCKLE_ROOT="$(_here "${COCKLE_ROOT:-/scratch/ahakimzadeh/Alicia_nature_data}")"
 export OMP_NUM_THREADS=${SLURM_CPUS_PER_TASK:-2} OPENBLAS_NUM_THREADS=${SLURM_CPUS_PER_TASK:-2}
 cd ${COCKLE_ROOT}/analysis_20261016/A_stats_depth
-exec ~/miniforge3/envs/cancer/bin/python -u "$@"
+exec ${CONDA_BASE:-$HOME/miniforge3}/envs/${CONDA_ENV:-cancer}/bin/python -u "$@"

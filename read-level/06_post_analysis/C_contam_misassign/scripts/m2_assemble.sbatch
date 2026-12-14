@@ -4,7 +4,10 @@
 # Purpose: one array task per row of mags/groups.tsv. 1. reads: per sample, all
 #          pairs Kraken2 placed in the target genus clade (clade_reads.py, no
 #          cap) + a seeded random margin of unclassified pairs (not in k2calls;
-#          cap per sample), from results/04_r
+#          cap per sample), from results/04_refined. T.ids / U.ids keep the
+#          labels. 2. MEGAHIT 1.2.9 (co-assembly over the group's samples),
+#          contigs >= 1,000 bp. 3. map the input reads back (minimap2 -x sr,
+#          primary) -> m3_bin.py (read-label bin + coverage).
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/C_contam_misassign" && sbatch scripts/m2_assemble.sbatch

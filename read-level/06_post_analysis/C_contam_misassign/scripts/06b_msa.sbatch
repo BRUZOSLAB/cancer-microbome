@@ -4,7 +4,9 @@
 # Purpose: protein-level msa/p57 search in the Renibacterium-assigned reads.
 #          tblastn of refs/msa_test/queries.faa (4 msa/p57 records + 7
 #          housekeeping controls of R. salmoninarum) against both mates of
-#          every Renibacterium read set in readlevel/ (and one L
+#          every Renibacterium read set in readlevel/ (and one Leclercia set as
+#          a negative control). tblastn finds divergent homologues (~40% aa
+#          identity) that read mapping would miss.
 # Inputs:  see the description below
 # Outputs: see the description below
 # Run:     source read-level/config/paths.env && cd "$COCKLE_ROOT/analysis_20261016/C_contam_misassign" && sbatch scripts/06b_msa.sbatch
