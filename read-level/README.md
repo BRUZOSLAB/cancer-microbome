@@ -21,7 +21,8 @@ ENA PRJEB58149 (FASTQ + BAM)
 04_atlas                healthy-cockle atlas by tissue, genus and species tables, figures
 05_early_qc_and_reports batch-confounding QC and early report figures
 06_post_analysis        statistics and depth, negative controls, contamination and misassignment,
-                        tumor burden, GTDB, batch strains, skin species, final figures
+                        tumor burden, GTDB, parasites and viruses, batch strains, skin species,
+                        BLAST re-check, presentation figures
 ```
 
 ## Running the scripts
@@ -77,9 +78,9 @@ after the phase-1 runs.
 | Kaiju | 1.10.2 |
 | BLAST+ | 2.17.0 |
 | SeqKit | 2.13.0 |
-| MEGAHIT | 1.2.9 (assembly pilot only) |
+| MEGAHIT | 1.2.9 (MAG and virus checks in `06_post_analysis/C_contam_misassign`, `F_parasite_viral`) |
 | skani | 0.4.0 |
-| Python | 3.12 (pandas, NumPy, SciPy, statsmodels, matplotlib) |
+| Python | 3.12.13 (pandas, NumPy, SciPy, statsmodels, matplotlib) |
 
 | database | version |
 |---|---|
@@ -92,4 +93,5 @@ after the phase-1 runs.
 ## What is not included
 
 Reads, alignments, Kraken and Kaiju per-read outputs, logs and work folders. These are large and can be
-rebuilt from ENA with CaMi and the scripts here.
+rebuilt from ENA with CaMi and the scripts here. Tables over 5 MB are left out and named in the README of
+their folder. The assembly pilot that selected the phase-2 samples belongs to phase 2.
