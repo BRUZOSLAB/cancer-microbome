@@ -1,0 +1,3 @@
+train_half	n_noise_genera	test_BA_calls	test_credible_calls	heldout_credible_floor	heldout_BA_floor
+0	275	57505	18	1.6363636363636363e-05	0.05227727272727273
+1	266	57647	33	3e-05	0.05240636363636364

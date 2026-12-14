@@ -13,6 +13,9 @@ whole-genome amplified, WGA), country, disease status and pair tier are columns,
 | [`B_negative_controls/`](B_negative_controls/) | false detections from pure cockle DNA under the atlas rule; Kaiju's floor |
 | [`C_contam_misassign/`](C_contam_misassign/) | contamination checks for human-associated genera; misassignment of *Leclercia* and *Renibacterium*; MAGs |
 | [`D_tumour_burden/`](D_tumour_burden/) | cancer-cell fraction of every tumor and host-tissue sample |
+| [`E_gtdb/`](E_gtdb/) | microbial reads Kraken 2 standard-16 misses, rescued with GTDB r226; GTDB names of the atlas genera |
+| [`F_parasite_viral/`](F_parasite_viral/) | read-level screen for bivalve parasites and viruses; viral fraction |
+| [`G_headline_figures/`](G_headline_figures/) | atlas genus figures with the contamination-flagged genera removed (sensitivity) |
 
 Folder names keep the original spelling (`D_tumour_burden`) because the scripts refer to them. Task labels
 in script names and comments (T1–T12) number the questions of the analysis plan.

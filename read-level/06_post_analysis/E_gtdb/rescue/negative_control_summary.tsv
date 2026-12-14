@@ -1,0 +1,3 @@
+set	input	gtdb_classified	gtdb_genus_resolved	classified_pct	genus_pct	top_genera
+frags	2000000	43419	5650	2.17095	0.2825	Tranquillimonas:1497; gtdb:UBA1563:293; Leptospira:198; Clostridium:189; Flavobacterium:84; Streptomyces:63; gtdb:DAOTTW01:59; Paenibacillus:56; gtdb:UBA3941:52; Bacteroides:46
+escaped	2200000	42926	6396	1.9511818181818181	0.2907272727272727	Candidatus Thiodiazotropha:1568; gtdb:WGA-3G:762; Polynucleobacter:566; Maridesulfovibrio:317; Leptospira:191; Tranquillimonas:179; Clostridium:114; gtdb:UBA1563:104; Flavobacterium:100; Kitasatospora:89

@@ -1,0 +1,245 @@
+species	total_pairs	n_samples	n_samples_wga	pairs_in_wga_samples	wga_share_of_pairs	max_sample
+Gemykrogvirus sewopo1	7634285	14	10	7631076	0.9995796593918095	IWCE19_223H-wga
+Marine gokushovirus	143110	41	38	136526	0.9539934316260219	PACE17_670M-wga
+Genomoviridae sp.	53794	10	7	53780	0.9997397479272782	IWCE19_223H-wga
+Avon-Heathcote Estuary associated circular virus 28	14808	13	12	9356	0.6318206374932469	ICCE19_388F
+Avon-Heathcote Estuary associated circular virus 14	11886	8	7	11792	0.9920915362611475	PVCE17_1402M-wga
+Avon-Heathcote Estuary associated circular virus 9	6105	3	2	6104	0.9998361998361999	IWCE19_223H-wga
+Sicyonia brevirostris associated circular virus	4662	10	7	1559	0.3344058344058344	ICCE19_388F
+Circoviridae 10 LDMD-2013	1082	1	0	0	0.0	ICCE19_388F
+Sewage-associated gemycircularvirus 1	998	2	2	998	1.0	IDCE19_636F-wga
+Lake Sarah-associated circular virus-46	996	2	2	996	1.0	PVCE17_1402M-wga
+Gemyvongvirus humas1	697	1	0	0	0.0	ICCE19_388H
+Vibrio phage martha 12B12	586	20	6	552	0.9419795221843004	PACE17_668H-wga
+Gemykibivirus monas1	321	1	1	321	1.0	ICCE19_431H-wga
+Dragonfly larvae associated circular virus-10	251	4	3	232	0.9243027888446215	ICCE19_431H-wga
+Mytilus sp. clam associated circular virus	217	2	2	217	1.0	ICCE19_431H-wga
+Enterovirus B	161	18	0	0	0.0	PVCE17_1280F
+Gemykibivirus cybusi1	151	1	1	151	1.0	IDCE19_636F-wga
+Vibrio phage pYD38-B	127	9	5	117	0.9212598425196851	EECE18_949H-wga
+Bathycoccus sp. RCC1105 virus BpV	99	23	5	76	0.7676767676767676	EUCE18_994H-wga
+Gemykrogvirus galga2	79	1	1	79	1.0	ICCE19_431H-wga
+Vibrio phage CHOED	69	16	8	61	0.8840579710144928	UGCE17_2106H-wga
+Betanudivirus hezeae	62	24	3	18	0.2903225806451613	PACE17_433M-wga
+Acinetobacter virus 133	60	3	2	59	0.9833333333333333	PACE17_670H-wga
+Avon-Heathcote Estuary associated circular virus 6	58	2	2	58	1.0	IDCE19_636H-wga
+Llyrvirus SSKS1	55	25	5	6	0.10909090909090909	DNCE19_2039F
+Sewage-associated circular DNA molecule-1	52	1	1	52	1.0	ICCE19_431H-wga
+Citrus endogenous pararetrovirus	47	1	1	47	1.0	PVCE17_1351H-wga
+Giant house spider associated circular virus 3	47	1	1	47	1.0	ICCE19_431H-wga
+Gemykibivirus humas1	46	1	1	46	1.0	ICCE19_431H-wga
+Jiangsuvirus pspyzu05	42	4	0	0	0.0	ICCE19_431F
+Pandoravirus macleodensis	39	7	1	1	0.02564102564102564	HSCE17_3146
+Avon-Heathcote Estuary associated circular virus 11	38	1	1	38	1.0	ICCE19_431H-wga
+Avon-Heathcote Estuary associated circular virus 13	36	1	1	36	1.0	ICCE19_431H-wga
+Gokushovirinae GNX3R	36	1	1	36	1.0	ICCE19_431H-wga
+Pelagibacter phage HTVC010P	36	16	8	28	0.7777777777777778	PVCE17_1402M-wga
+Bocovirus X14	32	14	5	9	0.28125	EMCE18_260F
+Gemycircularvirus sewopo2	29	1	1	29	1.0	IDCE19_636F-wga
+Herugrimvirus gladden	28	1	1	28	1.0	EICE18_910H-wga
+Mardivirus meleagridalpha1	27	16	0	0	0.0	EPCE18_820F
+Human immunodeficiency virus 1	26	2	0	0	0.0	UGCE17_2333H
+Gemykrogvirus bovas1	24	1	1	24	1.0	ICCE19_431H-wga
+Human fecal virus Jorvi2	24	1	1	24	1.0	IDCE19_636F-wga
+Gemykrogvirus carib1	22	1	1	22	1.0	ICCE19_431H-wga
+Roseovarius Plymouth podovirus 1	20	15	3	7	0.35	UGCE17_2106F-wga
+Gemycircularvirus geras2	20	1	1	20	1.0	FRCE17_840F-wga
+Gemycircularvirus austro2	20	2	2	20	1.0	ICCE19_431H-wga
+Cucumber mosaic virus	19	7	0	0	0.0	ECCE18_75M
+Weissella phage phiYS61	19	4	0	0	0.0	EBCE17_4577F
+Salmonella phage STP03	18	4	0	0	0.0	EOCE18_469H
+Pseudoalteromonas phage HS6	18	4	2	15	0.8333333333333334	FRCE17_840F-wga
+Elephant endotheliotropic herpesvirus 3	18	11	1	1	0.05555555555555555	PVCE17_1297F
+Gemygorvirus cania1	15	1	1	15	1.0	ICCE19_431H-wga
+Lausannevirus	15	11	0	0	0.0	NHCE17_1803F
+Llama faeces associated circular DNA virus-1	13	1	1	13	1.0	ICCE19_431H-wga
+Veravirus septentrionalis	13	7	1	4	0.3076923076923077	ECCE18_99H-wga
+Lily symptomless virus	12	5	0	0	0.0	EBCE17_4577F
+Gundelvirus Gundel	11	3	0	0	0.0	ITCE19_485F
+Cytomegalovirus humanbeta5	11	2	0	0	0.0	PACE17_433H
+Mimivirus bradfordmassiliense	10	1	1	10	1.0	ENCE17_4511M-wga
+Ephemerovirus obodhiang	10	1	0	0	0.0	NHCE19_3003F
+Brome mosaic virus	9	6	0	0	0.0	DVCE19_2009F
+Halocynthia phage JM-2012	9	2	0	0	0.0	NHCE17_1822M
+Puniceispirillum phage HMO-2011	9	7	1	2	0.2222222222222222	DNCE19_2040F
+Prasinovirus micromonas	9	6	3	6	0.6666666666666666	IWCE19_223H-wga
+Vibrio phage PVA1	9	9	0	0	0.0	ASCE17_1985
+Pseudoalteromonas phage Maelstrom	8	2	1	2	0.25	IDCE19_607F
+Micromonas pusilla virus 12T	8	7	4	5	0.625	EMCE18_276H-wga
+Pseudoalteromonas phage vB_PspS-H40/1	8	3	2	7	0.875	PACE17_433M-wga
+Gemycircularvirus mosqi1	8	1	1	8	1.0	ICCE19_431H-wga
+Alphanudivirus tertidromelanogasteris	8	3	0	0	0.0	MOCE18_1066F
+Carjivirus communis	8	5	2	5	0.625	PVCE17_1351H-wga
+Macaca mulatta papillomavirus 6	7	7	0	0	0.0	ASCE17_1913F
+Euphorbia caput-medusae latent virus	7	1	1	7	1.0	EPCE18_840H-wga
+Junduvirus copri	6	6	0	0	0.0	ASCE17_1910F
+Alphabaculovirus travishnous	6	4	0	0	0.0	IDCE19_605F
+Nampongvirus ST79	6	1	0	0	0.0	ENCE17_321H-gp
+Siovirus germanense	6	2	0	0	0.0	IDCE19_607F
+Ovine mastadenovirus A	6	6	1	1	0.16666666666666666	EECE18_949H-wga
+Leefvirus Leef	6	2	2	6	1.0	ENCE17_4511M-wga
+Skunkpox virus	6	4	0	0	0.0	DNCE19_2039F
+Siovirus americense	5	2	2	5	1.0	ECCE18_99H-wga
+Rhinolophus simulator polyomavirus 1	5	4	0	0	0.0	EYCE18_16F
+Salacisavirus pssm2	5	2	1	4	0.8	PACE17_433M-wga
+Giant panda associated gemycircularvirus	5	2	2	5	1.0	UGCE17_2401M-wga
+Carjivirus hominis	5	5	3	3	0.6	ELCE18_242H-wga
+Chrysochromulina ericina virus	5	3	1	1	0.2	USCE20_6068F
+Avian endogenous retrovirus EAV-HP	5	2	0	0	0.0	EICE18_887A
+Fipvunavirus Fpv4	4	3	0	0	0.0	FRCE17_722F
+Bellamyvirus bellamy	4	4	1	1	0.25	DNCE17_3650F
+Mus musculus mobilized endogenous polytropic provirus	4	4	1	1	0.25	EPCE18_853H-wga
+Varunavirus BUCT194	4	3	0	0	0.0	PACE17_426F
+Sugarlandvirus IME260	4	1	0	0	0.0	ELCE18_215M
+Foussvirus S46C10	3	3	1	1	0.3333333333333333	ASCE17_1984
+Gemycircularvirus HV-GcV1	3	1	1	3	1.0	ICCE19_431H-wga
+Emiliania huxleyi virus 86	3	2	0	0	0.0	RDCE17_CB22F
+Alphabaculovirus aucalifornicae	3	1	0	0	0.0	PVCE17_1247H
+Andurilvirus finwe	3	1	0	0	0.0	ICCE19_388F
+Catalunyavirus C5a	3	3	0	0	0.0	NHCE17_1823M
+Bovine mastadenovirus B	3	1	0	0	0.0	USCE20_6068F
+Pelagivirus HTVC019P	3	3	1	1	0.3333333333333333	DNCE17_3652F
+Streptococcus phage PH10	3	1	1	3	1.0	PACE17_670M-wga
+Pimoid spider associated circular virus 2	3	1	1	3	1.0	ICCE19_431H-wga
+Qingdaovirus J21	3	3	0	0	0.0	NHCE17_1806F
+Pseudoalteromonas phage H103	3	1	1	3	1.0	PACE17_433M-wga
+Theiavirus salishense	3	2	0	0	0.0	PACE17_433H
+Eponavirus epona	3	2	1	2	0.6666666666666666	PVCE17_1351H-wga
+Gammapapillomavirus 11	3	1	1	3	1.0	PACE17_970H-wga
+Ectocarpus siliculosus virus 1	3	3	0	0	0.0	EECE18_925F
+Batravirus ranidallo1	3	1	0	0	0.0	EPCE18_832F
+Brigitvirus brigit	3	2	0	0	0.0	EYCE18_20F
+Gequatrovirus G4	2	1	1	2	1.0	ICCE19_431H-wga
+Gokushovirinae Bog1183_53	2	1	1	2	1.0	UGCE17_2401M-wga
+Endlipuvirus intestinihominis	2	2	0	0	0.0	EOCE18_471A
+Eowynvirus eowyn	2	2	1	1	0.5	PACE17_433M-wga
+Gemycircularvirus ixode1	2	1	1	2	1.0	ICCE19_431H-wga
+Fussvirus S30C28	2	2	1	1	0.5	ASCE17_1940F
+Sepunavirus SEP1	2	2	0	0	0.0	EICE18_889F
+Simplexvirus humanalpha1	2	1	0	0	0.0	EMCE18_276F
+Sabourvirus sv4HA13	2	1	0	0	0.0	UGCE17_2333H
+Psychrobacter phage pOW20-A	2	2	1	1	0.5	EPCE18_831F
+Mythimna separata entomopoxvirus	2	2	0	0	0.0	EGCE18_973F
+Kylevirus kyle	2	1	0	0	0.0	EMCE18_260F
+Paramecium bursaria Chlorella virus A1	2	2	0	0	0.0	HSCE17_3094F
+Pahexavirus PHL152M00	2	2	1	1	0.5	PACE17_425F
+Biavirus raunefjordenense	2	2	0	0	0.0	EYCE18_14F
+Ahtivirus sagseatwo	2	2	0	0	0.0	DNCE19_2039F
+Aurodevirus hiberniae	2	2	0	0	0.0	EYCE18_16F
+Avon-Heathcote Estuary associated circular virus 15	2	1	1	2	1.0	IDCE19_636F-wga
+Ayaqvirus S45C18	2	2	1	1	0.5	ECCE18_99H-wga
+Gammanudivirus cracrangonis	2	1	0	0	0.0	DVCE19_2004F
+Burzaovirus faecalis	2	1	0	0	0.0	EYCE18_21F
+Circovirus zebrafinch	2	1	1	2	1.0	FRCE17_701M-wga
+Hop latent virus	2	2	0	0	0.0	HSCE17_3098F
+Potamoivirus tusconj	2	2	0	0	0.0	DVCE19_2002F
+Pahexavirus P100A	2	2	0	0	0.0	EUCE18_1032H
+Nodensvirus spm2	2	1	0	0	0.0	IWCE19_245F
+Pandoravirus quercus	2	2	1	1	0.5	IWCE19_234H-wga
+Pelagibacter phage HTVC008M	2	2	0	0	0.0	EACE20_259H
+Kroosvirus jksyngboy	2	1	0	0	0.0	ENCE17_308F
+Incheonvirus P12002S	2	2	1	1	0.5	DNCE19_2039F
+Nilusvirus ssm2	2	2	0	0	0.0	DNCE19_2037F
+Kajamvirus SRIP1	2	2	0	0	0.0	DNCE19_2037F
+Gequatrovirus ID52	1	1	1	1	1.0	ICCE19_431H-wga
+Gequatrovirus talmos	1	1	1	1	1.0	ICCE19_431H-wga
+Gemycircularvirus sheas1	1	1	1	1	1.0	ICCE19_431H-wga
+Gammapapillomavirus 16	1	1	0	0	0.0	UDCE17_1100F
+Diorhovirus copri	1	1	0	0	0.0	ASCE17_1942F
+Clostridium phage phi8074-B1	1	1	0	0	0.0	EMCE18_259F
+Arsenicumvirus M163	1	1	0	0	0.0	FRCE17_719F
+Apis mellifera filamentous virus	1	1	0	0	0.0	EPCE18_848H
+Aurodevirus intestinalis	1	1	1	1	1.0	PVCE17_1351H-wga
+Amalgavirus lycopersici	1	1	0	0	0.0	HSCE17_3095F
+Alphanudivirus dromelanogasteris	1	1	0	0	0.0	NHCE17_1823M
+African swine fever virus	1	1	0	0	0.0	EPCE18_848H
+Alphapolyomavirus quintihominis	1	1	0	0	0.0	NHCE19_3014F
+Akihdevirus balticus	1	1	1	1	1.0	FRCE17_701M-wga
+Fadolivirus algeromassiliense	1	1	0	0	0.0	ENCE17_302F
+Felixounavirus RPN213	1	1	0	0	0.0	UDCE17_1059F
+Epseptimavirus RN29	1	1	0	0	0.0	PACE17_668F
+Franklinbayvirus fv9A	1	1	0	0	0.0	EPCE18_848H
+Fromanvirus trixie	1	1	0	0	0.0	MOCE18_1061F
+Freyavirus danklef	1	1	1	1	1.0	PACE17_433M-wga
+Galenevirus mbcm1	1	1	1	1	1.0	ELCE18_242H-wga
+Galateavirus PVA5	1	1	0	0	0.0	MOCE18_1281
+Cymopoleiavirus swam2	1	1	0	0	0.0	FRCE17_722F
+Enfavirus NF	1	1	0	0	0.0	EBCE17_4574F
+Cowpox virus	1	1	0	0	0.0	EUCE18_989F
+Dabirmavirus hominis	1	1	0	0	0.0	UDCE17_1089F
+Diplodia scrobiculata RNA virus 1	1	1	0	0	0.0	UGCE17_2333F
+Alphapapillomavirus 7	1	1	1	1	1.0	EPCE18_853H-wga
+Bacelvirus phi46tres	1	1	1	1	1.0	ECCE18_96H-wga
+Baltimorevirus DFL12	1	1	0	0	0.0	MOCE18_1282
+Blohavirus faecalis	1	1	0	0	0.0	DNCE17_3637F
+Blackberry virus A	1	1	0	0	0.0	PACE17_493F
+Bacilladnaviridae sp.	1	1	0	0	0.0	RDCE17_CB27F
+Brizovirus rhodeisland01	1	1	0	0	0.0	NHCE19_3014F
+Canhaevirus hiberniae	1	1	0	0	0.0	IXCE19_586F
+Caulobacter phage Cr30	1	1	0	0	0.0	FRCE17_726F
+Choristoneura rosaceana entomopoxvirus	1	1	0	0	0.0	FACE17_1578
+Circoviridae 16 LDMD-2013	1	1	1	1	1.0	ECCE18_99H-wga
+Hubei picorna-like virus 21	1	1	0	0	0.0	MOCE18_1062F
+Helsingorvirus Cba121	1	1	1	1	1.0	ICCE19_431H-wga
+Pahexavirus PHL117M01	1	1	0	0	0.0	EOCE18_469H
+Pandoravirus neocaledonia	1	1	0	0	0.0	UGCE17_2142F
+Pahexavirus PHL301M00	1	1	0	0	0.0	EICE18_889F
+Pahexavirus SKKY	1	1	0	0	0.0	UDCE17_1100F
+Palaemonvirus pssm7	1	1	1	1	1.0	PACE17_433M-wga
+Pahexavirus PHL141N00	1	1	0	0	0.0	EICE18_889F
+Pahexavirus PHL092M00	1	1	0	0	0.0	DVCE19_2011F
+Narcissus mosaic virus	1	1	0	0	0.0	PVCE17_1270F
+Namakavirus smbcm6	1	1	1	1	1.0	ELCE18_238H-wga
+Obolenskvirus AbP2	1	1	0	0	0.0	UGCE17_2333H
+Ostreococcus lucimarinus virus 1	1	1	0	0	0.0	DNCE19_2032F
+Orpheovirus IHUMI-LCC2	1	1	1	1	1.0	EECE18_949H-wga
+Ostreococcus lucimarinus virus 2	1	1	0	0	0.0	DNCE19_2040F
+Pandoravirus dulcis	1	1	1	1	1.0	IWCE19_234H-wga
+Nesidiocoris tenuis virus	1	1	0	0	0.0	UGCE17_2401H
+Kratosvirus quantuckense	1	1	0	0	0.0	DNCE19_2031F
+Kuravirus paul	1	1	1	1	1.0	PACE17_668H-wga
+Kingevirus communis	1	1	1	1	1.0	PVCE17_1351H-wga
+Kalppathivirus P26059B	1	1	0	0	0.0	IXCE19_575F
+Inhavirus P12024S	1	1	0	0	0.0	MOCE18_1061F
+Junduvirus communis	1	1	0	0	0.0	PACE17_686F
+Kahucivirus intestinalis	1	1	0	0	0.0	NHCE19_3014F
+Ishigurovirus osborne	1	1	0	0	0.0	MOCE18_1066F
+Melvirus helgolandense	1	1	0	0	0.0	NHCE17_1801F
+Kanaloavirus scam9	1	1	0	0	0.0	DNCE19_2031F
+Lastavirus sopranogao	1	1	0	0	0.0	EICE18_877M
+Lastavirus lasta	1	1	0	0	0.0	PVCE17_1265M
+Micromonas sp. RCC1109 virus MpV1	1	1	0	0	0.0	EBCE17_4574F
+Metrivirus ME3	1	1	0	0	0.0	NHCE17_1823M
+Pahexavirus PHL067M01	1	1	1	1	1.0	EYCE18_17H-wga
+Peternellavirus peternella	1	1	1	1	1.0	PVCE17_1402M-wga
+Sepunavirus IPLAC1C	1	1	0	0	0.0	EICE18_889F
+Salisaeta icosahedral phage 1	1	1	1	1	1.0	IWCE19_301H-wga
+Saccharomyces cerevisiae virus LBCLa	1	1	0	0	0.0	NHCE17_1766F
+Pseudomonas phage phiAH14a	1	1	0	0	0.0	UGCE17_2135F
+Psychrobacter phage Psymv2	1	1	0	0	0.0	EUCE18_990F
+Raccoonpox virus	1	1	0	0	0.0	MOCE18_1282
+Roseolovirus humanbeta6a	1	1	0	0	0.0	USCE20_6068F
+Pradovirus XAJ24	1	1	0	0	0.0	PACE17_486M
+Potyvirus ranunculitenuis	1	1	0	0	0.0	ULCE20_6004F
+Potyvirus lilimaculae	1	1	0	0	0.0	EBCE17_4577F
+Porcine type-C oncovirus	1	1	0	0	0.0	EYCE18_21F
+Phaeocystis globosa virus	1	1	0	0	0.0	DVCE19_2011F
+Propionibacterium phage PA1-14	1	1	0	0	0.0	FRCE17_840H
+Pseudoalteromonas phage H105/1	1	1	1	1	1.0	EPCE18_849H-wga
+Pseudoalteromonas phage HS5	1	1	0	0	0.0	EPCE18_848H
+Poindextervirus rogue	1	1	0	0	0.0	IDCE19_620F
+Sanyabayvirus DS1410Ws06	1	1	0	0	0.0	MOCE18_1070F
+Taranisvirus taranis	1	1	0	0	0.0	DNCE17_3620F
+Tangaroavirus NATL2A133	1	1	0	0	0.0	EICE18_910A
+Sextaecvirus SEP9	1	1	0	0	0.0	ELCE18_214M
+Simian mastadenovirus C	1	1	0	0	0.0	EYCE18_14F
+Sparkyvirus sparky	1	1	0	0	0.0	EPCE18_848H
+Stopavirus HTVC011P	1	1	0	0	0.0	DNCE19_2034F
+Tsarbombavirus tsarbomba	1	1	0	0	0.0	ICCE19_359F_HC
+Turkeypox virus	1	1	0	0	0.0	PACE17_398H
+Toutatisvirus toutatis	1	1	0	0	0.0	ICCE19_359F_HC
+Trinifflemingvirus Y68	1	1	0	0	0.0	EPCE18_461F
+Tequintavirus slur09	1	1	0	0	0.0	UGCE17_2333H
+Vibrio phage VPMS1	1	1	0	0	0.0	EBCE17_4570F
+Vibrio phage douglas 12A4	1	1	0	0	0.0	UGCE17_2137F
+Vibrio phage henriette 12B8	1	1	0	0	0.0	FACE17_1509F

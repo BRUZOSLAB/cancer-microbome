@@ -1,0 +1,6 @@
+	reads
+compatible_with_host_noise	27269746
+absent_from_host_noise	22804880
+mostly_above_host_noise	6596602
+far_above_host_noise	17507357
+below_10_reads_everywhere	15319

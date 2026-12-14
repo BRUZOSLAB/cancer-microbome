@@ -1,0 +1,13 @@
+{
+  "escaped_pairs": 2200000,
+  "escaped_kaiju_BA": 115152,
+  "escaped_kaiju_V": 32,
+  "escaped_kaiju_EUK": 4971,
+  "floor_BA": 0.052341818181818184,
+  "floor_V": 1.4545454545454545e-05,
+  "escaped_BA_credible_genus": 47,
+  "floor_BA_credible": 2.1363636363636362e-05,
+  "n_hostnoise_genera": 184,
+  "taxonomy": "/scratch/ahakimzadeh/Alicia_nature_data/verification_v3/taxonomy/taxdump_20260928",
+  "samples": 563
+}

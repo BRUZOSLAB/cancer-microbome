@@ -1,0 +1,4 @@
+gtdb genomes in metadata: 732475
+genomes with an NCBI genus (taxid or name): 506338
+taxid-vs-name genus key agreement: 0.9957
+atlas unique genera: 330; atlas rows: 433

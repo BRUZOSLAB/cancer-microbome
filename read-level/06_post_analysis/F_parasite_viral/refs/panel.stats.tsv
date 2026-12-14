@@ -1,0 +1,2 @@
+file      format  type  num_seqs      sum_len  min_len   avg_len    max_len     Q1     Q2     Q3  sum_gap        N50  N50_num  Q20(%)  Q30(%)  AvgQual  GC(%)    sum_n
+panel.fa  FASTA   DNA     29,804  306,724,846      239  10,291.4  7,129,207  985.5  1,687  3,351        0  1,547,527       45       0       0        0  42.81  408,867

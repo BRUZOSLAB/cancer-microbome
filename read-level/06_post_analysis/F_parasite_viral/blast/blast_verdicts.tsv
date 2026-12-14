@@ -1,0 +1,504 @@
+sample_code	group	n_confirmed	n_contradicted	n_mixed	n_consistent_nohit	n_weak_other	n_blasted	top_nontarget_names
+ASCE17_1909F	Haplosporidia	0	0	0	1	0	1	
+ASCE17_1911F	Haplosporidia	0	1	0	0	0	1	Halobacteriovorax marinus;Halobacteriovorax marinus SJ;Halobacteriovorax sp. BALOs_7
+ASCE17_1912F	Bonamia	0	0	0	1	0	1	
+ASCE17_1940F	Haplosporidia	1	0	0	0	0	1	
+ASCE17_1948F	BiIV1	1	0	0	0	0	1	
+ASCE17_1983	Bonamia	0	1	0	0	1	2	Fusobacteria bacterium ZRK30
+ASCE17_1984	Bonamia	0	0	0	3	0	3	
+ASCE17_1985	Bonamia	0	0	0	1	0	1	
+ASCE17_1988	Bonamia	0	0	0	1	0	1	
+DNCE17_3647F	Bonamia	0	0	0	1	0	1	
+DNCE17_3649F	Haplosporidia	0	0	0	2	0	2	
+DNCE17_3651F	Haplosporidia	0	0	0	1	0	1	
+DNCE17_3652F	Bonamia	0	0	0	7	0	7	
+DNCE17_3656F	Bonamia	0	0	0	1	0	1	
+DNCE17_3666F	Haplosporidia	0	0	0	1	0	1	
+DNCE19_2031F	Haplosporidia	0	0	0	5	0	5	
+DNCE19_2031F	Perkinsus	0	1	0	0	0	1	Akashiwo sanguinea;Gertia stigmatica;Gyrodinium jinhaense;Karlodinium veneficum;Karlodinium zhouanum;Parvodinium cf. inconspicuum;Parvodinium mixtum;Parvodinium mixtum var. remotum;Parvodinium parvulu
+DNCE19_2032F	Haplosporidia	0	0	0	2	0	2	
+DNCE19_2033F	Haplosporidia	0	0	0	1	0	1	
+DNCE19_2034F	Haplosporidia	0	0	0	6	0	6	
+DNCE19_2036F	Bonamia	0	0	0	1	0	1	
+DNCE19_2036F	Haplosporidia	0	0	0	1	0	1	
+DNCE19_2037F	BiIV1	1	0	0	0	0	1	
+DNCE19_2037F	Haplosporidia	0	0	0	12	0	12	
+DNCE19_2038F	Bonamia	0	0	0	1	0	1	
+DNCE19_2038F	Haplosporidia	0	0	0	8	0	8	
+DNCE19_2038F	Perkinsus	0	1	0	0	0	1	Gymnodinium aureolum;Karenia brevis;Karenia mikimotoi;Karenia selliformis;uncultured eukaryote
+DNCE19_2039F	Haplosporidia	0	0	0	30	0	30	
+DNCE19_2040F	Haplosporidia	0	0	0	3	0	3	
+DNCE19_2041F	Haplosporidia	0	0	0	3	0	3	
+DVCE19_2001F	Haplosporidia	0	0	0	1	0	1	
+DVCE19_2001F	Perkinsus	0	1	0	0	0	1	Azadinium dalianense;Gymnodinium aureolum;Heterocapsa pseudotriquetra;Karenia papilionacea;Margalefidinium polykrikoides
+DVCE19_2002F	Haplosporidia	0	1	0	0	0	1	Octactis speculum
+DVCE19_2003F	Haplosporidia	0	0	0	6	0	6	
+DVCE19_2003F	Perkinsus	0	2	0	0	0	2	Gymnodinium aureolum;Karenia brevis;Karenia mikimotoi;Karenia selliformis;uncultured dinoflagellate;uncultured eukaryote;Akashiwo sanguinea;Gertia stigmatica;Gyrodinium jinhaense;Karlodinium veneficum;Karlodinium zhouanum;Parvodinium cf. inconspicuum;Parvodinium mixtum;Parvodinium mixtum var. remotum;Parvodinium parvulu
+DVCE19_2004F	Haplosporidia	0	0	0	4	0	4	
+DVCE19_2004F	Perkinsus	0	1	0	0	0	1	Gymnodinium aureolum;Gymnodinium cf. mikimotoi;Karenia mikimotoi;Oxytoxum lohmannii;Prorocentrum minimum;uncultured eukaryote;uncultured marine eukaryote
+DVCE19_2009F	Bonamia	0	0	0	1	0	1	
+DVCE19_2009F	Perkinsus	0	1	0	0	0	1	Akashiwo sanguinea;Gertia stigmatica;Gyrodinium jinhaense;Karlodinium veneficum;Karlodinium zhouanum;Parvodinium cf. inconspicuum;Parvodinium mixtum;Parvodinium mixtum var. remotum;Parvodinium parvulu
+DVCE19_2010F	Haplosporidia	0	0	0	15	0	15	
+EACE18_303F	Marteilia	6	0	0	24	0	30	
+EACE18_303F	Mikrocytos	0	0	0	2	0	2	
+EACE18_305F	Marteilia	12	0	0	18	0	30	
+EACE18_308F	Marteilia	3	0	0	7	0	10	
+ECCE18_73F	Bonamia	0	0	0	1	0	1	
+ECCE18_73F	Marteilia	15	0	0	15	0	30	
+ECCE18_74M	Marteilia	1	0	0	2	0	3	
+ECCE18_75M	Haplosporidia	0	1	0	0	0	1	Brassica napus;Ochanostachys amentacea
+ECCE18_75M	Marteilia	8	0	0	22	0	30	
+ECCE18_75M	Mikrocytos	0	0	0	14	0	14	
+ECCE18_80M	Marteilia	2	0	0	20	0	22	
+ECCE18_96H-wga	Haplosporidia	0	0	0	4	0	4	
+ECCE18_96H-wga	Mikrocytos	0	0	0	3	0	3	
+ECCE18_99H-wga	Bonamia	0	0	0	1	0	1	
+ECCE18_99H-wga	Haplosporidia	0	0	0	6	1	7	
+ECCE18_99H-wga	Marteilia	0	0	0	1	0	1	
+EECE18_919F	Mikrocytos	0	0	0	1	0	1	
+EECE18_920F	Mikrocytos	1	0	0	29	0	30	
+EECE18_924M	Mikrocytos	1	0	0	28	1	30	
+EECE18_925F	Mikrocytos	0	0	0	6	0	6	
+EECE18_947A	Mikrocytos	0	0	0	9	0	9	
+EECE18_947H	Haplosporidia	0	2	0	0	0	2	Annamia dubia NIES-4383;Cyanobium gracile PCC 6307;Cyanobium sp. PCC 7001;Dactylococcopsis salina PCC 8305;Picosynechococcus sp. PCC 11901;Picosynechococcus sp. PCC 7002;Picosynechococcus sp. PCC 7003;Astrosyne radiata;Craticula sp.;Entomoneis sp.;Entomoneis umbratica;Fragilariopsis cylindrus;Halamphora americana;Halamphora calidilacuna;Halamphora coffeaeformis;Haslea nusantara;Licmophora sp.;Nanof
+EECE18_947H	Mikrocytos	0	0	0	2	0	2	
+EECE18_949A	Bonamia	0	0	0	1	0	1	
+EECE18_949A	Haplosporidia	0	2	0	0	0	2	Cyanobium sp. NS01;Amoebozoa sp. Pa18;Amoebozoa sp. Pa37
+EECE18_949A	Mikrocytos	2	0	0	28	0	30	
+EECE18_949H-wga	Haplosporidia	0	1	0	0	0	1	Geobacillus subterraneus;Lactiplantibacillus plantarum;Lentilactobacillus hilgardii;Ligilactobacillus animalis;Ligilactobacillus murinus;Ligilactobacillus salivarius;Limosilactobacillus fermentum;Limo
+EECE18_949H-wga	Mikrocytos	0	0	0	30	0	30	
+EGCE18_971F	Marteilia	11	0	0	19	0	30	
+EGCE18_974F	Mikrocytos	0	0	0	1	0	1	
+EGCE18_976F	Marteilia	1	0	0	4	0	5	
+EGCE18_976F	Mikrocytos	0	0	0	4	0	4	
+EGCE18_977F	Marteilia	14	0	0	16	0	30	
+EGCE18_977F	Mikrocytos	0	0	0	9	0	9	
+EGCE18_978F	Bonamia	1	0	0	0	0	1	
+EGCE18_978F	Marteilia	4	0	0	5	0	9	
+EGCE18_980F	Marteilia	5	0	0	5	1	11	
+EGCE18_981F	Bonamia	0	0	0	1	0	1	
+EGCE18_982F	Haplosporidia	0	2	0	0	0	2	Adenocalymma albiflorum;Adenocalymma candolleanum;Adenocalymma pubescens;Adenocalymma scabriusculum;Adenocalymma schomburgkii;Adenocalymma subincanum;Adenocalymma subsessilifolium;Adenocalymma subspic
+EGCE18_982F	Marteilia	1	0	0	4	0	5	
+EGCE18_983F	Marteilia	8	0	0	22	0	30	
+EICE18_869F	BiIV1	1	0	0	0	0	1	
+EICE18_872F	Bonamia	0	0	0	2	0	2	
+EICE18_872F	Mikrocytos	0	0	0	6	0	6	
+EICE18_882F	BiIV1	30	0	0	0	0	30	
+EICE18_882F	Haplosporidia	1	0	0	0	0	1	
+EICE18_883F	BiIV1	25	0	0	0	0	25	
+EICE18_884F	BiIV1	1	0	0	0	0	1	
+EICE18_887A	BiIV1	1	0	0	0	0	1	
+EICE18_887A	Bonamia	0	0	0	1	2	3	
+EICE18_887A	Haplosporidia	0	5	0	0	0	5	Lactococcus cremoris;Lactococcus raffinolactis;Streptococcus agalactiae;Streptococcus agalactiae 515;Streptococcus dysgalactiae subsp. equisimilis;Streptococcus gallolyticus;Streptococcus mutans;Strep;Ulva aragoensis;Ulva compressa;Ulva fasciata;Ulva flexuosa;Ulva lacinulata;Ulva lactuca;Ulva linza;Ulva meridionalis;Ulva mutabilis;Ulva ohnoi;Ulva pertusa;Ulva prolifera;Ulva sp.;Ulva sp. UNA00071828;Lactococcus raffinolactis;Streptococcus agalactiae;Streptococcus agalactiae 515;Streptococcus dysgalactiae subsp. equisimilis;Streptococcus gallolyticus;Streptococcus pneumoniae;Streptococcus pyogenes
+EICE18_887A	Mikrocytos	0	0	0	1	0	1	
+EICE18_887H	BiIV1	1	0	0	0	0	1	
+EICE18_887H	Haplosporidia	0	1	0	0	0	1	Caulacanthus okamurae;Cryptomonas curvata;Cryptomonas sp. CCAC 1634B;Cryptophyta sp. CCMP2293;Gracilaria edulis;Lympha mucosa;Palmaria decipiens;Phaeodactylum tricornutum;Pyropia dentata;Rhodomonas sp
+EICE18_889F	BiIV1	5	0	0	0	0	5	
+EICE18_889F	Haplosporidia	1	1	0	0	0	2	Bacillus anthracis;Bacillus sp. RZ2MS9;Gemella haemolysans;Priestia megaterium;Staphylococcus agnetis;Staphylococcus aureus;Staphylococcus caprae;Staphylococcus chromogenes;Staphylococcus epidermidis;
+EICE18_889F	Mikrocytos	0	0	1	29	0	30	Mikrocytid ex copepods HH-2014;Mikrocytos mackini
+EICE18_889H	Mikrocytos	0	0	0	7	0	7	
+EICE18_900H-wga	BiIV1	7	0	0	0	0	7	
+EICE18_900H-wga	Haplosporidia	0	1	0	0	0	1	Bacillus anthracis;Bacillus sp. RZ2MS9;Gemella haemolysans;Priestia megaterium;Staphylococcus agnetis;Staphylococcus aureus;Staphylococcus caprae;Staphylococcus chromogenes;Staphylococcus epidermidis;
+EICE18_906H-wga	BiIV1	4	0	0	0	0	4	
+EICE18_910A	BiIV1	1	0	0	0	0	1	
+EICE18_910A	Bonamia	0	0	0	1	0	1	
+EICE18_910A	Haplosporidia	1	0	0	0	0	1	
+EICE18_972F	Marteilia	1	0	0	0	0	1	
+ELCE18_208M	Marteilia	2	0	0	1	0	3	
+ELCE18_214M	Marteilia	5	0	0	7	0	12	
+ELCE18_214M	Mikrocytos	0	0	0	1	0	1	
+ELCE18_215M	Haplosporidia	0	3	0	0	0	3	Adenocalymma albiflorum;Adenocalymma candolleanum;Adenocalymma pubescens;Adenocalymma scabriusculum;Adenocalymma schomburgkii;Adenocalymma subincanum;Adenocalymma subsessilifolium;Adenocalymma subspic
+ELCE18_215M	Marteilia	9	0	0	21	0	30	
+ELCE18_230F	Mikrocytos	0	0	0	6	0	6	
+ELCE18_233F	Marteilia	5	0	0	9	0	14	
+ELCE18_233F	Mikrocytos	0	0	0	18	0	18	
+ELCE18_234F	Marteilia	2	0	0	3	0	5	
+ELCE18_238H-wga	Haplosporidia	1	0	0	0	0	1	
+ELCE18_238H-wga	Marteilia	0	1	0	29	0	30	Dermatophagoides pteronyssinus
+ELCE18_238H-wga	Mikrocytos	0	0	0	30	0	30	
+ELCE18_239F	Marteilia	3	0	0	7	0	10	
+ELCE18_239F	Mikrocytos	0	0	0	6	0	6	
+ELCE18_240H-wga	Haplosporidia	2	0	0	21	7	30	
+ELCE18_240H-wga	Marteilia	1	0	0	6	0	7	
+EMCE18_243F	Mikrocytos	0	0	1	14	0	15	Mikrocytid ex copepods HH-2014;Mikrocytos mackini;Mikrocytos mytilicoli
+EMCE18_244F-wga	Haplosporidia	0	0	0	10	0	10	
+EMCE18_244F-wga	Marteilia	0	0	0	2	0	2	
+EMCE18_248F	Haplosporidia	1	0	0	0	0	1	
+EMCE18_248F	Marteilia	2	0	0	4	0	6	
+EMCE18_249F	Mikrocytos	0	0	0	1	0	1	
+EMCE18_259F	Bonamia	0	0	0	1	0	1	
+EMCE18_259F	Marteilia	4	0	0	2	0	6	
+EMCE18_259F	Mikrocytos	0	0	0	1	0	1	
+EMCE18_260F	Bonamia	0	0	0	1	0	1	
+EMCE18_260F	Marteilia	6	0	0	3	0	9	
+EMCE18_260F	Mikrocytos	2	0	0	27	1	30	
+EMCE18_266F	Haplosporidia	0	2	0	0	0	2	Candidatus Obscuribacterales bacterium;Galdieria partita;Galdieria phlegrea;Galdieria sp.;Galdieria sulphuraria;Galdieria yellowstonensis;Candidatus Obscuribacterales bacterium;uncultured bacterium
+EMCE18_276F	Marteilia	5	0	0	3	0	8	
+EMCE18_276F	Mikrocytos	1	0	0	5	0	6	
+EMCE18_276H-wga	Bonamia	0	0	0	3	0	3	
+EMCE18_276H-wga	Mikrocytos	0	0	0	5	0	5	
+ENCE17_302F	Mikrocytos	0	0	0	5	0	5	
+ENCE17_306F	Bonamia	0	0	0	3	0	3	
+ENCE17_306F	Haplosporidia	1	0	0	0	0	1	
+ENCE17_306F	Mikrocytos	0	0	0	29	0	29	
+ENCE17_308F	Mikrocytos	0	0	0	5	0	5	
+ENCE17_321H-gp	Haplosporidia	0	1	0	0	0	1	Halobacteriovorax marinus;Halobacteriovorax marinus SJ;Halobacteriovorax sp. BALOs_7
+ENCE17_321H-gp	Mikrocytos	0	0	0	19	0	19	
+ENCE17_3569F	BiIV1	4	0	0	0	0	4	
+ENCE17_3571F	Mikrocytos	1	0	0	3	0	4	
+ENCE17_3574F	Mikrocytos	0	0	0	9	0	9	
+ENCE17_3575F	Bonamia	0	0	0	1	0	1	
+ENCE17_3575F	Mikrocytos	0	0	0	1	0	1	
+ENCE17_3576F	Bonamia	0	0	0	1	0	1	
+ENCE17_3577F	Mikrocytos	0	0	0	6	0	6	
+ENCE17_3578F	Bonamia	0	0	0	1	0	1	
+ENCE17_3579F	Mikrocytos	0	0	0	3	0	3	
+ENCE17_3581F	Bonamia	0	0	0	1	0	1	
+ENCE17_4511H-wga	Bonamia	0	0	0	1	0	1	
+ENCE17_4511H-wga	Mikrocytos	0	0	0	30	0	30	
+ENCE17_4511M-wga	BiIV1	30	0	0	0	0	30	
+ENCE17_4511M-wga	Bonamia	0	0	0	30	0	30	
+ENCE17_4511M-wga	Haplosporidia	0	1	0	0	0	1	Enterococcus faecalis;Enterococcus faecium;Enterococcus hirae;Lactococcus cremoris;Lactococcus raffinolactis;Streptococcus agalactiae;Streptococcus agalactiae 515;Streptococcus dysgalactiae subsp. equ
+ENCE17_4511M-wga	Mikrocytos	0	0	0	30	0	30	
+ENCE17_4528A	Bonamia	0	0	0	4	0	4	
+ENCE17_4528A	Haplosporidia	3	0	0	2	0	5	
+ENCE17_4528A	Mikrocytos	0	0	0	30	0	30	
+ENCE17_4528H	Bonamia	0	0	0	0	1	1	
+ENCE17_4528H	Haplosporidia	0	4	0	0	0	4	Lactococcus cremoris;Lactococcus raffinolactis;Streptococcus agalactiae;Streptococcus agalactiae 515;Streptococcus dysgalactiae subsp. equisimilis;Streptococcus gallolyticus;Streptococcus mutans;Strep;Ligilactobacillus salivarius;Macrococcoides canis;Pediococcus acidilactici;Staphylococcus agnetis;Staphylococcus aureus;Staphylococcus caprae;Staphylococcus chromogenes;Staphylococcus epidermidis;Stap;Chrysotila carterae;Ochrosphaera neapolitana;Tisochrysis lutea
+ENCE17_4528H	Mikrocytos	0	0	0	3	0	3	
+ENCE17_4531H-wga	Bonamia	0	7	0	7	16	30	Fusobacteria bacterium ZRK30
+ENCE17_4531H-wga	Haplosporidia	0	0	0	8	0	8	
+ENCE17_4531H-wga	Mikrocytos	0	0	0	30	0	30	
+EOCE18_469F	Bonamia	0	0	0	1	0	1	
+EOCE18_469F	Mikrocytos	0	0	0	30	0	30	
+EOCE18_469H	Mikrocytos	0	0	0	5	0	5	
+EOCE18_471A	BiIV1	2	0	0	0	0	2	
+EOCE18_471A	Mikrocytos	0	0	0	1	0	1	
+EOCE18_483M	Bonamia	0	0	0	6	0	6	
+EOCE18_483M	Haplosporidia	0	1	0	0	0	1	;Conticribra weissflogii;Craticula sp.;Cyclotella distinguenda;Discostella asterocostata;Discostella guiyangensis;Discostella stelligera;Fragilariopsis cylindrus;Halamphora americana;Halamphora calidi
+EOCE18_484H-wga	Bonamia	0	0	0	1	0	1	
+EPCE18_456F	BiIV1	30	0	0	0	0	30	
+EPCE18_456F	Bonamia	0	0	0	13	0	13	
+EPCE18_458F	Bonamia	0	0	0	2	0	2	
+EPCE18_495F	Mikrocytos	0	0	0	7	0	7	
+EPCE18_820F	Mikrocytos	0	0	0	1	0	1	
+EPCE18_822F	Mikrocytos	0	0	0	2	0	2	
+EPCE18_827H-wga	Marteilia	0	6	0	0	1	7	Vibrio chagasii;Vibrio cyclitrophicus;Vibrio cyclitrophicus;Vibrio chagasii;Vibrio cyclitrophicus;Vibrio splendidus
+EPCE18_831F	Haplosporidia	1	0	0	0	0	1	
+EPCE18_832F	Mikrocytos	0	0	0	5	0	5	
+EPCE18_840H-wga	Mikrocytos	0	0	0	30	0	30	
+EPCE18_848A	Bonamia	0	0	0	1	0	1	
+EPCE18_848A	Mikrocytos	4	0	0	26	0	30	
+EPCE18_848H	Bonamia	0	1	0	7	3	11	Fusobacteria bacterium ZRK30
+EPCE18_848H	Haplosporidia	0	6	0	0	0	6	Nosocomiicoccus ampullae;Nosocomiicoccus massiliensis;Mesoplasma coleopterae;Mesoplasma entomophilum;Mesoplasma florum;Mesoplasma tabanidae;Spiroplasma chinense;Spiroplasma endosymbiont of Rhagonycha fulva;Spiroplasma floricola 23-6;Spiroplasma monobiae ;Mesoplasma coleopterae;Mesoplasma entomophilum;Mesoplasma florum;Spiroplasma chinense;Spiroplasma endosymbiont of Rhagonycha fulva;Spiroplasma floricola 23-6;Spiroplasma monobiae MQ-1;Spiroplasma sp. 
+EPCE18_848H	Marteilia	0	1	0	0	0	1	Vibrio anguillarum;Vibrio anguillarum 775;Vibrio anguillarum M3;Vibrio artabrorum;Vibrio splendidus;Vibrio syngnathi
+EPCE18_848H	Mikrocytos	0	0	0	30	0	30	
+EPCE18_849H-wga	BiIV1	1	0	0	0	0	1	
+EPCE18_849H-wga	Haplosporidia	0	1	0	0	0	1	Lachnospiraceae bacterium Choco86;Oscillospiraceae bacterium;[Ruminococcus] lactaris ATCC 29176;[Ruminococcus] torques L2-14
+EPCE18_851H	Mikrocytos	0	0	0	30	0	30	
+EPCE18_851M	Haplosporidia	1	0	0	0	0	1	
+EPCE18_851M	Mikrocytos	0	0	0	30	0	30	
+EPCE18_853H-wga	Mikrocytos	0	0	0	30	0	30	
+EUCE18_1003F	Mikrocytos	0	0	0	1	0	1	
+EUCE18_1015H-wga	BiIV1	30	0	0	0	0	30	
+EUCE18_1018A	BiIV1	30	0	0	0	0	30	
+EUCE18_1018A	Mikrocytos	0	0	0	17	0	17	
+EUCE18_1018H	BiIV1	9	0	0	0	0	9	
+EUCE18_1024A	BiIV1	30	0	0	0	0	30	
+EUCE18_1024A	Bonamia	0	0	0	1	0	1	
+EUCE18_1024A	Mikrocytos	0	0	0	5	0	5	
+EUCE18_1027H-wga	BiIV1	30	0	0	0	0	30	
+EUCE18_1027H-wga	Mikrocytos	0	1	0	29	0	30	Acheta domesticus;Gryllinae gen. 1 sp. 1 XJ-2021a;Gryllinae gen. 1 sp. 2 XJ-2021b;Gryllus assimilis;Gryllus bimaculatus;Gryllus sp. DNA30;Modicogryllus volivoli;Sciobia finoti;Stramenopiles sp. MAST-4
+EUCE18_1032F	BiIV1	30	0	0	0	0	30	
+EUCE18_1032F	Bonamia	0	0	0	1	0	1	
+EUCE18_1032H	BiIV1	4	0	0	0	0	4	
+EUCE18_987F	Bonamia	0	0	0	1	0	1	
+EUCE18_989F	BiIV1	1	0	0	0	0	1	
+EUCE18_992F	Haplosporidia	1	0	0	0	0	1	
+EUCE18_994F	BiIV1	1	0	0	0	0	1	
+EUCE18_994F	Haplosporidia	0	3	0	0	0	3	Plectonema terebrans CCAP 1463/4;uncultured cyanobacterium;Limnoraphis robusta CCAP 1446/4;Oscillatoria sp. CCAP 1459/13;[Leptolyngbya] sp. PCC 7376
+EUCE18_994F	Perkinsus	1	0	0	0	0	1	
+EUCE18_994H-wga	BiIV1	30	0	0	0	0	30	
+EUCE18_994H-wga	Bonamia	0	0	0	1	0	1	
+EUCE18_994H-wga	Haplosporidia	0	0	0	2	1	3	
+EYCE18_9F	BiIV1	3	0	0	0	0	3	
+EYCE18_9F	Mikrocytos	0	0	0	3	0	3	
+FACE17_1504F	Marteilia	0	1	0	0	0	1	Vibrio celticus;Vibrio splendidus
+FACE17_1511F	Haplosporidia	0	0	0	1	0	1	
+FACE17_1578	Haplosporidia	0	1	0	0	0	1	;Conticribra weissflogii;Craticula sp.;Cyclotella distinguenda;Discostella asterocostata;Discostella guiyangensis;Discostella stelligera;Fragilariopsis cylindrus;Halamphora americana;Halamphora calidi
+FACE17_1602	Haplosporidia	0	1	0	0	0	1	Fisculla margaritae;Fisculla nemoris;Neocercomonas epiphylla;Neocercomonas sp.;uncultured eukaryote;uncultured marine eukaryote
+FACE17_1630F	Haplosporidia	0	1	0	0	0	1	Clostridioides difficile;Paraclostridium bifermentans;Peptacetobacter hiranonis;Romboutsia sp. CE17
+FRCE17_701M-wga	Bonamia	0	0	0	7	0	7	
+FRCE17_701M-wga	Haplosporidia	0	5	0	21	4	30	uncultured marine virus
+FRCE17_710F	Haplosporidia	0	0	0	1	0	1	
+FRCE17_711F	Bonamia	0	0	0	2	0	2	
+FRCE17_715F	Bonamia	0	0	0	2	0	2	
+FRCE17_715F	Marteilia	0	1	0	0	0	1	Vibrio crassostreae;Vibrio splendidus;Vibrio tasmaniensis
+FRCE17_715F	Perkinsus	0	0	0	1	0	1	
+FRCE17_717F	Bonamia	0	0	0	2	0	2	
+FRCE17_717F	Haplosporidia	2	0	0	1	0	3	
+FRCE17_719F	Bonamia	0	0	1	1	0	2	Bonamia ostreae;Haplosporidium pinnae
+FRCE17_719F	Haplosporidia	2	1	0	0	0	3	;Anabaena azotica SJ-1;Anabaena sp. FACHB-709;Anabaena sp. PCC 7938;Anabaena sp. YBS01;Brasilonema sennae CENA114;Dolichospermum flos-aquae CCAP 1403/13F;Dolichospermum sp. UHCC 0315A;Glaucocystis inc
+FRCE17_719F	Mikrocytos	0	0	0	30	0	30	
+FRCE17_720F	Haplosporidia	0	0	0	1	0	1	
+FRCE17_721F	Haplosporidia	0	0	0	1	0	1	
+FRCE17_722F	Bonamia	0	0	0	3	0	3	
+FRCE17_722F	Haplosporidia	29	0	0	0	1	30	
+FRCE17_730F	Mikrocytos	0	0	0	4	0	4	
+FRCE17_763H-wga	Haplosporidia	0	0	0	27	3	30	
+FRCE17_772F	BiIV1	1	0	0	0	0	1	
+FRCE17_773F	Bonamia	0	0	0	2	0	2	
+FRCE17_773F	Haplosporidia	0	0	0	1	0	1	
+FRCE17_774F	Bonamia	0	0	0	1	0	1	
+FRCE17_774F	Haplosporidia	30	0	0	0	0	30	
+FRCE17_776F	Bonamia	0	0	0	2	0	2	
+FRCE17_778F	BiIV1	1	0	0	0	0	1	
+FRCE17_779F	Bonamia	0	0	0	1	0	1	
+FRCE17_840F-wga	Bonamia	0	4	0	26	0	30	Fusobacteria bacterium ZRK30
+FRCE17_840F-wga	Haplosporidia	0	4	0	10	1	15	Bacteriovoracaceae bacterium;Bacteriovorax sp. HI3;Bacteriovorax stolpii;Halobacteriovorax marinus;Halobacteriovorax marinus SJ;Halobacteriovorax sp. BALOs_7;Thermodesulfobacteriota bacterium;Allocoleopsis franciscana PCC 7113;Chroococcidiopsis sp. CCMEE 010;Chroococcidiopsis sp. CCMEE 29;Coleofasciculus chthonoplastes PCC 7420;Glaucocystis incrassata;Glaucocystis sp. BBH;Gloeochaete wittr
+FRCE17_840F-wga	Marteilia	0	1	0	0	0	1	Vibrio crassostreae;Vibrio splendidus;Vibrio tasmaniensis
+FRCE17_840F-wga	Mikrocytos	1	0	0	29	0	30	
+FRCE17_840F-wga	Perkinsus	0	0	0	6	0	6	
+FRCE17_840H	Haplosporidia	2	3	0	0	0	5	Caulacanthus okamurae;Cryptomonas curvata;Cryptomonas sp. CCAC 1634B;Cryptophyta sp. CCMP2293;Gracilaria edulis;Lympha mucosa;Palmaria decipiens;Phaeodactylum tricornutum;Pyropia dentata;Rhodomonas sp;Annamia dubia NIES-4383;Cyanobium gracile PCC 6307;Cyanobium sp. PCC 7001;Dactylococcopsis salina PCC 8305;Picosynechococcus sp. PCC 11901;Picosynechococcus sp. PCC 7002;Picosynechococcus sp. PCC 7003;Dinobryon balticum;Dinobryon cylindricum var. palustre;Dinobryon ningwuensis;Dinobryon sertularia var. thyrsoideum;Dinobryon spinum;Dinobryon taiyuanensis
+FRCE17_840H	Mikrocytos	0	0	0	1	0	1	
+HSCE17_3093F	BiIV1	1	0	0	0	0	1	
+HSCE17_3094F	Bonamia	0	0	0	2	0	2	
+HSCE17_3095F	Haplosporidia	12	0	0	0	1	13	
+HSCE17_3096F	Bonamia	0	0	0	1	0	1	
+HSCE17_3096F	Mikrocytos	0	0	0	1	0	1	
+HSCE17_3098F	BiIV1	2	0	0	0	0	2	
+HSCE17_3098F	Bonamia	0	0	0	1	0	1	
+HSCE17_3099F	BiIV1	2	0	0	0	0	2	
+HSCE17_3099F	Bonamia	0	0	0	1	0	1	
+HSCE17_3100F	Haplosporidia	0	0	0	1	0	1	
+HSCE17_3146	Bonamia	0	0	0	2	0	2	
+HSCE17_3149	Bonamia	0	0	0	2	0	2	
+HSCE17_3150	Bonamia	0	0	0	1	0	1	
+ICCE19_357F	BiIV1	1	0	0	0	0	1	
+ICCE19_359F_HC	BiIV1	1	0	0	0	0	1	
+ICCE19_359F_HC	Haplosporidia	0	1	0	0	0	1	Synechococcus sp. 1002;Synechococcus sp. A10-1-5-9;Synechococcus sp. A15-60;Synechococcus sp. A18-25c;Synechococcus sp. BMK-MC-1;Synechococcus sp. CC9311;Synechococcus sp. Cu2B8-bc1011;Synechococcus s
+ICCE19_360F_HC	Haplosporidia	0	1	0	0	0	1	Cladosiphon okamuranus;Ecklonia maxima;Ectocarpus siliculosus;Endarachne binghamiae;Fucus spiralis;Hapterophycus canaliculatus;Laminaria digitata;Laminaria solidungula;Lessonia spicata;Lessonia trabec
+ICCE19_361F	Haplosporidia	1	0	0	0	0	1	
+ICCE19_363F_HC	BiIV1	1	0	0	0	0	1	
+ICCE19_365F	BiIV1	30	0	0	0	0	30	
+ICCE19_365F	Haplosporidia	0	1	0	0	0	1	Ostreobium quekettii;Ostreobium sp. OS1B;Ostreobium sp. TRHA14-720
+ICCE19_368F_HC	Haplosporidia	30	0	0	0	0	30	
+ICCE19_388F	Haplosporidia	0	25	0	3	2	30	Microviridae sp.
+ICCE19_431H-wga	BiIV1	3	0	0	0	0	3	
+ICCE19_431H-wga	Haplosporidia	0	17	0	11	2	30	uncultured marine virus;Bathycoccus prasinos;Microviridae sp.
+ICCE19_469F	BiIV1	5	0	0	0	0	5	
+ICCE19_469F	Haplosporidia	0	1	0	0	0	1	Candidatus Thiovulum stygium
+ICCE19_471F	Haplosporidia	0	1	0	0	0	1	;Anabaena azotica SJ-1;Anabaena sp. FACHB-709;Anabaena sp. PCC 7938;Anabaena sp. YBS01;Brasilonema sennae CENA114;Dolichospermum flos-aquae CCAP 1403/13F;Dolichospermum sp. UHCC 0315A;Glaucocystis inc
+IDCE19_600F	Marteilia	0	0	0	1	0	1	
+IDCE19_605F	Marteilia	7	0	0	18	0	25	
+IDCE19_607F	BiIV1	30	0	0	0	0	30	
+IDCE19_607F	Marteilia	9	0	0	20	1	30	
+IDCE19_609F	Haplosporidia	5	0	0	0	0	5	
+IDCE19_611F	Marteilia	0	0	0	7	0	7	
+IDCE19_611F	Mikrocytos	0	0	0	1	0	1	
+IDCE19_612F	Marteilia	1	0	0	0	0	1	
+IDCE19_620F	BiIV1	2	0	0	0	0	2	
+IDCE19_620F	Marteilia	0	0	0	1	0	1	
+IDCE19_621F	Marteilia	2	0	0	4	0	6	
+IDCE19_622F	Marteilia	0	0	1	0	0	1	Marteilia cocosarum;uncultured Paramyxida
+IDCE19_623F	BiIV1	1	0	0	0	0	1	
+IDCE19_623F	Marteilia	0	0	0	2	0	2	
+IDCE19_624F	BiIV1	1	0	0	0	0	1	
+IDCE19_624F	Marteilia	9	0	0	21	0	30	
+IDCE19_636F-wga	BiIV1	3	0	0	0	0	3	
+IDCE19_636F-wga	Bonamia	0	0	0	6	0	6	
+IDCE19_636F-wga	Haplosporidia	0	6	0	23	1	30	Bathycoccus prasinos;Microviridae sp.
+IDCE19_636F-wga	Marteilia	0	0	0	4	0	4	
+IDCE19_636H-wga	Bonamia	0	0	0	1	0	1	
+IDCE19_636H-wga	Haplosporidia	0	1	0	21	1	23	Bathycoccus prasinos
+IDCE19_643F	BiIV1	7	0	0	0	0	7	
+IDCE19_644F	BiIV1	2	0	0	0	0	2	
+IDCE19_644F	Marteilia	10	0	0	19	1	30	
+IDCE19_645F	BiIV1	2	0	0	0	0	2	
+IDCE19_645F	Haplosporidia	1	0	0	0	0	1	
+IDCE19_645F	Marteilia	6	0	0	24	0	30	
+ITCE19_479F	Bonamia	0	1	0	0	1	2	Fusobacteria bacterium ZRK30
+ITCE19_479F	Haplosporidia	0	2	0	0	0	2	Fusobacteria bacterium ZRK30;Fusobacterium ulcerans;Fusobacterium ulcerans ATCC 49185;Fusobacterium varium;Fusobacterium varium ATCC 27725;uncultured Ilyobacter sp.
+ITCE19_483F	BiIV1	30	0	0	0	0	30	
+ITCE19_483F	Bonamia	12	2	1	0	2	17	uncultured fungus;Bonamia ostreae;Haplosporidium pinnae
+ITCE19_483F	Haplosporidia	28	0	2	0	0	30	Minchinia sp. ex Cerastoderma edule;uncultured eukaryote
+ITCE19_485F	Bonamia	1	0	0	0	0	1	
+ITCE19_485F	Haplosporidia	0	1	0	0	0	1	[Leptolyngbya] sp. PCC 7376
+ITCE19_486F	Bonamia	15	5	4	0	6	30	uncultured fungus;Bonamia ostreae;Haplosporidium pinnae
+ITCE19_486F	Haplosporidia	26	0	4	0	0	30	Minchinia sp. ex Cerastoderma edule;uncultured eukaryote
+ITCE19_488F	Haplosporidia	1	0	0	0	0	1	
+ITCE19_488F	Marteilia	0	1	0	0	2	3	Shewanella glacialimarina
+ITCE19_490F	BiIV1	1	0	0	0	0	1	
+ITCE19_490F	Bonamia	0	0	0	0	1	1	
+ITCE19_490F	Haplosporidia	14	2	0	0	1	17	Caulacanthus okamurae;Cryptomonas curvata;Cryptomonas sp. CCAC 1634B;Cryptophyta sp. CCMP2293;Gracilaria edulis;Lympha mucosa;Palmaria decipiens;Phaeodactylum tricornutum;Pyropia dentata;Rhodomonas sp;Fusobacteria bacterium ZRK30;Fusobacterium ulcerans;Fusobacterium ulcerans ATCC 49185;Fusobacterium varium;Fusobacterium varium ATCC 27725;uncultured Ilyobacter sp.
+ITCE19_491F	Bonamia	2	2	1	0	0	5	uncultured fungus;Bonamia ostreae;Haplosporidium pinnae
+ITCE19_491F	Haplosporidia	26	0	4	0	0	30	Minchinia sp. ex Cerastoderma edule;uncultured eukaryote;Minchinia mercenariae;Minchinia sp. ex Cerastoderma edule;uncultured eukaryote
+ITCE19_492F	Haplosporidia	1	0	0	0	0	1	
+ITCE19_520F	BiIV1	11	0	0	0	0	11	
+ITCE19_520F	Haplosporidia	0	2	0	0	0	2	Rhizaria sp. End5B;Rhexinema sarcinoideum
+ITCE19_520F	Marteilia	0	0	0	1	0	1	
+ITCE19_520F	Perkinsus	0	1	0	0	0	1	Trichodina domerguei;Trichodina glossogobae;Trichodina pectenis;Trichodina sp.;Trichodina tenuidens
+IWCE19_210F	Haplosporidia	1	0	0	0	0	1	
+IWCE19_223H-wga	Haplosporidia	0	2	0	27	1	30	uncultured marine virus
+IWCE19_234H-wga	Haplosporidia	1	20	0	5	4	30	Microviridae sp.
+IWCE19_244F	BiIV1	2	0	0	0	0	2	
+IWCE19_245F	BiIV1	1	0	0	0	0	1	
+IWCE19_245F	Haplosporidia	0	1	0	0	0	1	Microvenator marinus
+IWCE19_301F	Haplosporidia	1	1	0	0	0	2	;Anabaena azotica SJ-1;Anabaena sp. FACHB-709;Anabaena sp. PCC 7938;Anabaena sp. YBS01;Brasilonema sennae CENA114;Dolichospermum flos-aquae CCAP 1403/13F;Dolichospermum sp. UHCC 0315A;Glaucocystis inc
+IWCE19_301H-wga	Haplosporidia	0	29	0	0	1	30	Microviridae sp.;Marine gokushovirus;Microviridae sp.;Marine gokushovirus
+IXCE19_528F	BiIV1	1	0	0	0	0	1	
+IXCE19_530F	Haplosporidia	2	0	0	0	0	2	
+IXCE19_531F	BiIV1	2	0	0	0	0	2	
+IXCE19_532F	BiIV1	1	0	0	0	0	1	
+IXCE19_535F	BiIV1	1	0	0	0	0	1	
+IXCE19_536F	BiIV1	1	0	0	0	0	1	
+IXCE19_536F	Haplosporidia	2	0	0	0	0	2	
+IXCE19_537F	BiIV1	30	0	0	0	0	30	
+IXCE19_537F	Marteilia	0	0	0	1	0	1	
+IXCE19_538F	BiIV1	11	0	0	0	0	11	
+IXCE19_539F	BiIV1	2	0	0	0	0	2	
+IXCE19_554F	BiIV1	4	0	0	0	0	4	
+IXCE19_575F	BiIV1	2	0	0	0	0	2	
+IXCE19_575F	Bonamia	1	0	0	0	0	1	
+IXCE19_575F	Haplosporidia	2	1	1	0	0	4	Astrosyne radiata;Craticula sp.;Entomoneis sp.;Entomoneis umbratica;Fragilariopsis cylindrus;Halamphora americana;Halamphora calidilacuna;Halamphora coffeaeformis;Haslea nusantara;Licmophora sp.;Nanof;Minchinia sp. ex Cerastoderma edule;uncultured eukaryote
+IXCE19_575F	Mikrocytos	0	0	0	2	0	2	
+IXCE19_586F	BiIV1	1	0	0	0	0	1	
+IXCE19_587F	BiIV1	1	0	0	0	0	1	
+IXCE19_589F	BiIV1	1	0	0	0	0	1	
+IXCE19_590F	BiIV1	2	0	0	0	0	2	
+IXCE19_593F	BiIV1	1	0	0	0	0	1	
+IXCE19_750H	Haplosporidia	2	0	0	0	0	2	
+IXCE19_759F	Haplosporidia	0	1	0	0	0	1	Bacillus anthracis;Bacillus mojavensis;Bacillus sp. HNA3;Bacillus sp. RZ2MS9;Bacillus subtilis;Bacillus subtilis subsp. subtilis;Bacillus subtilis subsp. subtilis str. SMY;Bacillus tequilensis;Bacillu
+MOCE18_1068F	Bonamia	0	0	0	1	0	1	
+MOCE18_1070F	Haplosporidia	0	0	0	2	0	2	
+MOCE18_1070F	Perkinsus	0	1	0	0	0	1	Calciodinellum albatrosianum;Calciodinellum levantinum;Chimonodinium lomnickii var. wierzejskii;Scrippsiella donghaiensis;Scrippsiella kirschiae;Scrippsiella lachrymosa;Scrippsiella precaria;Scrippsie
+MOCE18_1280F	Bonamia	0	0	0	2	0	2	
+MOCE18_1281	Bonamia	0	0	0	1	0	1	
+MOCE18_1282	Bonamia	0	0	0	2	0	2	
+MOCE18_1282	Haplosporidia	0	1	0	0	0	1	Ligilactobacillus salivarius;Macrococcoides canis;Pediococcus acidilactici;Staphylococcus agnetis;Staphylococcus aureus;Staphylococcus caprae;Staphylococcus chromogenes;Staphylococcus epidermidis;Stap
+MOCE18_1283	Bonamia	0	0	0	14	0	14	
+MOCE18_1283	Haplosporidia	0	0	1	16	2	19	Aquavolon dientrani;Aquavolon sp. NC10-B3;Aquavolon sp. NC10-B4;Fisculla asini;Fisculla siemensmai;Haplosporida sp.;Haplosporida sp. HapClam-1;Mesofila limnetica;Mesofila sp. ATCC PRA-54;Rhizaria sp. 
+MOCE18_1283	Marteilia	0	2	0	3	0	5	Vibrio crassostreae;Vibrio splendidus;Vibrio tasmaniensis;Vibrio atlanticus
+MOCE18_1285	Bonamia	0	0	0	2	0	2	
+MOCE18_1286	BiIV1	1	0	0	0	0	1	
+MOCE18_1286	Bonamia	0	1	0	0	0	1	Fusobacteria bacterium ZRK30
+NHCE17_1801F	Bonamia	0	1	0	0	0	1	Fusobacteria bacterium ZRK30
+NHCE17_1803F	Bonamia	0	0	0	1	0	1	
+NHCE17_1805F	Bonamia	0	0	0	1	0	1	
+NHCE17_1805F	Haplosporidia	1	0	0	0	0	1	
+NHCE17_1822M	Bonamia	0	2	0	6	0	8	Fusobacteria bacterium ZRK30
+NHCE17_1822M	Marteilia	0	0	0	2	0	2	
+NHCE19_3014F	Bonamia	0	0	0	1	0	1	
+NHCE19_3014F	Haplosporidia	0	3	0	4	0	7	Mesoplasma coleopterae;Mesoplasma entomophilum;Mesoplasma florum;Mesoplasma tabanidae;Spiroplasma chinense;Spiroplasma endosymbiont of Rhagonycha fulva;Spiroplasma floricola 23-6;Spiroplasma monobiae ;Caulacanthus okamurae;Cryptomonas curvata;Cryptomonas sp. CCAC 1634B;Cryptophyta sp. CCMP2293;Gracilaria edulis;Lympha mucosa;Palmaria decipiens;Phaeodactylum tricornutum;Pyropia dentata;Rhodomonas sp
+PACE17_425F	Bonamia	0	0	0	1	0	1	
+PACE17_426F	Mikrocytos	0	0	0	30	0	30	
+PACE17_433M-wga	Bonamia	0	0	0	30	0	30	
+PACE17_433M-wga	Haplosporidia	0	0	0	28	2	30	
+PACE17_456F	Mikrocytos	0	0	0	1	0	1	
+PACE17_461F	Bonamia	0	0	0	2	0	2	
+PACE17_482M	Mikrocytos	0	0	0	8	0	8	
+PACE17_486M	Haplosporidia	0	1	0	1	0	2	Macrococcoides canis;Staphylococcus agnetis;Staphylococcus aureus;Staphylococcus caprae;Staphylococcus chromogenes;Staphylococcus epidermidis;Staphylococcus hominis
+PACE17_490F	Bonamia	0	0	0	1	0	1	
+PACE17_491F	Bonamia	0	0	0	1	0	1	
+PACE17_491F	Mikrocytos	0	0	0	1	0	1	
+PACE17_492F	Haplosporidia	1	0	0	0	0	1	
+PACE17_493F	Bonamia	0	0	0	1	0	1	
+PACE17_498F	Bonamia	0	0	0	2	0	2	
+PACE17_498F	Haplosporidia	0	1	0	0	0	1	Ligilactobacillus salivarius;Macrococcoides canis;Pediococcus acidilactici;Staphylococcus agnetis;Staphylococcus aureus;Staphylococcus caprae;Staphylococcus chromogenes;Staphylococcus epidermidis;Stap
+PACE17_499F	Perkinsus	0	0	0	1	0	1	
+PACE17_668F	Bonamia	0	0	0	1	0	1	
+PACE17_668H-wga	Bonamia	0	0	0	30	0	30	
+PACE17_668H-wga	Marteilia	0	1	0	0	0	1	Vibrio anguillarum;Vibrio anguillarum 775;Vibrio anguillarum M3;Vibrio splendidus;Vibrio syngnathi
+PACE17_670M-wga	Bonamia	0	0	0	2	0	2	
+PACE17_670M-wga	Haplosporidia	0	2	0	27	1	30	Lactococcus raffinolactis;Streptococcus agalactiae;Streptococcus agalactiae 515;Streptococcus dysgalactiae subsp. equisimilis;Streptococcus gallolyticus;Streptococcus pneumoniae;Streptococcus pyogenes;;Anabaena azotica SJ-1;Anabaena sp. FACHB-709;Anabaena sp. PCC 7938;Anabaena sp. YBS01;Brasilonema sennae CENA114;Dolichospermum flos-aquae CCAP 1403/13F;Dolichospermum sp. UHCC 0315A;Glaucocystis inc
+PACE17_670M-wga	Perkinsus	0	1	0	1	0	2	Symbiodinium pilosum
+PACE17_686F	Haplosporidia	1	0	0	0	0	1	
+PACE17_959H-wga	Haplosporidia	0	4	0	1	5	10	uncultured marine virus
+PACE17_970A-wga	Bonamia	0	0	0	11	0	11	
+PACE17_970A-wga	Haplosporidia	0	1	0	25	4	30	Microviridae sp.
+PACE17_976H-wga	Bonamia	0	0	0	2	0	2	
+PVCE17_1247A	Haplosporidia	1	0	0	0	0	1	
+PVCE17_1247A	Mikrocytos	0	0	0	30	0	30	
+PVCE17_1247H	Mikrocytos	0	0	0	30	0	30	
+PVCE17_1258F	Mikrocytos	0	0	0	1	0	1	
+PVCE17_1259F	Haplosporidia	1	0	0	0	0	1	
+PVCE17_1259F	Mikrocytos	1	0	0	29	0	30	
+PVCE17_1260F	Mikrocytos	1	0	0	26	0	27	
+PVCE17_1261F	Mikrocytos	0	0	0	1	0	1	
+PVCE17_1265M	Bonamia	2	0	0	0	0	2	
+PVCE17_1265M	Haplosporidia	4	0	0	0	0	4	
+PVCE17_1265M	Mikrocytos	0	0	0	30	0	30	
+PVCE17_1266F	Haplosporidia	1	0	0	0	0	1	
+PVCE17_1266F	Mikrocytos	0	0	0	18	0	18	
+PVCE17_1267F	Mikrocytos	1	0	0	29	0	30	
+PVCE17_1268F	Mikrocytos	0	0	0	1	0	1	
+PVCE17_1269F	Mikrocytos	0	0	0	3	0	3	
+PVCE17_1270F	Mikrocytos	0	0	0	15	0	15	
+PVCE17_1271F	Mikrocytos	0	0	0	1	0	1	
+PVCE17_1272F	Mikrocytos	0	0	0	9	0	9	
+PVCE17_1272F	Perkinsus	0	0	0	1	0	1	
+PVCE17_1296F	Mikrocytos	0	0	0	30	0	30	
+PVCE17_1297F	Mikrocytos	0	0	0	5	0	5	
+PVCE17_1300F	Bonamia	0	0	0	1	0	1	
+PVCE17_1300F	Mikrocytos	0	0	0	1	0	1	
+PVCE17_1302F	Haplosporidia	1	0	0	0	0	1	
+PVCE17_1304F	Mikrocytos	0	0	0	2	0	2	
+PVCE17_1305F	Mikrocytos	0	0	0	13	0	13	
+PVCE17_1323F	Haplosporidia	0	1	0	0	0	1	Chaetophoropsis polyrhiza;Chlorella vulgaris;Chlorotetraedron incus;Coelastrum astroideum;Deuterostichococcus epilithicus;Dimorphococcus lunatus;Kirchneriella lunaris;Koliellopsis inundata;Monoraphidi
+PVCE17_1323F	Mikrocytos	0	0	0	6	0	6	
+PVCE17_1351H-wga	Haplosporidia	0	0	0	2	1	3	
+PVCE17_1351H-wga	Mikrocytos	0	0	0	1	0	1	
+PVCE17_1395F	Mikrocytos	0	0	0	30	0	30	
+PVCE17_1395H-wga	Bonamia	0	0	0	2	0	2	
+PVCE17_1395H-wga	Haplosporidia	0	0	0	29	1	30	
+PVCE17_1395H-wga	Mikrocytos	0	0	0	30	0	30	
+PVCE17_1402H	Haplosporidia	1	0	0	0	0	1	
+PVCE17_1402H	Mikrocytos	1	0	0	28	1	30	
+PVCE17_1402M-wga	Bonamia	0	0	0	13	0	13	
+PVCE17_1402M-wga	Haplosporidia	0	0	0	28	2	30	
+PVCE17_1402M-wga	Mikrocytos	0	0	0	30	0	30	
+RDCE17_CB22F	BiIV1	30	0	0	0	0	30	
+RDCE17_CB24F	BiIV1	1	0	0	0	0	1	
+RDCE17_CB25F	BiIV1	25	0	0	0	0	25	
+RDCE17_CB27F	BiIV1	30	0	0	0	0	30	
+RDCE17_CB27F	Haplosporidia	0	8	0	0	0	8	;Conticribra weissflogii;Craticula sp.;Cyclotella distinguenda;Discostella asterocostata;Discostella guiyangensis;Discostella stelligera;Fragilariopsis cylindrus;Halamphora americana;Halamphora calidi;Caulacanthus okamurae;Cryptomonas curvata;Cryptomonas sp. CCAC 1634B;Cryptophyta sp. CCMP2293;Gracilaria edulis;Lympha mucosa;Palmaria decipiens;Phaeodactylum tricornutum;Pyropia dentata;Rhodomonas sp;;Craticula sp.;Cyclostephanos invisitatus;Cyclotella distinguenda;Discostella guiyangensis;Discostella stelligera;Fragilariopsis cylindrus;Halamphora americana;Halamphora calidilacuna;Halamphora coffe
+RDCE17_CB27F	Marteilia	0	1	0	0	0	1	Vibrio crassostreae;Vibrio splendidus;Vibrio tasmaniensis
+UDCE17_1013F	Bonamia	0	0	0	30	0	30	
+UDCE17_1013F	Haplosporidia	0	1	0	0	0	1	Fusobacteria bacterium ZRK30;Fusobacterium ulcerans;Fusobacterium ulcerans ATCC 49185;Fusobacterium varium;Fusobacterium varium ATCC 27725;uncultured Ilyobacter sp.
+UDCE17_1013F	Marteilia	0	1	0	0	0	1	Vibrio atlanticus;Vibrio bathopelagicus;Vibrio coralliirubri;Vibrio crassostreae;Vibrio gigantis;Vibrio sp. SNU_ST1;Vibrio splendidus
+UDCE17_1016F	BiIV1	1	0	0	0	0	1	
+UDCE17_1016F	Mikrocytos	0	0	0	10	0	10	
+UDCE17_1058F	Bonamia	0	0	0	1	0	1	
+UDCE17_1058F	Haplosporidia	0	2	0	0	0	2	Ligilactobacillus salivarius;Macrococcoides canis;Pediococcus acidilactici;Staphylococcus agnetis;Staphylococcus aureus;Staphylococcus caprae;Staphylococcus chromogenes;Staphylococcus epidermidis;Stap
+UDCE17_1058F	Perkinsus	0	1	0	0	0	1	;Chondrilla australiensis;Euthalenessa oculata;Geodia macandrewii;Laetmonice hystrix;Lamellibrachia barhami;Neoschrammeniella bowerbankii;Penares turmericolor;Sclerolinum brattstromi;Stelletta raphidi
+UDCE17_1059F	Bonamia	0	0	0	1	0	1	
+UDCE17_1059F	Haplosporidia	0	0	0	1	0	1	
+UDCE17_1060F	Bonamia	0	0	0	1	0	1	
+UDCE17_1060F	Haplosporidia	0	0	0	1	0	1	
+UDCE17_1080F	Haplosporidia	0	0	0	1	0	1	
+UDCE17_1095F	BiIV1	30	0	0	0	0	30	
+UDCE17_1097F	Bonamia	0	0	0	4	0	4	
+UDCE17_1098F	Bonamia	0	0	0	1	0	1	
+UDCE17_1100F	Bonamia	0	0	0	4	0	4	
+UGCE17_2102F	Marteilia	2	0	0	28	0	30	
+UGCE17_2106F-wga	BiIV1	3	0	0	0	0	3	
+UGCE17_2106F-wga	Mikrocytos	0	0	0	1	0	1	
+UGCE17_2106H-wga	Marteilia	0	0	0	8	0	8	
+UGCE17_2118F	Haplosporidia	0	1	0	0	0	1	Bacillus anthracis;Bacillus mojavensis;Bacillus sp. HNA3;Bacillus sp. RZ2MS9;Bacillus subtilis;Bacillus subtilis subsp. subtilis;Bacillus velezensis;Gemella haemolysans;Geobacillus subterraneus;Heyndr
+UGCE17_2118F	Marteilia	2	0	0	5	0	7	
+UGCE17_2121F	Marteilia	17	0	0	13	0	30	
+UGCE17_2122F	Marteilia	12	0	0	18	0	30	
+UGCE17_2123F	Marteilia	1	0	0	0	0	1	
+UGCE17_2135F	Marteilia	1	0	0	3	0	4	
+UGCE17_2136F	Marteilia	0	0	0	1	0	1	
+UGCE17_2142F	Marteilia	1	0	0	4	0	5	
+UGCE17_2152F	Marteilia	0	0	0	1	0	1	
+UGCE17_2154F	Marteilia	1	0	0	3	0	4	
+UGCE17_2155F	Marteilia	1	0	0	0	0	1	
+UGCE17_2158F	Haplosporidia	0	0	0	1	0	1	
+UGCE17_2333F	Marteilia	1	0	0	0	0	1	
+UGCE17_2401M-wga	Haplosporidia	0	1	0	26	3	30	uncultured marine virus
+USCE20_6068F	Mikrocytos	0	0	0	3	0	3	
+USCE20_6069F	Haplosporidia	0	1	0	0	0	1	Ascoseira mirabilis;Cladosiphon okamuranus;Dictyopteris divaricata;Ecklonia maxima;Ectocarpus siliculosus;Endarachne binghamiae;Fucus spiralis;Hapterophycus canaliculatus;Laminaria digitata;Laminaria 
+USCE20_6069F	Mikrocytos	0	0	0	2	0	2	
+USCE20_6078F	Mikrocytos	0	0	0	21	0	21	

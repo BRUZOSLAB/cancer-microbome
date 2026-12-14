@@ -1,0 +1,35 @@
+taxon_id	taxon	habitat	contamination_risk	verdict	published_prev_foot	published_prev_haemolymph	published_prev_mantle	published_prev_unassigned
+816	Bacteroides	gut	high	contaminant: genuine human-associated (gut) DNA with a contamination pattern; not cockle microbiota	0.0639	0.1667		
+216851	Faecalibacterium	gut	high	contaminant: genuine human-associated (gut) DNA with a contamination pattern; not cockle microbiota	0.0434	0.1667		
+909656	Phocaeicola	gut	high	contaminant: genuine human-associated (gut) DNA with a contamination pattern; not cockle microbiota	0.0320	0.1667		
+239759	Alistipes	gut	high	contaminant: genuine human-associated (gut) DNA with a contamination pattern; not cockle microbiota	0.0274	0.1667		
+1350	Enterococcus	gut	moderate	contamination risk: human-associated (gut); pattern partly contaminant-like	0.0228	0.1667		
+572511	Blautia	gut	high	contaminant: genuine human-associated (gut) DNA with a contamination pattern; not cockle microbiota	0.0251	0.1667		
+1766253	Agathobacter	gut	high	contaminant: genuine human-associated (gut) DNA with a contamination pattern; not cockle microbiota	0.0183	0.1667		
+1263	Ruminococcus	gut	high	contaminant: genuine human-associated (gut) DNA with a contamination pattern; not cockle microbiota	0.0137	0.1667		
+1678	Bifidobacterium	gut	high	contaminant: genuine human-associated (gut) DNA with a contamination pattern; not cockle microbiota	0.0091	0.1667		
+28050	Lachnospira	gut	moderate	contamination risk: human-associated (gut); pattern partly contaminant-like	0.0137			
+239934	Akkermansia	gut	moderate	contamination risk: human-associated (gut); pattern partly contaminant-like	0.0091			
+586	Providencia	gut	moderate	contamination risk: human-associated (gut); pattern partly contaminant-like	0.0068	0.1667		
+838	Prevotella	gut	moderate	contamination risk: human-associated (gut); pattern partly contaminant-like	0.0091			
+841	Roseburia	gut	moderate	contamination risk: human-associated (gut); pattern partly contaminant-like	0.0068			
+375288	Parabacteroides	gut	moderate	contamination risk: human-associated (gut); pattern partly contaminant-like	0.0091			
+2974251	Segatella	gut	high	contaminant: genuine human-associated (gut) DNA with a contamination pattern; not cockle microbiota	0.0114			
+570	Klebsiella	gut	moderate	contamination risk: human-associated (gut); pattern partly contaminant-like	0.0023		0.0588	
+1578	Lactobacillus	gut	moderate	contamination risk: human-associated (gut); pattern partly contaminant-like	0.0046			
+561	Escherichia	gut	moderate	contamination risk: human-associated (gut); pattern partly contaminant-like				
+33042	Coprococcus	gut	moderate	contamination risk: human-associated (gut); pattern partly contaminant-like	0.0023			
+39948	Dialister	gut	moderate	contamination risk: human-associated (gut); pattern partly contaminant-like	0.0023			
+2944193	Simiaoa	gut	moderate	contamination risk: human-associated (gut); pattern partly contaminant-like	0.0023			
+1301	Streptococcus	oral	moderate	contamination risk: human-associated (oral); pattern partly contaminant-like	0.0183	0.1667		
+482	Neisseria	oral	moderate	contamination risk: human-associated (oral); pattern partly contaminant-like	0.0046			
+32207	Rothia	oral	moderate	contamination risk: human-associated (oral); pattern partly contaminant-like				
+543311	Parvimonas	oral	moderate	contamination risk: human-associated (oral); pattern partly contaminant-like	0.0046			
+724	Haemophilus	oral	moderate	contamination risk: human-associated (oral); pattern partly contaminant-like				
+1912216	Cutibacterium	skin	high	contaminant: genuine human-associated (skin) DNA with a contamination pattern; not cockle microbiota	0.4932	0.1667	0.1176	1.0000
+1279	Staphylococcus	skin	high	contaminant: genuine human-associated (skin) DNA with a contamination pattern; not cockle microbiota	0.1781	0.3333		
+1716	Corynebacterium	skin	moderate	contamination risk: human-associated (skin); pattern partly contaminant-like	0.0662			
+1269	Micrococcus	skin	moderate	contamination risk: human-associated (skin); pattern partly contaminant-like	0.0297			
+57495	Dermacoccus	skin	moderate	contamination risk: human-associated (skin); pattern partly contaminant-like	0.0091			
+57493	Kocuria	skin	moderate	contamination risk: human-associated (skin); pattern partly contaminant-like	0.0114			
+165779	Anaerococcus	skin	moderate	contamination risk: human-associated (skin); pattern partly contaminant-like	0.0137			

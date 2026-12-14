@@ -1,0 +1,11 @@
+tissue	taxon_id	n_detected	median_rel_when_detected	n_samples	prevalence	mean_rel_abundance	ci_low	ci_high	class	taxon_name
+foot	191	1	0.0105	438	0.0023	0.0000	0.0004	0.0128	rare	Azospirillum
+foot	544	1	0.0036	438	0.0023	0.0000	0.0004	0.0128	rare	Citrobacter
+foot	2701	1	0.0017	438	0.0023	0.0000	0.0004	0.0128	rare	Gardnerella
+foot	12916	1	0.0017	438	0.0023	0.0000	0.0004	0.0128	rare	Acidovorax
+foot	33024	1	0.0084	438	0.0023	0.0000	0.0004	0.0128	rare	Phascolarctobacterium
+foot	111500	2	0.0021	438	0.0046	0.0000	0.0013	0.0165	rare	Allomuricauda
+foot	338191	1	0.0042	438	0.0023	0.0000	0.0004	0.0128	rare	Nitrosopumilus
+foot	399320	1	0.0104	438	0.0023	0.0000	0.0004	0.0128	rare	Sphaerochaeta
+foot	1982251	1	0.0021	438	0.0023	0.0000	0.0004	0.0128	rare	Pahexavirus
+foot	2316020	1	0.0077	438	0.0023	0.0000	0.0004	0.0128	rare	Mediterraneibacter
