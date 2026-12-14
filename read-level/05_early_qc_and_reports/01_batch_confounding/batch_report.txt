@@ -1,0 +1,123 @@
+samples with batch info : 563
+samples with metadata   : 563
+samples with microbiome : 542
+
+==========================================================================
+LEG A - is sequencing batch associated with disease status?
+==========================================================================
+
+samples: 537   flowcells: 69   flowcell.lane: 99
+
+disease status: {'tumor': 58, 'matched host': 36, 'healthy': 441, 'unmatched host': 2}
+
+  disease x flowcell        Cramer's V = 0.932   p = 5e-05   -> ASSOCIATED
+
+  disease x flowcell.lane   Cramer's V = 0.942   p = 5e-05   -> ASSOCIATED
+
+==========================================================================
+LEG A detail - batch composition
+==========================================================================
+
+  flowcells containing ONLY diseased-animal samples : 32
+  flowcells containing ONLY healthy samples          : 33
+  flowcells containing BOTH                          : 4
+  samples per flowcell: min 1, median 3, max 92
+
+  single-status flowcells holding >=5 samples (20):
+    HTGTJDSXY      n= 92  healthy-only
+    HT7GCDSXY      n= 54  healthy-only
+    HTGVKDSXY      n= 49  healthy-only
+    HTGNLDSXY      n= 38  healthy-only
+    HVNFLDSXX      n= 25  healthy-only
+    HYGJVDSXX      n= 23  healthy-only
+    HNTVHDSXY      n= 16  healthy-only
+    HYG73DSXX      n= 13  healthy-only
+    HVT3CDSXX      n= 12  healthy-only
+    HYT3WDSXY      n= 12  healthy-only
+    HNN7CDSXY      n= 11  healthy-only
+    HVTCJDSXX      n=  9  healthy-only
+
+==========================================================================
+LEG B - does sequencing batch predict the microbiome readout?
+==========================================================================
+
+samples with both batch and microbiome: 518
+  Kruskal-Wallis across 35 flowcells (n>=3): H = 135.0, p = 5.66e-14
+  -> batch DOES predict the microbiome readout
+  (naive: batch is confounded with disease here, so this alone
+   cannot separate technical batch from cancer biology)
+
+==========================================================================
+LEG B CLEAN - batch effect measured on HEALTHY samples only
+==========================================================================
+
+Healthy-only removes disease entirely. Anything left is technical.
+
+  healthy samples: 434   flowcells with n>=5: 20
+  Kruskal-Wallis: H = 104.5, p = 7.98e-14
+  -> REAL TECHNICAL BATCH EFFECT (disease cannot explain it)
+
+  median bacterial % of non-host ranges 0.0809% to 1.7911%  = 22.1x across flowcells
+  overall healthy median: 0.1897%
+  lowest  flowcell: HYT3WDSXY (n=12, 0.0809%)
+  highest flowcell: HNTVHDSXY (n=16, 1.7911%)
+
+==========================================================================
+Is flowcell merely a proxy for site / year / prep?
+==========================================================================
+  flowcells (n>=5) holding a single location : 2/20
+  flowcells (n>=5) holding a single year     : 4/20
+  flowcells (n>=5) holding a single prep     : 19/20
+
+==========================================================================
+THE ONE THAT MATTERS - are paired samples on the same batch?
+==========================================================================
+
+total pairs with batch info: 34
+
+  tiers 1-2 (MAIN ANALYSIS): n = 16
+    tumour & host on SAME flowcell      : 3/16
+    tumour & host on SAME flowcell+lane : 3/16
+
+  all tiers: n = 34
+    tumour & host on SAME flowcell      : 8/34
+    tumour & host on SAME flowcell+lane : 7/34
+
+  tiers 1-2: flowcells serving BOTH roles = 4 (null median 6), p = 0.04615
+    -> tumour and host sit on SEPARATE flowcell sets
+
+  all tiers: flowcells serving BOTH roles = 8 (null median 13), p = 0.00025
+    -> tumour and host sit on SEPARATE flowcell sets
+
+  per-pair detail (tiers 1-2):
+    individual   tumour fc.lane     host fc.lane       match
+    EICE18_889   HLYM5DSXX.4        HM2GJDSXX.1        DIFFERENT
+    EOCE18_469   HKCCGDSXX.1        HKCCGDSXX.1        SAME
+    EUCE18_1032  HFVM3DSXX.3        HF3HWDSXX.2        DIFFERENT
+    EYCE18_9     HFWC3DSXX.1        HM2FGDSXX.2        DIFFERENT
+    ICCE19_388   HMF22DSXX.1        HMF22DSXX.1        SAME
+    IXCE19_750   HNLL2DSXX.1        HNLL2DSXX.1        SAME
+    IXCE19_759   HNL2MDSXX.1        HM3HYDSXX.1        DIFFERENT
+    UGCE17_2333  HJLNVDSXX.1        HM2KJDSXX.1        DIFFERENT
+    EECE18_947   HJLNVDSXX.2        HM2LKDSXX.4        DIFFERENT
+    EICE18_887   HFJFLDSXX.1        HM2KJDSXX.1        DIFFERENT
+    ENCE17_4528  HF2LLDSXX.3        HM2FGDSXX.2        DIFFERENT
+    EPCE18_848   HF2LLDSXX.3        HM2KJDSXX.1        DIFFERENT
+    EPCE18_851   HM3HYDSXX.3        HT5YVDSXX.1        DIFFERENT
+    EUCE18_1018  HM3FNDSXX.1        HN3GHDSXX.2        DIFFERENT
+    EUCE18_1024  HM255DSXX.1        HM3HYDSXX.3        DIFFERENT
+    PVCE17_1247  HG52HDSXX.4        HM2FGDSXX.2        DIFFERENT
+
+==========================================================================
+INDEX HOPPING EXPOSURE - lanes carrying both statuses
+==========================================================================
+
+  lanes with both diseased and healthy samples: 4 / 99
+  (hopping can only move reads between samples sharing a lane;
+   a single-status lane cannot create a disease-correlated artefact)
+
+  largest mixed lanes:
+    HMHCLDSXX.1      diseased=  8  healthy=  9
+    HVNFCDSXX.4      diseased=  6  healthy=  5
+    HVTF7DSXX.1      diseased=  1  healthy=  9
+    HMNTVDSXY.1      diseased=  4  healthy=  1

@@ -1,0 +1,77 @@
+{
+  "level": "kaiju / species",
+  "reproduced_published_q_max_difference": 1.1102230246251565e-16,
+  "pairs": 17,
+  "species_tested": 2930,
+  "clear_differences": 56,
+  "lower_in_tumour": 36,
+  "higher_in_tumour": 20,
+  "groups": {
+    "Spirochetes (lower in tumour)": 13,
+    "Endozoicomonas (lower in tumour)": 6,
+    "Other species, lower in tumour": 17,
+    "Marine species, higher in tumour": 20
+  },
+  "leave_one_out_buckets": {
+    "All 17 re-runs": 19,
+    "13\u201316": 9,
+    "9\u201312": 5,
+    "Fewer than 9": 23
+  },
+  "split_halves": {
+    "testable_in_both": 44,
+    "same_direction": 44,
+    "foot_pairs_alone_clear": 0,
+    "other_tissue_pairs_alone_clear": 0
+  },
+  "best_possible_p": {
+    "17_pairs": 1.52587890625e-05,
+    "9_pairs": 0.00390625
+  },
+  "bar_for_strongest_species": 1.7064846416382253e-05,
+  "cohort_context": {
+    "group_sizes": {
+      "healthy_cockle_foot": 409,
+      "sick_cockle_foot": 16,
+      "sick_cockle_tumour": 26
+    },
+    "lower_in_tumour_species": 36,
+    "lower_species_sick_foot_above_healthy_foot": 34,
+    "lower_species_tumour_below_healthy_foot": 36,
+    "higher_in_tumour_species": 20,
+    "higher_species_tumour_above_healthy_foot": 20,
+    "higher_species_sick_foot_above_healthy_foot": 3,
+    "examples": {
+      "Endozoicomonas sp. 4G": {
+        "healthy_cockle_foot": 1.09,
+        "sick_cockle_foot": 1.97,
+        "sick_cockle_tumour": -0.35
+      },
+      "Spirochaeta sp. LUC14_002_19_P3": {
+        "healthy_cockle_foot": 1.93,
+        "sick_cockle_foot": 2.82,
+        "sick_cockle_tumour": -0.85
+      },
+      "Acinetobacter junii": {
+        "healthy_cockle_foot": -0.26,
+        "sick_cockle_foot": 1.21,
+        "sick_cockle_tumour": -0.59
+      },
+      "Candidatus Colwellia aromaticivorans": {
+        "healthy_cockle_foot": -0.32,
+        "sick_cockle_foot": -0.06,
+        "sick_cockle_tumour": 0.88
+      },
+      "Planctomycetes bacterium Pla163": {
+        "healthy_cockle_foot": -0.55,
+        "sick_cockle_foot": -0.84,
+        "sick_cockle_tumour": 0.73
+      },
+      "Colwellia polaris": {
+        "healthy_cockle_foot": -0.45,
+        "sick_cockle_foot": -1.03,
+        "sick_cockle_tumour": 0.42
+      }
+    }
+  }
+}

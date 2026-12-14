@@ -1,0 +1,129 @@
+genus	group	human_niche	on_reagent_list	marine_ambiguous	source
+Abiotrophia	reagent		True	False	atlas/make_atlas.py
+Achromobacter	reagent		True	False	atlas/make_atlas.py
+Acidovorax	reagent		True	False	atlas/make_atlas.py
+Acinetobacter	reagent		True	False	atlas/make_atlas.py
+Actinomyces	human_associated	oral	False	False	added here (oral)
+Aeromicrobium	reagent		True	False	atlas/make_atlas.py
+Afipia	reagent		True	False	atlas/make_atlas.py
+Agrobacterium	reagent		True	False	atlas/make_atlas.py
+Akkermansia	human_associated	gut	False	False	atlas/make_atlas.py
+Alistipes	human_associated	gut	False	False	atlas/make_atlas.py
+Aquabacterium	reagent		True	False	atlas/make_atlas.py
+Arthrobacter	reagent		True	False	atlas/make_atlas.py
+Asticcacaulis	reagent		True	False	atlas/make_atlas.py
+Aurantimonas	reagent		True	True	atlas/make_atlas.py
+Azoarcus	reagent		True	False	atlas/make_atlas.py
+Bacillus	reagent		True	False	atlas/make_atlas.py
+Bacteroides	human_associated	gut	False	False	atlas/make_atlas.py
+Beijerinckia	reagent		True	False	atlas/make_atlas.py
+Beutenbergia	reagent		True	False	atlas/make_atlas.py
+Bifidobacterium	human_associated	gut	False	False	atlas/make_atlas.py
+Blautia	human_associated	gut	False	False	atlas/make_atlas.py
+Bosea	reagent		True	False	atlas/make_atlas.py
+Bradyrhizobium	reagent		True	False	atlas/make_atlas.py
+Brevibacillus	reagent		True	False	atlas/make_atlas.py
+Brevibacterium	reagent		True	False	atlas/make_atlas.py
+Brevundimonas	reagent		True	False	atlas/make_atlas.py
+Brochothrix	reagent		True	False	atlas/make_atlas.py
+Burkholderia	reagent		True	False	atlas/make_atlas.py
+Caulobacter	reagent		True	False	atlas/make_atlas.py
+Chryseobacterium	reagent		True	False	atlas/make_atlas.py
+Collinsella	human_associated	gut	False	False	atlas/make_atlas.py
+Comamonas	reagent		True	False	atlas/make_atlas.py
+Corynebacterium	human_associated	skin	True	False	atlas/make_atlas.py
+Craurococcus	reagent		True	False	atlas/make_atlas.py
+Cupriavidus	reagent		True	False	atlas/make_atlas.py
+Curtobacterium	reagent		True	False	atlas/make_atlas.py
+Curvibacter	reagent		True	False	atlas/make_atlas.py
+Cutibacterium	human_associated	skin	True	False	atlas/make_atlas.py
+Deinococcus	reagent		True	False	atlas/make_atlas.py
+Delftia	reagent		True	False	atlas/make_atlas.py
+Dermacoccus	human_associated	skin	False	False	atlas/make_atlas.py
+Devosia	reagent		True	False	atlas/make_atlas.py
+Dietzia	reagent		True	False	atlas/make_atlas.py
+Dorea	human_associated	gut	False	False	atlas/make_atlas.py
+Duganella	reagent		True	False	atlas/make_atlas.py
+Dyadobacter	reagent		True	False	atlas/make_atlas.py
+Enhydrobacter	reagent		True	False	atlas/make_atlas.py
+Enterobacter	reagent		True	False	atlas/make_atlas.py
+Enterococcus	human_associated	gut	False	False	atlas/make_atlas.py
+Escherichia	human_associated	gut	True	False	atlas/make_atlas.py
+Facklamia	reagent		True	False	atlas/make_atlas.py
+Faecalibacterium	human_associated	gut	False	False	atlas/make_atlas.py
+Flavobacterium	reagent		True	True	atlas/make_atlas.py
+Fusobacterium	human_associated	oral	False	False	added here (oral)
+Gardnerella	human_associated	other	False	False	atlas/make_atlas.py
+Gemella	human_associated	oral	False	False	added here (oral)
+Geodermatophilus	reagent		True	False	atlas/make_atlas.py
+Granulicatella	human_associated	oral	False	False	added here (oral)
+Haemophilus	human_associated	oral	False	False	added here (oral)
+Herbaspirillum	reagent		True	False	atlas/make_atlas.py
+Hoeflea	reagent		True	True	atlas/make_atlas.py
+Hydrotalea	reagent		True	False	atlas/make_atlas.py
+Intestinimonas	human_associated	gut	False	False	atlas/make_atlas.py
+Janibacter	reagent		True	False	atlas/make_atlas.py
+Janthinobacterium	reagent		True	False	atlas/make_atlas.py
+Kingella	reagent		True	False	atlas/make_atlas.py
+Klebsiella	human_associated	gut	False	False	atlas/make_atlas.py
+Kocuria	human_associated	skin	True	False	atlas/make_atlas.py
+Lactobacillus	human_associated	gut	False	False	atlas/make_atlas.py
+Lawsonella	human_associated	skin	False	False	atlas/make_atlas.py
+Leptothrix	reagent		True	False	atlas/make_atlas.py
+Limnobacter	reagent		True	False	atlas/make_atlas.py
+Massilia	reagent		True	False	atlas/make_atlas.py
+Mesorhizobium	reagent		True	False	atlas/make_atlas.py
+Methylobacterium	reagent		True	False	atlas/make_atlas.py
+Methylophilus	reagent		True	False	atlas/make_atlas.py
+Methyloversatilis	reagent		True	False	atlas/make_atlas.py
+Microbacterium	reagent		True	False	atlas/make_atlas.py
+Micrococcus	human_associated	skin	True	False	atlas/make_atlas.py
+Microlunatus	reagent		True	False	atlas/make_atlas.py
+Moraxella	reagent		True	False	atlas/make_atlas.py
+Neisseria	human_associated	oral	False	False	added here (oral)
+Nevskia	reagent		True	False	atlas/make_atlas.py
+Niastella	reagent		True	False	atlas/make_atlas.py
+Novosphingobium	reagent		True	False	atlas/make_atlas.py
+Ochrobactrum	reagent		True	False	atlas/make_atlas.py
+Olivibacter	reagent		True	False	atlas/make_atlas.py
+Oxalobacter	reagent		True	False	atlas/make_atlas.py
+Paenibacillus	reagent		True	False	atlas/make_atlas.py
+Parabacteroides	human_associated	gut	False	False	atlas/make_atlas.py
+Paracoccus	reagent		True	True	atlas/make_atlas.py
+Patulibacter	reagent		True	False	atlas/make_atlas.py
+Pedobacter	reagent		True	False	atlas/make_atlas.py
+Pedomicrobium	reagent		True	False	atlas/make_atlas.py
+Pelomonas	reagent		True	False	atlas/make_atlas.py
+Phocaeicola	human_associated	gut	False	False	atlas/make_atlas.py
+Phyllobacterium	reagent		True	False	atlas/make_atlas.py
+Polaromonas	reagent		True	False	atlas/make_atlas.py
+Porphyromonas	human_associated	oral	False	False	added here (oral)
+Prevotella	human_associated	oral	False	False	atlas/make_atlas.py
+Propionibacterium	human_associated	skin	True	False	atlas/make_atlas.py
+Providencia	human_associated	gut	False	False	atlas/make_atlas.py
+Pseudomonas	reagent		True	True	atlas/make_atlas.py
+Pseudoxanthomonas	reagent		True	True	atlas/make_atlas.py
+Psychrobacter	reagent		True	True	atlas/make_atlas.py
+Ralstonia	reagent		True	False	atlas/make_atlas.py
+Rhizobium	reagent		True	False	atlas/make_atlas.py
+Rhodococcus	reagent		True	False	atlas/make_atlas.py
+Roseburia	human_associated	gut	False	False	atlas/make_atlas.py
+Roseomonas	reagent		True	False	atlas/make_atlas.py
+Rothia	human_associated	oral	False	False	added here (oral)
+Ruminococcus	human_associated	gut	False	False	atlas/make_atlas.py
+Schlegelella	reagent		True	False	atlas/make_atlas.py
+Simiaoa	human_associated	gut	False	False	atlas/make_atlas.py
+Sphingobium	reagent		True	False	atlas/make_atlas.py
+Sphingomonas	reagent		True	False	atlas/make_atlas.py
+Sphingopyxis	reagent		True	False	atlas/make_atlas.py
+Staphylococcus	human_associated	skin	False	False	atlas/make_atlas.py
+Stenotrophomonas	reagent		True	True	atlas/make_atlas.py
+Streptococcus	human_associated	skin	True	False	atlas/make_atlas.py
+Sulfuritalea	reagent		True	False	atlas/make_atlas.py
+Tsukamurella	reagent		True	False	atlas/make_atlas.py
+Undibacterium	reagent		True	False	atlas/make_atlas.py
+Variovorax	reagent		True	False	atlas/make_atlas.py
+Veillonella	human_associated	oral	False	False	added here (oral)
+Wautersiella	reagent		True	False	atlas/make_atlas.py
+Xanthomonas	reagent		True	True	atlas/make_atlas.py
+Gemykrogvirus	reagent_virus		True	False	reply_to_alicia_DRAFT.md (WGA kit contaminant)
