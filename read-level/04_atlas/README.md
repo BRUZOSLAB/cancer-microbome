@@ -92,7 +92,7 @@ External literature reviews raised questions that our own data can answer.
   - These are random genome-wide reads, not 16S. The figure approximates genome-level identity (ANI) and sits on the ~95% species boundary.
   - Naming or proposing a species needs a genome (MAG) followed by ANI/dDDH. Until then, write "*Endozoicomonas* sp.".
 - **Arcobacteraceae likewise lack a close reference.** The 907 agreeing reads have a median identity of 95.4% (63% below 97%), and *P. lekithochrous* itself is not confirmed at species rank (BLAST median 87.6%). This supersedes the 97–99% quoted in v3.
-  - Mantle 4/17 against foot 13% is not a real difference (Fisher p = 0.27), and the mantle is confounded with the batch runs.
+  - BLAST-approved, *Arcobacteraceae* are in 4/17 mantle and 68/438 foot samples (Fisher p = 0.33). Counting every v5 detection, foot has 248/438 (p = 0.011), but the mantle is confounded with the batch runs, which push real taxa below the 1% rule.
 - **Species names can be told apart, with one exception.** For each core or common species, 90–100% of the agreeing reads have their best BLAST hit only in that species, not tied with another. *V. splendidus* is at 92%, tied mostly with *Vibrio* sp. J383.
   - The exception is *Stenotrophomonas* sp. BIO128-Bstrain: half its reads tie with a *Streptomyces* nt entry, most likely a mislabeled genome.
   - In text, prefer "*Vibrio* (Splendidus clade)". Literature on "*V. splendidus*" often concerns other clade members; the oyster pathogen LGP32, for example, is *V. tasmaniensis*.
@@ -146,7 +146,7 @@ In v5 figures, `*` after a name means at least half of its detections exist only
 
 ## Rebuild
 
-The inputs are the CaMi results (`$RESULTS_DIR`) and the verification outputs under `$COCKLE_ROOT`
+The inputs are the CaMi results (`$COCKLE_ROOT/results`; the scripts do not read `RESULTS_DIR`) and the verification outputs under `$COCKLE_ROOT`
 (`verification_v2/`, `verification_v3/`; see `../03_verification/03_verification_v3/RUNBOOK.md`:
 06_combine.py, 01b, 01c, 06k, 07, 09). Run from the repository root:
 
@@ -166,19 +166,23 @@ The scripts read inputs under `$COCKLE_ROOT` and write to `$ATLAS_DIR` (`$COCKLE
 
 `make_atlas.py` refuses to build unless every rule detection has a confirmation row and the table matches its md5.
 
+The committed tables and figures are the build of 2026-10-17. The script was edited on 2026-11-04 (three batch
+flowcells instead of four, no change to any flag), so its sha256 differs from the one in `provenance/params.json`.
+
 ### Versions
 
 | software or data | version |
 |---|---|
 | Python | 3.12.13 |
+| Kraken 2 | 2.17.1 |
 | pandas, numpy, matplotlib, openpyxl | 3.0.6, 2.5.3, 3.11.2, 3.1.5 |
 | Kraken 2 database | standard-16, 2025-04-02 (confidence 0.05) |
 | Kaiju database | nr_euk, May 2023 |
 | BLAST database | NCBI nt, April 2025 |
 | NCBI taxonomy (taxdump) | 2026-09-28 |
 
-The atlas was first built in a separate environment (`../config/envs/atlas.explicit.txt`). The same package
-versions were later installed in the `cancer` environment, and a build with it reproduced all 12 tables byte for
+The atlas was first built in a separate environment (`../config/envs/atlas.explicit.txt`). The same pandas, numpy,
+matplotlib and openpyxl versions were later installed in the `cancer` environment, and a build with it reproduced all 12 tables byte for
 byte (2026-10-09).
 
 ## Bubble heatmaps (`make_bubble.py`)

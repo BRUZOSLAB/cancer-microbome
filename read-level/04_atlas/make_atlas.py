@@ -116,8 +116,8 @@ import matplotlib.patches
 import matplotlib.ticker
 from matplotlib.colors import LinearSegmentedColormap
 
-ATLAS = Path(os.environ.get("ATLAS_DIR", Path(__file__).resolve().parent))   # atlas/ (output here)
-ARCHIVE = Path(os.environ.get("COCKLE_ROOT", ATLAS.parent))
+ATLAS = Path(os.environ.get("ATLAS_DIR", "/mnt/slurm-406/ahakimzadeh/Alicia_nature_data/atlas"))   # atlas/ (output here)
+ARCHIVE = Path(os.environ.get("COCKLE_ROOT", "/mnt/slurm-406/ahakimzadeh/Alicia_nature_data"))
 CONFIRM_DIR = ARCHIVE / "verification_v3" / "confirmation"
 CONFIRM = CONFIRM_DIR / "confirmation_long.tsv"
 V3 = ARCHIVE / "verification_v3"

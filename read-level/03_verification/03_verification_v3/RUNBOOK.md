@@ -128,7 +128,7 @@ python3 01b_kaiju_units.py --jobs 8         # units/kaiju_units.tsv, kaiju_only_
 awk -F'\t' 'NR>1{print $1}' ../units/kaiju_only_units.tsv | sort -u > ../units/kaiju_only_samples.txt
 # Kraken2 rerun + Kaiju-read draw, in place on slurm-406 (~20 s per sample)
 sbatch -w slurm-406 --array=1-$(wc -l < ../units/kaiju_only_samples.txt)%5 \
-    --export=ALL,LIST="/scratch/${COCKLE_ROOT#/mnt/slurm-406/}"/verification_v3/units/kaiju_only_samples.txt \
+    --export=ALL,LIST="$(printf '%s' "$COCKLE_ROOT" | sed 's|^/mnt/slurm-406/|/scratch/|')"/verification_v3/units/kaiju_only_samples.txt \
     02k_kaiju_draw.sbatch
 python3 04k_blast_prep.py                   # blast_kaiju/{queries.tsv,chunks/,chunks.txt}
 setsid nohup bash run_remote.sh blast slurm-405 BLAST_SET=blast_kaiju NT_CACHE=1 THROTTLE=6 CPUS=16 \

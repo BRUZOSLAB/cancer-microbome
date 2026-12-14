@@ -75,7 +75,7 @@ for g in sorted(set(human_set) | set(KITOME)):
                      marine_ambiguous=g in MARINE_AMBIGUOUS,
                      source="added here (oral)" if (g in ORAL and g != "Prevotella" and g not in KITOME) else "atlas/make_atlas.py"))
 rows.append(dict(genus="Gemykrogvirus", group="reagent_virus", human_niche="", on_reagent_list=True,
-                 marine_ambiguous=False, source="reply_to_alicia_DRAFT.md (WGA kit contaminant)"))
+                 marine_ambiguous=False, source="correspondence with the data provider (WGA kit contaminant)"))
 clist = pd.DataFrame(rows)
 clist.to_csv(f"{OUT}/tables/contaminant_genus_list.tsv", sep="\t", index=False)
 

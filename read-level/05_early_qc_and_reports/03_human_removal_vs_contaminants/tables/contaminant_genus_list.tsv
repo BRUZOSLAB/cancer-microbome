@@ -126,4 +126,4 @@ Variovorax	reagent		True	False	atlas/make_atlas.py
 Veillonella	human_associated	oral	False	False	added here (oral)
 Wautersiella	reagent		True	False	atlas/make_atlas.py
 Xanthomonas	reagent		True	True	atlas/make_atlas.py
-Gemykrogvirus	reagent_virus		True	False	reply_to_alicia_DRAFT.md (WGA kit contaminant)
+Gemykrogvirus	reagent_virus		True	False	correspondence with the data provider (WGA kit contaminant)

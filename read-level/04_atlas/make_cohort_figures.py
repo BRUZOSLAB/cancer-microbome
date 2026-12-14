@@ -41,8 +41,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Patch
 
-ATLAS = Path(os.environ.get("ATLAS_DIR", Path(__file__).resolve().parent))
-ROOT = Path(os.environ.get("COCKLE_ROOT", ATLAS.parent))
+ATLAS = Path(os.environ.get("ATLAS_DIR", "/mnt/slurm-406/ahakimzadeh/Alicia_nature_data/atlas"))
+ROOT = Path(os.environ.get("COCKLE_ROOT", "/mnt/slurm-406/ahakimzadeh/Alicia_nature_data"))
 OUT = ATLAS / "presentation"
 INK, INK2, GRID, AXIS = "#0b0b0b", "#52514e", "#e1e0d9", "#c3c2b7"
 

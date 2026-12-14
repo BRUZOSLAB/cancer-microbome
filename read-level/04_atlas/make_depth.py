@@ -39,8 +39,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.ticker as mt
 
-ATLAS = Path(os.environ.get("ATLAS_DIR", Path(__file__).resolve().parent))
-ROOT = Path(os.environ.get("COCKLE_ROOT", ATLAS.parent))
+ATLAS = Path(os.environ.get("ATLAS_DIR", "/mnt/slurm-406/ahakimzadeh/Alicia_nature_data/atlas"))
+ROOT = Path(os.environ.get("COCKLE_ROOT", "/mnt/slurm-406/ahakimzadeh/Alicia_nature_data"))
 OUT = ATLAS / "presentation"
 ENA_COUNTS = {  # BAM-only runs: (reads, bases) from ENA; read_count counts both mates
     "PACE17_427F": (137343442, 20601516300),   # ERR10694395
