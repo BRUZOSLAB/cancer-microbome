@@ -1,0 +1,6 @@
+built 2026-09-25T16:35:38+02:00 on slurm-406
+file	format	type	num_seqs	sum_len	min_len	avg_len	max_len
+host_v2.fa	FASTA	DNA	5049	2450808751	1000	485404.8	64690849
+masked windows: 0
+0952e01543ea22ffcc51537a3f8ce7d6  host_v2.sr.mmi
+dec783bfd2c307fa3babd26e187f2e8f  host_v2.masked.fa.gz

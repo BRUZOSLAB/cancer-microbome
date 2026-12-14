@@ -1,0 +1,5 @@
+confidence	samples	median_microbial_genus_reads	median_genera_detected	rho_genera_vs_depth
+0	563	5258	35	0.24
+0.05	563	2240	13	0.54
+0.1	563	1323	9	0.67
+0.2	563	197	3	0.85

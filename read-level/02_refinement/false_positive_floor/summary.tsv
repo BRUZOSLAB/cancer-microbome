@@ -1,0 +1,7 @@
+method	bacteria_frags	archaea_frags	viruses_frags	human_frags	unclassified	FALSE_POS_pct_bact
+pluspf_conf0.05	1336	6	0	18201	1977799	0.0668
+pluspf_conf0.1	104	1	0	13050	1985090	0.0052
+pluspf_conf0	2594	57	0	20988	1974981	0.1297
+std16_conf0.05	106	1	0	5243	1994344	0.0053
+std16_conf0.1	19	0	0	1953	1997804	0.0009
+std16_conf0	202	3	0	6613	1993104	0.0101
