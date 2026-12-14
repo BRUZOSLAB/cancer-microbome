@@ -4,7 +4,13 @@ All commands run from the **login node** after `source read-level/config/paths.e
 The scripts must sit in `$COCKLE_ROOT/verification_v3/scripts/`
 (`rsync -a scripts/ "$COCKLE_ROOT/verification_v3/scripts/"`), because they stage that folder to other
 nodes and call each other there. Everything ends up on slurm-406. `$ATLAS_PY` is the Python of the
-`atlas` environment (`read-level/config/envs/atlas.explicit.txt`).
+`atlas` environment, which several scripts expect at `$COCKLE_ROOT/envs/atlas`:
+
+```bash
+conda create -p "$COCKLE_ROOT/envs/atlas" --file read-level/config/envs/atlas.explicit.txt
+ATLAS_PY="$COCKLE_ROOT/envs/atlas/bin/python"
+```
+
 `status.sh` is the single place to check progress.
 
 ```bash
@@ -77,11 +83,15 @@ setsid nohup bash run_remote.sh blast slurm-404 NT_CACHE=1 THROTTLE=2 CPUS=12 ME
 - Several nodes can share the work: give each run a `CHUNKS=<file>` with a disjoint
   part of `blast/chunks.txt`, e.g. `split -n l/2`. Each node then needs its own cache job.
 
-## 4. Combine (slurm-406)
+## 4. Combine (login node)
 
 ```bash
-srun -w slurm-406 -c 16 --mem=64G "$ATLAS_PY" 06_combine.py --jobs 16
+"$ATLAS_PY" 06_combine.py --jobs 8
 ```
+
+The run that produced `confirmation/` ran on the login node with 8 jobs (`confirmation/params.json`).
+Python scripts do not translate `/mnt/slurm-406` paths, so do not run it inside a slurm-406 job with
+paths sourced on the login node.
 
 `06_combine.py` uses the standard library only, so any python3 works. It refuses
 (exit 2) and lists the missing pieces unless every sample has all three legs.
@@ -118,7 +128,7 @@ python3 01b_kaiju_units.py --jobs 8         # units/kaiju_units.tsv, kaiju_only_
 awk -F'\t' 'NR>1{print $1}' ../units/kaiju_only_units.tsv | sort -u > ../units/kaiju_only_samples.txt
 # Kraken2 rerun + Kaiju-read draw, in place on slurm-406 (~20 s per sample)
 sbatch -w slurm-406 --array=1-$(wc -l < ../units/kaiju_only_samples.txt)%5 \
-    --export=ALL,LIST="$COCKLE_ROOT"/verification_v3/units/kaiju_only_samples.txt \
+    --export=ALL,LIST="/scratch/${COCKLE_ROOT#/mnt/slurm-406/}"/verification_v3/units/kaiju_only_samples.txt \
     02k_kaiju_draw.sbatch
 python3 04k_blast_prep.py                   # blast_kaiju/{queries.tsv,chunks/,chunks.txt}
 setsid nohup bash run_remote.sh blast slurm-405 BLAST_SET=blast_kaiju NT_CACHE=1 THROTTLE=6 CPUS=16 \

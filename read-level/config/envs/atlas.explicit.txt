@@ -1,5 +1,5 @@
-List of packages in environment: "/mnt/slurm-406/ahakimzadeh/Alicia_nature_data/envs/atlas"
-
+# List of packages in environment: "/mnt/slurm-406/ahakimzadeh/Alicia_nature_data/envs/atlas"
+@EXPLICIT
 https://conda.anaconda.org/conda-forge/linux-64/_openmp_mutex-4.5-20_gnu.conda
 https://conda.anaconda.org/conda-forge/linux-64/alsa-lib-1.2.16.1-h7cc23a3_1.conda
 https://conda.anaconda.org/conda-forge/linux-64/aws-c-auth-0.10.4-hb7a77c6_1.conda

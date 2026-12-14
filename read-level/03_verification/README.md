@@ -28,7 +28,13 @@ rsync -a read-level/03_verification/03_verification_v3/scripts/  "$COCKLE_ROOT/v
 
 Some steps used separate environments: `atlas` (conda, `../config/envs/atlas.explicit.txt`), `verify`
 (`../config/envs/verify.explicit.txt`) and a `stats` venv on the `cancer` Python
-(`../config/envs/stats.requirements.txt`).
+(`../config/envs/stats.requirements.txt`). Several scripts call `$COCKLE_ROOT/envs/atlas/bin/python`;
+recreate the environments there:
+
+```bash
+conda create -p "$COCKLE_ROOT/envs/atlas"  --file read-level/config/envs/atlas.explicit.txt
+conda create -p "$COCKLE_ROOT/envs/verify" --file read-level/config/envs/verify.explicit.txt
+```
 
 ## Versions
 

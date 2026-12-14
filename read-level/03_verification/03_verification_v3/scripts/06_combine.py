@@ -31,8 +31,8 @@ Per unit (see METHODS.md for the reasoning):
          disagrees    resolved >= 5 and agree / resolved < 0.5
          insufficient otherwise (Kaiju cannot resolve enough reads to that rank)
   blast  <= 20 drawn mate-1 reads; best hits = all hits at the read's max bitscore.
-         Per read: agree (genus: a best hit inside T at >= 90% identity [user
-         decision 2026-09-28]; species: a best hit
+         Per read: agree (genus: a best hit inside T at >= 90% identity [decision
+         of 2026-09-28]; species: a best hit
          inside T with pident >= 97 and >= 80% of the read aligned), nohit,
          uninformative (best hits do not resolve to the rank, e.g. 'uncultured
          bacterium'), far (best hit < close-pident or < 80% aligned) or
@@ -191,7 +191,7 @@ def blast_read(q, T, R, species, Ts):
     if species:
         agree = any(T in TX.lineage(t) and pi >= args.species_pident and qc >= args.min_qcov for t, pi, qc in hits)
     else:
-        # user decision 2026-09-28: genus (and merged-family) agreement also needs
+        # decision of 2026-09-28: genus (and merged-family) agreement also needs
         # the agreeing best hit to be >= --genus-close-pident (90%) identical
         agree = any(pi >= args.genus_close_pident and not Ts.isdisjoint(TX.lineage(t)) for t, pi, _ in hits)
     if agree:
@@ -282,7 +282,7 @@ def one_sample(s):
             k_status = "disagrees"
         else:
             k_status = "insufficient"
-        # User decision 2026-09-28: protein-level Kaiju rarely resolves species, so
+        # Decision of 2026-09-28: protein-level Kaiju rarely resolves species, so
         # at species rank Kaiju may confirm the species' GENUS instead (same
         # thresholds, same reads). Kraken2 and BLAST must still agree at species
         # rank. kaiju_level records which level carried the Kaiju leg.

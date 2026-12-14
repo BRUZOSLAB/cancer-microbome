@@ -28,7 +28,7 @@ judged the same way whichever method found it.
   tier    kaiju always (it is the detection); + kraken if confirmed; + blast if
           confirmed -> triple / double / single
 
-Kaiju-only units need no confirmation to enter the atlas (user decision 2026-10-05:
+Kaiju-only units need no confirmation to enter the atlas (decision of 2026-10-05:
 Kaiju exists to find what Kraken2 misses). The tier is evidence shown beside them.
 
 Usage : python3 06k_combine_kaiju.py [--root ARCHIVE] [--jobs 8]

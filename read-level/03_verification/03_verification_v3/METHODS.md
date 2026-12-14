@@ -38,7 +38,7 @@ matched its report.
 ## Leg 2: Kaiju (protein level, independent database)
 
 `kaiju-multi` runs with exactly the parameters of
-`cockle-microbiome/scripts/refine/03_kaiju.sbatch`: nr_euk, the 2023 `nodes.dmp`,
+`read-level/02_refinement/03_kaiju.sbatch`: nr_euk, the 2023 `nodes.dmp`,
 greedy mode, `-e 3 -m 11 -s 65`, SEG on. This time the per-read output is kept
 (`<S>.kaiju.C.tsv.gz`, classified pairs only). The total pair count is recorded
 and must equal the refined pair count.

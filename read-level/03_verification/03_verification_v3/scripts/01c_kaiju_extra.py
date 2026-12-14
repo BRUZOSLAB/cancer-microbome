@@ -9,7 +9,7 @@
 # ------------------------------------------------------------------------------
 """01c_kaiju_extra.py — the reads Kaiju adds: classified by Kaiju, unclassified by Kraken2.
 
-Read-level merge for the atlas (user decision 2026-10-05): every read keeps
+Read-level merge for the atlas (decision of 2026-10-05): every read keeps
 Kraken2's call; a read Kraken2 left unclassified takes Kaiju's call. Kraken2's
 side is the results/05_kraken2 report itself (clade counts, unchanged). This script
 counts the other side: per sample, Kaiju's calls on the pairs Kraken2 did not

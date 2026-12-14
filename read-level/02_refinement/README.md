@@ -24,9 +24,9 @@ node checksum when it was copied back.
 
 ## Results
 
-**host_v2** (`host_v2/SUMMARY.txt`): 5,049 sequences, 2.45 Gb. Of 492,645 windows, 22 were classified
-and none fell in Bacteria, Archaea or Viruses, so no window was masked (`masked_windows.tsv` is
-empty, `windows.report` is the Kraken 2 report).
+**host_v2** (`host_v2/SUMMARY.txt`): 5,049 sequences, 2.45 Gb. Of 492,667 windows, 22 were classified
+and none fell in Bacteria, Archaea or Viruses, so no window was masked (`masked_windows.tsv` holds
+only its header line; `windows.report` is the Kraken 2 report).
 
 **Read pairs** (`refine_stats.tsv`, 563 samples):
 

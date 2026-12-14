@@ -1,5 +1,5 @@
-List of packages in environment: "/mnt/slurm-406/ahakimzadeh/Alicia_nature_data/envs/verify"
-
+# List of packages in environment: "/mnt/slurm-406/ahakimzadeh/Alicia_nature_data/envs/verify"
+@EXPLICIT
 https://conda.anaconda.org/conda-forge/linux-64/_openmp_mutex-4.5-20_gnu.conda
 https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.7.22-hbd8a1cb_0.conda
 https://conda.anaconda.org/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_7.conda
